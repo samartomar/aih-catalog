@@ -1,0 +1,21 @@
+{
+  "description": "code-review-graph 2.4.0 MCP via the pinned PyPI release, for the current skills.",
+  "name": "code-review-graph",
+  "packages": [
+    {
+      "identifier": "code-review-graph",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        }
+      ],
+      "registryType": "pypi",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "2.4.0"
+    }
+  ]
+}

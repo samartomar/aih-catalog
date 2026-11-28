@@ -588,6 +588,106 @@
     {
       "item": "egm.skill.egm-review-loop",
       "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.figma",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.hyperframes",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.hyperframes-cli",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.hyperframes-registry",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.media-use",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.remotion-to-hyperframes",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.reverse-any-video",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.slideshow",
+      "kind": "skill"
+    },
+    {
+      "item": "hyperframes.skill.style-sampling",
+      "kind": "skill"
+    },
+    {
+      "item": "impeccable.skill.impeccable",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-apply-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-archive-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-bulk-archive-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-continue-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-explore",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-ff-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-new-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-onboard",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-propose",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-sync-specs",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-update-change",
+      "kind": "skill"
+    },
+    {
+      "item": "openspec.skill.openspec-verify-change",
+      "kind": "skill"
+    },
+    {
+      "item": "context7.mcp.context7",
+      "kind": "mcp"
+    },
+    {
+      "item": "context7.skill.context7-mcp",
+      "kind": "skill"
     }
   ],
   "baseline": {
@@ -610,23 +710,27 @@
       }
     },
     "measured": "urn:aihq:catalog:release:1.7.0",
-    "relation": "none of these families' items is in the measured 777-item baseline (ECC, Superpowers, Extensions and project-basics, all disposed in port-report/maintained.json). Their earlier items live in older release documents, disposed below; Modern Web Guidance, pstack, gstack and EGM are new families with no earlier items"
+    "relation": "These families are outside the measured 777-item baseline. Earlier releases are accounted for below. The inspected offerings have no items in those releases."
   },
   "contentItems": {
     "anthropic": 18,
+    "context7": 2,
     "egm": 18,
     "gstack": 61,
     "guide": 2,
+    "hyperframes": 9,
+    "impeccable": 1,
     "modern-web-guidance": 2,
+    "openspec": 13,
     "pstack": 61,
     "web-artifacts": 1
   },
   "counts": {
-    "contentItems": 163,
+    "contentItems": 188,
     "dropped": 22,
     "earlierItems": 96,
     "mapped": 69,
-    "newItems": 147,
+    "newItems": 172,
     "notice": 3,
     "split": 2,
     "upstreamOnly": 1
@@ -2794,7 +2898,11 @@
     "modern-web-guidance",
     "pstack",
     "gstack",
-    "egm"
+    "egm",
+    "hyperframes",
+    "impeccable",
+    "openspec",
+    "context7"
   ],
   "notPorted": [
     {
@@ -2863,7 +2971,7 @@
         "SKILL.md",
         "SKILL.md.tmpl"
       ],
-      "reason": "the root gstack router skill is the whole repository installed as one folder by gstack's own setup; it cannot be an item folder"
+      "reason": "the root gstack router is part of the whole repository installed by gstack's setup. That layout contains connect-chrome (Git mode 120000), outside the Scan input contract. The individual top-level skill folders have separate keys"
     },
     {
       "family": "gstack",
@@ -2912,8 +3020,115 @@
       "reason": "development files outside the upstream's runtime allowlist (scripts/pack_plugin.py)"
     }
   ],
+  "offerings": {
+    "archify": {
+      "assessmentReceipts": {
+        "reviewedParser": "972ac45b36dcc8bf067c482721d6f629ed635c778327979af05c767356048dd4",
+        "standard": "2edfda157df3ece0aa7301e3e8128d5b6afa92901d7216a926131c116f92d59c"
+      },
+      "category": "domain-skills",
+      "disposition": "deferred",
+      "evaluatedItems": [
+        {
+          "id": "archify.skill.archify",
+          "scanKey": "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5"
+        },
+        {
+          "dependencies": [
+            "archify.skill.archify"
+          ],
+          "id": "archify.skill.archify-pr",
+          "scanKey": "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef"
+        }
+      ],
+      "licence": "Apache-2.0 with MIT and third-party notices",
+      "name": "Archify",
+      "omitted": {
+        ".agents/skills/": "Repository maintenance skills; the public install names archify and archify-pr.",
+        "DeepSeek Harness plugin": "A separately published npm plugin with different prerequisites and outputs."
+      },
+      "paths": [
+        "archify/",
+        "archify-pr/"
+      ],
+      "reason": "Both supported assessments of Archify core reached released Scan's 10-minute limit. Missing detector output is ineligible for trusted partial intake. The PR skill requires core's runtime and is deferred with it.",
+      "setup": "Choose core Archify with the PR companion. Preserve the sibling skill layout and use a client with Node.js for the bundled renderer and validator."
+    },
+    "context7": {
+      "category": "ai-setup",
+      "licence": "MIT",
+      "name": "Context7",
+      "omitted": {
+        "CLI and native client plugins": "CLI authentication and generated client plugins are separate from the selected MCP route.",
+        "ECC's Context7": "The existing ECC component retains its own identifier, descriptor and Scan identity.",
+        "managed setup and qualification": "Catalog's managed setup supports native archives and Python wheels. Context7 offers a hosted service or Node package and has no managed setup record here."
+      },
+      "paths": [
+        "server.json",
+        "skills/context7-mcp/"
+      ],
+      "route": "items",
+      "setup": "The registry descriptor offers HTTPS streamable HTTP or the exact npm MCP package @upstash/context7-mcp 4.0.3. The local package requires Node.js 20.18.1 or later. Provider authentication is configured separately. Choose the MCP registration alongside the documentation lookup skill."
+    },
+    "hyperframes": {
+      "category": "domain-skills",
+      "licence": "Apache-2.0",
+      "name": "HyperFrames",
+      "omitted": {
+        ".agents/skills/ and .claude/skills/": "Contributor skills excluded by the upstream public skill picker.",
+        "native plugin and hosted MCP": "The plugin covers the full repository with links and files outside the skill source limit. The separate hosted MCP is not part of the standalone skill installation.",
+        "packages/cli/src/audio/scripts": "Git mode 120000 outside the public skills subtree.",
+        "packages/producer/tests/render-symlinked-assets/src/shared": "Git mode 120000 outside the public skills subtree.",
+        "registry/blocks/": "On-demand runtime component registry, not part of the standalone skill distribution."
+      },
+      "paths": [
+        "skills/*/"
+      ],
+      "route": "items",
+      "setup": "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.9.105, which was not published at inspection; the latest registry release checked was 0.9.104."
+    },
+    "impeccable": {
+      "category": "domain-skills",
+      "licence": "Apache-2.0",
+      "name": "Impeccable",
+      "omitted": {
+        "native plugins, hooks and subagents": "The documented manual skill installation excludes auto-running detector hooks and subagents. The first hook run can download the detector engine.",
+        "other client-specific layouts": "The upstream files for clients with no matching Catalog profile are outside this port."
+      },
+      "paths": [
+        ".agents/skills/impeccable/",
+        ".agent/skills/impeccable/",
+        ".claude/skills/impeccable/",
+        ".cursor/skills/impeccable/",
+        ".dsh/skills/impeccable/",
+        ".github/skills/impeccable/",
+        ".kiro/skills/impeccable/",
+        ".opencode/skills/impeccable/"
+      ],
+      "route": "items",
+      "setup": "Catalog places the standalone skill. For the separate 4.11.1 installer and detector, upstream declares Node.js 18.19.0 or later. The OpenCode slash command also uses upstream's command file, outside the skill."
+    },
+    "openspec": {
+      "category": "workflow-framework",
+      "licence": "MIT",
+      "name": "OpenSpec",
+      "omitted": {
+        ".agents/skills/ and test/fixtures/": "Repository-maintenance skills and historical generated exports are outside the public workflow.",
+        "native installer": "The upstream installer and init write project and client state. This port only places the pinned skills over a prepared project."
+      },
+      "paths": [
+        "skills/openspec*/"
+      ],
+      "route": "items",
+      "setup": "Use the OpenSpec CLI to prepare the project with openspec init --tools none, which leaves client skill placement to Catalog. The registry package @fission-ai/openspec 2.2.0 requires Node.js 22.20.0 or later."
+    }
+  },
   "pathReferences": {
     "anthropic": {
+      "items": 0,
+      "references": 0
+    },
+    "context7": {
       "items": 0,
       "references": 0
     },
@@ -2929,7 +3144,19 @@
       "items": 0,
       "references": 0
     },
+    "hyperframes": {
+      "items": 9,
+      "references": 19
+    },
+    "impeccable": {
+      "items": 0,
+      "references": 0
+    },
     "modern-web-guidance": {
+      "items": 0,
+      "references": 0
+    },
+    "openspec": {
       "items": 0,
       "references": 0
     },
@@ -2947,21 +3174,42 @@
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "repository": "https://github.com/anthropics/skills"
     },
+    "archify": {
+      "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+      "repository": "https://github.com/tt-a1i/archify"
+    },
+    "context7": {
+      "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+      "repository": "https://github.com/upstash/context7"
+    },
     "egm": {
       "commit": "46933754e63c0424daa9c270d7e0734245d79560",
       "repository": "https://github.com/google/elephant-goldfish-model"
     },
     "gstack": {
-      "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+      "commit": "bbe63d1de3541162005afad40450860e791a0d61",
       "repository": "https://github.com/garrytan/gstack"
     },
     "guide": {
-      "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
       "repository": "https://github.com/samartomar/aih-extensions"
+    },
+    "hyperframes": {
+      "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "subpath": "skills"
+    },
+    "impeccable": {
+      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "repository": "https://github.com/pbakaus/impeccable"
     },
     "modern-web-guidance": {
       "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
       "repository": "https://github.com/GoogleChrome/modern-web-guidance"
+    },
+    "openspec": {
+      "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+      "repository": "https://github.com/Fission-AI/OpenSpec"
     },
     "pstack": {
       "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
@@ -3287,7 +3535,7 @@
     },
     "gstack-base": {
       "content": {
-        "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+        "commit": "bbe63d1de3541162005afad40450860e791a0d61",
         "repository": "https://github.com/garrytan/gstack"
       },
       "framework": "gstack",
@@ -3568,10 +3816,10 @@
             "--host",
             "agy"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3581,10 +3829,10 @@
             "--host",
             "claude"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".claude/skills/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3594,10 +3842,10 @@
             "--host",
             "codex"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3607,10 +3855,10 @@
             "--host",
             "copilot"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3620,10 +3868,10 @@
             "--host",
             "cursor"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3633,10 +3881,10 @@
             "--host",
             "kiro"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         },
@@ -3646,10 +3894,10 @@
             "--host",
             "opencode"
           ],
-          "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
           "into": ".aihq/setup/gstack",
           "needs": [
-            "bun>=1.4.2"
+            "bun>=1.3.3"
           ],
           "repository": "https://github.com/garrytan/gstack"
         }
@@ -3657,7 +3905,7 @@
     },
     "guide-base": {
       "content": {
-        "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+        "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
         "repository": "https://github.com/samartomar/aih-extensions"
       },
       "framework": "guide",

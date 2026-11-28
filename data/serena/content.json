@@ -211,7 +211,7 @@
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc",
+      "commit": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
       "id": "serena",
       "kind": "git",
       "notices": [
@@ -231,6 +231,13 @@
           "sourcePath": "LICENSES/MIT.txt"
         }
       ],
+      "repository": "https://github.com/oraios/serena"
+    },
+    {
+      "commit": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc",
+      "id": "serena-release",
+      "kind": "git",
+      "notices": [],
       "repository": "https://github.com/oraios/serena"
     }
   ]

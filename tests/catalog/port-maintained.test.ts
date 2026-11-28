@@ -37,9 +37,9 @@ const PINS = {
   superpowers: ["https://github.com/obra/superpowers", "22f0b463e7a5e579904dd6211a520321035526f7"],
   extensions: [
     "https://github.com/samartomar/aih-extensions",
-    "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
   ],
-  matt: ["https://github.com/mattpocock/skills", "6f7f7831a625f040a8e06a0e7954826b87ce775a"],
+  matt: ["https://github.com/mattpocock/skills", "bbadaa631c37af594e5a05c9cefacd9956136b18"],
 } as const;
 
 function data(family: string): Content {

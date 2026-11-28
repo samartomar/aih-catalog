@@ -1,0 +1,135 @@
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { planInstall, readContent } from "../../src/catalog/reader.js";
+import { profile } from "./helpers.js";
+
+const root = join(import.meta.dirname, "../..");
+const content = (family: string) => {
+  const read = readContent(readFileSync(join(root, "data", family, "content.json")));
+  if (read.status !== "ok") throw new Error(JSON.stringify(read));
+  return read.content;
+};
+
+describe("the inspected Catalog offerings", () => {
+  it("places HyperFrames public skills together and preserves their scoped source and notice", () => {
+    const family = content("hyperframes");
+    expect(family.sources[0]).toMatchObject({
+      subpath: "skills",
+      commit: "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+    });
+    expect(family.items).toHaveLength(9);
+    const planned = planInstall(
+      family.items.map((item) => item.id),
+      [family],
+      [profile("codex")],
+      {
+        scope: "project",
+        data: null,
+      },
+    );
+    expect(planned).toMatchObject({
+      status: "ok",
+      plan: expect.arrayContaining([
+        expect.objectContaining({ op: "write", path: ".agents/skills/hyperframes/SKILL.md" }),
+        expect.objectContaining({
+          op: "write",
+          path: ".aihq/notices/hyperframes/hyperframes-license/LICENSE",
+        }),
+      ]),
+    });
+  });
+
+  it("places the Impeccable Claude edition instead of the general skill copy", () => {
+    const family = content("impeccable");
+    expect(family.sources).toContainEqual(
+      expect.objectContaining({
+        id: "impeccable-claude-code",
+        subpath: ".claude/skills/impeccable",
+      }),
+    );
+    const item = family.items[0];
+    expect(item?.editions?.["claude-code"]?.scanKey).toBe(
+      "git-sha1:e36698e60a001ebf0b86d102912c7e1de5cdd658",
+    );
+    expect(
+      planInstall(["impeccable.skill.impeccable"], [family], [profile("claude-code")], {
+        scope: "project",
+        data: null,
+      }),
+    ).toMatchObject({
+      status: "ok",
+      plan: expect.arrayContaining([
+        expect.objectContaining({
+          op: "write",
+          path: ".claude/skills/impeccable/SKILL.md",
+          from: expect.objectContaining({
+            sourceId: "impeccable-claude-code",
+            sourcePath: "SKILL.md",
+          }),
+        }),
+      ]),
+    });
+  });
+
+  it("preserves Archify's evaluation and defers both the core and PR skill together", () => {
+    expect(existsSync(join(root, "data/archify/content.json"))).toBe(false);
+    const report = JSON.parse(readFileSync(join(root, "port-report/remaining.json"), "utf8"));
+    expect(report.offerings.archify).toMatchObject({
+      category: "domain-skills",
+      disposition: "deferred",
+      evaluatedItems: [
+        { id: "archify.skill.archify" },
+        { id: "archify.skill.archify-pr", dependencies: ["archify.skill.archify"] },
+      ],
+    });
+  });
+
+  it("places OpenSpec's public workflow skills without an installer step", () => {
+    const family = content("openspec");
+    expect(family.sources[0]?.subpath).toBe("skills");
+    const planned = planInstall(
+      ["openspec.skill.openspec", "openspec.skill.openspec-propose"],
+      [family],
+      [profile("codex")],
+      {
+        scope: "project",
+        data: null,
+      },
+    );
+    expect(planned.status).toBe("ok");
+    if (planned.status !== "ok") throw new Error(JSON.stringify(planned));
+    expect(planned.plan.every((step) => step.op === "write")).toBe(true);
+    expect(planned.plan).toContainEqual(
+      expect.objectContaining({
+        op: "write",
+        path: ".agents/skills/openspec-propose/SKILL.md",
+      }),
+    );
+  });
+
+  it("places Context7 as the pinned MCP registration plus its lookup skill", () => {
+    const family = content("context7");
+    expect(family.items.some((item) => item.kind === "ai-setup")).toBe(false);
+    expect(
+      planInstall(
+        ["context7.mcp.context7", "context7.skill.context7-mcp"],
+        [family],
+        [profile("codex")],
+        {
+          scope: "project",
+          data: null,
+        },
+      ),
+    ).toMatchObject({
+      status: "ok",
+      plan: expect.arrayContaining([
+        expect.objectContaining({
+          op: "merge",
+          key: "mcp_servers.context7",
+          entry: expect.objectContaining({ command: "npx", args: ["@upstash/context7-mcp@4.0.3"] }),
+        }),
+      ]),
+    });
+  });
+});

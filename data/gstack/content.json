@@ -3541,8 +3541,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "97bddd59931ccabda3ab01bcbbaa18678c55aaf8fba005daaa0b1e16da5b4d34",
-      "contentSha256": "c84db89f83fc8f66546f123cde2b3be852a50728941028ac1272919251b0dafe",
+      "behaviourSha256": "7fa257cee32c501aef73999d3a27d98a9485b5c6ea66639454e428a44ec2f719",
+      "contentSha256": "776b76342023a23980e23714d2a0fd92f2e99d4da082780ea3bc68ce07d053a9",
       "description": "OpenAI Codex CLI wrapper — three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
       "files": [
         {
@@ -3562,34 +3562,34 @@
           "sourcePath": "codex/SKILL.md.tmpl"
         },
         {
-          "bytes": 10459,
+          "bytes": 10463,
           "executable": false,
           "role": "content",
-          "sha256": "ebf5b2d97a0246a4b46f6a99b4f8a27dd8dc9f8771cd2546d6b2e4de0fd850bc",
+          "sha256": "bd3b267f54a454c28f676051054ff87a303912941fa67cc96543945b77c5eead",
           "sourceId": "gstack",
           "sourcePath": "codex/sections/challenge-mode.md"
         },
         {
-          "bytes": 9066,
+          "bytes": 9070,
           "executable": false,
           "role": "content",
-          "sha256": "dfe275f204badb903de591c83c0d84c71dba6ed290c71e5dc056c9a3fc71dc66",
+          "sha256": "d73bb4e7c6a454123603c3399e54e344bd80f36b7090b66d703801f68061a807",
           "sourceId": "gstack",
           "sourcePath": "codex/sections/challenge-mode.md.tmpl"
         },
         {
-          "bytes": 13515,
+          "bytes": 13519,
           "executable": false,
           "role": "content",
-          "sha256": "35a0dc7a6fd40d5825236123b4d88b2a9c76f58c37072029b4ce0f790e001868",
+          "sha256": "6edee6f1736cb1161ffb43c7480bc7df0fb0f78df86340e305f05c123c084baf",
           "sourceId": "gstack",
           "sourcePath": "codex/sections/consult-mode.md"
         },
         {
-          "bytes": 12085,
+          "bytes": 12089,
           "executable": false,
           "role": "content",
-          "sha256": "6f8f11b2c1ae98d4201f9b587399b69061e43e055649fe199c27db1fb4b12720",
+          "sha256": "ecb86867b1c0d9b09152d02b6edc76d8e0f954387d5f18abcb8ecc64993b95f8",
           "sourceId": "gstack",
           "sourcePath": "codex/sections/consult-mode.md.tmpl"
         },
@@ -3671,7 +3671,7 @@
           "sourcePath": "codex/sections/review-mode.md.tmpl"
         }
       ],
-      "scanKey": "git-sha1:643403e182899a2909a1a8a8071879c3035f89bd",
+      "scanKey": "git-sha1:436cd870dd8684f128859e341b8357864acf0384",
       "userOnly": false
     },
     {
@@ -3873,23 +3873,23 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "6bfd644bae5c1bd306b46147f3adc26530bc439b01585880565f1705119b53f2",
-      "contentSha256": "5cdebeef7255e2a8e49f2abe1eaa262d482fcbc92a888bf308adca88bec1fa4d",
+      "behaviourSha256": "3da602e997783bf2bb6f0c1905953268bd4b7f94e647a46c37c989682f497660",
+      "contentSha256": "5a0a537737bc115fd96e32bed89ac44f2b4389e7669647bffa63b8f11b24cb0b",
       "description": "Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real. (gstack)",
       "files": [
         {
-          "bytes": 34826,
+          "bytes": 34824,
           "executable": false,
           "role": "content",
-          "sha256": "4b776647e368701ed5679864d4ae8fb4a4fb377405b0b33d201dd8bf289f6bc3",
+          "sha256": "edd132b95e0aa91a4072bea69d13c6c9dca6536956933630a9999ca5b6ade2ca",
           "sourceId": "gstack",
           "sourcePath": "design-html/SKILL.md"
         },
         {
-          "bytes": 21100,
+          "bytes": 21098,
           "executable": false,
           "role": "content",
-          "sha256": "05fe738b13c4af010f20bb9c113287ed31122f595b0c8decda9f0e343082273e",
+          "sha256": "a950f0d4e7b8c837f370d3abd6091d55747d288b6844d6e05055cd1d7ae3f5de",
           "sourceId": "gstack",
           "sourcePath": "design-html/SKILL.md.tmpl"
         },
@@ -3958,20 +3958,28 @@
           "sourcePath": "design-html/sections/preamble.md"
         },
         {
-          "bytes": 4887,
+          "bytes": 4856,
           "executable": false,
           "role": "content",
-          "sha256": "12c49fbb61977f3736926ed50609f1a230c8cdae4eea9999994802dbdc9c3310",
+          "sha256": "9e287fd054fc34f288863e7f56013f3764ab9b359ad678db480500e91a5cd65a",
           "sourceId": "gstack",
           "sourcePath": "design-html/sections/pretext-patterns.md"
         },
         {
-          "bytes": 4764,
+          "bytes": 4733,
           "executable": false,
           "role": "content",
-          "sha256": "c4bb970966063ce01a81777d507e97f053f16f41c19c55c3dfb93499ac261201",
+          "sha256": "44ee282267fe0e9eee56d5c15dd1ac9de09d3ca76f8687bf56b3e5cc271d5bb0",
           "sourceId": "gstack",
           "sourcePath": "design-html/sections/pretext-patterns.md.tmpl"
+        },
+        {
+          "bytes": 590,
+          "executable": false,
+          "role": "content",
+          "sha256": "fbf0f36959c009c1fd922dfdd98fcbd9051a7fb580dcaba8c9896cdd0bfdf24d",
+          "sourceId": "gstack",
+          "sourcePath": "design-html/vendor/pretext-embed.html"
         },
         {
           "bytes": 30602,
@@ -4019,7 +4027,7 @@
           "sourcePath": "design-html/sections/preamble.md"
         }
       ],
-      "scanKey": "git-sha1:f11d3c88af97e7dd6ce322df8a0ce20f02f7d0c3",
+      "scanKey": "git-sha1:16b1242eab01194d13db16b4eccdffebf7064075",
       "userOnly": false
     },
     {
@@ -5821,8 +5829,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "112575efacde914b2976f41d87d443a941ff73b60f9c798c6dac93c788d3abf4",
-      "contentSha256": "c6a4b27d04050b029b27b55d0c5c935bcf9080f9bcba2f18a377a4dded5127a9",
+      "behaviourSha256": "b77f5f64cd4cd231dc62a04eef71aaec550893554e460a961ea812deb3e6b82b",
+      "contentSha256": "a391c400f7524710ea4912c2a103cd23f668c01abec27ce27246c80b8866a494",
       "description": "Turn any markdown file into a publication-quality PDF. Use for: markdown to pdf, generate pdf, make pdf, export pdf. (gstack)",
       "files": [
         {
@@ -5906,10 +5914,10 @@
           "sourcePath": "make-pdf/src/image-policy.ts"
         },
         {
-          "bytes": 4515,
+          "bytes": 4524,
           "executable": false,
           "role": "content",
-          "sha256": "46a97f49c01fa205aa138d9e6f4797fea027f5b1cefcc67c29e53c53cacef898",
+          "sha256": "f4c71ae9f2f3040c893f48776d8d9519c743f39d00e0fe763367359af6b2f45d",
           "sourceId": "gstack",
           "sourcePath": "make-pdf/src/image-size.ts"
         },
@@ -5938,10 +5946,10 @@
           "sourcePath": "make-pdf/src/print-css.ts"
         },
         {
-          "bytes": 31515,
+          "bytes": 34757,
           "executable": false,
           "role": "content",
-          "sha256": "e4cacf8c1c2734fab0f5756dae81f531c6d3b63b606fc0452104c2e41456b3af",
+          "sha256": "a64bf3ae84d198a9dfb8aea3fb65d9fe44cdfc33d9bc73194abfe479748f06ed",
           "sourceId": "gstack",
           "sourcePath": "make-pdf/src/render.ts"
         },
@@ -5954,10 +5962,10 @@
           "sourcePath": "make-pdf/src/setup.ts"
         },
         {
-          "bytes": 4416,
+          "bytes": 6538,
           "executable": false,
           "role": "content",
-          "sha256": "18d080e82fa9a657b18e23726eec43e1ee38b18f7c1d053bbd46c82e7c66977b",
+          "sha256": "af6546640fe2f45ca8e3a35193b79266fe6118bb7bb50ce2958e0ed6c6c3e41e",
           "sourceId": "gstack",
           "sourcePath": "make-pdf/src/smartypants.ts"
         },
@@ -6242,10 +6250,10 @@
           "sourcePath": "make-pdf/test/fixtures/swiss-gate.md"
         },
         {
-          "bytes": 9330,
+          "bytes": 9711,
           "executable": false,
           "role": "content",
-          "sha256": "f6464c64b3c244be4d3418fe623dc2abe2c0f4255a7699e559fa0d7167eb5b97",
+          "sha256": "24c3df5c9c7cd2860218b4ea6248a29fbb5f5006287b4aaba5a94ab349d47cbb",
           "sourceId": "gstack",
           "sourcePath": "make-pdf/test/image-policy.test.ts"
         },
@@ -6266,10 +6274,10 @@
           "sourcePath": "make-pdf/test/render-offline-sanitize.test.ts"
         },
         {
-          "bytes": 37228,
+          "bytes": 44058,
           "executable": false,
           "role": "content",
-          "sha256": "dfac498553960981fefc0d8e6bd0dce4579ecd483c826dd913e0b6f5243a72ff",
+          "sha256": "e3ebd1552088092170b80dd41677e14157c9be47311eaf6f04770472ca8eda3b",
           "sourceId": "gstack",
           "sourcePath": "make-pdf/test/render.test.ts"
         },
@@ -6323,7 +6331,7 @@
           "sourcePath": "make-pdf/test/e2e/swiss-gate.test.ts"
         }
       ],
-      "scanKey": "git-sha1:030e822ccb0674018f1ca52b8cb7a3495541cbb0",
+      "scanKey": "git-sha1:d56b348cbc1669320acc522e9c4c68c687b26421",
       "userOnly": false
     },
     {
@@ -6622,8 +6630,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "76c9df0e368ef006597910fbee0c5482b44bdc1245fe8c67de9c0421cacdb35e",
-      "contentSha256": "c57a1ba79c07400cc5f8fff2d5c146d42657cd2074514c47a7937a97228ffe22",
+      "behaviourSha256": "7de57acac13d13f7aba43fbedae7303983682fa9942a7c422e1c685a1a990187",
+      "contentSha256": "35e7d52cb25206ce0f119c3bd42cc40f8e2a795a09ecc05f3d17c807625c17c5",
       "description": "CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)",
       "files": [
         {
@@ -6691,10 +6699,10 @@
           "sourcePath": "plan-ceo-review/sections/preamble.md"
         },
         {
-          "bytes": 80811,
+          "bytes": 80809,
           "executable": false,
           "role": "content",
-          "sha256": "c0dcf8a832885df52c675899db96cf4303fabc0a5b91b9792b3fd76315673578",
+          "sha256": "2981970c8ad0df383f13861e7f76552587275e53ebce93462db300b5ef1899ac",
           "sourceId": "gstack",
           "sourcePath": "plan-ceo-review/sections/review-sections.md"
         },
@@ -6732,7 +6740,7 @@
           "sourcePath": "plan-ceo-review/sections/preamble.md"
         }
       ],
-      "scanKey": "git-sha1:62e6e5b0410e83cdf06c50554b8d69a1b9f22aff",
+      "scanKey": "git-sha1:153672ea16387cac399268f99563b336bba9a89f",
       "userOnly": false
     },
     {
@@ -6951,8 +6959,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "e4095968359e50fc2ca6d91a34da7612ace7999cd2210790051bdc2db36ea8a5",
-      "contentSha256": "7880422a8b730e78eb7974f096f28ddf3bf26aee699417e1df46f2af109c9efe",
+      "behaviourSha256": "75f6d549d041248086b5ee2a4156c0c3d95b18664c9f8aa4b873830dfb78653f",
+      "contentSha256": "9d8b943c07f605c01a107a8b43d4c92c5482e0f74bafa911a9c9fcf7b67ae4c2",
       "description": "Use when you plan a feature before building it, or review a plan: locks in architecture, data flow, diagrams, edge cases, test coverage and performance. Use for: plan a feature, review architecture, eng plan review. (gstack)",
       "files": [
         {
@@ -7004,10 +7012,10 @@
           "sourcePath": "plan-eng-review/sections/preamble.md"
         },
         {
-          "bytes": 99504,
+          "bytes": 99502,
           "executable": false,
           "role": "content",
-          "sha256": "ee4204845e11eb3674014ca41b74b7950cd3587501960337b2126b9c026e579d",
+          "sha256": "249546693c1e75d53bd88709987aa25e1c06905b96d6c3135d58f57f24c33485",
           "sourceId": "gstack",
           "sourcePath": "plan-eng-review/sections/review-sections.md"
         },
@@ -7049,7 +7057,7 @@
           "sourcePath": "plan-eng-review/sections/preamble.md"
         }
       ],
-      "scanKey": "git-sha1:e443f88a2c2dc12722a843db301ac26b09c0c7a7",
+      "scanKey": "git-sha1:d642587f0658afe7f831606309cb519b57fb4ab9",
       "userOnly": false
     },
     {
@@ -8080,23 +8088,23 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "dad44ae8df028769ee37f102288c46118916d740c6ba3c4de277a555e7908fed",
-      "contentSha256": "05aa3ecc23f93d9fe3c8f2b53dbb2ad6144dff2b3f1e7b1e16eef97f0a3b9955",
+      "behaviourSha256": "3674c151f64ea3eb60b40fb96d3f7942984685ffa7d40bd8a69d2cf6067d9c79",
+      "contentSha256": "25039c3b607608269e9c47ff43ff3eb4b6f1dd25e0bf5d36acc6d0e640cd3f8e",
       "description": "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
       "files": [
         {
-          "bytes": 12252,
+          "bytes": 12273,
           "executable": false,
           "role": "content",
-          "sha256": "114b1d3d68a6d058f29210be5464d460ab664247bfa7ee4e715104d8f102abc3",
+          "sha256": "70760625203a6d5967c54dd9525edff78052b75a961b1d6b8ccee81e07c95ea6",
           "sourceId": "gstack",
           "sourcePath": "ship/DRIVER.md"
         },
         {
-          "bytes": 10100,
+          "bytes": 10121,
           "executable": false,
           "role": "content",
-          "sha256": "18c20bc662d8b1657ee73b850d79352d0cfead90cf40292c89260b68164a041f",
+          "sha256": "4fd13d3fd4add87b94574ed679c35cd021d9575ddc3abc68008e8d8da52a1ab2",
           "sourceId": "gstack",
           "sourcePath": "ship/DRIVER.md.tmpl"
         },
@@ -8506,7 +8514,7 @@
           "sourcePath": "ship/sections/tests.md.tmpl"
         }
       ],
-      "scanKey": "git-sha1:4a3cef94fcf73cf525a8f231e3662777054fbfee",
+      "scanKey": "git-sha1:2dc2b80b524512b41df38b4147e5a8ff067c0496",
       "userOnly": false
     },
     {
@@ -8924,7 +8932,7 @@
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+      "commit": "bbe63d1de3541162005afad40450860e791a0d61",
       "id": "gstack",
       "kind": "git",
       "notices": [

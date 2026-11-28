@@ -50,11 +50,11 @@ const PINS = {
   },
   extensions: {
     repository: "https://github.com/samartomar/aih-extensions",
-    commit: "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    commit: "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
   },
   matt: {
     repository: "https://github.com/mattpocock/skills",
-    commit: "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+    commit: "bbadaa631c37af594e5a05c9cefacd9956136b18",
   },
 };
 

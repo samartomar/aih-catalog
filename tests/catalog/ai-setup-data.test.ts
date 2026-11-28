@@ -42,6 +42,52 @@ const planned = (result: PlanResult) => {
   return result;
 };
 
+describe("the refreshed code-review-graph skills", () => {
+  const oldMcp = "crg.mcp.code-review-graph";
+  const oldSetup = "crg.ai-setup.code-review-graph";
+  const newMcp = "crg.mcp.code-review-graph-pypi";
+
+  it("plans the exact separately released MCP version the current skills use", () => {
+    const result = planned(
+      planInstall(["crg.skill.explore-codebase", newMcp], [content("crg")], [profile("codex")], {
+        scope: "project",
+        data: DATA,
+      }),
+    );
+    expect(result.status).toBe("ok");
+    expect(result.plan).toContainEqual(
+      expect.objectContaining({
+        op: "merge",
+        key: "mcp_servers.code-review-graph",
+        entry: expect.objectContaining({
+          command: "uvx",
+          args: ["code-review-graph==2.4.0", "serve"],
+        }),
+      }),
+    );
+    expect(result.plan.some((step) => step.op === "acquire")).toBe(false);
+  });
+
+  it("reports a clash when both providers target the same client entry", () => {
+    const result = planned(
+      planInstall([oldMcp, oldSetup, newMcp], [content("crg")], [profile("codex")], {
+        scope: "project",
+        data: DATA,
+        cell: "linux-x64",
+        qualifications: records,
+      }),
+    );
+    expect(result.status).toBe("incomplete");
+    expect(result.clashes).toContainEqual(
+      expect.objectContaining({
+        key: "mcp_servers.code-review-graph",
+        reason: "different-content",
+        items: [oldMcp, newMcp],
+      }),
+    );
+  });
+});
+
 describe("the committed qualifications", () => {
   it("binds the real native records to discoverable, conditionally scoped run evidence", () => {
     const run = "0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4";

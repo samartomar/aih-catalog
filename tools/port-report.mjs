@@ -2,6 +2,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { canonical, portTool, root, sha256 as sha256Of } from "./lib/port.mjs";
+import { refreshInventory } from "./lib/port-refresh.mjs";
 
 for (const arg of process.argv.slice(2))
   if (arg !== "--check") {
@@ -55,9 +56,11 @@ const owner = (framework) => {
 };
 const itemIds = new Set();
 const frameworkFacts = {};
+const collections = [];
 for (const framework of frameworks) {
   const path = `data/${framework}/content.json`;
   const content = json(path);
+  collections.push(content);
   for (const item of content.items) itemIds.add(item.id);
   frameworkFacts[framework] = {
     contentSha256: sha256(path),
@@ -204,6 +207,7 @@ const limits = {
 };
 
 const report = {
+  refresh: refreshInventory(collections),
   baseline: {
     release: maintained.baseline.release,
     items: ids.length,

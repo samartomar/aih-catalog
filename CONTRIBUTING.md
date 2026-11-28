@@ -91,9 +91,17 @@ checkout), and `-- --check` compares instead of writing:
 | Command | Writes |
 | --- | --- |
 | `npm run port:maintained` | `data/{ecc,superpowers,extensions,project-basics}`, `port-report/maintained.json` |
-| `npm run port:remaining` | `data/{anthropic,web-artifacts,guide,modern-web-guidance,pstack,gstack,egm}`, `port-report/remaining.json` |
+| `npm run port:remaining` | The remaining and inspected collections under `data/`, plus `port-report/remaining.json` |
 | `npm run port:ai-setup` | `data/{crg,cbm,serena}`, `data/qualifications/`, `port-report/ai-setup.json` |
-| `npm run port:report` | `port-report/report.json`, from the three section reports and the data (offline) |
+| `npm run port:report` | `port-report/report.json`, from the three section reports, current data and the refresh baseline in local Git history (offline) |
+
+The remaining report records each inspected offering's source, licence, selectable
+paths, route, prerequisites and omissions. The aggregate refresh records changed,
+added and removed identities and counts reused entries by collection. The coverage
+report supplies the matching Scan results for a particular data commit.
+
+For the OpenSpec items route, `openspec init --tools none` prepares the project
+directories and leaves client skill placement to the Catalog plan.
 
 Each section report carries the earlier Catalog items it disposes, so the tools check against
 it. A new qualification is a new `data/qualifications/<sha256>.json` referenced by its AI

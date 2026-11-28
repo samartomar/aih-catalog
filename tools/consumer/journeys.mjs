@@ -453,10 +453,10 @@ const draft = (id) =>
     const [step] = plan.plan;
     assert.equal(step.op, "upstream-setup");
     assert.deepEqual(step.command, ["./setup", "--host", "codex"]);
-    assert.deepEqual(step.needs, ["bun>=1.4.2"]);
+    assert.deepEqual(step.needs, ["bun>=1.3.3"]);
     assert.equal(step.approval, "required");
     assert.equal(step.scanned, false);
-    assert.equal(step.commit, "e6dd567349e85506127c2f4cf69a0392923c032c");
+    assert.equal(step.commit, "bbe63d1de3541162005afad40450860e791a0d61");
   });
   await j.check("status is ok: approval does not make a plan incomplete", () => {
     assert.equal(plan.status, "ok");

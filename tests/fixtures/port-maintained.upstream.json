@@ -101,7 +101,7 @@
     "repository": "https://github.com/affaan-m/ECC"
   },
   "extensions": {
-    "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
     "entries": [
       {
         "path": "LICENSE",
@@ -111,7 +111,7 @@
       {
         "path": "NOTICE.md",
         "mode": "100644",
-        "blob": "c0c198f4a96d0fddb5b42f0999d090cf93ee6df1"
+        "blob": "6844b79b0e5cb64c1e9faae2dd1d56b3b5640f30"
       },
       {
         "path": "agents/security-auditor.md",
@@ -197,7 +197,7 @@
     "repository": "https://github.com/samartomar/aih-extensions"
   },
   "matt": {
-    "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+    "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
     "entries": [
       {
         "path": "LICENSE",

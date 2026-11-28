@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Ports the three AI setups (code-review-graph, codebase-memory-mcp and Serena) as framework
 // content through the ordinary producer, writes their qualifications as separate data, and
-// drafts the trio combination recipe. Each upstream is read at its release tag's commit by a
-// hookless partial Git fetch of only the files the items name (codebase-memory-mcp's repository
-// is larger than a whole-source fetch allows); nothing is executed. The AI setup records and the
+// drafts the trio combination recipe. The inspected files and historical release pins are
+// recorded separately. A hookless partial Git fetch reads the selected files even when the
+// full repository exceeds the source limit. The AI setup records and the
 // qualifications hold public facts only: artifact names, sizes and sha256, and each
 // qualification run's result with the sha256 of the run's own record. A status is the one the
 // recorded run gave; nothing here is qualified that a real run did not qualify. `--check`
@@ -44,6 +44,11 @@ const PINS = {
     commit: "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc",
   },
 };
+const OBSERVED = {
+  crg: "bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208",
+  cbm: "559abf7aea57dfbfa07a40052c908a69b9e7bf05",
+  serena: "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+};
 const ALL_CELLS = [
   "darwin-arm64",
   "darwin-x64",
@@ -58,10 +63,23 @@ const { out, fail, writeOrCompare } = portTool("port-ai-setup", { check });
 // --- Reading the pinned files --------------------------------------------------------------
 
 /** The files under `prefixes` at the pin, with modes, sha256 and bytes, read without a checkout. */
-function pinnedFiles(name, work, prefixes) {
-  return readPinnedGitFiles(PINS[name], join(work, name), (path) =>
-    prefixes.some((prefix) => path === prefix || path.startsWith(prefix)),
+function pinnedFiles(name, work, prefixes, reused) {
+  const { repository } = PINS[name];
+  const release = readPinnedGitFiles(PINS[name], join(work, `${name}-release`), (path) =>
+    reused.includes(path),
   );
+  const current = readPinnedGitFiles(
+    { repository, commit: OBSERVED[name] },
+    join(work, name),
+    (path) => prefixes.some((prefix) => path === prefix || path.startsWith(prefix)),
+  );
+  for (const path of reused) {
+    const old = fileOf(release, path);
+    const next = fileOf(current, path);
+    if (old.sha256 !== next.sha256 || old.mode !== next.mode)
+      fail(`${name}: inspected ${path} differs from the release it is reused from`);
+  }
+  return current;
 }
 
 const fileOf = (files, path) => files.find((file) => file.path === path) ?? fail(`missing ${path}`);
@@ -780,33 +798,49 @@ const settingsOff = (key) => ({
 });
 
 async function crg(work) {
-  const files = pinnedFiles("crg", work, ["skills/", ".mcp.json", "LICENSE"]);
+  const files = pinnedFiles(
+    "crg",
+    work,
+    ["skills/", ".mcp.json", "LICENSE"],
+    [".mcp.json", "LICENSE"],
+  );
   const found = findItems(
     files.filter((file) => file.path.startsWith("skills/") || file.path === "LICENSE"),
     { framework: "crg", sourceId: "crg" },
   );
   if (found.status !== "ok") fail(`findItems crg: ${JSON.stringify(found)}`);
   const id = "crg.ai-setup.code-review-graph";
+  const pypi = "crg.mcp.code-review-graph-pypi";
+  const mcpFiles = (version, description) => [
+    discoveredFile("crg", fileOf(files, ".mcp.json"), {
+      cut: { pointer: "/mcpServers/code-review-graph", as: "mcp", version, description },
+    }),
+  ];
+  const settings = {
+    env: { CRG_TOOL_TIMEOUT: "120", PYTHONUTF8: "1" },
+    startupSeconds: 30,
+    callSeconds: 300,
+  };
   const items = [
-    ...found.items,
+    ...found.items.map((item) => ({ ...item, dependencies: [pypi] })),
     {
       id: "crg.mcp.code-review-graph",
       kind: "mcp",
-      files: [
-        discoveredFile("crg", fileOf(files, ".mcp.json"), {
-          cut: {
-            pointer: "/mcpServers/code-review-graph",
-            as: "mcp",
-            version: "2.3.9",
-            description:
-              "code-review-graph MCP server: a local knowledge graph of the repository for token-efficient code review.",
-          },
-        }),
-      ],
+      files: mcpFiles(
+        "2.3.9",
+        "code-review-graph MCP server: a local knowledge graph of the repository for token-efficient code review.",
+      ),
       dependencies: [id],
-      env: { CRG_TOOL_TIMEOUT: "120", PYTHONUTF8: "1" },
-      startupSeconds: 30,
-      callSeconds: 300,
+      ...settings,
+    },
+    {
+      id: pypi,
+      kind: "mcp",
+      files: mcpFiles(
+        "2.4.0",
+        "code-review-graph 2.4.0 MCP via the pinned PyPI release, for the current skills.",
+      ),
+      ...settings,
     },
     {
       id,
@@ -832,7 +866,7 @@ async function crg(work) {
 }
 
 async function cbm(work) {
-  const files = pinnedFiles("cbm", work, ["server.json", "LICENSE"]);
+  const files = pinnedFiles("cbm", work, ["server.json", "LICENSE"], ["LICENSE"]);
   const id = "cbm.ai-setup.codebase-memory-mcp";
   const items = [
     {
@@ -875,7 +909,12 @@ async function cbm(work) {
 }
 
 async function serena(work) {
-  const files = pinnedFiles("serena", work, ["server.json", "LICENSE", "LICENSES/"]);
+  const files = pinnedFiles(
+    "serena",
+    work,
+    ["server.json", "LICENSE", "LICENSES/"],
+    ["server.json", "LICENSE", "LICENSES/GPL-3.0-or-later.txt", "LICENSES/MIT.txt"],
+  );
   const id = "serena.ai-setup.serena";
   const items = [
     {
@@ -921,11 +960,18 @@ async function serena(work) {
 async function build(framework, name, files, items) {
   const pin = PINS[framework];
   const built = await buildContent(
-    { kind: "git", repository: pin.repository, commit: pin.commit },
+    { kind: "git", repository: pin.repository, commit: OBSERVED[framework] },
     files,
     items,
     {
       framework: { id: framework, name, category: "ai-setup" },
+      sources: [
+        {
+          id: `${framework}-release`,
+          source: { kind: "git", repository: pin.repository, commit: pin.commit },
+          files: [],
+        },
+      ],
     },
   );
   if (built.status !== "ok")
@@ -1049,6 +1095,7 @@ try {
       }
   const report = {
     pins: PINS,
+    inspectedSourceCommits: OBSERVED,
     items: Object.fromEntries(
       results.map(({ framework, built }) => [
         framework,
@@ -1083,7 +1130,11 @@ try {
       "native qualification scope":
         "The 2026-11-05 linux-x64 run tested direct MCP sessions on a configured Python fixture, with Serena's ide context and separately prepared Python language server. It did not install a Catalog plan or load a named client. Source-built wheels are caller-supplied. The canonical public run facts are validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json.",
       "cbm.mcp.codebase-memory-mcp":
-        "the upstream server.json at the v0.12.1 tag still names version 0.12.0 and its npm and PyPI wrappers; a managed plan starts the acquired 0.12.1 executable and never runs a wrapper",
+        "The inspected server.json corrects its declared release to 0.12.1. The managed plan still starts the qualified release artifact from v0.12.1.",
+      "crg.mcp.code-review-graph-pypi":
+        "The refreshed skills use 2.4.0 server capabilities. The alternate MCP route requires uvx and Python >=3.10 and names the separate PyPI 2.4.0 release. Its release tag points to b3f1285965a1337b3821e4423da03b65d70ee423. The inspected staging commit owns the skill files. No native or combination qualification applies to the PyPI route.",
+      "serena.mcp.serena":
+        "The inspected 2.1.1.dev0 source has the same server descriptor and notices as the v2.1.0 release. The managed setup uses the v2.1.0 artifact and its original qualifications.",
     },
   };
   writeOrCompare("port-report/ai-setup.json", encoder.encode(canonical(report)));
