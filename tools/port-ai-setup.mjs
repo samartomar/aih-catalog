@@ -925,7 +925,7 @@ async function build(framework, name, files, items) {
     files,
     items,
     {
-      framework: { id: framework, name },
+      framework: { id: framework, name, category: "ai-setup" },
     },
   );
   if (built.status !== "ok")

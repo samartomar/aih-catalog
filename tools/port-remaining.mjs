@@ -205,7 +205,7 @@ async function anthropic(work) {
     files,
     items,
     {
-      framework: { id: "anthropic", name: "Anthropic skills" },
+      framework: { id: "anthropic", name: "Anthropic skills", category: "domain-skills" },
       plugins,
       sources: [
         {
@@ -236,7 +236,7 @@ async function webArtifacts() {
   const files = authored("web-artifacts", "web-artifacts");
   const found = discover(files, "web-artifacts", "web-artifacts", ["skills/"]);
   const built = await build({ kind: "authored" }, files, found.items, {
-    framework: { id: "web-artifacts", name: "Web artifacts" },
+    framework: { id: "web-artifacts", name: "Web artifacts", category: "domain-skills" },
   });
   return { built, found, files, extraFiles: [] };
 }
@@ -271,7 +271,7 @@ async function guide(work) {
     },
   ];
   const built = await build({ kind: "git", ...PINS.guide }, files, items, {
-    framework: { id: "guide", name: "AIH Guide" },
+    framework: { id: "guide", name: "AIH Guide", category: "guidance" },
   });
   return { built, files, extraFiles: [] };
 }
@@ -288,7 +288,7 @@ async function modernWebGuidance(work) {
   const noticeId = "modern-web-guidance-notice";
   const attribution = authored(family, noticeId);
   const built = await build({ kind: "git", ...PINS[family] }, files, found.items, {
-    framework: { id: family, name: "Google Chrome Modern Web Guidance" },
+    framework: { id: family, name: "Google Chrome Modern Web Guidance", category: "guidance" },
     sources: [{ id: noticeId, source: { kind: "authored" }, files: attribution, noticesFor: ids }],
   });
   return { built, files, extraFiles: attribution.map((file) => ({ ...file, sourceId: noticeId })) };
@@ -320,7 +320,7 @@ async function pstack(work) {
     own.files,
     withReferences(items, fileMap(own.files), "pstack", "pstack"),
     {
-      framework: { id: "pstack", name: "pstack" },
+      framework: { id: "pstack", name: "pstack", category: "workflow-framework" },
       sources: [
         {
           id: "pstack-claude",
@@ -361,7 +361,7 @@ async function gstack(work) {
     "licenses/",
   ]);
   const built = await build({ kind: "git", ...PINS.gstack }, files, found.items, {
-    framework: { id: "gstack", name: "gstack" },
+    framework: { id: "gstack", name: "gstack", category: "workflow-framework" },
   });
   return { built, found, files, extraFiles: [] };
 }
@@ -442,7 +442,7 @@ async function egm(work) {
     ),
   ).name;
   const built = await build({ kind: "git", ...PINS.egm }, files, items, {
-    framework: { id: "egm", name: "Elephant-Goldfish Model" },
+    framework: { id: "egm", name: "Elephant-Goldfish Model", category: "workflow-framework" },
     bundles: [
       {
         id: "egm.runtime",

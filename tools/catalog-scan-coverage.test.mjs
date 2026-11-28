@@ -82,7 +82,7 @@ test("reports exact keys once overall and shows every Catalog reference", () => 
     ],
   };
   const { report, csv } = renderCoverage("d".repeat(40), manifests, [release]);
-  assert.match(report, /\| \*\*All families\*\* \| 5 \| 3 \| 1 \| 1 \| 1 \| 1 \|/);
+  assert.match(report, /\| \*\*All families\*\* \| — \| 5 \| 3 \| 1 \| 1 \| 1 \| 1 \|/);
   assert.match(
     report,
     /1 of 3 Catalog versions with complete inspection · 1 with partial inspection only · 1 awaiting a published scan/,
@@ -108,4 +108,25 @@ test("refuses to count a missing archive or mismatched index digest as published
     /index digest/,
   );
   assert.throws(() => readReportSummary(record, Buffer.from("{}")), /mismatched summary/);
+});
+
+test("the report and CSV use collection Category and preserve each row's Type", () => {
+  const categorized = {
+    ...framework("sample", [
+      { id: "sample.skill.example", kind: "skill", scanKey: published },
+      { id: "sample.document.setup", kind: "document", scanKey: pending },
+    ]),
+    framework: { id: "sample", name: "Sample collection", category: "ai-setup" },
+  };
+  const legacy = framework("legacy", [
+    { id: "legacy.skill.shared", kind: "skill", scanKey: published },
+  ]);
+  const { report, csv } = renderCoverage("d".repeat(40), [categorized, legacy], []);
+  assert.match(report, /\[Sample collection\]\(#family-sample\) \| AI setup \| 2 \|/);
+  assert.match(report, /\| example \| AI setup \| Skill \| No published scan yet \|/);
+  assert.match(report, /\| setup \| AI setup \| Document \| No published scan yet \|/);
+  assert.match(report, /\| shared \| Uncategorized \| Skill \| No published scan yet \|/);
+  assert.match(csv, /^"Family","Category","Name","Type",/);
+  assert.match(csv, /"Sample collection","ai-setup","example","Skill","sample.skill.example"/);
+  assert.match(csv, /"legacy","Uncategorized","shared","Skill","legacy.skill.shared"/);
 });

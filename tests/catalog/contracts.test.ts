@@ -15,10 +15,18 @@ import { sortKeys } from "./helpers.js";
 const root = resolve(import.meta.dirname, "../..");
 const utf8 = (text: string) => new TextEncoder().encode(text);
 const json = (path: string) => JSON.parse(readFileSync(join(root, path), "utf8"));
-const NAMES = ["content", "qualification", "recipe", "source-link", "tool-profile"] as const;
+const NAMES = [
+  "content",
+  "content-0.2.0",
+  "qualification",
+  "recipe",
+  "source-link",
+  "tool-profile",
+] as const;
 type Name = (typeof NAMES)[number];
 const URN: Record<Name, string> = {
   content: formats.content,
+  "content-0.2.0": formats.contentV020,
   qualification: formats.qualification,
   recipe: formats.recipe,
   "source-link": formats.sourceLink,
@@ -93,15 +101,15 @@ const conforms = (name: Name, value: unknown): string[] => {
 /** The reader each format has; a source-link result is produced by `parseSourceLink`. */
 function read(name: Name, text: string): string {
   const bytes = utf8(text);
-  if (name === "content") return readContent(bytes).status;
+  if (name === "content" || name === "content-0.2.0") return readContent(bytes).status;
   if (name === "tool-profile") return readToolProfile(bytes).status;
   if (name === "qualification") return readQualification(bytes).status;
   if (name === "recipe") return readRecipe(PLUGIN_JSON, bytes).status;
   return conforms(name, JSON.parse(text)).length === 0 ? "ok" : "invalid";
 }
 
-describe("@aihq/catalog/contracts publishes exactly five schemas and ten fixtures", () => {
-  it("names one schema per format, identified by its URN", () => {
+describe("@aihq/catalog/contracts publishes versioned schemas and their fixtures", () => {
+  it("names one schema per format version, identified by its URN", () => {
     expect(Object.keys(schemas).sort()).toEqual([...NAMES]);
     for (const name of NAMES) {
       const schema = schemas[name] as { $id: string; $schema: string };
@@ -112,7 +120,7 @@ describe("@aihq/catalog/contracts publishes exactly five schemas and ten fixture
 
   it("gives one valid and one invalid fixture per schema", () => {
     expect(Object.keys(fixtures).sort()).toEqual(
-      NAMES.flatMap((name) => [`${name}-invalid`, `${name}-valid`]),
+      NAMES.flatMap((name) => [`${name}-invalid`, `${name}-valid`]).sort(),
     );
   });
 
@@ -196,12 +204,16 @@ describe("the schemas describe every committed document", () => {
       .filter((entry) => entry.isDirectory() && entry.name !== "qualifications")
       .map((entry) => entry.name);
     expect(frameworks.length).toBeGreaterThanOrEqual(13);
-    for (const framework of frameworks)
-      expect(conforms("content", json(`data/${framework}/content.json`)), framework).toEqual([]);
+    for (const framework of frameworks) {
+      const content = json(`data/${framework}/content.json`);
+      const version = content.schema === formats.content ? "content" : "content-0.2.0";
+      expect(conforms(version, content), framework).toEqual([]);
+    }
   });
 
   it("schema and reader agree: a settings restore takes <prior> once, as a whole argument", () => {
     const cbm = json("data/cbm/content.json") as {
+      schema: string;
       items: { aiSetup?: { settings: { commands: { restore: { argv: string[] } }[] } } }[];
     };
     for (const argv of [
@@ -214,8 +226,9 @@ describe("the schemas describe every committed document", () => {
       const [command] = setup?.settings.commands ?? [];
       if (command === undefined) throw new Error("cbm has no settings command");
       command.restore = { argv };
-      expect(conforms("content", changed), argv.join(" ")).not.toEqual([]);
-      expect(read("content", JSON.stringify(changed)), argv.join(" ")).toBe("invalid");
+      const version = cbm.schema === formats.content ? "content" : "content-0.2.0";
+      expect(conforms(version, changed), argv.join(" ")).not.toEqual([]);
+      expect(read(version, JSON.stringify(changed)), argv.join(" ")).toBe("invalid");
     }
   });
 

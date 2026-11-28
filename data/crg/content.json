@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "ai-setup",
     "id": "crg",
     "name": "code-review-graph"
   },
@@ -260,7 +261,7 @@
       "userOnly": false
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "343ab7cea29d47a3e805381e09f8243a43d43d88",

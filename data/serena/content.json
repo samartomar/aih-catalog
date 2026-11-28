@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "ai-setup",
     "id": "serena",
     "name": "Serena"
   },
@@ -207,7 +208,7 @@
       "startupSeconds": 60
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc",

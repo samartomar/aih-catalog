@@ -143,7 +143,7 @@ export async function egmContent(
       ...(bundled ? { bundle: "egm.runtime" } : {}),
     }));
   const built = await buildContent(options.source ?? EGM_SOURCE, read.files, items, {
-    framework: { id: "egm", name: "Elephant-Goldfish Model" },
+    framework: { id: "egm", name: "Elephant-Goldfish Model", category: "workflow-framework" },
     ...(bundled
       ? { bundles: [{ id: "egm.runtime", layout: "skills/<name>/", include: BUNDLE_INCLUDE }] }
       : {}),

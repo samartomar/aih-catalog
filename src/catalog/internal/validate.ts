@@ -11,6 +11,7 @@ import { BLOCK_MARKER, skillFilesOutside } from "./kinds.js";
 import {
   type Content,
   FRAMEWORK_ID,
+  frameworkCategories,
   ID_SEGMENT,
   INPUT_NAME,
   INSTALL_NAME,
@@ -97,13 +98,28 @@ export function contentProblems(value: unknown): Problem[] {
     ["schema", "framework", "sources", "items", "bundles", "plugins"],
     ["schema", "framework", "sources", "items"],
   );
-  if (value.schema !== formats.content)
-    problems.add("/schema", `schema must be ${formats.content}`);
+  const categorized = value.schema === formats.contentV020;
+  if (!categorized && value.schema !== formats.content)
+    problems.add("/schema", `schema must be ${formats.content} or ${formats.contentV020}`);
   const framework = value.framework;
   let frameworkId = "";
   if (!isRecord(framework)) problems.add("/framework", "framework must be an object");
   else {
-    problems.keys(framework, "/framework", ["id", "name"], ["id", "name"]);
+    problems.keys(
+      framework,
+      "/framework",
+      categorized ? ["id", "name", "category"] : ["id", "name"],
+      ["id", "name"],
+    );
+    if (
+      categorized &&
+      Object.hasOwn(framework, "category") &&
+      !frameworkCategories.some((category) => category === framework.category)
+    )
+      problems.add(
+        "/framework/category",
+        `category must be one of ${frameworkCategories.join(", ")}`,
+      );
     if (!isString(framework.id, 128) || !FRAMEWORK_ID.test(framework.id))
       problems.add("/framework/id", "invalid framework id");
     else frameworkId = framework.id;

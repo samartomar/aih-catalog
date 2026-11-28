@@ -10,25 +10,27 @@ This snapshot covers 960 items across 14 families, including client editions, ru
 
 ## Families
 
+Category is the primary purpose assigned by the family’s author. Type describes each item. The CSV records category IDs or Uncategorized when the family omits a category.
+
 Items and editions that share the same files, paths and modes count as one version. The overall row counts versions shared across families once. A version counts as complete when any scan shown for it is complete. Partial only means all scans shown for that version are partial.
 
-| Family | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All families** | 960 | 1,069 | 990 | 79 | 0 | 3 |
-| [Anthropic skills](#family-anthropic) | 18 | 24 | 17 | 7 | 0 | 0 |
-| [codebase-memory-mcp](#family-cbm) | 2 | 1 | 1 | 0 | 0 | 1 |
-| [code-review-graph](#family-crg) | 9 | 8 | 8 | 0 | 0 | 1 |
-| [ECC](#family-ecc) | 698 | 775 | 746 | 29 | 0 | 0 |
-| [Elephant-Goldfish Model](#family-egm) | 18 | 21 | 18 | 3 | 0 | 0 |
-| [AIH Extensions](#family-extensions) | 66 | 67 | 61 | 6 | 0 | 0 |
-| [gstack](#family-gstack) | 61 | 61 | 38 | 23 | 0 | 0 |
-| [AIH Guide](#family-guide) | 2 | 4 | 4 | 0 | 0 | 0 |
-| [Google Chrome Modern Web Guidance](#family-modern-web-guidance) | 2 | 2 | 0 | 2 | 0 | 0 |
-| [Project basics](#family-project-basics) | 3 | 3 | 3 | 0 | 0 | 0 |
-| [pstack](#family-pstack) | 61 | 83 | 80 | 3 | 0 | 0 |
-| [Serena](#family-serena) | 2 | 1 | 1 | 0 | 0 | 1 |
-| [Superpowers](#family-superpowers) | 17 | 18 | 12 | 6 | 0 | 0 |
-| [Web artifacts](#family-web-artifacts) | 1 | 1 | 1 | 0 | 0 | 0 |
+| Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **All families** | — | 960 | 1,069 | 990 | 79 | 0 | 3 |
+| [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 7 | 0 | 0 |
+| [codebase-memory-mcp](#family-cbm) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
+| [code-review-graph](#family-crg) | AI setup | 9 | 8 | 8 | 0 | 0 | 1 |
+| [ECC](#family-ecc) | Workflow framework | 698 | 775 | 746 | 29 | 0 | 0 |
+| [Elephant-Goldfish Model](#family-egm) | Workflow framework | 18 | 21 | 18 | 3 | 0 | 0 |
+| [AIH Extensions](#family-extensions) | Workflow framework | 66 | 67 | 61 | 6 | 0 | 0 |
+| [gstack](#family-gstack) | Workflow framework | 61 | 61 | 38 | 23 | 0 | 0 |
+| [AIH Guide](#family-guide) | Guidance | 2 | 4 | 4 | 0 | 0 | 0 |
+| [Google Chrome Modern Web Guidance](#family-modern-web-guidance) | Guidance | 2 | 2 | 0 | 2 | 0 | 0 |
+| [Project basics](#family-project-basics) | Guidance | 3 | 3 | 3 | 0 | 0 | 0 |
+| [pstack](#family-pstack) | Workflow framework | 61 | 83 | 80 | 3 | 0 | 0 |
+| [Serena](#family-serena) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
+| [Superpowers](#family-superpowers) | Workflow framework | 17 | 18 | 12 | 6 | 0 | 0 |
+| [Web artifacts](#family-web-artifacts) | Domain skills | 1 | 1 | 1 | 0 | 0 | 0 |
 
 ## Look up an item or edition
 
@@ -38,1285 +40,1285 @@ Choose a family and search for the item's name. Each date links to the release f
 
 ### Anthropic skills
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| academy-guide | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| algorithmic-art | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| brand-guidelines | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| canvas-design | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| discernment-nudge | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| doc-coauthoring · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| docx | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| frontend-design | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| internal-comms | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mcp-builder | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| pdf | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| pptx | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| skill-creator | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
-| slack-gif-creator | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| theme-factory | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| web-artifacts-builder | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| webapp-testing | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| xlsx | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
-| academy-guide | Plugin | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| academy-guide | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| claude-api | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| claude-api | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| discernment-nudge | Plugin | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| discernment-nudge | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| document-skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| document-skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| example-skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| example-skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| academy-guide | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| algorithmic-art | Domain skills | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| brand-guidelines | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| canvas-design | Domain skills | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| discernment-nudge | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| doc-coauthoring · upstream-only | Domain skills | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| docx | Domain skills | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| frontend-design | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| internal-comms | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mcp-builder | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| pdf | Domain skills | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| pptx | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| skill-creator | Domain skills | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
+| slack-gif-creator | Domain skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| theme-factory | Domain skills | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| web-artifacts-builder | Domain skills | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| webapp-testing | Domain skills | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| xlsx | Domain skills | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
+| academy-guide | Domain skills | Plugin | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| academy-guide | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| claude-api | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| claude-api | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| discernment-nudge | Domain skills | Plugin | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| discernment-nudge | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| document-skills | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| document-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| example-skills | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| example-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 
 <a name="family-cbm"></a>
 
 ### codebase-memory-mcp
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| codebase-memory-mcp | AI setup | [See qualifications](../README.md#data) |
-| codebase-memory-mcp | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| codebase-memory-mcp | AI setup | AI setup | [See qualifications](../README.md#data) |
+| codebase-memory-mcp | AI setup | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 
 <a name="family-crg"></a>
 
 ### code-review-graph
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| code-review-graph | AI setup | [See qualifications](../README.md#data) |
-| code-review-graph | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| build-graph | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| debug-issue | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| explore-codebase | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| refactor-safely | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| review-changes | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| review-delta | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| review-pr | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| code-review-graph | AI setup | AI setup | [See qualifications](../README.md#data) |
+| code-review-graph | AI setup | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| build-graph | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| debug-issue | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| explore-codebase | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| refactor-safely | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| review-changes | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| review-delta | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| review-pr | AI setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 
 <a name="family-ecc"></a>
 
 ### ECC
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| a11y-architect | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agent-evaluator | Agent | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| architect | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| architect | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| bengali-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| build-error-resolver | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| build-error-resolver | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| chief-of-staff | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| chief-of-staff | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| code-architect | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-explorer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-reviewer | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-reviewer | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| code-simplifier | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| comment-analyzer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| commit-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| conversation-analyzer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-build-resolver | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| csharp-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| dart-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| database-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| database-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-reviewer | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| doc-updater | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| doc-updater | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| docs-lookup | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| e2e-runner | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| e2e-runner | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| fastapi-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| flutter-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| fsharp-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| fsharp-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gan-evaluator | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| gan-generator | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gan-planner | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gdscript-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| go-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| go-build-resolver | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| go-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| go-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| harmonyos-app-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| harness-optimizer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| harness-optimizer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| healthcare-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| homelab-architect | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-build-resolver | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| java-build-resolver | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| java-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-build-resolver | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-build-resolver | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| loop-operator | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| loop-operator | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| marketing-agent | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mle-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mle-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-architect | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-config-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-troubleshooter | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| opensource-forker | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| opensource-packager | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| opensource-sanitizer | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| performance-optimizer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| performance-optimizer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| php-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| planner | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| planner | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pr-test-analyzer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pytorch-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pytorch-build-resolver | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rag-pipeline-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| react-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-build-resolver | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-reviewer | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| refactor-cleaner | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| refactor-cleaner | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ruby-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| rust-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-build-resolver | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| seo-specialist | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| silent-failure-hunter | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| spec-miner | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-build-resolver | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-reviewer | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| swift-reviewer | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| tdd-guide | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tdd-guide | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| type-design-analyzer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| typescript-reviewer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| typescript-reviewer | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| vue-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| auto-format | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| auto-format | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-review-on-write | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-review-on-write | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| console-log-check | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| console-log-check | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| doc-file-warning | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| doc-file-warning | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| extract-patterns | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| extract-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| git-push-review | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| git-push-review | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| post-dispatcher-async | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-dispatcher-async | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-dispatcher-sync | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-dispatcher-sync | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-mcp-health-check | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-mcp-health-check | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-skill-track | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| post-skill-track | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-bash-dispatcher | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-bash-dispatcher | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-compact | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-compact | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-config-protection | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-config-protection | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-edit-write-gateguard-fact-force | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-edit-write-gateguard-fact-force | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-edit-write-suggest-compact | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-edit-write-suggest-compact | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-governance-capture | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-governance-capture | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-hookify-runtime | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-hookify-runtime | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-mcp-health-check | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-mcp-health-check | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-observe-continuous-learning | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-observe-continuous-learning | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-powershell-gateguard-fact-force | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-powershell-gateguard-fact-force | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-write-doc-file-warning | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pre-write-doc-file-warning | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| prompt-hookify-runtime | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| prompt-hookify-runtime | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| python-lint-on-edit | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-lint-on-edit | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| quality-gate | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| quality-gate | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-check-on-edit | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-check-on-edit | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-check-on-create | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-check-on-create | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| session-end-marker | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-end-marker | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start | Codex edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start-plan-canvas-sessions | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start-plan-canvas-sessions | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-summary | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| session-summary | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| stop-check-console-log | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-check-console-log | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-cost-tracker | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-cost-tracker | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-desktop-notify | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-desktop-notify | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-evaluate-session | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-evaluate-session | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-format-typecheck | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-format-typecheck | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-hookify-runtime | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-hookify-runtime | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-plan-canvas-pending | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-plan-canvas-pending | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-session-end | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| stop-session-end | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| tdd-reminder | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tdd-reminder | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| typecheck-on-edit | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| typecheck-on-edit | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| user-prompt-context-gate | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| user-prompt-context-gate | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| arcmira | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| browser-use | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| clickhouse | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cloudflare-docs | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cloudflare-observability | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cloudflare-workers-bindings | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cloudflare-workers-builds | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| codescene | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| confluence | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| context7 | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| deja-vu | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| devfleet | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| exa-web-search | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| fal-ai | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| filesystem | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| firecrawl | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| jira | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| laraplugins | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| magic | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| memory | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| memxus | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mnemosyne-os | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| omega-memory | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| parallel-search | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| playwright | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| sequential-thinking | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| supabase | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| vercel | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · angular | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| hooks · angular | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · angular | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · angular | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · angular | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · arkts | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · arkts | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| patterns · arkts | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| security · arkts | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · arkts | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agents | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| code-review | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| coding-style · common | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| development-workflow · common | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| git-workflow · common | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| hooks · common | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| patterns · common | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| performance · common | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| security · common | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · common | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · cpp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · cpp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · cpp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · cpp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · cpp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · csharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · csharp | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · csharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · csharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · csharp | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| coding-style · dart | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · dart | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · dart | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · dart | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| testing · dart | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · fsharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · fsharp | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · fsharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · fsharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · fsharp | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · golang | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · golang | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · golang | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · golang | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · golang | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · java | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · java | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · java | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · java | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · java | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · kotlin | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · kotlin | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · kotlin | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · kotlin | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · kotlin | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · nuxt | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · nuxt | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · nuxt | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · nuxt | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · nuxt | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · perl | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · perl | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · perl | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · perl | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · perl | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · php | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · php | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · php | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · php | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · php | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · python | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| fastapi | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · python | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · python | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · python | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · python | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| accessibility | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| performance · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| production-readiness | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · react-native | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · react | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| hooks · react | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| patterns · react | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · react | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| testing · react | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · ruby | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · ruby | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · ruby | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · ruby | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| testing · ruby | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · rust | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · rust | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · rust | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · rust | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · rust | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| coding-style · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| cpp-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| dev-mode | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| dev-mode | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| development-workflow · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| development-workflow · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| git-workflow · steering | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| git-workflow · steering | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| golang-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| golang-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| lessons-learned | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| lessons-learned | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| patterns · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| patterns · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| performance · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| performance · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| php-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| php-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| research-mode | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| research-mode | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| review-mode | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| review-mode | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ruby-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ruby-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| security · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| swift-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · steering | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| testing · steering | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| typescript-patterns | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| typescript-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| typescript-security | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| typescript-security | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| coding-style · swift | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · swift | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · swift | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · swift | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · swift | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · typescript | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| hooks · typescript | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| patterns · typescript | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · typescript | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · typescript | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · vue | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · vue | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · vue | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · vue | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · vue | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-style · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| design-quality | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hooks · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| patterns · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| performance · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| testing · web | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| accessibility | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| agent-architecture-audit | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agent-eval | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agent-harness-construction | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| agent-introspection-debugging | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agent-payment-x402 | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| agent-runtime-gateway-smoke-test | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| agent-security-hardening | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| agent-self-evaluation | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| agent-sort | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agentic-engineering | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| agentic-engineering | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agentic-os | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| ai-first-engineering | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ai-regression-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| android-clean-architecture | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| angular-developer | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
-| api-connector-builder | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| api-design | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| api-design | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| architecture-decision-records | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| article-writing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| aside | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| astra-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| auto-update | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| automation-audit-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| autonomous-agent-harness | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| autonomous-loops | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| autonomous-loops | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| backend-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| backend-patterns | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| benchmark | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-methodology | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-optimization-loop | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| bengali-nlp | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| blender-motion-state-inspection | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| blueprint | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| brand-discovery | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| brand-voice | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| brownfield-retrospective | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| browser-qa | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| build-fix | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| bun-runtime | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| canary-watch | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| carrier-relationship-management · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| change-impact | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| checkpoint | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cisco-ios-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ck | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| click-path-audit | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| clickhouse-io | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-review | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| code-tour | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| codebase-onboarding | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| codehealth-mcp | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-standards | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| coding-standards | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| competitive-platform-analysis | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| competitive-report-structure | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| compose-multiplatform-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| config-gc | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| config-health | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| configure-ecc | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| connections-optimizer | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| content-engine | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| content-hash-cache-pattern | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| content-hash-cache-pattern | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| context-and-decisions | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| context-budget | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| continuous-agent-loop | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| continuous-learning | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| continuous-learning-v2 | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| contract-first | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| conventional-commit-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| cost-aware-llm-pipeline | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cost-report | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| cost-tracking | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| council | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| council-multi-model | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| counterparty-channel-discipline | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| cpp-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| cpp-coding-standards | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-coding-standards | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| cpp-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| crosspost | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| csharp-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| customer-billing-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| customs-trade-compliance · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| dart-flutter-patterns | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| dashboard-builder | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| data-scraper-agent | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| data-throughput-accelerator | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| database-migrations | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| database-migrations | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| deep-research | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| deep-research | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| deepseek-harness-setup | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| defi-amm-security | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| delivery-gate | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-4]) |
-| deployment-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| deployment-patterns | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| design-system | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| dev-team | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| devfleet | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| django-celery | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| django-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-security | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| django-security | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| django-tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| django-verification | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| dmux-workflows | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| docker-patterns | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| docker-patterns | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| docs-governance | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| documentation-lookup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| dotnet-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| dynamic-workflow-mode | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| e2e-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| e2e-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ecc-contribution-review | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ecc-guide | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| ecc-recipes | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| ecc-tools-cost-audit | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| email-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| energy-procurement · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| enterprise-agent-ops | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| epic-claim | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-decompose | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-publish | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-sync | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-unblock | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| epic-validate | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| error-handling | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| esign-field-placement | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| eval-harness | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| evm-token-decimals | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| evolve | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| exa-search | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| fal-ai-media | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| fastapi-patterns | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| fastapi-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| fastapi-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| feature-dev | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| finance-billing-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| flox-environments | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| flutter-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| flutter-dart-code-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| flutter-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| flutter-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| foundation-models-on-device | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| frontend-a11y | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| frontend-design-direction | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| frontend-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| frontend-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| frontend-slides | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| fsharp-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gan-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gan-design | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gan-style-harness | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| gateguard | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| generating-python-installer | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| git-workflow | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| github-ops | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| go-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| go-review | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| go-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| godot-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| godot-testing | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| golang-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| golang-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| golang-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| golang-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| google-workspace-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| gradle-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| growth-log | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| harness-audit | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| healthcare-cdss-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| healthcare-emr-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| healthcare-eval-harness | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| healthcare-phi-compliance | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| hermes-imports | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hexagonal-architecture | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| hipaa-compliance | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| homelab-network-readiness | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| homelab-network-setup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| homelab-pihole-dns | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| homelab-vlan-segmentation | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| homelab-wireguard-vpn | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
-| hookify | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| hookify-configure | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| hookify-help | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| hookify-list | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| hookify-rules | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| i18n-sync | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| inherit-legacy-style | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| instinct-export | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| instinct-import | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| instinct-status | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| intent-driven-development | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| inventory-demand-planning · upstream-only | Skill | Static · CAUTION · Complete ([Nov 26, 2026][release-5]) |
-| investor-materials | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| investor-outreach | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ios-icon-gen | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| issue-review | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| iterative-retrieval | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ito-baskets | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
-| ito-compute | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ito-inference | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ito-training | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-coding-standards | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| java-coding-standards | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| jira | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| jira-integration | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| jpa-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| jpa-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| knowledge-ops | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-coroutines-flows | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-exposed-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-ktor-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kotlin-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| kubernetes-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| laravel-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| laravel-plugin-discovery | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| laravel-security | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| laravel-tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| laravel-verification | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| latency-critical-systems | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| lead-intelligence | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| leanrea | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| learn | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| learn-eval | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| liquid-glass-design | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| living-docs-governance | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| llm-trading-agent-security | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| logistics-exception-management · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| loop-design-check | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| loop-start | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| loop-status | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mailtrap-email-integration | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| make-interfaces-feel-better | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| manim-video | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| market-research | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| marketing-campaign | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| master-agreement-generator | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| mcp-dependency-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| mcp-server-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| messages-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ml-adoption-playbook | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mle-workflow | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| mle-workflow | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| model-route | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| module-governance | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| module-regression | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| motion-advanced | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| motion-foundations | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| motion-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| multi-backend | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| multi-execute | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| multi-frontend | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| multi-plan | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| multi-workflow | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| mybatis-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| mysql-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nanoclaw-repl | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| nasiko-control-plane | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| nestjs-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nestjs-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| netmiko-ssh-automation | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-bgp-diagnostics | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-config-validation | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| network-interface-health | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nextjs-turbopack | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| nextjs-turbopack | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nodejs-keccak256 | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nutrient-document-processing | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| nuxt4-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| openclaw-persona-forge | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| opensource-pipeline | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| operator-approval-loop | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| orch-add-feature | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| orch-build-mvp | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| orch-change-feature | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| orch-fix-defect | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| orch-pipeline | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| orch-refine-code | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| orch-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| osint-investigation | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| parallel-execution-optimizer | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| perl-patterns | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| perl-security | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| perl-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| plan | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| plan-canvas | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| plan-orchestrate | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| plan-prd | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| plankton-code-quality | Skill | Static · SAFE · Complete ([Nov 27, 2026][release-4]) |
-| platform-factory | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pm2 | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| postgres-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| postgres-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pr | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prediction-market-oracle-research | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prediction-market-risk-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prisma-patterns | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| product-capability | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| product-lens | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| production-audit | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| production-scheduling · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| project-flow-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| project-init | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| projects | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| promote | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prompt-caching-strategy | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| prompt-optimizer | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| prp-commit | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prp-implement | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prp-plan | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prp-pr | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| prp-prd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prune | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| python-patterns | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| python-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-review | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| python-testing | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| python-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pytorch-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| pytorch-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| quality-gate | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| quality-nonconformance · upstream-only | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
-| quarkus-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| quarkus-security | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| quarkus-tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| quarkus-verification | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| rails-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| rails-security | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| ralphinho-rfc-pipeline | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| react-build | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-native-patterns | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-performance | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| react-review | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| react-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| react-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| recsys-pipeline-architect | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| recursive-decision-ledger | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| redis-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| refactor-clean | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| regex-vs-llm-structured-text | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| remotion-video-creation | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| repo-scan | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| research-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| resume-session | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| returns-reverse-logistics · upstream-only | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| review-pr | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| roundhouse-x402 | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| rules-distill | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-build | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| rust-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-review | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| rust-test | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| rust-testing | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| safety-guard | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| santa-loop | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| santa-method | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| save-session | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| scientific-db-openalex-database | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| scientific-db-pubmed-database | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| scientific-db-uspto-database | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| scientific-pkg-gget | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| scientific-thinking-literature-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| scientific-thinking-scholar-evaluation | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| search-first | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| search-first | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-bounty-hunter | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| security-review | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| security-scan | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| seo | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| sessions | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| setup-pm | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| short-video-distribution | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| skill-comply | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| skill-create | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| skill-health | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| skill-host-compat | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| skill-scout | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| skill-stocktake | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| social-graph-ranker | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| social-publisher | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| springboot-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| springboot-patterns | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| springboot-security | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| springboot-security | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| springboot-tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| springboot-verification | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| story-lifecycle | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| strategic-compact | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| strategic-compact | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| swift-actor-persistence | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-actor-persistence | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-concurrency-6-2 | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-protocol-di-testing | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swift-protocol-di-testing | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| swiftui-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| taste | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| taste-application | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| taste-distillation | Skill | Static · DO NOT INSTALL · Complete ([Nov 26, 2026][release-5]) |
-| tasteforge-video | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| tdd-workflow | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| tdd-workflow | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| team-agent-orchestration | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| team-builder | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| terminal-opener | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| terminal-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| terraform-patterns | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| test-collaboration | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| test-coverage | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tinystruct-patterns | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| token-budget-advisor | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| token-card | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| typescript-patterns | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| ui-canvas | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| ui-demo | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| ui-to-vue | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| uncloud | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| unified-memory | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| unified-notifications-ops | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| update-codemaps | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| update-docs | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| verification-loop | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| verification-loop | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| video-editing | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| videodb | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| visa-doc-translate | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| vite-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
-| vue-patterns | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| vue-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| web-perimeter-owasp-2025-audit | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| windows-desktop-e2e | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| workspace-surface-audit | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| x-api | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| yoruba-localization-testing | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| a11y-architect | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agent-evaluator | Workflow framework | Agent | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| architect | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| architect | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| bengali-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| build-error-resolver | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| build-error-resolver | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| chief-of-staff | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| chief-of-staff | Workflow framework | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| code-architect | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-explorer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-reviewer | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-reviewer | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| code-simplifier | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| comment-analyzer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| commit-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| conversation-analyzer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-build-resolver | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| csharp-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| dart-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| database-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| database-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-reviewer | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| doc-updater | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| doc-updater | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| docs-lookup | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| e2e-runner | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| e2e-runner | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| fastapi-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| flutter-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| fsharp-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| fsharp-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gan-evaluator | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| gan-generator | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gan-planner | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gdscript-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| go-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| go-build-resolver | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| go-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| go-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| harmonyos-app-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| harness-optimizer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| harness-optimizer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| healthcare-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| homelab-architect | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-build-resolver | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| java-build-resolver | Workflow framework | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| java-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-build-resolver | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-build-resolver | Workflow framework | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| loop-operator | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| loop-operator | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| marketing-agent | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mle-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mle-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-architect | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-config-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-troubleshooter | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| opensource-forker | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| opensource-packager | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| opensource-sanitizer | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| performance-optimizer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| performance-optimizer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| php-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| planner | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| planner | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pr-test-analyzer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pytorch-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pytorch-build-resolver | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rag-pipeline-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| react-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-build-resolver | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-reviewer | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| refactor-cleaner | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| refactor-cleaner | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ruby-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| rust-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-build-resolver | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| seo-specialist | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| silent-failure-hunter | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| spec-miner | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-build-resolver | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-reviewer | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| swift-reviewer | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| tdd-guide | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| tdd-guide | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| type-design-analyzer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| typescript-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| typescript-reviewer | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| vue-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| auto-format | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| auto-format | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-review-on-write | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-review-on-write | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| console-log-check | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| console-log-check | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| doc-file-warning | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| doc-file-warning | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| extract-patterns | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| extract-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| git-push-review | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| git-push-review | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| post-dispatcher-async | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-dispatcher-async | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-dispatcher-sync | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-dispatcher-sync | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-mcp-health-check | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-mcp-health-check | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-skill-track | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| post-skill-track | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-bash-dispatcher | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-bash-dispatcher | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-compact | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-compact | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-config-protection | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-config-protection | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-edit-write-gateguard-fact-force | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-edit-write-gateguard-fact-force | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-edit-write-suggest-compact | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-edit-write-suggest-compact | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-governance-capture | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-governance-capture | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-hookify-runtime | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-hookify-runtime | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-mcp-health-check | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-mcp-health-check | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-observe-continuous-learning | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-observe-continuous-learning | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-powershell-gateguard-fact-force | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-powershell-gateguard-fact-force | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-write-doc-file-warning | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pre-write-doc-file-warning | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| prompt-hookify-runtime | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| prompt-hookify-runtime | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| python-lint-on-edit | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-lint-on-edit | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| quality-gate | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| quality-gate | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-check-on-edit | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-check-on-edit | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-check-on-create | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-check-on-create | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| session-end-marker | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-end-marker | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start | Workflow framework | Codex edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start-plan-canvas-sessions | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start-plan-canvas-sessions | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-summary | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| session-summary | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| stop-check-console-log | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-check-console-log | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-cost-tracker | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-cost-tracker | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-desktop-notify | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-desktop-notify | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-evaluate-session | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-evaluate-session | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-format-typecheck | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-format-typecheck | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-hookify-runtime | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-hookify-runtime | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-plan-canvas-pending | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-plan-canvas-pending | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-session-end | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| stop-session-end | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| tdd-reminder | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| tdd-reminder | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| typecheck-on-edit | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| typecheck-on-edit | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| user-prompt-context-gate | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| user-prompt-context-gate | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| arcmira | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| browser-use | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| clickhouse | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cloudflare-docs | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cloudflare-observability | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cloudflare-workers-bindings | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cloudflare-workers-builds | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| codescene | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| confluence | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| context7 | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| deja-vu | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| devfleet | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| exa-web-search | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| fal-ai | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| filesystem | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| firecrawl | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| jira | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| laraplugins | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| magic | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| memory | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| memxus | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mnemosyne-os | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| omega-memory | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| parallel-search | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| playwright | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| sequential-thinking | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| supabase | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| vercel | Workflow framework | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · angular | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| hooks · angular | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · angular | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · angular | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · angular | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · arkts | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · arkts | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| patterns · arkts | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| security · arkts | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · arkts | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agents | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| code-review | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| coding-style · common | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| development-workflow · common | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| git-workflow · common | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| hooks · common | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| patterns · common | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| performance · common | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| security · common | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · common | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · cpp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · cpp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · cpp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · cpp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · cpp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · csharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · csharp | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · csharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · csharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · csharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| coding-style · dart | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · dart | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · dart | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · dart | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| testing · dart | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · fsharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · fsharp | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · fsharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · fsharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · fsharp | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · golang | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · golang | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · golang | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · golang | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · golang | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · java | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · java | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · java | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · java | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · java | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · kotlin | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · kotlin | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · kotlin | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · kotlin | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · kotlin | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · nuxt | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · nuxt | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · nuxt | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · nuxt | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · nuxt | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · perl | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · perl | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · perl | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · perl | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · perl | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · php | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · php | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · php | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · php | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · php | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · python | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| fastapi | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · python | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · python | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · python | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · python | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| accessibility | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| performance · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| production-readiness | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · react-native | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · react | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| hooks · react | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| patterns · react | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · react | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| testing · react | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · ruby | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · ruby | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · ruby | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · ruby | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| testing · ruby | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · rust | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · rust | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · rust | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · rust | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · rust | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| coding-style · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| cpp-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| dev-mode | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| dev-mode | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| development-workflow · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| development-workflow · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| git-workflow · steering | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| git-workflow · steering | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| golang-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| golang-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| lessons-learned | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| lessons-learned | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| patterns · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| patterns · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| performance · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| performance · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| php-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| php-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| research-mode | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| research-mode | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| review-mode | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| review-mode | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ruby-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ruby-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| security · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| swift-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · steering | Workflow framework | Rule | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| testing · steering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| typescript-patterns | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| typescript-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| typescript-security | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| typescript-security | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| coding-style · swift | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · swift | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · swift | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · swift | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · swift | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · typescript | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| hooks · typescript | Workflow framework | Rule | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| patterns · typescript | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · typescript | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · typescript | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · vue | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · vue | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · vue | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · vue | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · vue | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-style · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| design-quality | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hooks · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| patterns · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| performance · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| testing · web | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| accessibility | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| agent-architecture-audit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agent-eval | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agent-harness-construction | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| agent-introspection-debugging | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agent-payment-x402 | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| agent-runtime-gateway-smoke-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| agent-security-hardening | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| agent-self-evaluation | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| agent-sort | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agentic-engineering | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| agentic-engineering | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agentic-os | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| ai-first-engineering | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ai-regression-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| android-clean-architecture | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| angular-developer | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
+| api-connector-builder | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| api-design | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| api-design | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| architecture-decision-records | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| article-writing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| aside | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| astra-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| auto-update | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| automation-audit-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| autonomous-agent-harness | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| autonomous-loops | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| autonomous-loops | Workflow framework | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| backend-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| backend-patterns | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| benchmark | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| benchmark-methodology | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| benchmark-optimization-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| bengali-nlp | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| blender-motion-state-inspection | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| blueprint | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| brand-discovery | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| brand-voice | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| brownfield-retrospective | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| browser-qa | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| build-fix | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| bun-runtime | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| canary-watch | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| carrier-relationship-management · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| change-impact | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| checkpoint | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cisco-ios-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ck | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| click-path-audit | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| clickhouse-io | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| code-tour | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| codebase-onboarding | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| codehealth-mcp | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-standards | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| coding-standards | Workflow framework | Kiro edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| competitive-platform-analysis | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| competitive-report-structure | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| compose-multiplatform-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| config-gc | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| config-health | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| configure-ecc | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| connections-optimizer | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| content-engine | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| content-hash-cache-pattern | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| content-hash-cache-pattern | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| context-and-decisions | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| context-budget | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| continuous-agent-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| continuous-learning | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| continuous-learning-v2 | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| contract-first | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| conventional-commit-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| cost-aware-llm-pipeline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cost-report | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| cost-tracking | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| council | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| council-multi-model | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| counterparty-channel-discipline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| cpp-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| cpp-coding-standards | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-coding-standards | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| cpp-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| crosspost | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| csharp-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| customer-billing-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| customs-trade-compliance · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| dart-flutter-patterns | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| dashboard-builder | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| data-scraper-agent | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| data-throughput-accelerator | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| database-migrations | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| database-migrations | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| deep-research | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| deep-research | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| deepseek-harness-setup | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| defi-amm-security | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| delivery-gate | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-4]) |
+| deployment-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| deployment-patterns | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| design-system | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| dev-team | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| devfleet | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| django-celery | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| django-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-security | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| django-security | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| django-tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| django-verification | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| dmux-workflows | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| docker-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| docker-patterns | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| docs-governance | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| documentation-lookup | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| dotnet-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| dynamic-workflow-mode | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| e2e-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| e2e-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ecc-contribution-review | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| ecc-guide | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| ecc-recipes | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| ecc-tools-cost-audit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| email-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| energy-procurement · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| enterprise-agent-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| epic-claim | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-decompose | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-publish | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-sync | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-unblock | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| epic-validate | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| error-handling | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| esign-field-placement | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| eval-harness | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| evm-token-decimals | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| evolve | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| exa-search | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| fal-ai-media | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| fastapi-patterns | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| fastapi-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| fastapi-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| feature-dev | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| finance-billing-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| flox-environments | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| flutter-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| flutter-dart-code-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| flutter-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| flutter-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| foundation-models-on-device | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| frontend-a11y | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| frontend-design-direction | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| frontend-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| frontend-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| frontend-slides | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| fsharp-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gan-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gan-design | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gan-style-harness | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| gateguard | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| generating-python-installer | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| git-workflow | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| github-ops | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| go-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| go-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| go-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| godot-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| godot-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| golang-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| golang-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| golang-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| golang-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| google-workspace-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| gradle-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| growth-log | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| harness-audit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| healthcare-cdss-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| healthcare-emr-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| healthcare-eval-harness | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| healthcare-phi-compliance | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| hermes-imports | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hexagonal-architecture | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| hipaa-compliance | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| homelab-network-readiness | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| homelab-network-setup | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| homelab-pihole-dns | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| homelab-vlan-segmentation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| homelab-wireguard-vpn | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
+| hookify | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| hookify-configure | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| hookify-help | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| hookify-list | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| hookify-rules | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| i18n-sync | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| inherit-legacy-style | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| instinct-export | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| instinct-import | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| instinct-status | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| intent-driven-development | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| inventory-demand-planning · upstream-only | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 26, 2026][release-5]) |
+| investor-materials | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| investor-outreach | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ios-icon-gen | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| issue-review | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| iterative-retrieval | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ito-baskets | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1]) |
+| ito-compute | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ito-inference | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ito-training | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-coding-standards | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| java-coding-standards | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| jira | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| jira-integration | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| jpa-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| jpa-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| knowledge-ops | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-coroutines-flows | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-exposed-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-ktor-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kotlin-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| kubernetes-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| laravel-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| laravel-plugin-discovery | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| laravel-security | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| laravel-tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| laravel-verification | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| latency-critical-systems | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| lead-intelligence | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| leanrea | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| learn | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| learn-eval | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| liquid-glass-design | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| living-docs-governance | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| llm-trading-agent-security | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| logistics-exception-management · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| loop-design-check | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| loop-start | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| loop-status | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mailtrap-email-integration | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| make-interfaces-feel-better | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| manim-video | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| market-research | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| marketing-campaign | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| master-agreement-generator | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| mcp-dependency-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| mcp-server-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| messages-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ml-adoption-playbook | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mle-workflow | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| mle-workflow | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| model-route | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| module-governance | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| module-regression | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| motion-advanced | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| motion-foundations | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| motion-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| multi-backend | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| multi-execute | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| multi-frontend | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| multi-plan | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| multi-workflow | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| mybatis-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| mysql-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nanoclaw-repl | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| nasiko-control-plane | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| nestjs-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nestjs-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| netmiko-ssh-automation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-bgp-diagnostics | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-config-validation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| network-interface-health | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nextjs-turbopack | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| nextjs-turbopack | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nodejs-keccak256 | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nutrient-document-processing | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| nuxt4-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| openclaw-persona-forge | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| opensource-pipeline | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| operator-approval-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| orch-add-feature | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| orch-build-mvp | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| orch-change-feature | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| orch-fix-defect | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| orch-pipeline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| orch-refine-code | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| orch-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| osint-investigation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| parallel-execution-optimizer | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| perl-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| perl-security | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| perl-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| plan | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| plan-canvas | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| plan-orchestrate | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| plan-prd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| plankton-code-quality | Workflow framework | Skill | Static · SAFE · Complete ([Nov 27, 2026][release-4]) |
+| platform-factory | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pm2 | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| postgres-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| postgres-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pr | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prediction-market-oracle-research | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prediction-market-risk-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prisma-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| product-capability | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| product-lens | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| production-audit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| production-scheduling · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| project-flow-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| project-init | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| projects | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| promote | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prompt-caching-strategy | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| prompt-optimizer | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| prp-commit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prp-implement | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prp-plan | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prp-pr | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| prp-prd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prune | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| python-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| python-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| python-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| python-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pytorch-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| pytorch-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| quality-gate | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| quality-nonconformance · upstream-only | Workflow framework | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| quarkus-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| quarkus-security | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| quarkus-tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| quarkus-verification | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| rails-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| rails-security | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| ralphinho-rfc-pipeline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| react-build | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-native-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-performance | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| react-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| react-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| react-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| recsys-pipeline-architect | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| recursive-decision-ledger | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| redis-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| refactor-clean | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| regex-vs-llm-structured-text | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| remotion-video-creation | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| repo-scan | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| research-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| resume-session | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| returns-reverse-logistics · upstream-only | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| review-pr | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| roundhouse-x402 | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| rules-distill | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-build | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| rust-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| rust-test | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| rust-testing | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| safety-guard | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| santa-loop | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| santa-method | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| save-session | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| scientific-db-openalex-database | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| scientific-db-pubmed-database | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| scientific-db-uspto-database | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| scientific-pkg-gget | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| scientific-thinking-literature-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| scientific-thinking-scholar-evaluation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| search-first | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| search-first | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-bounty-hunter | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| security-review | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| security-scan | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| seo | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| sessions | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| setup-pm | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| short-video-distribution | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| skill-comply | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| skill-create | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| skill-health | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| skill-host-compat | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| skill-scout | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| skill-stocktake | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| social-graph-ranker | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| social-publisher | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| springboot-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| springboot-patterns | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| springboot-security | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| springboot-security | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| springboot-tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| springboot-verification | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| story-lifecycle | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| strategic-compact | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| strategic-compact | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| swift-actor-persistence | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-actor-persistence | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-concurrency-6-2 | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-protocol-di-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swift-protocol-di-testing | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| swiftui-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| taste | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| taste-application | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| taste-distillation | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 26, 2026][release-5]) |
+| tasteforge-video | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| tdd-workflow | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| tdd-workflow | Workflow framework | Kiro edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| team-agent-orchestration | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| team-builder | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| terminal-opener | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| terminal-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| terraform-patterns | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| test-collaboration | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| test-coverage | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| tinystruct-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| token-budget-advisor | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| token-card | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| typescript-patterns | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| ui-canvas | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| ui-demo | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| ui-to-vue | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| uncloud | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| unified-memory | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| unified-notifications-ops | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| update-codemaps | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| update-docs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| verification-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| verification-loop | Workflow framework | Kiro edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| video-editing | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| videodb | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| visa-doc-translate | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| vite-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1]) |
+| vue-patterns | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| vue-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| web-perimeter-owasp-2025-audit | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| windows-desktop-e2e | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| workspace-surface-audit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| x-api | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| yoruba-localization-testing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 
 <a name="family-egm"></a>
 
 ### Elephant-Goldfish Model
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| egm-bootstrap-orchestrator | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-codebase-details | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-comprehension | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-design | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-implementation-readiness | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-inventive-catalyst | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-structural | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-style | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-synthesizer | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-zoom-out | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-bootstrap | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| egm-brainstorm | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-draft | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| egm-drift-report | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-lite | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-resolve | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-review | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| egm-review-loop | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm.runtime | Runtime bundle | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| / | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| / | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| egm-bootstrap-orchestrator | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-codebase-details | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-comprehension | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-design | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-implementation-readiness | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-inventive-catalyst | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-structural | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-style | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-synthesizer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-zoom-out | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-bootstrap | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| egm-brainstorm | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-draft | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| egm-drift-report | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| egm-lite | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-resolve | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| egm-review-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| egm.runtime | Workflow framework | Runtime bundle | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| / | Workflow framework | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| / | Workflow framework | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 
 <a name="family-extensions"></a>
 
 ### AIH Extensions
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| code-reviewer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-auditor | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| test-engineer | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| web-performance-auditor | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| git-guard | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| git-guard | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| lanes-card | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| lanes-card | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| skill-guard | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| skill-guard | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| api-and-interface-design | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| ask-sam | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| browser-testing-with-devtools | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ci-cd-and-automation | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| code-simplification | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| constraint-driven-development | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| deprecation-and-migration | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| documentation-and-adrs | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| doubt-driven-development | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| ask-matt | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| codebase-design | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| diagnosing-bugs | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| domain-modeling | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| grill-with-docs | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| implement | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| implement-spec | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| improve-codebase-architecture | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| pr | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prototype | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| research | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| retro | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| setup-matt-pocock-skills | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| to-spec | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| to-tickets | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| triage | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| wayfinder | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| wizard | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| frontend-ui-engineering | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| git-workflow-and-versioning | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| idea-refine | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| chief-of-staff | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| claude-handoff | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| loop-me | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| setup-ts-deep-modules | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| software-factory | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| writing-beats | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| writing-fragments | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| writing-shape | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| install-commit-gate | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| git-guardrails-claude-code | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| migrate-to-shoehorn | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| scaffold-exercises | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| observability-and-instrumentation | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| performance-optimization | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| grill-me | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| grilling | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| handoff | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| teach | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| to-questionnaire | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| wait-what | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| writing-for-agents | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-and-hardening | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| setup-pre-commit | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ship | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| shipping-and-launch | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
-| source-driven-development | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| webperf | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| extensions.references | Runtime bundle | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| code-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-auditor | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| test-engineer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| web-performance-auditor | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| git-guard | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| git-guard | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| lanes-card | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| lanes-card | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| skill-guard | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| skill-guard | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| api-and-interface-design | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| ask-sam | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| browser-testing-with-devtools | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| ci-cd-and-automation | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| code-simplification | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| constraint-driven-development | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| deprecation-and-migration | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| documentation-and-adrs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| doubt-driven-development | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| ask-matt | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| code-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| codebase-design | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| diagnosing-bugs | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| domain-modeling | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| grill-with-docs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| implement | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| implement-spec | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| improve-codebase-architecture | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| pr | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prototype | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| research | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| retro | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| setup-matt-pocock-skills | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| to-spec | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| to-tickets | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| triage | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| wayfinder | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| wizard | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| frontend-ui-engineering | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| git-workflow-and-versioning | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| idea-refine | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| chief-of-staff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| claude-handoff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| loop-me | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| setup-ts-deep-modules | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| software-factory | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| writing-beats | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| writing-fragments | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| writing-shape | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| install-commit-gate | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| git-guardrails-claude-code | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| migrate-to-shoehorn | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| scaffold-exercises | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| observability-and-instrumentation | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| performance-optimization | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| grill-me | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| grilling | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| handoff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| teach | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| to-questionnaire | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| wait-what | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| writing-for-agents | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| security-and-hardening | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| setup-pre-commit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ship | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| shipping-and-launch | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
+| source-driven-development | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| webperf | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| extensions.references | Workflow framework | Runtime bundle | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
 
 <a name="family-gstack"></a>
 
 ### gstack
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| autoplan | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| benchmark | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-models | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| browse | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| build-check | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| canary | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| captain | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| careful | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| codex | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| context-restore | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| context-save | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| design-consultation | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| design-html | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| design-motion | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| design-review | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| design-shotgun | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| deslop-shared-libs | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| devex-review | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| diagram | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| document-generate | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| document-release | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| eval-plan | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| freeze | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| gstack-upgrade | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| guard | Skill | Static · SAFE · Complete ([Nov 27, 2026][release-6]) |
-| health | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ios-clean | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ios-design-review | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ios-fix | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ios-qa | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| ios-sync | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| land-and-deploy | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| landing-report | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| learn | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| make-pdf | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| modernize | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| office-hours | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| open-gstack-browser | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| pair-agent | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| plan-ceo-review | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| plan-design-review | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| plan-devex-review | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| plan-eng-review | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| plan-tune | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| qa | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| qa-only | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| retro | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| review | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| runaway-stopper | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| scrape | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| setup-browser-cookies | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| setup-deploy | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| setup-gbrain | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| gstack-ship | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| skillify | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
-| spec | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| sync-gbrain | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| test-audit | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ubicloud | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| unfreeze | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| write-skill | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| autoplan | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| benchmark | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| benchmark-models | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| browse | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| build-check | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| canary | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| captain | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| careful | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| codex | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| context-restore | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| context-save | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| design-consultation | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| design-html | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| design-motion | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| design-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| design-shotgun | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| deslop-shared-libs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| devex-review | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| diagram | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| document-generate | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| document-release | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| eval-plan | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| freeze | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| gstack-upgrade | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| guard | Workflow framework | Skill | Static · SAFE · Complete ([Nov 27, 2026][release-6]) |
+| health | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| ios-clean | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| ios-design-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| ios-fix | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| ios-qa | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| ios-sync | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| land-and-deploy | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| landing-report | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| learn | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| make-pdf | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| modernize | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| office-hours | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| open-gstack-browser | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| pair-agent | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| plan-ceo-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| plan-design-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| plan-devex-review | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| plan-eng-review | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| plan-tune | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| qa | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| qa-only | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| retro | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| runaway-stopper | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| scrape | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| setup-browser-cookies | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| setup-deploy | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| setup-gbrain | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| gstack-ship | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| skillify | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
+| spec | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
+| sync-gbrain | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| test-audit | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| ubicloud | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| unfreeze | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| write-skill | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
 
 <a name="family-guide"></a>
 
 ### AIH Guide
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| aih-guide | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| aih-guide | Kimi edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| aih-guide | OpenCode edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| manual | Document | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| aih-guide | Guidance | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| aih-guide | Guidance | Kimi edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| aih-guide | Guidance | OpenCode edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| manual | Guidance | Document | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 
 <a name="family-modern-web-guidance"></a>
 
 ### Google Chrome Modern Web Guidance
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| chrome-extensions | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| modern-web-guidance | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| chrome-extensions | Guidance | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| modern-web-guidance | Guidance | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 
 <a name="family-project-basics"></a>
 
 ### Project basics
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| rule-router | Document | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| agent-behavior-core | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| shared-block | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| rule-router | Guidance | Document | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| agent-behavior-core | Guidance | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| shared-block | Guidance | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 
 <a name="family-pstack"></a>
 
 ### pstack
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| comment-sicko | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| comment-sicko | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-agent | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-agent | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| architect | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| architect | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| arena | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| arena | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| automate-me | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| automate-me | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-checklist | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-checklist | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| blast-radius | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| blast-radius | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| bro | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| bro | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| correct | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| correct | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| create-formal-verification-skill | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| create-formal-verification-skill | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| create-verification-skill | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| create-verification-skill | Claude Code edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| figure-it-out | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| figure-it-out | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| how | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| how | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| in-your-own-words | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| in-your-own-words | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| interrogate | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| interrogate | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ketchup | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ketchup | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ketchup-video | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ketchup-video | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| maintain-formal-verification-skill | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| maintain-formal-verification-skill | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| maintain-verification-skill | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| maintain-verification-skill | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| make-bot-ui | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| make-bot-ui | Claude Code edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| no-comments | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| no-comments | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-help | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-help | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-mode | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| poteto-mode | Claude Code edition | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| principle-attack-the-premise | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-attack-the-premise | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-boundary-discipline | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-boundary-discipline | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-build-the-lever | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-build-the-lever | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-encode-lessons-in-structure | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-encode-lessons-in-structure | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-exhaust-the-design-space | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-exhaust-the-design-space | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-experience-first | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-experience-first | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-explain-the-number | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-explain-the-number | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-fix-root-causes | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-fix-root-causes | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-foundational-thinking | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-foundational-thinking | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-guard-the-context-window | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-guard-the-context-window | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-laziness-protocol | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-laziness-protocol | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-make-operations-idempotent | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-make-operations-idempotent | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-migrate-callers-then-delete-legacy-apis | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-migrate-callers-then-delete-legacy-apis | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-minimize-reader-load | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-minimize-reader-load | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-model-the-domain | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-model-the-domain | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-never-block-on-the-human | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-never-block-on-the-human | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-outcome-oriented-execution | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-outcome-oriented-execution | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-prove-it-works | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-prove-it-works | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-redesign-from-first-principles | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-redesign-from-first-principles | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-separate-before-serializing-shared-state | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-separate-before-serializing-shared-state | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-sequence-verifiable-units | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-sequence-verifiable-units | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-subtract-before-you-add | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-subtract-before-you-add | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| principle-test-behavior-not-implementation | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-test-behavior-not-implementation | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-type-system-discipline | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| principle-type-system-discipline | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| recall | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| recall | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| reflect | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| reflect | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| reframe | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| reframe | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| setup-pstack | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| setup-pstack | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| sharpen | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| sharpen | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| show-me-your-work | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| show-me-your-work | Claude Code edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| statechart | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| statechart | Claude Code edition | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| swarm | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| swarm | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| tdd | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tdd | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| teach | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| teach | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| technical-writing | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| technical-writing | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| typescript-best-practices | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| typescript-best-practices | Claude Code edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
-| unslop | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| unslop | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| why | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| why | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| comment-sicko | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| comment-sicko | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| poteto-agent | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| poteto-agent | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| architect | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| architect | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| arena | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| arena | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| automate-me | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| automate-me | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| benchmark-checklist | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| benchmark-checklist | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| blast-radius | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| blast-radius | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| bro | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| bro | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| correct | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| correct | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| create-formal-verification-skill | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| create-formal-verification-skill | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| create-verification-skill | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| create-verification-skill | Workflow framework | Claude Code edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| figure-it-out | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| figure-it-out | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| how | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| how | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| in-your-own-words | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| in-your-own-words | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| interrogate | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| interrogate | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ketchup | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ketchup | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ketchup-video | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ketchup-video | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| maintain-formal-verification-skill | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| maintain-formal-verification-skill | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| maintain-verification-skill | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| maintain-verification-skill | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| make-bot-ui | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| make-bot-ui | Workflow framework | Claude Code edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| no-comments | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| no-comments | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| poteto-help | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| poteto-help | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| poteto-mode | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| poteto-mode | Workflow framework | Claude Code edition | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| principle-attack-the-premise | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-attack-the-premise | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-boundary-discipline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-boundary-discipline | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-build-the-lever | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-build-the-lever | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-encode-lessons-in-structure | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-encode-lessons-in-structure | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-exhaust-the-design-space | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-exhaust-the-design-space | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-experience-first | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-experience-first | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-explain-the-number | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-explain-the-number | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-fix-root-causes | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-fix-root-causes | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-foundational-thinking | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-foundational-thinking | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-guard-the-context-window | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-guard-the-context-window | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-laziness-protocol | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-laziness-protocol | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-make-operations-idempotent | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-make-operations-idempotent | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-migrate-callers-then-delete-legacy-apis | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-migrate-callers-then-delete-legacy-apis | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-minimize-reader-load | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-minimize-reader-load | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-model-the-domain | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-model-the-domain | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-never-block-on-the-human | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-never-block-on-the-human | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-outcome-oriented-execution | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-outcome-oriented-execution | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-prove-it-works | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-prove-it-works | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-redesign-from-first-principles | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-redesign-from-first-principles | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-separate-before-serializing-shared-state | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-separate-before-serializing-shared-state | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-sequence-verifiable-units | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-sequence-verifiable-units | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-subtract-before-you-add | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-subtract-before-you-add | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| principle-test-behavior-not-implementation | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-test-behavior-not-implementation | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-type-system-discipline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| principle-type-system-discipline | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| recall | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| recall | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| reflect | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| reflect | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| reframe | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| reframe | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| setup-pstack | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| setup-pstack | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| sharpen | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| sharpen | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| show-me-your-work | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| show-me-your-work | Workflow framework | Claude Code edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| statechart | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| statechart | Workflow framework | Claude Code edition | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| swarm | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| swarm | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| tdd | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| teach | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| teach | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| technical-writing | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| technical-writing | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| typescript-best-practices | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| typescript-best-practices | Workflow framework | Claude Code edition | AI · CAUTION · Complete ([Nov 4, 2026][release-1]) |
+| unslop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| unslop | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| why | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| why | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 
 <a name="family-serena"></a>
 
 ### Serena
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| serena | AI setup | [See qualifications](../README.md#data) |
-| serena | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| serena | AI setup | AI setup | [See qualifications](../README.md#data) |
+| serena | AI setup | MCP server | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 
 <a name="family-superpowers"></a>
 
 ### Superpowers
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| session-start | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-start | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| session-bootstrap | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| brainstorming | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| diagnosing-superpowers | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| dispatching-parallel-agents | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| executing-plans | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| finishing-a-development-branch | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| receiving-code-review | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| requesting-code-review | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| subagent-driven-development | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| systematic-debugging | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| test-driven-development | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| using-git-worktrees | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| using-superpowers | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
-| verification-before-completion | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| writing-plans | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| writing-skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| / | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| session-start | Workflow framework | Hook | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-start | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| session-bootstrap | Workflow framework | Rule | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| brainstorming | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| diagnosing-superpowers | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| dispatching-parallel-agents | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| executing-plans | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| finishing-a-development-branch | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| receiving-code-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| requesting-code-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| subagent-driven-development | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| systematic-debugging | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| test-driven-development | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| using-git-worktrees | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| using-superpowers | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
+| verification-before-completion | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| writing-plans | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| writing-skills | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| / | Workflow framework | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 
 <a name="family-web-artifacts"></a>
 
 ### Web artifacts
 
-| Name | Type | Published scans |
-| --- | --- | --- |
-| web-artifacts-builder-modern | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| web-artifacts-builder-modern | Domain skills | Skill | Static · SAFE · Complete ([Nov 26, 2026][release-5]) |
 
 ## Sources and refresh
 
-- Catalog data revision [`3c1d0dbc5058`](https://github.com/samartomar/aih-catalog/tree/3c1d0dbc50581bee0a682acb1c2183df94f7a2b8/data).
+- Catalog data revision [`af9534c54e32`](https://github.com/samartomar/aih-catalog/tree/af9534c54e329cfdfca6bbcb0f5f89e69decd898/data).
 - [Nov 4, 2026][release-1] (`scan-catalog-results-20261104-e935f39b9f3148a5`). Index SHA-256 `8f26f56299fdcb8ab449f5f045a81e8d445a5bc7cb4a1e5ac7fc1ee23192eb27`.
 - [Nov 25, 2026][release-2] (`scan-catalog-results-20261125-static-r2-4c41927d737cbb61`). Index SHA-256 `3dbccb92bfc9a8d66c4d5162cb612750cf784da5690cc49ff6b2dc2865b3787f`.
 - [Nov 26, 2026][release-3] (`scan-catalog-results-20261126-ai-r1-d49d470d4176a239`). Index SHA-256 `5bb4c3f2370101db3f825942ee6f1aa8c8bd78d83db64e783867fb8780c0bb93`.
@@ -1338,7 +1340,7 @@ node tools/catalog-scan-coverage.mjs --write
 To reproduce this snapshot, run the same generator with the exact revision and release tags. It prints the Markdown to standard output. Add `--csv` to print the lookup instead.
 
 ```sh
-node tools/catalog-scan-coverage.mjs --catalog 3c1d0dbc50581bee0a682acb1c2183df94f7a2b8 \
+node tools/catalog-scan-coverage.mjs --catalog af9534c54e329cfdfca6bbcb0f5f89e69decd898 \
   --release scan-catalog-results-20261104-e935f39b9f3148a5 \
   --release scan-catalog-results-20261125-static-r2-4c41927d737cbb61 \
   --release scan-catalog-results-20261126-ai-r1-d49d470d4176a239 \
