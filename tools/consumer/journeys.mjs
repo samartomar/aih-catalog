@@ -1213,7 +1213,7 @@ async function egmContent(fixture, bundled) {
     fixture,
     items,
     {
-      framework: { id: "egm", name: "Elephant-Goldfish Model" },
+      framework: content("egm").framework,
       ...(bundled
         ? { bundles: [{ id: "egm.runtime", layout: "skills/<name>/", include: bundle }] }
         : {}),
