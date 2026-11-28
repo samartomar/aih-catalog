@@ -23,6 +23,12 @@ const kinds = {
   rule: "Rule",
   skill: "Skill",
 };
+const categoryLabels = {
+  "workflow-framework": "Workflow framework",
+  guidance: "Guidance",
+  "domain-skills": "Domain skills",
+  "ai-setup": "AI setup",
+};
 const clients = {
   antigravity: "Antigravity",
   "claude-code": "Claude Code",
@@ -169,6 +175,7 @@ export function renderCoverage(commit, manifests, releases) {
   const families = manifests.map((manifest) => ({
     id: manifest.framework.id,
     name: manifest.framework.name,
+    category: manifest.framework.category,
     count: manifest.items.length,
     rows: collectRows(manifest),
   }));
@@ -176,8 +183,18 @@ export function renderCoverage(commit, manifests, releases) {
   const itemCount = families.reduce((count, family) => count + family.count, 0);
   const [keyCount, complete, partial, pending, unkeyed] = totals(rows, indexed);
   const details = [
-    ["Family", "Name", "Type", "Catalog reference", "Scan key", "Availability", "Inspection"],
+    [
+      "Family",
+      "Category",
+      "Name",
+      "Type",
+      "Catalog reference",
+      "Scan key",
+      "Availability",
+      "Inspection",
+    ],
   ];
+  const label = (category) => categoryLabels[category] ?? "Uncategorized";
   const lines = [
     "# Catalog Scan coverage",
     "",
@@ -191,14 +208,16 @@ export function renderCoverage(commit, manifests, releases) {
     "",
     "## Families",
     "",
+    "Category is the primary purpose assigned by the family’s author. Type describes each item. The CSV records category IDs or Uncategorized when the family omits a category.",
+    "",
     "Items and editions that share the same files, paths and modes count as one version. The overall row counts versions shared across families once. A version counts as complete when any scan shown for it is complete. Partial only means all scans shown for that version are partial.",
     "",
-    "| Family | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |",
-    "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
-    `| **All families** | ${[itemCount, keyCount, complete, partial, pending, unkeyed].map((value) => number.format(value)).join(" | ")} |`,
+    "| Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |",
+    "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    `| **All families** | — | ${[itemCount, keyCount, complete, partial, pending, unkeyed].map((value) => number.format(value)).join(" | ")} |`,
     ...families.map(
-      ({ id, name, count, rows }) =>
-        `| [${name}](#family-${id}) | ${count} | ${totals(rows, indexed).join(" | ")} |`,
+      ({ id, name, category, count, rows }) =>
+        `| [${name}](#family-${id}) | ${label(category)} | ${count} | ${totals(rows, indexed).join(" | ")} |`,
     ),
     "",
     "## Look up an item or edition",
@@ -206,14 +225,14 @@ export function renderCoverage(commit, manifests, releases) {
     "Choose a family and search for the item's name. Each date links to the release for the latest scan of that type. To find the summary and findings, use the [exact Catalog and Scan identifiers](scan-coverage.csv) and look up the Scan key in the release's `index.json`. The entry gives the archive name and the summary's path inside it.",
     "",
   ];
-  for (const { id, name, rows } of families) {
+  for (const { id, name, category, rows } of families) {
     lines.push(
       `<a name="family-${id}"></a>`,
       "",
       `### ${name}`,
       "",
-      "| Name | Type | Published scans |",
-      "| --- | --- | --- |",
+      "| Name | Category | Type | Published scans |",
+      "| --- | --- | --- | --- |",
     );
     for (const row of rows) {
       const { reference, kind, scanKey, fetch } = row;
@@ -233,10 +252,11 @@ export function renderCoverage(commit, manifests, releases) {
           ? "No published scan yet"
           : "[See qualifications](../README.md#data)";
       const note = fetch === "upstream" ? " · upstream-only" : "";
-      lines.push(`| ${cell(row.name)}${note} | ${kind} | ${status} |`);
+      lines.push(`| ${cell(row.name)}${note} | ${label(category)} | ${kind} | ${status} |`);
       const availability = matches ? "Published" : scanKey ? "Pending" : "See qualifications";
       details.push([
         name,
+        category ?? "Uncategorized",
         row.name,
         kind,
         reference,
@@ -313,6 +333,7 @@ async function main() {
     },
   });
   if (values.write && values.csv) throw new Error("Choose --write or --csv");
+  const { readContent } = await import("../dist/catalog/reader.js");
   const { readTar } = await import("../dist/catalog/internal/tar.js");
   const commit =
     values.catalog ?? run("git", ["log", "-1", "--format=%H", "--", "data"]).toString().trim();
@@ -322,9 +343,12 @@ async function main() {
     .split(/\r?\n/)
     .filter((path) => /^data\/[a-z0-9-]+\/content\.json$/.test(path));
   if (!paths.length) throw new Error(`No Catalog manifests at ${commit}`);
-  const manifests = paths.map((path) =>
-    JSON.parse(run("git", ["show", `${commit}:${path}`]).toString("utf8")),
-  );
+  const manifests = paths.map((path) => {
+    const result = readContent(run("git", ["show", `${commit}:${path}`]));
+    if (result.status !== "ok")
+      throw new Error(`Cannot read ${path} at ${commit}: ${JSON.stringify(result)}`);
+    return result.content;
+  });
   const metadata = run("gh", [
     "api",
     `repos/${scan}/releases?per_page=100`,

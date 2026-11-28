@@ -1,49 +1,84 @@
 {
   "candidate": {
     "package": "@aihq/catalog@0.0.0-dev.1",
-    "sourceCommit": "a6495fc3d9a34dedc58f8e53e385a8661e209aed",
+    "sourceCommit": "b171648407926ca146484a6841ec6fa073bcc9f6",
     "sourceClean": true,
     "file": "aihq-catalog-0.0.0-dev.1.tgz",
-    "sha256": "0c7cf1d4b010e2a36deee2fb403c9ff0710af8318f1eddf0a837ea48db544d77",
-    "integrity": "sha512-nx1rbbfMbMWEHGHUn7CUbO0vGB8iHPxIvtOCo33SIYf/xcFX9FE31gaXdmhMWmEvwHyWO3Q1pkiz4v2MWRY0ag==",
-    "bytes": 190287,
+    "sha256": "672f98b3264742ba9d501e050ccd959f5dfdcb417f24444d4251759ebe744fbb",
+    "integrity": "sha512-DA4jKgvt4UmyB7NEikWm1Vf4Pf/aw3PvYraO0e+amqtwhBrVbg9uB2YptiyVZLIn+g/LYHr+9psgTBgxspuK8g==",
+    "bytes": 191340,
     "entries": 70
   },
   "scan": {
-    "package": "@aihq/scan@0.0.0-dev.1",
-    "sha256": "828032528d6a195ca5ff6f2e6be9cf049ebc329461e1efa38d92ecff3f1d5e9e"
+    "package": "@aihq/scan@0.1.0",
+    "resolved": "https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz",
+    "integrity": "sha512-CQsL5CgQZ10GuCvGbHdXFBWPsEYEiBlLsDALrqpw5aNBGzfx3jdSoy9JGEyafCo2a3++vjNJ/odcfi6EBSBhuw=="
   },
   "runtime": {
-    "node": "26.13.1",
+    "node": "26.12.1",
     "npm": "11.20.0"
   },
   "inputs": {
     "data": {
       "kind": "git",
-      "commit": "a6495fc3d9a34dedc58f8e53e385a8661e209aed",
+      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
       "subpath": "data",
-      "files": 106,
-      "sha256": "7b7f9e944e81cdd1572ae2190c3fc08462daca8cd9908c03aabca076303d1999",
+      "files": 114,
+      "sha256": "6c790d064219f1a87c3038f66ab80d9199f3faf6033e5a13976eaef14215012d",
       "skipped": 0
     },
     "port-report": {
       "kind": "git",
-      "commit": "a6495fc3d9a34dedc58f8e53e385a8661e209aed",
+      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
       "subpath": "port-report",
       "files": 4,
-      "sha256": "d1cc302abf0aabea8dc6a28537f61ebe931720dd93eb22f6aa304109e7b772f9",
+      "sha256": "2571e63b57598efd665cec6a2fc050d77e980aa67fe7231fea9079f8cc6039cc",
       "skipped": 0
     },
     "tests/fixtures": {
       "kind": "git",
-      "commit": "a6495fc3d9a34dedc58f8e53e385a8661e209aed",
+      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
       "subpath": "tests/fixtures",
       "files": 275,
-      "sha256": "e478bb30e6487d02359e6ede171b6bd5d059f138c352c477d0c61543ea986bd0",
+      "sha256": "a639a649a5d050f4f8de43746025c4a511f1a8d01f7bd18729bbba200dd7f315",
       "skipped": 0
     },
     "upstream": {
-      "ecc": {
+      "upstream/anthropic/anthropic": {
+        "kind": "git",
+        "repository": "https://github.com/anthropics/skills",
+        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "files": 448,
+        "sha256": "e35b070e8de61379e6f126d0482cdd06e8effec181eee7950d61112f0a55dd7f",
+        "skipped": 0
+      },
+      "upstream/cbm/cbm": {
+        "kind": "git",
+        "repository": "https://github.com/DeusData/codebase-memory-mcp",
+        "commit": "559abf7aea57dfbfa07a40052c908a69b9e7bf05",
+        "paths": [
+          "server.json"
+        ],
+        "files": 1,
+        "sha256": "34d02bd3d627a1e434cc8708e82d2845f764d9e07a3fe79304a94cdb123be936"
+      },
+      "upstream/context7/context7": {
+        "kind": "git",
+        "repository": "https://github.com/upstash/context7",
+        "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+        "files": 661,
+        "sha256": "80f6504d8e1845e2aeaf3d8857e15d5c63dd4b98c50d7d0a19b25ba60d2f249a",
+        "skipped": 0
+      },
+      "upstream/crg/crg": {
+        "kind": "git",
+        "repository": "https://github.com/tirth8205/code-review-graph",
+        "commit": "bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208",
+        "files": 629,
+        "sha256": "bd4e5214b0d911e2f4957799a357670a7fce526834bc9ca75eff2d971a919d23",
+        "skipped": 0
+      },
+      "upstream/ecc/ecc": {
         "kind": "git",
         "repository": "https://github.com/affaan-m/ECC",
         "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
@@ -51,7 +86,163 @@
         "sha256": "8c96170ea4850c10b71b69d6f24bae22a7c59d49069200a22a6b981cbac12a18",
         "skipped": 0
       },
-      "superpowers": {
+      "upstream/egm/egm": {
+        "kind": "git",
+        "repository": "https://github.com/google/elephant-goldfish-model",
+        "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+        "files": 291,
+        "sha256": "83eb7aeaa53b7779b3a768c1134a713f8782089617ef7c82a865596957fabbb7",
+        "skipped": 0
+      },
+      "upstream/extensions/extensions": {
+        "kind": "git",
+        "repository": "https://github.com/samartomar/aih-extensions",
+        "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+        "files": 166,
+        "sha256": "49c351df8e2c557b2e6dfa134950b323d2b776381cf3c78ebd52ad35e8eb04ec",
+        "skipped": 0
+      },
+      "upstream/extensions/matt": {
+        "kind": "git",
+        "repository": "https://github.com/mattpocock/skills",
+        "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+        "files": 190,
+        "sha256": "13d24f676c64df2821b35ae2460c741e03a4ec4c903636716b0be843e1c741c9",
+        "skipped": 0
+      },
+      "upstream/gstack/gstack": {
+        "kind": "git",
+        "repository": "https://github.com/garrytan/gstack",
+        "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+        "files": 5220,
+        "sha256": "faa0b2976f33dc3f30599e103dda9fe306888df0009831cae3ce04311c218609",
+        "skipped": 0
+      },
+      "upstream/hyperframes/hyperframes": {
+        "kind": "git",
+        "repository": "https://github.com/heygen-com/hyperframes",
+        "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+        "subpath": "skills",
+        "files": 343,
+        "sha256": "f8ae0083962718c2be2387557858dc793f847097782fb5ea599d8ea84c7fa038",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".agents/skills/impeccable",
+        "files": 69,
+        "sha256": "2b4c8ee1820eb265add624a3a8cbf05d2b00453aa069df71d0c4cafb50e89065",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-antigravity": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".agent/skills/impeccable",
+        "files": 63,
+        "sha256": "b8c6c67573d6ddaa4e493db119e0227b156dfd040caed6ef794f9f7dee1bd51e",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-claude-code": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".claude/skills/impeccable",
+        "files": 63,
+        "sha256": "f10d009df67ed6d37f1eb09043934927a3041cd51518dfc80092a7754b9f8bab",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-copilot": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".github/skills/impeccable",
+        "files": 63,
+        "sha256": "efe7690bec8e09bc2a8356b384f89ecbd2e416638149390e81bec7364f647d94",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-cursor": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".cursor/skills/impeccable",
+        "files": 63,
+        "sha256": "1e0a4d3bdda5621dc7306ee381c5db1db97b748d2bad3d99bd6235ef80aa48d5",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-dsh": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".dsh/skills/impeccable",
+        "files": 63,
+        "sha256": "50b8213e30df348b5177dcc66999f71b72f300798d79876f140dd1a07def41fe",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-kiro": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".kiro/skills/impeccable",
+        "files": 63,
+        "sha256": "3e9e3b3d501e74658c9cde7d9231c6c275995d22bc1c4db9e639ce7f0b6f2180",
+        "skipped": 0
+      },
+      "upstream/impeccable/impeccable-opencode": {
+        "kind": "git",
+        "repository": "https://github.com/pbakaus/impeccable",
+        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "subpath": ".opencode/skills/impeccable",
+        "files": 63,
+        "sha256": "259f878ded044d967de3eabff6f9a6762527f190df11c5ebe10bbe6797dfca80",
+        "skipped": 0
+      },
+      "upstream/modern-web-guidance/modern-web-guidance": {
+        "kind": "git",
+        "repository": "https://github.com/GoogleChrome/modern-web-guidance",
+        "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+        "files": 267,
+        "sha256": "c67a3021cd8530a654edb17d323b9663e8bdf5a471e5c117fff55fc63ef9d184",
+        "skipped": 0
+      },
+      "upstream/openspec/openspec": {
+        "kind": "git",
+        "repository": "https://github.com/Fission-AI/OpenSpec",
+        "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+        "subpath": "skills",
+        "files": 17,
+        "sha256": "952046a8b55074e9c4ef5a7b2a895e8c1e77ccc83782d205b1f21f7f095bb2d4",
+        "skipped": 0
+      },
+      "upstream/pstack/pstack": {
+        "kind": "git",
+        "repository": "https://github.com/cursor/plugins",
+        "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+        "subpath": "pstack",
+        "files": 554,
+        "sha256": "4e1dd21ae6af05c3ebaa8bd28ffe9b60bbe7c2e70035f354ddd127f58395b19f",
+        "skipped": 0
+      },
+      "upstream/pstack/pstack-claude": {
+        "kind": "git",
+        "repository": "https://github.com/cursor/plugins",
+        "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+        "subpath": "harness/pstack/claude-code",
+        "files": 540,
+        "sha256": "2b765252d80dc23e2498352ed69a60b28520356f67813f17817c44495d650027",
+        "skipped": 0
+      },
+      "upstream/serena/serena": {
+        "kind": "git",
+        "repository": "https://github.com/oraios/serena",
+        "commit": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+        "files": 1217,
+        "sha256": "c7f82c1eb4fb40c626dbebb300a46d1033740aba55172a57715141deb4cdf323",
+        "skipped": 0
+      },
+      "upstream/superpowers/superpowers": {
         "kind": "git",
         "repository": "https://github.com/obra/superpowers",
         "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
@@ -62,10 +253,10 @@
     },
     "dataCommits": {
       "before": {
-        "commit": "40608e5db63fa05600449784a03a00fb1206a071"
+        "commit": "675e345bef88d54c02e86d5c22da0e0b19f0e742"
       },
       "after": {
-        "commit": "773aebc8dc3176d7352084f9c291ccd9b7a6b255",
+        "commit": "825c4931da50d78470a4bf38e58e2b58347b67eb",
         "qualification": "8d8b278142b3001fe193a6825713485d0cc0cb4ff15966d56abca021ecbb4712"
       }
     },
@@ -78,6 +269,7 @@
   "network": true,
   "basis": {
     "fixture": "synthetic files written by the journey, or pinned upstream fixture bytes",
+    "registry": "public npm registry dependencies installed with a fresh cache",
     "candidate-data": "committed data/ at the packed commit: unadmitted candidate data, not trusted production data",
     "upstream": "real upstream bytes fetched at the recorded pins (--network only)"
   },
@@ -158,7 +350,7 @@
       ],
       "pending": [],
       "plans": {
-        "superpowers-user": "77a184e8f7ab57caa939f3cbe1a0c4c2411e1f6c19ebd9f9c43c80488d040998"
+        "superpowers-user": "bca7fcc56ad58dc189a8b885c996d851967052048df4799c1e2b4c8e5ba64785"
       }
     },
     {
@@ -201,7 +393,7 @@
         "Status incomplete (the journey states no status): 115 path references, 0 unavailable item/client pairs, 0 clashes."
       ],
       "plans": {
-        "ecc-kiro": "aad94a9efde2a7461b254764793971329d00ec2e807f77d9dcba28c9d846f8b6"
+        "ecc-kiro": "9f9ae039ef250c0f14247ad33e33d51f1a530cfd48d0334b1055ec25ab67e905"
       }
     },
     {
@@ -420,7 +612,7 @@
         "With dsh the plan is incomplete; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
       ],
       "plans": {
-        "egm-project": "27a58574ee0ca669201c4ed44514fcc38a8b261b97d5532be70a42b0554fe12c"
+        "egm-project": "0c58eb1ecb47f9b0b870475954bef2350211531839f596becef9012627404ada"
       }
     },
     {
@@ -458,7 +650,7 @@
         "Clean first-time installation remains unproven: the real qualification covers configured-fixture direct MCP sessions with Serena ide context and a separately prepared Python language server. Source-built wheels require caller artifact custody; consumer transport, auxiliary runtime provisioning and named-client loading are separate proof."
       ],
       "plans": {
-        "trio-linux-x64": "de204bf69a8a8000a9e2dbe7353bc7dfe9be237b05098307e8d4488d1e0bdd12"
+        "trio-linux-x64": "61b2a7da181f37c4b0a7c0146283d6f719c04126f4844dc22235437469710ff5"
       }
     },
     {
@@ -528,7 +720,7 @@
     },
     {
       "id": 15,
-      "title": "Exports: five entry points, five schemas, ten fixtures; nothing removed is importable",
+      "title": "Exports: five entry points, versioned schemas and fixtures; nothing removed is importable",
       "basis": "fixture",
       "outcome": "passed",
       "checks": [
@@ -545,7 +737,7 @@
           "status": "passed"
         },
         {
-          "name": "/contracts gives exactly five schemas and ten fixtures; valid ones read ok, invalid ones invalid",
+          "name": "/contracts gives a valid and invalid fixture for every supported format version",
           "status": "passed"
         },
         {
@@ -586,6 +778,23 @@
     }
   ],
   "regressions": [
+    {
+      "id": "collection-category",
+      "title": "The packed producer and reader preserve collection Category and item identities",
+      "basis": "fixture",
+      "outcome": "passed",
+      "checks": [
+        {
+          "name": "only the framework metadata changes when Category is assigned or changed",
+          "status": "passed"
+        },
+        {
+          "name": "older and new documents can omit Category, and unknown input stays explicit",
+          "status": "passed"
+        }
+      ],
+      "pending": []
+    },
     {
       "id": "contextual-availability",
       "title": "Reader item placement uses framework content and complete planner outcomes",
@@ -747,6 +956,104 @@
         }
       ],
       "pending": []
+    },
+    {
+      "id": "released-scan",
+      "title": "The packed Catalog installs released Scan",
+      "basis": "registry",
+      "outcome": "passed",
+      "checks": [
+        {
+          "name": "the consumer receives Scan 0.1.0 from the public registry",
+          "status": "passed"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "id": "scan-key-inventory",
+      "title": "Released Scan reproduces the committed Catalog key inventory",
+      "basis": "upstream",
+      "outcome": "passed",
+      "checks": [
+        {
+          "name": "anthropic: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "cbm: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "context7: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "crg: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "ecc: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "egm: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "extensions: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "gstack: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "guide: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "hyperframes: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "impeccable: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "modern-web-guidance: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "openspec: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "project-basics: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "pstack: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "serena: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "superpowers: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
+          "name": "web-artifacts: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        }
+      ],
+      "pending": [],
+      "notes": [
+        "1103 distinct Scan keys across items, editions, bundles and plugin folders",
+        "Sorted Scan key inventory sha256 e677a27ffdb3e9fbc0d929bf1e0bb19ad8f2d0c30fefdecfc3762b72378037a0"
+      ]
     }
   ],
   "missingProof": [
@@ -754,7 +1061,6 @@
     "The real linux-x64 qualification covers configured-fixture direct MCP use only; clean first-time installation, caller wheel transport, Serena auxiliary language-server provisioning and named-client loading remain outside this replay.",
     "This packed-consumer check does not verify production scan admission; separate matching trusted-evidence verification is required.",
     "Recipe publication: no recipe is published with a real data commit; the journeys write their recipes and use the drafted ones in the port report.",
-    "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists.",
-    "Registry install: @aihq/scan 0.0.0-dev.1 is not on the npm registry; consumers install the vendored tarball."
+    "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists."
   ]
 }

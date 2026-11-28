@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "domain-skills",
     "id": "web-artifacts",
     "name": "Web artifacts"
   },
@@ -122,7 +123,7 @@
       "userOnly": false
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "id": "web-artifacts",

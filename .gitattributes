@@ -2,9 +2,6 @@
 *.png binary
 *.ico binary
 
-# Vendored exact archives are byte-identified by sha256.
-vendor/** binary
-
 # Candidate Catalog data: canonical content, generated cut-outs and authored files, byte for byte.
 data/** -text
 # Exact pinned upstream bytes for tests; their git blob ids are checked against the upstream trees.

@@ -1,0 +1,159 @@
+{
+  "framework": {
+    "category": "ai-setup",
+    "id": "context7",
+    "name": "Context7"
+  },
+  "items": [
+    {
+      "behaviourSha256": "46d730b24ddbba39e8f0664b8b5d430687aac1a45d420593d51813f72a70a980",
+      "contentSha256": "368d449b5af75c25dd8853cfe1ec23a1f25548e79f712ab4494c05dcda892313",
+      "description": "Up-to-date docs for AI agents",
+      "files": [
+        {
+          "bytes": 1262,
+          "executable": false,
+          "role": "content",
+          "sha256": "5e23e488eb38edf143312e85ad7f64426c9d13ef856e126a7fabc1df09ed59b8",
+          "sourceId": "context7",
+          "sourcePath": "server.json"
+        }
+      ],
+      "id": "context7.mcp.context7",
+      "kind": "mcp",
+      "name": "context7",
+      "requirements": {
+        "inputs": {
+          "Authorization": {
+            "description": "API key for authentication. Accepts \"Bearer <key>\" or the raw key.",
+            "isRequired": false,
+            "isSecret": true
+          },
+          "CONTEXT7_API_KEY": {
+            "description": "API key for authentication",
+            "isRequired": false,
+            "isSecret": true
+          }
+        }
+      },
+      "scanKey": "git-sha1:e4ee8cb1296ad00a9cbbdc5cf6c675b8a6cd1e55",
+      "server": {
+        "description": "Up-to-date docs for AI agents",
+        "name": "io.github.upstash/context7",
+        "packages": [
+          {
+            "environmentVariables": [
+              {
+                "description": "API key for authentication",
+                "isRequired": false,
+                "isSecret": true,
+                "name": "CONTEXT7_API_KEY"
+              }
+            ],
+            "identifier": "@upstash/context7-mcp",
+            "registryType": "npm",
+            "transport": {
+              "type": "stdio"
+            },
+            "version": "4.0.3"
+          }
+        ],
+        "remotes": [
+          {
+            "headers": [
+              {
+                "description": "API key for authentication. Accepts \"Bearer <key>\" or the raw key.",
+                "isRequired": false,
+                "isSecret": true,
+                "name": "Authorization"
+              }
+            ],
+            "type": "streamable-http",
+            "url": "https://mcp.context7.com/mcp"
+          }
+        ],
+        "version": "4.0.3"
+      }
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "ab44bba71f2190ddd1521e695cc0e25c44fc134c1414633fb9208372b8a76db3",
+      "contentSha256": "1c0703c2788c553ac33747de2784e04d028c3cd7fae62e185862d93bdfc0b046",
+      "dependencies": [
+        "context7.mcp.context7"
+      ],
+      "description": "This skill should be used when the user asks about libraries, frameworks, API references, or needs code examples. Activates for setup questions, code generation involving libraries, or mentions of specific frameworks like React, Vue, Next.js, Prisma, Supabase, etc.",
+      "files": [
+        {
+          "bytes": 2981,
+          "executable": false,
+          "role": "content",
+          "sha256": "c4adf205fb49a5bd14e55d0d78ebb784fa528dbf312beadddb1491de7217e925",
+          "sourceId": "context7",
+          "sourcePath": "skills/context7-mcp/SKILL.md"
+        }
+      ],
+      "id": "context7.skill.context7-mcp",
+      "kind": "skill",
+      "name": "context7-mcp",
+      "scanKey": "git-sha1:8ee3d998ed21b0b4afd1bf61c09bbe754ee53ef3",
+      "userOnly": false
+    }
+  ],
+  "schema": "urn:aihq:catalog:content:0.2.0",
+  "sources": [
+    {
+      "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+      "id": "context7",
+      "kind": "git",
+      "notices": [
+        {
+          "covers": "/",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "LICENSE"
+        },
+        {
+          "covers": "examples/eve-docs-agent",
+          "sha256": "7b8aabd45db003533cbc581dae0a73290ec6d951d3d9e8e0297cd0a09955a916",
+          "sourcePath": "examples/eve-docs-agent/LICENSE"
+        },
+        {
+          "covers": "packages/admin-mcp",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "packages/admin-mcp/LICENSE"
+        },
+        {
+          "covers": "packages/mcp",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "packages/mcp/LICENSE"
+        },
+        {
+          "covers": "packages/opencode",
+          "sha256": "3ee0c2e6e298dfe4afaae0526ec1626eb6fadc918b0fa00331e525f19b7da7dd",
+          "sourcePath": "packages/opencode/LICENSE"
+        },
+        {
+          "covers": "packages/pi",
+          "sha256": "3ee0c2e6e298dfe4afaae0526ec1626eb6fadc918b0fa00331e525f19b7da7dd",
+          "sourcePath": "packages/pi/LICENSE"
+        },
+        {
+          "covers": "packages/sdk",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "packages/sdk/LICENSE"
+        },
+        {
+          "covers": "plugins/agent-plugins/context7",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "plugins/agent-plugins/context7/LICENSE"
+        },
+        {
+          "covers": "plugins/cursor/context7",
+          "sha256": "85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c",
+          "sourcePath": "plugins/cursor/context7/LICENSE"
+        }
+      ],
+      "repository": "https://github.com/upstash/context7"
+    }
+  ]
+}

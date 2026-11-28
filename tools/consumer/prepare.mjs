@@ -1,9 +1,9 @@
 /**
  * Phase 1 of the packed-consumer replay, run inside the disposable consumer. It acquires the
- * journeys' inputs only through the installed package's own `fetchSource`: Catalog's data,
- * port report and pinned upstream fixtures from the Catalog repository's Git history at the
- * packed commit (a local Git source), plus, with `network`, real upstream pins. It also
- * computes Git's own tree hashes for journey 13 with `git write-tree`, independently of Scan.
+ * Catalog data, the port report and fixtures through the installed package's `fetchSource`
+ * at the packed commit. With `network` it also fetches real upstream pins. Codebase-memory-mcp
+ * exceeds the whole-source limit, so the AI setup port's partial Git reader supplies its files.
+ * Git's `write-tree` computes the hashes for journey 13 independently of Scan.
  * The local repositories are sources the harness itself names, as a person would type them, so
  * they are fetched with `fromUser`; `fetchSource` reads no local repository without it.
  * Prints one JSON object: the input identities.
@@ -23,6 +23,8 @@ import {
 import { tmpdir } from "node:os";
 import { dirname, join, relative, sep } from "node:path";
 import { fetchSource } from "@aihq/catalog/node";
+import { readContent } from "@aihq/catalog/reader";
+import { readPinnedGitFiles } from "../lib/pinned-git.mjs";
 import { SCAN_FOLDER, SCAN_TREES } from "./fixtures.mjs";
 import { canonical } from "./lib.mjs";
 
@@ -32,12 +34,17 @@ const { repository, commit, inputs, network } = JSON.parse(text);
 mkdirSync(inputs, { recursive: true });
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const executablePaths = [];
+const specialFiles = {};
 
 /** Keep Git modes alongside the materialized bytes for Windows, whose filesystem omits them. */
 function materialise(folder, files) {
   const listing = [];
+  const special = [];
   for (const file of files) {
-    if (file.mode !== "100644" && file.mode !== "100755") continue;
+    if (file.mode !== "100644" && file.mode !== "100755") {
+      special.push(file);
+      continue;
+    }
     const target = join(folder, file.path);
     mkdirSync(dirname(target), { recursive: true });
     writeFileSync(target, file.bytes);
@@ -45,6 +52,7 @@ function materialise(folder, files) {
     if (file.mode === "100755") executablePaths.push(relative(inputs, target).split(sep).join("/"));
     listing.push(`${file.mode} ${file.sha256} ${file.path}`);
   }
+  if (special.length > 0) specialFiles[relative(inputs, folder).split(sep).join("/")] = special;
   listing.sort();
   return { files: listing.length, sha256: sha(listing.join("\n")) };
 }
@@ -74,20 +82,73 @@ for (const source of Object.values(identity)) {
   delete source.repository; // a machine path: the commit identifies the source
 }
 
+const sourceFolders = {};
 if (network) {
-  // Real upstream pins, for checks that need every upstream byte.
-  identity.upstream = {
-    ecc: await fetchInto("upstream/ecc", {
-      kind: "git",
-      repository: "https://github.com/affaan-m/ECC",
-      ref: "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-    }),
-    superpowers: await fetchInto("upstream/superpowers", {
-      kind: "git",
-      repository: "https://github.com/obra/superpowers",
-      ref: "22f0b463e7a5e579904dd6211a520321035526f7",
-    }),
-  };
+  identity.upstream = {};
+  const byPin = new Map();
+  for (const folder of readdirSync(join(inputs, "data"), { withFileTypes: true })) {
+    if (!folder.isDirectory() || folder.name === "qualifications") continue;
+    const base = `data/${folder.name}`;
+    const read = readContent(readFileSync(join(inputs, base, "content.json")));
+    if (read.status !== "ok") throw new Error(`${base}: ${JSON.stringify(read).slice(0, 800)}`);
+    const { items, bundles = [], plugins = [], sources } = read.content;
+    const itemFiles = items.flatMap((item) => [
+      ...item.files,
+      ...Object.values(item.editions ?? {}).flatMap((edition) => edition.files),
+    ]);
+    const folderSources = new Set([...bundles, ...plugins].map((entry) => entry.sourceId));
+    const keyedSources = new Set([...itemFiles.map((file) => file.sourceId), ...folderSources]);
+    const folders = {};
+    sourceFolders[folder.name] = folders;
+    for (const record of sources.filter((source) => keyedSources.has(source.id))) {
+      if (record.kind === "authored") {
+        folders[record.id] =
+          record.id === `${folder.name}-generated`
+            ? `${base}/generated`
+            : `${base}/authored/${record.id}`;
+        continue;
+      }
+      if (record.kind !== "git") throw new Error(`${record.id}: unsupported inventory source`);
+      const { repository, commit: ref, subpath } = record;
+      const pin = JSON.stringify([repository, ref, subpath]);
+      if (!byPin.has(pin)) {
+        const target = `upstream/${folder.name}/${record.id}`;
+        if (record.id === "cbm" && subpath === undefined && !folderSources.has(record.id)) {
+          // CBM's vendored parsers exceed the public whole-source limit. Its keyed items
+          // name individual files, so the port's partial Git reader can supply those blobs.
+          const paths = new Set(
+            itemFiles.filter((file) => file.sourceId === record.id).map((file) => file.sourcePath),
+          );
+          const work = mkdtempSync(join(tmpdir(), "aih-catalog-git-"));
+          try {
+            const files = readPinnedGitFiles(
+              { repository, commit: ref },
+              join(work, "repo"),
+              (path) => paths.has(path),
+            );
+            identity.upstream[target] = {
+              kind: "git",
+              repository,
+              commit: ref,
+              paths: [...paths].sort(),
+              ...materialise(join(inputs, target), files),
+            };
+          } finally {
+            rmSync(work, { recursive: true, force: true });
+          }
+        } else {
+          identity.upstream[target] = await fetchInto(target, {
+            kind: "git",
+            repository,
+            ref,
+            subpath,
+          });
+        }
+        byPin.set(pin, target);
+      }
+      folders[record.id] = byPin.get(pin);
+    }
+  }
 }
 
 // Git's own tree hash of each journey 13 folder, computed by git itself.
@@ -210,4 +271,12 @@ try {
   }
 }
 
-process.stdout.write(JSON.stringify({ identity, trees, executablePaths: executablePaths.sort() }));
+process.stdout.write(
+  JSON.stringify({
+    identity,
+    trees,
+    executablePaths: executablePaths.sort(),
+    sourceFolders,
+    specialFiles,
+  }),
+);

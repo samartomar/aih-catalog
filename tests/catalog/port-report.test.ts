@@ -113,6 +113,26 @@ describe("the complete port report", () => {
     );
   });
 
+  it("records the inspected inventory delta against the exact earlier data commit", () => {
+    const refresh = report.refresh;
+    expect(refresh.baseline).toBe("d5612b783dd75fa9bdceb2f6276bec2a451fe3b6");
+    expect(refresh.added).toContainEqual(
+      expect.objectContaining({ reference: "impeccable.skill.impeccable@kiro", kind: "edition" }),
+    );
+    expect(refresh.changed).toContainEqual({
+      previous: expect.objectContaining({
+        reference: "gstack.skill.design-html",
+        scanKey: "git-sha1:f11d3c88af97e7dd6ce322df8a0ce20f02f7d0c3",
+      }),
+      current: expect.objectContaining({
+        reference: "gstack.skill.design-html",
+        scanKey: "git-sha1:16b1242eab01194d13db16b4eccdffebf7064075",
+      }),
+    });
+    expect(refresh.removed).toEqual([]);
+    expect(refresh.reused.pstack).toBe(122);
+  });
+
   it("keeps the recorded deferred and native limits", () => {
     expect(report.limits.native.length).toBeGreaterThan(0);
     expect(report.limits.deferred.length).toBeGreaterThan(0);

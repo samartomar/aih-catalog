@@ -7,6 +7,11 @@
       "status": "qualified"
     }
   ],
+  "inspectedSourceCommits": {
+    "cbm": "559abf7aea57dfbfa07a40052c908a69b9e7bf05",
+    "crg": "bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208",
+    "serena": "46f5dca7a0847be965bee988b4efa3ca14cedb3b"
+  },
   "items": {
     "cbm": [
       "cbm.ai-setup.codebase-memory-mcp",
@@ -15,6 +20,7 @@
     "crg": [
       "crg.ai-setup.code-review-graph",
       "crg.mcp.code-review-graph",
+      "crg.mcp.code-review-graph-pypi",
       "crg.skill.build-graph",
       "crg.skill.debug-issue",
       "crg.skill.explore-codebase",
@@ -35,8 +41,10 @@
     "serena contexts, modes and Docker image": "the plan starts Serena with its own built-in contexts per client; no Catalog context file is written"
   },
   "notes": {
-    "cbm.mcp.codebase-memory-mcp": "the upstream server.json at the v0.12.1 tag still names version 0.12.0 and its npm and PyPI wrappers; a managed plan starts the acquired 0.12.1 executable and never runs a wrapper",
-    "native qualification scope": "The 2026-11-05 linux-x64 run tested direct MCP sessions on a configured Python fixture, with Serena's ide context and separately prepared Python language server. It did not install a Catalog plan or load a named client. Source-built wheels are caller-supplied. The canonical public run facts are validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json."
+    "cbm.mcp.codebase-memory-mcp": "The inspected server.json corrects its declared release to 0.12.1. The managed plan still starts the qualified release artifact from v0.12.1.",
+    "crg.mcp.code-review-graph-pypi": "The refreshed skills use 2.4.0 server capabilities. The alternate MCP route requires uvx and Python >=3.10 and names the separate PyPI 2.4.0 release. Its release tag points to b3f1285965a1337b3821e4423da03b65d70ee423. The inspected staging commit owns the skill files. No native or combination qualification applies to the PyPI route.",
+    "native qualification scope": "The 2026-11-05 linux-x64 run tested direct MCP sessions on a configured Python fixture, with Serena's ide context and separately prepared Python language server. It did not install a Catalog plan or load a named client. Source-built wheels are caller-supplied. The canonical public run facts are validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json.",
+    "serena.mcp.serena": "The inspected 2.1.1.dev0 source has the same server descriptor and notices as the v2.1.0 release. The managed setup uses the v2.1.0 artifact and its original qualifications."
   },
   "pins": {
     "cbm": {

@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "ai-setup",
     "id": "cbm",
     "name": "codebase-memory-mcp"
   },
@@ -320,13 +321,13 @@
       "name": "codebase-memory-mcp"
     },
     {
-      "behaviourSha256": "5cef1f94f0dd08d32220d08b9579aa02e53fb20ac0826972f5e29064c3f2fba1",
+      "behaviourSha256": "9e7f7a531579febac3bc0593e0778066b71adfa52e51710b97cf4f69016a9b20",
       "callSeconds": 600,
-      "contentSha256": "30b2edc8de28e6266d4c31d809155fdf94a52b5213616e4b6bafa0cb36345b5b",
+      "contentSha256": "22545cf5921e8707f18994c7b42b7fd745baba73c80167b3ab7f55ffe1cb165f",
       "dependencies": [
         "cbm.ai-setup.codebase-memory-mcp"
       ],
-      "description": "Codebase knowledge graph for AI agents — 162 languages, sub-ms queries, 99% fewer tokens.",
+      "description": "Local code intelligence connecting code, docs and infrastructure for developers and AI agents.",
       "env": {
         "CBM_DIAGNOSTICS": "false"
       },
@@ -335,7 +336,7 @@
           "bytes": 898,
           "executable": false,
           "role": "content",
-          "sha256": "32421f96a7f282e077512aa3c84f7254cfbae6207b387dce875d24ea00a7794a",
+          "sha256": "d876332741c4d775479494a46cebe1109e2be42e59a9fd3b0ce5ebd1e8943e3c",
           "sourceId": "cbm",
           "sourcePath": "server.json"
         }
@@ -343,9 +344,9 @@
       "id": "cbm.mcp.codebase-memory-mcp",
       "kind": "mcp",
       "name": "codebase-memory-mcp",
-      "scanKey": "git-sha1:3ac428156faa9fab79eaced65f9e468b97b660e1",
+      "scanKey": "git-sha1:25f74e538b311cae9659e3535c8873676ca7d768",
       "server": {
-        "description": "Codebase knowledge graph for AI agents — 162 languages, sub-ms queries, 99% fewer tokens.",
+        "description": "Local code intelligence connecting code, docs and infrastructure for developers and AI agents.",
         "name": "io.github.DeusData/codebase-memory-mcp",
         "packages": [
           {
@@ -355,7 +356,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "0.12.0"
+            "version": "0.12.1"
           },
           {
             "identifier": "codebase-memory-mcp",
@@ -364,18 +365,18 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "0.12.0"
+            "version": "0.12.1"
           }
         ],
-        "version": "0.12.0"
+        "version": "0.12.1"
       },
       "startupSeconds": 45
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "a7158ac2f48ca646b4527341b76f930f2aeff87e",
+      "commit": "559abf7aea57dfbfa07a40052c908a69b9e7bf05",
       "id": "cbm",
       "kind": "git",
       "notices": [
@@ -385,6 +386,13 @@
           "sourcePath": "LICENSE"
         }
       ],
+      "repository": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "commit": "a7158ac2f48ca646b4527341b76f930f2aeff87e",
+      "id": "cbm-release",
+      "kind": "git",
+      "notices": [],
       "repository": "https://github.com/DeusData/codebase-memory-mcp"
     }
   ]

@@ -30,6 +30,7 @@ import {
   textOf,
   under,
 } from "./lib/port.mjs";
+import { deferredOfferings, offeringPins, portOfferings } from "./port-offerings.mjs";
 
 for (const arg of process.argv.slice(2))
   if (arg !== "--check") {
@@ -50,7 +51,7 @@ const PINS = {
   },
   guide: {
     repository: "https://github.com/samartomar/aih-extensions",
-    commit: "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    commit: "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
   },
   "modern-web-guidance": {
     repository: "https://github.com/GoogleChrome/modern-web-guidance",
@@ -62,12 +63,13 @@ const PINS = {
   },
   gstack: {
     repository: "https://github.com/garrytan/gstack",
-    commit: "e6dd567349e85506127c2f4cf69a0392923c032c",
+    commit: "bbe63d1de3541162005afad40450860e791a0d61",
   },
   egm: {
     repository: "https://github.com/google/elephant-goldfish-model",
     commit: "46933754e63c0424daa9c270d7e0734245d79560",
   },
+  ...offeringPins,
 };
 
 const { out, fail, writeOrCompare } = portTool("port-remaining", { check });
@@ -205,7 +207,7 @@ async function anthropic(work) {
     files,
     items,
     {
-      framework: { id: "anthropic", name: "Anthropic skills" },
+      framework: { id: "anthropic", name: "Anthropic skills", category: "domain-skills" },
       plugins,
       sources: [
         {
@@ -236,7 +238,7 @@ async function webArtifacts() {
   const files = authored("web-artifacts", "web-artifacts");
   const found = discover(files, "web-artifacts", "web-artifacts", ["skills/"]);
   const built = await build({ kind: "authored" }, files, found.items, {
-    framework: { id: "web-artifacts", name: "Web artifacts" },
+    framework: { id: "web-artifacts", name: "Web artifacts", category: "domain-skills" },
   });
   return { built, found, files, extraFiles: [] };
 }
@@ -271,7 +273,7 @@ async function guide(work) {
     },
   ];
   const built = await build({ kind: "git", ...PINS.guide }, files, items, {
-    framework: { id: "guide", name: "AIH Guide" },
+    framework: { id: "guide", name: "AIH Guide", category: "guidance" },
   });
   return { built, files, extraFiles: [] };
 }
@@ -288,7 +290,7 @@ async function modernWebGuidance(work) {
   const noticeId = "modern-web-guidance-notice";
   const attribution = authored(family, noticeId);
   const built = await build({ kind: "git", ...PINS[family] }, files, found.items, {
-    framework: { id: family, name: "Google Chrome Modern Web Guidance" },
+    framework: { id: family, name: "Google Chrome Modern Web Guidance", category: "guidance" },
     sources: [{ id: noticeId, source: { kind: "authored" }, files: attribution, noticesFor: ids }],
   });
   return { built, files, extraFiles: attribution.map((file) => ({ ...file, sourceId: noticeId })) };
@@ -320,7 +322,7 @@ async function pstack(work) {
     own.files,
     withReferences(items, fileMap(own.files), "pstack", "pstack"),
     {
-      framework: { id: "pstack", name: "pstack" },
+      framework: { id: "pstack", name: "pstack", category: "workflow-framework" },
       sources: [
         {
           id: "pstack-claude",
@@ -361,7 +363,7 @@ async function gstack(work) {
     "licenses/",
   ]);
   const built = await build({ kind: "git", ...PINS.gstack }, files, found.items, {
-    framework: { id: "gstack", name: "gstack" },
+    framework: { id: "gstack", name: "gstack", category: "workflow-framework" },
   });
   return { built, found, files, extraFiles: [] };
 }
@@ -442,7 +444,7 @@ async function egm(work) {
     ),
   ).name;
   const built = await build({ kind: "git", ...PINS.egm }, files, items, {
-    framework: { id: "egm", name: "Elephant-Goldfish Model" },
+    framework: { id: "egm", name: "Elephant-Goldfish Model", category: "workflow-framework" },
     bundles: [
       {
         id: "egm.runtime",
@@ -622,7 +624,7 @@ const NOT_PORTED = [
     family: "gstack",
     paths: ["SKILL.md", "SKILL.md.tmpl"],
     reason:
-      "the root gstack router skill is the whole repository installed as one folder by gstack's own setup; it cannot be an item folder",
+      "the root gstack router is part of the whole repository installed by gstack's setup. That layout contains connect-chrome (Git mode 120000), outside the Scan input contract. The individual top-level skill folders have separate keys",
   },
   {
     family: "gstack",
@@ -839,7 +841,7 @@ function recipes(results) {
               ...pin("gstack"),
               into: cli === "claude-code" ? ".claude/skills/gstack" : ".aihq/setup/gstack",
               command: ["./setup", "--host", host],
-              needs: ["bun>=1.4.2"],
+              needs: ["bun>=1.3.3"],
             },
           ]),
         ),
@@ -893,6 +895,7 @@ try {
     pstack: await pstack(work),
     gstack: await gstack(work),
     egm: await egm(work),
+    ...(await portOfferings(work, fail)),
   };
   const items = [];
   const pathReferences = {};
@@ -936,7 +939,7 @@ try {
     baseline: {
       measured: "urn:aihq:catalog:release:1.7.0",
       relation:
-        "none of these families' items is in the measured 777-item baseline (ECC, Superpowers, Extensions and project-basics, all disposed in port-report/maintained.json). Their earlier items live in older release documents, disposed below; Modern Web Guidance, pstack, gstack and EGM are new families with no earlier items",
+        "These families are outside the measured 777-item baseline. Earlier releases are accounted for below. The inspected offerings have no items in those releases.",
       earlier: Object.fromEntries(
         Object.entries(RELEASES).map(([family, file]) => [
           family,
@@ -964,6 +967,14 @@ try {
     pins: PINS,
     dispositions: entries.sort((left, right) => (left.earlier.id < right.earlier.id ? -1 : 1)),
     added,
+    offerings: {
+      ...Object.fromEntries(
+        Object.entries(results)
+          .filter(([, result]) => result.offering !== undefined)
+          .map(([family, { offering }]) => [family, offering]),
+      ),
+      ...deferredOfferings,
+    },
     notPorted: NOT_PORTED,
     unrepresentable: Object.fromEntries([...results.anthropic.unrepresentable].sort()),
     upstreamOnlyReasons: Object.fromEntries(

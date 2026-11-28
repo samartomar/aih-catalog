@@ -23,6 +23,9 @@ compatible with them.
   references, scope fallbacks and missing dependencies are reported, never resolved silently.
 - Recipes as Git plugins that pin the Catalog data commit they were written against.
 - Qualification records tied to exact artifacts and platform cells.
-- Five JSON Schemas, ten fixtures and the nine tool profiles published from `/contracts`.
-- Candidate data for thirteen frameworks under `data/`, with a port report that gives every
+- Versioned JSON Schemas, valid and invalid fixtures and the nine tool profiles published
+  from `/contracts`.
+- Content 0.2.0 adds an optional collection Category and keeps reading 0.1.0. The coverage
+  Markdown and CSV show Category alongside Type.
+- Candidate data under `data/`, with a port report that gives every
   earlier Catalog item one disposition.

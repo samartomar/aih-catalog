@@ -52,6 +52,7 @@
     }
   ],
   "framework": {
+    "category": "workflow-framework",
     "id": "extensions",
     "name": "AIH Extensions"
   },
@@ -360,15 +361,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "7719804c3fce1db4ef735f8f452d0a2579d4e6fa6d9f425b127278d0e0593261",
-      "contentSha256": "f7bc6a3d15229025ab92430ca02c3663245802702761455b0e39722942a29a99",
+      "behaviourSha256": "4a638b63a86bec0553ddcbd181b61e3198a4ec2644a5f043319e633d47e2076a",
+      "contentSha256": "b8aab09b9656888b45dc20c30c33ef94c6543454eb11eef02689905df77b3f06",
       "description": "Find the aih-extensions skill for your task.",
       "files": [
         {
-          "bytes": 3359,
+          "bytes": 3639,
           "executable": false,
           "role": "content",
-          "sha256": "7b82e14268ba2faf8441b908feb72cbf62bcf7fa0559e43a3b05edb6c0aebe40",
+          "sha256": "c43c96dbee3cfd8244bd75910cd8aad818f3706e256c4feb428c1cddccbc2122",
           "sourceId": "extensions",
           "sourcePath": "skills/ask-sam/SKILL.md"
         },
@@ -385,7 +386,7 @@
       "id": "extensions.skill.ask-sam",
       "kind": "skill",
       "name": "ask-sam",
-      "scanKey": "git-sha1:a3f4e6004e12e3ad46880d4402e000d046c22cb6",
+      "scanKey": "git-sha1:f906aa49a5f3f5d1b6e3cfcfbda0c7f49ddd14fe",
       "userOnly": true
     },
     {
@@ -1260,15 +1261,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "131269dfcfda2a0c0cbeec80b30eae8d198684a75aeb7016254926467aa0a819",
-      "contentSha256": "d2e615e51a6c8bb93ddf66d8fe862c9999ba9a5742b839d43a0894f81023838b",
+      "behaviourSha256": "fe61ebabb57628b1c066f47a39896017d5aaeccd98ae602b587075a069f9eda1",
+      "contentSha256": "c0111fc596b546113efa389597b373684406c8d20818dea5a104e348b460c8f2",
       "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
       "files": [
         {
-          "bytes": 5812,
+          "bytes": 5764,
           "executable": false,
           "role": "content",
-          "sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+          "sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/to-tickets/SKILL.md"
         },
@@ -1285,7 +1286,7 @@
       "id": "extensions.skill.engineering.to-tickets",
       "kind": "skill",
       "name": "to-tickets",
-      "scanKey": "git-sha1:2dee20ad722a31c04ededf9f2d83842473573045",
+      "scanKey": "git-sha1:f0d279fd436cfd2630f2b612cbb3068f3a745e20",
       "userOnly": true
     },
     {
@@ -1847,6 +1848,44 @@
       "kind": "skill",
       "name": "install-commit-gate",
       "scanKey": "git-sha1:a7399efe3bd875c2361b868a53a54f505e7da024",
+      "userOnly": true
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "cacb41f0554c43c3792ad63d788863d4ff1cac8df514a0102c57eea9adf87471",
+      "contentSha256": "9611feb3b0052421df862c95b2f81a3583d8322462c72511e9d6e0a7bc8fd204",
+      "description": "Line-edit a document so every sentence is load-bearing, every link resolves and the Markdown renders, without losing a fact.",
+      "files": [
+        {
+          "bytes": 6070,
+          "executable": false,
+          "role": "content",
+          "sha256": "6a46ddee6b29adfd76b617ee1524e8d309d3c9ec791d94d68bf158560503e8aa",
+          "sourceId": "extensions",
+          "sourcePath": "skills/line-edit/SKILL.md"
+        },
+        {
+          "bytes": 43,
+          "cli": "codex",
+          "executable": false,
+          "role": "content",
+          "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+          "sourceId": "extensions",
+          "sourcePath": "skills/line-edit/agents/openai.yaml"
+        },
+        {
+          "bytes": 13387,
+          "executable": false,
+          "role": "content",
+          "sha256": "9018ba230e4878838faf43cc03f4a7b2f437394a2ee8844d49463933d71f2606",
+          "sourceId": "extensions",
+          "sourcePath": "skills/line-edit/line-check.mjs"
+        }
+      ],
+      "id": "extensions.skill.line-edit",
+      "kind": "skill",
+      "name": "line-edit",
+      "scanKey": "git-sha1:b53a925f94a4fae513ae73705a3461f0f833220d",
       "userOnly": true
     },
     {
@@ -2481,10 +2520,10 @@
       "userOnly": true
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
       "id": "extensions",
       "kind": "git",
       "notices": [
@@ -2495,7 +2534,7 @@
         },
         {
           "covers": "/",
-          "sha256": "d046a3277f42184c14842cc6e132a68fcf9cfc3312f2b0a164335038246da22d",
+          "sha256": "226f3976e82f05ecca650a0dc7e315ba46e5a370429631d93a3defcab697c571",
           "sourcePath": "NOTICE.md"
         },
         {
@@ -2512,7 +2551,7 @@
       "repository": "https://github.com/samartomar/aih-extensions"
     },
     {
-      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
       "id": "matt",
       "kind": "git",
       "notices": [

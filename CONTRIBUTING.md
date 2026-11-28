@@ -23,17 +23,8 @@ package's own lifecycle scripts do run: `prepack` builds `dist/catalog` before `
 `prepublishOnly` refuses publication. A project-wide `ignore-scripts=true` would silently skip
 both, so it is not used.
 
-`@aihq/scan` is the one dependency Catalog adds. The package depends on the exact version
-`0.0.0-dev.1`. Until Scan is on the npm registry, this repository installs that version from
-`vendor/aihq-scan-0.0.0-dev.1.tgz` (sha256
-`828032528d6a195ca5ff6f2e6be9cf049ebc329461e1efa38d92ecff3f1d5e9e`): the development
-dependency of the same name points at the tarball, npm prefers it inside this repository, and
-the lockfile records its integrity. The sha256 is written in three places: here, in
-[README.md](README.md#install) and as `SCAN_SHA256` in `tests/catalog/package.test.ts`, which
-checks the tarball against it and fails when either document quotes another value. Replacing
-the tarball means updating all three (and `npm install --ignore-scripts` for the lockfile);
-`validation/packed-consumer.json` records the tarball's sha256 itself. Only
-`@aihq/scan/contracts` may be imported.
+Catalog pins `@aihq/scan@0.1.0` from the public npm registry. The lockfile and package test
+record the release's registry integrity. Only `@aihq/scan/contracts` may be imported.
 
 ## Tests
 
@@ -60,23 +51,28 @@ Write tests first, one behaviour at a time, against the public entry points.
 ### The packed public consumer
 
 `npm run check:consumer` builds and packs this checkout with `npm pack`, installs the exact
-tarball and the vendored Scan tarball offline into a disposable consumer outside the
-repository, and replays the fifteen acceptance journeys and the consumer regressions there
-through the five exports only (`tools/check-consumer.mjs`, scenarios in `tools/consumer/`).
-Its inputs come through the package's own `fetchSource` from this repository's Git history at
-the packed commit, so commit first. The journeys run under Node's permission model with no
-child process, worker or network, and the browser-safe entry points are loaded without any
+tarball into a disposable consumer with a fresh npm cache, and replays the fifteen acceptance
+journeys and the consumer regressions through the five exports (`tools/check-consumer.mjs`,
+scenarios in `tools/consumer/`). The install resolves Scan from Catalog's dependency on the
+public npm registry. Its inputs come through the package's own `fetchSource` from this
+repository's Git history at the packed commit, so commit first. The journeys run under Node's
+permission model with no child process, worker or network. The browser-safe entry points load without any
 Node built-in. It takes a few seconds and CI runs it after `npm run verify`.
 
 Each row is `passed`, `failed`, `open` (a recorded gap against the journey's expected
 result, with its reason) or `pending` (proof the replay cannot give, such as a real
 qualification). Each check has one of the same statuses except `pending`. An open check gives
-its reason and is never recorded as passed. Every row names its basis: a fixture, the
-committed candidate data or, with `-- --network`, the real upstream bytes at their pins.
+its reason and is never recorded as passed. Every row names its basis: a fixture, the public
+npm registry, committed candidate data or, with `-- --network`, the real upstream bytes at
+their pins.
+That option re-derives the inventory's Scan keys for items, editions, bundles and plugin
+folders with the actual files and Git modes. The codebase-memory-mcp source exceeds the
+whole-source limit, so this check reads its referenced blobs through the AI setup port's
+partial Git reader.
 `-- --write` records the results for a clean checkout in
 [validation/packed-consumer.json](validation/packed-consumer.json),
-identified by source commit and tarball sha256. None of these results shows native client
-support, a real qualification or accepted production data.
+identified by source commit, Catalog tarball sha256 and Scan registry integrity. None of these
+results shows native client support, a real qualification or accepted production data.
 
 ## Formats, schemas and profiles
 
@@ -95,9 +91,17 @@ checkout), and `-- --check` compares instead of writing:
 | Command | Writes |
 | --- | --- |
 | `npm run port:maintained` | `data/{ecc,superpowers,extensions,project-basics}`, `port-report/maintained.json` |
-| `npm run port:remaining` | `data/{anthropic,web-artifacts,guide,modern-web-guidance,pstack,gstack,egm}`, `port-report/remaining.json` |
+| `npm run port:remaining` | The remaining and inspected collections under `data/`, plus `port-report/remaining.json` |
 | `npm run port:ai-setup` | `data/{crg,cbm,serena}`, `data/qualifications/`, `port-report/ai-setup.json` |
-| `npm run port:report` | `port-report/report.json`, from the three section reports and the data (offline) |
+| `npm run port:report` | `port-report/report.json`, from the three section reports, current data and the refresh baseline in local Git history (offline) |
+
+The remaining report records each inspected offering's source, licence, selectable
+paths, route, prerequisites and omissions. The aggregate refresh records changed,
+added and removed identities and counts reused entries by collection. The coverage
+report supplies the matching Scan results for a particular data commit.
+
+For the OpenSpec items route, `openspec init --tools none` prepares the project
+directories and leaves client skill placement to the Catalog plan.
 
 Each section report carries the earlier Catalog items it disposes, so the tools check against
 it. A new qualification is a new `data/qualifications/<sha256>.json` referenced by its AI

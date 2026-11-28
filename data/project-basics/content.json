@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "guidance",
     "id": "project-basics",
     "name": "Project basics"
   },
@@ -77,7 +78,7 @@
       "scope": "always"
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "id": "project-basics",

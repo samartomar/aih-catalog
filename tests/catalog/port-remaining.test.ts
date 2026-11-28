@@ -49,14 +49,14 @@ const PINS = {
   "shadcn-notice": ["https://github.com/shadcn-ui/ui", "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"],
   guide: [
     "https://github.com/samartomar/aih-extensions",
-    "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
   ],
   pstack: ["https://github.com/cursor/plugins", "b1fbf4b60ac6813b4583ccc356850dafcf492665"],
   "pstack-claude": [
     "https://github.com/cursor/plugins",
     "b1fbf4b60ac6813b4583ccc356850dafcf492665",
   ],
-  gstack: ["https://github.com/garrytan/gstack", "e6dd567349e85506127c2f4cf69a0392923c032c"],
+  gstack: ["https://github.com/garrytan/gstack", "bbe63d1de3541162005afad40450860e791a0d61"],
   egm: [
     "https://github.com/google/elephant-goldfish-model",
     "46933754e63c0424daa9c270d7e0734245d79560",
@@ -366,7 +366,7 @@ describe("representative plans of the remaining families", () => {
         commit: PINS.gstack[1],
         into: ".aihq/setup/gstack",
         command: ["./setup", "--host", "codex"],
-        needs: ["bun>=1.4.2"],
+        needs: ["bun>=1.3.3"],
         scanned: false,
         approval: "required",
       },
@@ -509,7 +509,7 @@ describe("the remaining-port report", () => {
       notice: 3,
       dropped: 22,
       upstreamOnly: 1,
-      contentItems: 163,
+      contentItems: 188,
     });
     const byId = new Map(
       REPORT.dispositions.map((entry: { earlier: { id: string } }) => [entry.earlier.id, entry]),

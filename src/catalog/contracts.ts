@@ -1,23 +1,28 @@
 /**
- * `@aihq/catalog/contracts`: format identities, the five published schemas and their ten
- * fixtures, the nine shipped tool profiles, kinds, published limits and refusal codes. Pure
+ * `@aihq/catalog/contracts`: versioned schemas and their fixtures, the nine shipped tool
+ * profiles, item kinds, framework categories, published limits and refusal codes. Pure
  * data; importing it performs no host work.
  */
 import { fixtureTexts } from "./internal/fixtures.js";
 import { deepFreeze } from "./internal/json.js";
+import { CATEGORIZED_CONTENT_FORMAT, CONTENT_FORMAT } from "./internal/model.js";
 import { profileTexts } from "./internal/profiles.generated.js";
 import { schemaDocuments } from "./internal/schemas.js";
 
 export const formats = {
   sourceLink: "urn:aihq:catalog:source-link:0.1.0",
-  content: "urn:aihq:catalog:content:0.1.0",
+  content: CONTENT_FORMAT,
+  contentV020: CATEGORIZED_CONTENT_FORMAT,
   toolProfile: "urn:aihq:catalog:tool-profile:0.1.0",
   recipe: "urn:aihq:catalog:recipe:0.1.0",
   qualification: "urn:aihq:catalog:qualification:0.1.0",
 } as const;
 
+export { type FrameworkCategory, frameworkCategories } from "./internal/model.js";
+
 /**
- * One JSON Schema (draft 2020-12) per format, keyed by format name; `$id` is the format's URN.
+ * One JSON Schema (draft 2020-12) per supported format version. For content, `content` names
+ * version 0.1.0 and `content-0.2.0` names version 0.2.0. Each `$id` is the format's URN.
  * A schema describes shape; the format's reader is the authority and also checks digests,
  * ordering and cross-references a schema cannot express.
  */

@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "domain-skills",
     "id": "anthropic",
     "name": "Anthropic skills"
   },
@@ -5635,7 +5636,7 @@
       "sourceId": "anthropic"
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",

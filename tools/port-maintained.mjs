@@ -50,11 +50,11 @@ const PINS = {
   },
   extensions: {
     repository: "https://github.com/samartomar/aih-extensions",
-    commit: "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    commit: "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
   },
   matt: {
     repository: "https://github.com/mattpocock/skills",
-    commit: "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+    commit: "bbadaa631c37af594e5a05c9cefacd9956136b18",
   },
 };
 
@@ -459,7 +459,7 @@ async function ecc(work) {
 
   items = withReferences([...byId.values()], new Map([["ecc", byPath]]), "ecc");
   const built = await build({ kind: "git", ...PINS.ecc }, files, items, {
-    framework: { id: "ecc", name: "ECC" },
+    framework: { id: "ecc", name: "ECC", category: "workflow-framework" },
   });
   return { built, found, dropped, mcpDropped, mcpDeprecated, files, extraFiles: [] };
 }
@@ -497,7 +497,7 @@ async function superpowers(work) {
     "superpowers",
   );
   const built = await build({ kind: "git", ...PINS.superpowers }, files, items, {
-    framework: { id: "superpowers", name: "Superpowers" },
+    framework: { id: "superpowers", name: "Superpowers", category: "workflow-framework" },
     plugins: ["/"],
     sources: [{ id: "superpowers-catalog", source: { kind: "authored" }, files: catalogFiles }],
   });
@@ -561,7 +561,10 @@ async function extensions(work) {
     ...hookItems,
   ].map(codexFile);
   const sources = [{ id: "matt", source: { kind: "git", ...PINS.matt }, files: matt.files }];
-  const options = { framework: { id: "extensions", name: "AIH Extensions" }, sources };
+  const options = {
+    framework: { id: "extensions", name: "AIH Extensions", category: "workflow-framework" },
+    sources,
+  };
   // The checklists in references/ are read by skills at ../../references/: a runtime bundle.
   const first = await build({ kind: "git", ...PINS.extensions }, own.files, proposed, options);
   const readers = new Set(
@@ -611,7 +614,7 @@ async function projectBasics() {
     },
   ];
   const built = await build({ kind: "authored" }, files, items, {
-    framework: { id: "project-basics", name: "Project basics" },
+    framework: { id: "project-basics", name: "Project basics", category: "guidance" },
   });
   return { built, found, files, extraFiles: [] };
 }

@@ -323,6 +323,10 @@
     {
       "item": "extensions.skill.in-progress.software-factory",
       "kind": "skill"
+    },
+    {
+      "item": "extensions.skill.line-edit",
+      "kind": "skill"
     }
   ],
   "baseline": {
@@ -340,11 +344,11 @@
   },
   "counts": {
     "bundle": 1,
-    "contentItems": 784,
+    "contentItems": 785,
     "dropped": 24,
     "edition": 43,
     "mapped": 684,
-    "newItems": 78,
+    "newItems": 79,
     "notice": 3,
     "steering": 22
   },
@@ -9897,11 +9901,11 @@
       "repository": "https://github.com/affaan-m/ECC"
     },
     "extensions": {
-      "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
       "repository": "https://github.com/samartomar/aih-extensions"
     },
     "matt": {
-      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
       "repository": "https://github.com/mattpocock/skills"
     },
     "superpowers": {

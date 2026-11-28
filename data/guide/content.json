@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "guidance",
     "id": "guide",
     "name": "AIH Guide"
   },
@@ -75,10 +76,10 @@
       "scanKey": "git-sha1:b569f74cfb3f0f30c035adb897cffe54fe73edc9"
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
       "id": "guide",
       "kind": "git",
       "notices": [

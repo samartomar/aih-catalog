@@ -5,7 +5,7 @@
  * installed package's public entry points and `@aihq/scan/contracts`.
  *
  * Every row names its basis: `fixture` (files the journey writes, or pinned upstream fixture
- * bytes), `candidate-data` (the committed data/ at the packed commit; admission is external)
+ * bytes), `registry` (public npm install), `candidate-data` (committed data/ at the packed commit)
  * or `upstream` (real bytes at the recorded pins, fetched only with --network). None of them
  * establishes native client support, a real qualification or accepted production data.
  */
@@ -298,7 +298,7 @@ function superpowersRecipe(routes, extra = {}) {
       "upstream: each plugin step's scan key is the pinned plugin folder's",
       async () => {
         const record = content("superpowers").plugins.find((entry) => entry.path === "/");
-        const upstream = files("upstream/superpowers");
+        const upstream = files(prepared.sourceFolders.superpowers.superpowers);
         const recorded = new Set(record.files.map((file) => file.sourcePath));
         const key = await scanKeyOf(
           upstream
@@ -453,10 +453,10 @@ const draft = (id) =>
     const [step] = plan.plan;
     assert.equal(step.op, "upstream-setup");
     assert.deepEqual(step.command, ["./setup", "--host", "codex"]);
-    assert.deepEqual(step.needs, ["bun>=1.4.2"]);
+    assert.deepEqual(step.needs, ["bun>=1.3.3"]);
     assert.equal(step.approval, "required");
     assert.equal(step.scanned, false);
-    assert.equal(step.commit, "e6dd567349e85506127c2f4cf69a0392923c032c");
+    assert.equal(step.commit, "bbe63d1de3541162005afad40450860e791a0d61");
   });
   await j.check("status is ok: approval does not make a plan incomplete", () => {
     assert.equal(plan.status, "ok");
@@ -512,7 +512,7 @@ const draft = (id) =>
     bytes: file.bytes,
   }));
   const upstreamPlan = network
-    ? files("upstream/ecc").map((file) => ({
+    ? files(prepared.sourceFolders.ecc.ecc).map((file) => ({
         sourceId: "ecc",
         sourcePath: file.path,
         bytes: file.bytes,
@@ -1213,7 +1213,7 @@ async function egmContent(fixture, bundled) {
     fixture,
     items,
     {
-      framework: { id: "egm", name: "Elephant-Goldfish Model" },
+      framework: content("egm").framework,
       ...(bundled
         ? { bundles: [{ id: "egm.runtime", layout: "skills/<name>/", include: bundle }] }
         : {}),
@@ -1682,7 +1682,7 @@ function qualifiedFixtures(frozen, trio) {
       async () => {
         const ecc = content("ecc");
         const all = [
-          ...files("upstream/ecc", "ecc"),
+          ...files(prepared.sourceFolders.ecc.ecc, "ecc"),
           ...files("data/ecc/generated", "ecc-generated"),
         ];
         const checked = await checkContent(ecc, all);
@@ -1777,7 +1777,7 @@ function commonFolder(paths, kind) {
 {
   const j = journey(
     15,
-    "Exports: five entry points, five schemas, ten fixtures; nothing removed is importable",
+    "Exports: five entry points, versioned schemas and fixtures; nothing removed is importable",
     "fixture",
   );
   const require = createRequire(join(process.cwd(), "package.json"));
@@ -1848,19 +1848,26 @@ function commonFolder(paths, kind) {
         assert.ok(!removed.includes(key) && !key.startsWith("compareRelease"), `${name}.${key}`);
   });
   await j.check(
-    "/contracts gives exactly five schemas and ten fixtures; valid ones read ok, invalid ones invalid",
+    "/contracts gives a valid and invalid fixture for every supported format version",
     () => {
-      const names = ["content", "qualification", "recipe", "source-link", "tool-profile"];
+      const names = [
+        "content",
+        "content-0.2.0",
+        "qualification",
+        "recipe",
+        "source-link",
+        "tool-profile",
+      ];
       assert.deepEqual(Object.keys(contracts.schemas).sort(), names);
       assert.deepEqual(
         Object.keys(contracts.fixtures).sort(),
-        names.flatMap((name) => [`${name}-invalid`, `${name}-valid`]),
+        names.flatMap((name) => [`${name}-invalid`, `${name}-valid`]).sort(),
       );
       const Ajv2020 = require("ajv/dist/2020.js").default;
       const ajv = new Ajv2020({ allErrors: true, strictTypes: false });
       const readAs = (name, body) => {
         const bytes = encoder.encode(body);
-        if (name === "content") return readContent(bytes).status;
+        if (name === "content" || name === "content-0.2.0") return readContent(bytes).status;
         if (name === "tool-profile") return reader.readToolProfile(bytes).status;
         if (name === "qualification") return readQualification(bytes).status;
         if (name === "recipe") return readRecipe(canonical(ctx.plugin), bytes).status;
@@ -1868,7 +1875,12 @@ function commonFolder(paths, kind) {
       };
       for (const name of names) {
         const schema = contracts.schemas[name];
-        assert.equal(schema.$id, `urn:aihq:catalog:${name}:0.1.0`);
+        assert.equal(
+          schema.$id,
+          name === "content-0.2.0"
+            ? "urn:aihq:catalog:content:0.2.0"
+            : `urn:aihq:catalog:${name}:0.1.0`,
+        );
         const validate = ajv.compile(schema);
         assert.equal(readAs(name, contracts.fixtures[`${name}-valid`]), "ok", `${name}-valid`);
         assert.ok(
@@ -1909,14 +1921,23 @@ function commonFolder(paths, kind) {
       ]);
       const Ajv2020 = require("ajv/dist/2020.js").default;
       const ajv = new Ajv2020({ allErrors: true, strictTypes: false });
-      const contentSchema = ajv.compile(contracts.schemas.content);
+      const contentSchemas = new Map(
+        [contracts.schemas.content, contracts.schemas["content-0.2.0"]].map((schema) => [
+          schema.$id,
+          ajv.compile(schema),
+        ]),
+      );
       for (const framework of readdirSync(join(inputs, "data")).filter(
         (name) => name !== "qualifications",
-      ))
+      )) {
+        const document = json(`data/${framework}/content.json`);
+        const contentSchema = contentSchemas.get(document.schema);
+        assert.ok(contentSchema, `${framework}: unknown schema ${document.schema}`);
         assert.ok(
-          contentSchema(json(`data/${framework}/content.json`)),
+          contentSchema(document),
           `${framework}: ${JSON.stringify(contentSchema.errors?.slice(0, 2))}`,
         );
+      }
       const qualificationSchema = ajv.compile(contracts.schemas.qualification);
       for (const name of qualificationFiles)
         assert.ok(qualificationSchema(json(`data/qualifications/${name}`)), name);
@@ -1931,6 +1952,76 @@ function commonFolder(paths, kind) {
 // =============================================================================================
 // Consumer regressions, each through the packed public exports.
 const regression = (id, title, basis) => journey(id, title, basis);
+{
+  const r = regression(
+    "collection-category",
+    "The packed producer and reader preserve collection Category and item identities",
+    "fixture",
+  );
+  await r.check(
+    "only the framework metadata changes when Category is assigned or changed",
+    async () => {
+      const root = writeTree(join(work, "category-fixture"), OWN_FOLDER);
+      const read = readLocalSource(root);
+      assert.equal(read.status, "ok");
+      const found = findItems(read.files, { framework: "category-fixture" });
+      const framework = { id: "category-fixture", name: "Collection" };
+      const legacy = await buildContent(read.source, read.files, found.items, { framework });
+      assert.equal(legacy.status, "ok");
+      assert.equal(legacy.content.schema, "urn:aihq:catalog:content:0.1.0");
+      assert.deepEqual(readContent(legacy.bytes).content?.framework, framework);
+      assert.ok(legacy.content.items.some((item) => item.scanKey));
+      for (const category of ["workflow-framework", "guidance", "domain-skills", "ai-setup"]) {
+        const categorized = await buildContent(read.source, read.files, found.items, {
+          framework: { ...framework, category },
+        });
+        assert.equal(categorized.status, "ok");
+        const parsed = readContent(categorized.bytes);
+        assert.equal(parsed.status, "ok");
+        assert.deepEqual(parsed.content, {
+          ...legacy.content,
+          schema: "urn:aihq:catalog:content:0.2.0",
+          framework: { ...framework, category },
+        });
+      }
+    },
+  );
+  await r.check(
+    "older and new documents can omit Category, and unknown input stays explicit",
+    async () => {
+      const existing = JSON.parse(contracts.fixtures["content-valid"]);
+      const current = { ...existing, schema: "urn:aihq:catalog:content:0.2.0" };
+      const parsed = readContent(canonical(current));
+      assert.equal(parsed.status, "ok");
+      assert.deepEqual(parsed.content.framework, existing.framework);
+      const categorized = { ...existing.framework, category: "guidance" };
+      assert.equal(
+        readContent(canonical({ ...existing, framework: categorized })).status,
+        "invalid",
+      );
+      assert.equal(
+        readContent(canonical({ ...current, framework: { ...categorized, category: null } }))
+          .status,
+        "invalid",
+      );
+      assert.equal(
+        readContent(canonical({ ...current, framework: { ...categorized, extra: true } })).status,
+        "invalid",
+      );
+      const schema = "urn:aihq:catalog:content:0.3.0";
+      assert.deepEqual(readContent(canonical({ ...current, schema })), {
+        status: "unsupported-version",
+        schema,
+      });
+      const invalid = await buildContent({ kind: "authored" }, [], [], {
+        framework: { ...categorized, category: "uncategorized" },
+      });
+      assert.equal(invalid.status, "invalid");
+      assert.ok(invalid.problems.some(({ path }) => path === "/framework/category"));
+    },
+  );
+  regressions.push(r.finish());
+}
 {
   const r = regression(
     "contextual-availability",
@@ -2185,6 +2276,7 @@ const regression = (id, title, basis) => journey(id, title, basis);
     assert.deepEqual(contracts.formats, {
       ...contracts.formats,
       content: "urn:aihq:catalog:content:0.1.0",
+      contentV020: "urn:aihq:catalog:content:0.2.0",
       toolProfile: "urn:aihq:catalog:tool-profile:0.1.0",
       recipe: "urn:aihq:catalog:recipe:0.1.0",
       qualification: "urn:aihq:catalog:qualification:0.1.0",
@@ -2398,6 +2490,74 @@ const regression = (id, title, basis) => journey(id, title, basis);
   regressions.push(r.finish());
 }
 
+{
+  const r = regression("released-scan", "The packed Catalog installs released Scan", "registry");
+  await r.check("the consumer receives Scan 0.1.0 from the public registry", () => {
+    const lock = JSON.parse(readFileSync(join(process.cwd(), "package-lock.json"), "utf8"));
+    const installed = lock.packages["node_modules/@aihq/scan"];
+    assert.equal(installed.version, "0.1.0");
+    assert.equal(installed.resolved, "https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz");
+    assert.equal(lock.packages[""].dependencies["@aihq/scan"], undefined);
+    assert.equal(lock.packages["node_modules/@aihq/catalog"].dependencies["@aihq/scan"], "0.1.0");
+    const manifest = JSON.parse(
+      readFileSync(join(process.cwd(), "node_modules/@aihq/scan/package.json"), "utf8"),
+    );
+    assert.equal(manifest.version, "0.1.0");
+  });
+  regressions.push(r.finish());
+}
+
+if (network) {
+  const r = regression(
+    "scan-key-inventory",
+    "Released Scan reproduces the committed Catalog key inventory",
+    "upstream",
+  );
+  const keys = new Set();
+  for (const framework of readdirSync(join(inputs, "data"), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== "qualifications")
+    .map((entry) => entry.name)
+    .sort())
+    await r.check(
+      `${framework}: re-derive every recorded key from its files and modes`,
+      async () => {
+        const document = content(framework);
+        const folders = prepared.sourceFolders?.[framework];
+        assert.ok(folders, `${framework}: sources were not prepared`);
+        const supplied = Object.entries(folders).flatMap(([sourceId, path]) => [
+          ...files(path, sourceId),
+          ...(prepared.specialFiles[path] ?? []).map((file) => ({ ...file, sourceId })),
+        ]);
+        const byFile = new Map(supplied.map((file) => [`${file.sourceId}/${file.path}`, file]));
+        for (const item of document.items) {
+          for (const file of [
+            ...item.files,
+            ...Object.values(item.editions ?? {}).flatMap((edition) => edition.files),
+          ]) {
+            assert.equal(
+              byFile.get(`${file.sourceId}/${file.sourcePath}`)?.mode,
+              file.executable ? "100755" : "100644",
+              `${item.id}: ${file.sourceId}/${file.sourcePath} mode`,
+            );
+          }
+        }
+        const checked = await checkContent(document, supplied);
+        assert.equal(checked.status, "ok", JSON.stringify(checked).slice(0, 800));
+        for (const part of [
+          ...document.items.flatMap((item) => [item, ...Object.values(item.editions ?? {})]),
+          ...(document.bundles ?? []),
+          ...(document.plugins ?? []),
+        ]) {
+          if (part.scanKey) keys.add(part.scanKey);
+          if (part.folderScanKey) keys.add(part.folderScanKey);
+        }
+      },
+    );
+  r.note(`${keys.size} distinct Scan keys across items, editions, bundles and plugin folders`);
+  r.note(`Sorted Scan key inventory sha256 ${sha([...keys].sort().join("\n"))}`);
+  regressions.push(r.finish());
+}
+
 // What this replay cannot establish.
 missingProof.push(
   "Native use: no client loaded any planned layout; plugin presence checks stay none.",
@@ -2405,11 +2565,10 @@ missingProof.push(
   "This packed-consumer check does not verify production scan admission; separate matching trusted-evidence verification is required.",
   "Recipe publication: no recipe is published with a real data commit; the journeys write their recipes and use the drafted ones in the port report.",
   "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists.",
-  "Registry install: @aihq/scan 0.0.0-dev.1 is not on the npm registry; consumers install the vendored tarball.",
   ...(network
     ? []
     : [
-        "Upstream bytes: run with --network to re-derive ECC's scan keys and Superpowers' plugin key from the real pins.",
+        "Upstream bytes: run with --network to re-derive the complete Catalog Scan key inventory from the real pins.",
       ]),
 );
 

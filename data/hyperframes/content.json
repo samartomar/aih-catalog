@@ -1,0 +1,2997 @@
+{
+  "framework": {
+    "category": "domain-skills",
+    "id": "hyperframes",
+    "name": "HyperFrames"
+  },
+  "items": [
+    {
+      "arguments": false,
+      "behaviourSha256": "126d93f24c4f63eddffc78537799d2f74f7e0c7b2b01e78ced6174ae7eca17d8",
+      "contentSha256": "f246dfde3f380dbeda9a926c56c97f4bd69bcb7ac591ca278034c2a605737290",
+      "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
+      "files": [
+        {
+          "bytes": 6545,
+          "executable": false,
+          "role": "content",
+          "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
+          "sourceId": "hyperframes",
+          "sourcePath": "figma/SKILL.md"
+        },
+        {
+          "bytes": 2185,
+          "executable": false,
+          "role": "content",
+          "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+          "sourceId": "hyperframes",
+          "sourcePath": "figma/scripts/lib/literal-media-input.mjs"
+        },
+        {
+          "bytes": 640,
+          "executable": false,
+          "role": "content",
+          "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+          "sourceId": "hyperframes",
+          "sourcePath": "figma/scripts/lib/windows-exe-search.mjs"
+        },
+        {
+          "bytes": 5558,
+          "executable": false,
+          "role": "content",
+          "sha256": "6821f8a917d2c3d323f4e0b80f442bbd154abcb6979890aa741625b739fe5a0a",
+          "sourceId": "hyperframes",
+          "sourcePath": "figma/scripts/verify-motion.mjs"
+        }
+      ],
+      "id": "hyperframes.skill.figma",
+      "kind": "skill",
+      "name": "figma",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "figma/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:65c549b13d446caaf1c71e97a2d9e54688d5f494",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "27310106bc946ee5eeee94a4589141b8ff23424e756822dfe6e615c8febf16d9",
+      "contentSha256": "497db9291c393db6707a1c448cdd09ec087d75c26a7ba4b61e706a3b07118f09",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "files": [
+        {
+          "bytes": 7722,
+          "executable": false,
+          "role": "content",
+          "sha256": "6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/SKILL.md"
+        },
+        {
+          "bytes": 17789,
+          "executable": false,
+          "role": "content",
+          "sha256": "76d22cced9c152b0edb520543cf34c4ce772a312caa7211c40d4315b53c053cf",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/biennale-yellow/FRAME.md"
+        },
+        {
+          "bytes": 8131,
+          "executable": false,
+          "role": "content",
+          "sha256": "b0e4812d9cb5852969be276f8a98ffa2b293ba8cc902fababae3f3f6340088c3",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html"
+        },
+        {
+          "bytes": 34908,
+          "executable": false,
+          "role": "content",
+          "sha256": "5ba04e47cf9897e023dcfa49e1ec26fe26bac0c5061097dc6e7cb1d9ed46d7d0",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html"
+        },
+        {
+          "bytes": 16292,
+          "executable": false,
+          "role": "content",
+          "sha256": "ef8d9d47a209bed4ccc2d928c14a81cdaecb5129f5dc0cdc0dc40afc7ef92931",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blockframe/FRAME.md"
+        },
+        {
+          "bytes": 8345,
+          "executable": false,
+          "role": "content",
+          "sha256": "a1073a9910efb0bd146d9ee4513ef95bd72c4993db399ccb4decf2d10002faab",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blockframe/caption-skin.html"
+        },
+        {
+          "bytes": 38856,
+          "executable": false,
+          "role": "content",
+          "sha256": "8d2e4963713928b353d0aa28c2c83fce415df81b66a500c192b602c0aaf4ddf2",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blockframe/frame-showcase.html"
+        },
+        {
+          "bytes": 17202,
+          "executable": false,
+          "role": "content",
+          "sha256": "62e9a445885f6057084493de385a8ce20c3b4a299ae36a553ef54884f06bad68",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blue-professional/FRAME.md"
+        },
+        {
+          "bytes": 8257,
+          "executable": false,
+          "role": "content",
+          "sha256": "e2524d610d0c833f6b71355357c13b26e670ec581c28ce37d12ead15ce4297b4",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blue-professional/caption-skin.html"
+        },
+        {
+          "bytes": 39108,
+          "executable": false,
+          "role": "content",
+          "sha256": "715b130d086977a48925a3c79bb079fbc7270274c9c9a7761bf275df3020b0ba",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/blue-professional/frame-showcase.html"
+        },
+        {
+          "bytes": 15984,
+          "executable": false,
+          "role": "content",
+          "sha256": "af756ef993099f9ac78328f676eb79a6572ff0e9c2aacf12787471cd4525b171",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/bold-poster/FRAME.md"
+        },
+        {
+          "bytes": 8720,
+          "executable": false,
+          "role": "content",
+          "sha256": "a19c81d30377687605e2345601efabba5315d0d4db13c3ab4748d7004778c24a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/bold-poster/caption-skin.html"
+        },
+        {
+          "bytes": 32385,
+          "executable": false,
+          "role": "content",
+          "sha256": "57bbc3374b6a8b37ce59e36ed784c22bbb88fd44d039955221913b3e1bacf159",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/bold-poster/frame-showcase.html"
+        },
+        {
+          "bytes": 16303,
+          "executable": false,
+          "role": "content",
+          "sha256": "3af0a1e5e61bece19841671672d7732082f03d5699b713475e90323a21dbcc89",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/broadside/FRAME.md"
+        },
+        {
+          "bytes": 8431,
+          "executable": false,
+          "role": "content",
+          "sha256": "f074e1a9662d48ec0008aff7fffa1bdeeda40c5c5e05db9bd0fa6dd2ecdc7a6b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/broadside/caption-skin.html"
+        },
+        {
+          "bytes": 33899,
+          "executable": false,
+          "role": "content",
+          "sha256": "8d23a2cbeb898568a5626b38ffc864236fb4a09930d59b17c34c45f34c8e4161",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/broadside/frame-showcase.html"
+        },
+        {
+          "bytes": 17214,
+          "executable": false,
+          "role": "content",
+          "sha256": "f06dba67a3859f7c732b5177f7bcc58c94592caa5d6bbbcc6730a7876f5baa7a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/capsule/FRAME.md"
+        },
+        {
+          "bytes": 8374,
+          "executable": false,
+          "role": "content",
+          "sha256": "0e62f725051213512566b6f615c438b893a3b39507a5a2666a52938c8dd74e46",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/capsule/caption-skin.html"
+        },
+        {
+          "bytes": 43052,
+          "executable": false,
+          "role": "content",
+          "sha256": "b3a642b5df3bbfb1ff227f1b82ee3ea02b51f20a0d7c5c46c97d72b180cddb4f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/capsule/frame-showcase.html"
+        },
+        {
+          "bytes": 17294,
+          "executable": false,
+          "role": "content",
+          "sha256": "3dc6a31813a333b2a7a1509ddbd3b4dabbbd7e12e6479b6cff10d69c185fec95",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cartesian/FRAME.md"
+        },
+        {
+          "bytes": 8315,
+          "executable": false,
+          "role": "content",
+          "sha256": "e3e08147d1725d40576f4f97687ce0c6a4c32ee1b74dac2720f0ba652b9dfcfd",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cartesian/caption-skin.html"
+        },
+        {
+          "bytes": 35340,
+          "executable": false,
+          "role": "content",
+          "sha256": "d7867cee5e07c4f22345c566071f2ce0261b3fccca111a94dfbec5fde64f3e55",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cartesian/frame-showcase.html"
+        },
+        {
+          "bytes": 17286,
+          "executable": false,
+          "role": "content",
+          "sha256": "62a6c9e6e5188cc29b9c0098e9bb8e72c23f152d9a99dd92c58139d26b69b19f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cobalt-grid/FRAME.md"
+        },
+        {
+          "bytes": 8825,
+          "executable": false,
+          "role": "content",
+          "sha256": "5cc71d8f0669e80d12ccb6bb83722870eecfeccade0bf64f8fb165e23fbadf3f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html"
+        },
+        {
+          "bytes": 47020,
+          "executable": false,
+          "role": "content",
+          "sha256": "b135214cd2e310273a01e3f72b2828149f022803954a22a13cbf27aa1c2f518a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html"
+        },
+        {
+          "bytes": 20610,
+          "executable": false,
+          "role": "content",
+          "sha256": "c24f6925cf938b88a93368443091440648e715c75ac38bd90abdaab6130bb4ad",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/FRAME.md"
+        },
+        {
+          "bytes": 8322,
+          "executable": false,
+          "role": "content",
+          "sha256": "724a20adff3824e4d31d5d51cc094337209a896a5ef3ae1e4e28aa502ee980e4",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/caption-skin.html"
+        },
+        {
+          "bytes": 21704,
+          "executable": false,
+          "role": "content",
+          "sha256": "b63448e2680a0dbde70ebb2f3de78f6c515122835491f938e8a8595b46f29210",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/EBGaramond-400.woff2"
+        },
+        {
+          "bytes": 23076,
+          "executable": false,
+          "role": "content",
+          "sha256": "5d0f8a497a48fd2a3611d07acc844f65c9fbb35419eafa4e1295f5f0f95f86e4",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/EBGaramond-700.woff2"
+        },
+        {
+          "bytes": 23664,
+          "executable": false,
+          "role": "content",
+          "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/Inter-400.woff2"
+        },
+        {
+          "bytes": 24356,
+          "executable": false,
+          "role": "content",
+          "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/Inter-700.woff2"
+        },
+        {
+          "bytes": 21168,
+          "executable": false,
+          "role": "content",
+          "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/JetBrainsMono-400.woff2"
+        },
+        {
+          "bytes": 21908,
+          "executable": false,
+          "role": "content",
+          "sha256": "d0d4e818808f2a0ba39b2b09d1989366f63494e295f003c7ef436697378507e8",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/JetBrainsMono-700.woff2"
+        },
+        {
+          "bytes": 4519,
+          "executable": false,
+          "role": "content",
+          "sha256": "f03c8eda63076cd52317dcd40aa04db8472d4cb592dfaafa385129dfdafc7f9c",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt"
+        },
+        {
+          "bytes": 4477,
+          "executable": false,
+          "role": "content",
+          "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt"
+        },
+        {
+          "bytes": 4524,
+          "executable": false,
+          "role": "content",
+          "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt"
+        },
+        {
+          "bytes": 43711,
+          "executable": false,
+          "role": "content",
+          "sha256": "08d711f5409a6af3fb6de05febe47fee77e4c8e85517bf2d087e2277b524e4ab",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/code-editorial/frame-showcase.html"
+        },
+        {
+          "bytes": 18950,
+          "executable": false,
+          "role": "content",
+          "sha256": "8530ecb36d1bb2d53392d88d972df35beeba19a5bcb3260fc9b18a58de7cdfe8",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/coral/FRAME.md"
+        },
+        {
+          "bytes": 8330,
+          "executable": false,
+          "role": "content",
+          "sha256": "44904b0567292521391fb576f07de7d2f5d8bce81d0369460f1054d093a06877",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/coral/caption-skin.html"
+        },
+        {
+          "bytes": 36472,
+          "executable": false,
+          "role": "content",
+          "sha256": "8ddf31ae13a4e57fe9730892fbbcb171cae67a204b5cb00b00374984f49b8f76",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/coral/frame-showcase.html"
+        },
+        {
+          "bytes": 19605,
+          "executable": false,
+          "role": "content",
+          "sha256": "c1a1359502d9fc79ef267305291fe0f651219c72d88088cee32327dd933dead8",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/creative-mode/FRAME.md"
+        },
+        {
+          "bytes": 8389,
+          "executable": false,
+          "role": "content",
+          "sha256": "2a45f759d64f5f6713ad2d529468df5bb345afe7d441d46c6316072348c1061b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/creative-mode/caption-skin.html"
+        },
+        {
+          "bytes": 38750,
+          "executable": false,
+          "role": "content",
+          "sha256": "32c1371fcd526c56edb515e5b255ad736a3e330ba3ff2631c61576064b384ef0",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/creative-mode/frame-showcase.html"
+        },
+        {
+          "bytes": 17445,
+          "executable": false,
+          "role": "content",
+          "sha256": "42d827dbd279990052e171d04380b5e6bbc111ae391dc283deb7a452e70b9b97",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/daisy-days/FRAME.md"
+        },
+        {
+          "bytes": 8516,
+          "executable": false,
+          "role": "content",
+          "sha256": "5af839f607efb817d96956f3b016fd6fd065851f69ac1ac223a8634737bd497e",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/daisy-days/caption-skin.html"
+        },
+        {
+          "bytes": 42293,
+          "executable": false,
+          "role": "content",
+          "sha256": "4fb93e5fa3ba12367f303996b6ca8b62f8e18c721d02e8032274df12d49d96f3",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/daisy-days/frame-showcase.html"
+        },
+        {
+          "bytes": 17019,
+          "executable": false,
+          "role": "content",
+          "sha256": "ceeb2ab768367da1e1f3e1eca36ab9feeb3de3e4d15493319b0044c3d869329c",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/editorial-forest/FRAME.md"
+        },
+        {
+          "bytes": 8356,
+          "executable": false,
+          "role": "content",
+          "sha256": "50427bf7fcec9c8ac22f195a0e7fc442ad85e733198837ee0b9b8050296a0fa5",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/editorial-forest/caption-skin.html"
+        },
+        {
+          "bytes": 36847,
+          "executable": false,
+          "role": "content",
+          "sha256": "bb87b88b91184f4fee7f02eea63ed35d9d378fa89fad8988326e31e82a43dbb1",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html"
+        },
+        {
+          "bytes": 5075,
+          "executable": false,
+          "role": "content",
+          "sha256": "112a08edd277c4f691685bc6f9d9616a15b560a9b57b166b8ce731a780189fd6",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/captions.md"
+        },
+        {
+          "bytes": 7529,
+          "executable": false,
+          "role": "content",
+          "sha256": "3993a441d2fdff60bb8a50516c7ece78c7d3e0c21de03254967d1dedd2f677b9",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/film.md"
+        },
+        {
+          "bytes": 13729,
+          "executable": false,
+          "role": "content",
+          "sha256": "f61ac9f8dced54ccaf17e9e6f3b027bedd4d9ece2ec6dcba39823b06f53a332d",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/format.md"
+        },
+        {
+          "bytes": 6031,
+          "executable": false,
+          "role": "content",
+          "sha256": "5128a54cdb75bca2f627170e4a3a9667f4f11cf1579301fc16c53862c29c3ad3",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/look.md"
+        },
+        {
+          "bytes": 12496,
+          "executable": false,
+          "role": "content",
+          "sha256": "bd55ea56343346060cd612a30874996e82f48ac5051ecb2bd1ab01efe4e2fc71",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/motion.md"
+        },
+        {
+          "bytes": 2613,
+          "executable": false,
+          "role": "content",
+          "sha256": "dc055a8f60d1ed61ef6760a7dea651f08b7f4e54e6ef80e65d09b170e3af1d72",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/overlays.md"
+        },
+        {
+          "bytes": 5762,
+          "executable": false,
+          "role": "content",
+          "sha256": "c45284156bfb77b5151cf6e5b34d47cad8e7da871147e842b4ebe358b187c6b7",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/path-tracing.md"
+        },
+        {
+          "bytes": 5008,
+          "executable": false,
+          "role": "content",
+          "sha256": "d03d3c5a5adf9db71a08e57d5be57ae02a77a9b7587ae97ce351b84dc257fe84",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/plugin-installation.md"
+        },
+        {
+          "bytes": 5327,
+          "executable": false,
+          "role": "content",
+          "sha256": "90886b58db02aaa53e6b91c433748629eda061b18465804b56ebbbab92508e56",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/review.md"
+        },
+        {
+          "bytes": 4188,
+          "executable": false,
+          "role": "content",
+          "sha256": "438b527d08c6aaef96f9750d4be68e8b558aebeb6ce96cf39c5338bd170032e5",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/runtimes.md"
+        },
+        {
+          "bytes": 5304,
+          "executable": false,
+          "role": "content",
+          "sha256": "4477242d85ed01eaf7d989ce82d2d833e33fc5654f7164e5b8546597d98ee48c",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/skill-lifecycle.md"
+        },
+        {
+          "bytes": 3651,
+          "executable": false,
+          "role": "content",
+          "sha256": "0e7cf882b5aef638ca66dc2989a1fba1b7ea61772d2307a3acb502090cb72e7c",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/sound.md"
+        },
+        {
+          "bytes": 6055,
+          "executable": false,
+          "role": "content",
+          "sha256": "6fa0658c5cf5c23058f70a6549cc952d683979052a0934760ba748bbec88fbc0",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/spec.md"
+        },
+        {
+          "bytes": 11486,
+          "executable": false,
+          "role": "content",
+          "sha256": "3c2b96bb7f262652f4bf5efdef1ae806b47fd259c6704cb131938c5254965f22",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/story.md"
+        },
+        {
+          "bytes": 6696,
+          "executable": false,
+          "role": "content",
+          "sha256": "f79e3be44cf2e506cdd2d1c46926319a0067f11889fe8aaf3a55759a9c61fb86",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/storyboard-format.md"
+        },
+        {
+          "bytes": 4456,
+          "executable": false,
+          "role": "content",
+          "sha256": "b71197f1234c435e7c91ad22e6ce348542a9e4cddede41dba09c8986edc6598b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/storyboard.md"
+        },
+        {
+          "bytes": 1805,
+          "executable": false,
+          "role": "content",
+          "sha256": "1194492ec496e2146ae1e772fd5de6e23d850d25523f80ea61540331d748291e",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/3d.md"
+        },
+        {
+          "bytes": 1635,
+          "executable": false,
+          "role": "content",
+          "sha256": "e8b4f6fd622acff593e2d7e478aa4e18ace1f9f785d16e42db5faf57ed525498",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/character.md"
+        },
+        {
+          "bytes": 1322,
+          "executable": false,
+          "role": "content",
+          "sha256": "c5fda22433aca573b871eeff956cd57e3773d6b16ffd9b3cc5726937912c1b7a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/data.md"
+        },
+        {
+          "bytes": 3045,
+          "executable": false,
+          "role": "content",
+          "sha256": "ef2bd945bd347e760fd483515189c58e8000bd2cbc5f4b1c2d3e5d34e4d81f4e",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/explainer.md"
+        },
+        {
+          "bytes": 4738,
+          "executable": false,
+          "role": "content",
+          "sha256": "1405b663227018d3dd7bfef895bcea3d3dd6c596078316bec30e8686d014f661",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/launch.md"
+        },
+        {
+          "bytes": 1606,
+          "executable": false,
+          "role": "content",
+          "sha256": "868df2814d2a8e8f2bc884372d674320aee43c995fc67d25a109ebfdecb58b4a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/music.md"
+        },
+        {
+          "bytes": 1909,
+          "executable": false,
+          "role": "content",
+          "sha256": "d722f9c42153fb299fcec756e3b0e9f76837370cdaed52d1af81d66707c2127a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/references/types/vertical.md"
+        },
+        {
+          "bytes": 19727,
+          "executable": false,
+          "role": "content",
+          "sha256": "ebe64fafabbe153851f4bf121affff640972774ba68fd26c187326a9695785f1",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/bake-basemap.mjs"
+        },
+        {
+          "bytes": 7356,
+          "executable": false,
+          "role": "content",
+          "sha256": "2669b2978392a666d364aafb3eec9e11ecfe58d585ae9456e8450c732b01c22f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/bake-basemap.test.mjs"
+        },
+        {
+          "bytes": 2938,
+          "executable": false,
+          "role": "content",
+          "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/link-safe-write.mjs"
+        },
+        {
+          "bytes": 2640,
+          "executable": false,
+          "role": "content",
+          "sha256": "218db19236609f04a8f410dbe85492b5327f2f00d0c77bdecbaa4b3a495e7dbe",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/link-safe-write.test.mjs"
+        },
+        {
+          "bytes": 2185,
+          "executable": false,
+          "role": "content",
+          "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/literal-media-input.mjs"
+        },
+        {
+          "bytes": 479,
+          "executable": false,
+          "role": "content",
+          "sha256": "61811e09110856e1439c29875e4a4ad7701ae45d4045f9d1dcb6a7929698e4c0",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/main-module.mjs"
+        },
+        {
+          "bytes": 1943,
+          "executable": false,
+          "role": "content",
+          "sha256": "3d0ee22dd8b7acbdf8997c11449f29f13bafe6b20668a478ba504f66ec1ef151",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/main-module.test.mjs"
+        },
+        {
+          "bytes": 3937,
+          "executable": false,
+          "role": "content",
+          "sha256": "e9b373563ff773c6e9bd77bd655296f7a3ba34a0bb3ca1aa0451dddc6fb47a3b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/trusted-package.mjs"
+        },
+        {
+          "bytes": 640,
+          "executable": false,
+          "role": "content",
+          "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/windows-exe-search.mjs"
+        },
+        {
+          "bytes": 5699,
+          "executable": false,
+          "role": "content",
+          "sha256": "11b83c0772e2021fe775ed616ec15418dd155d9c2d377624d0dbc36d0a1db681",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/lib/windows-exe-search.test.mjs"
+        },
+        {
+          "bytes": 16797,
+          "executable": false,
+          "role": "content",
+          "sha256": "c5d2c7538feb4fc2d6b99a84aee95f979df974ed81286dbc5d89acea066178fb",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/literal-media-paths.test.mjs"
+        },
+        {
+          "bytes": 9168,
+          "executable": false,
+          "role": "content",
+          "sha256": "f929932186ddd826dba17d2102a4824d3a1766196816f73b270864e8391033d4",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/locate.mjs"
+        },
+        {
+          "bytes": 3561,
+          "executable": false,
+          "role": "content",
+          "sha256": "08885694cfb4fca8dd6562d5fca4c28be4720bcdc8703ccc728ca97b4c2b65f7",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/locate.test.mjs"
+        },
+        {
+          "bytes": 7230,
+          "executable": false,
+          "role": "content",
+          "sha256": "9aa1419255daf82317bb051259b3cfd2e6f2889aff26f1e51913bd82b0c9fb24",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/plugin-cli.mjs"
+        },
+        {
+          "bytes": 16512,
+          "executable": false,
+          "role": "content",
+          "sha256": "bc8504a45fd16886a7227f2ceec6a4b2593dd5164be26d910a53f5c865d27ddd",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes/scripts/plugin-cli.test.mjs"
+        }
+      ],
+      "id": "hyperframes.skill.hyperframes",
+      "kind": "skill",
+      "name": "hyperframes",
+      "pathReferences": [
+        {
+          "path": "media-use/audio/scripts/lib/recording.mjs",
+          "sourcePath": "hyperframes/scripts/literal-media-paths.test.mjs"
+        }
+      ],
+      "scanKey": "git-sha1:e2e394af7a71b58fff625de8137c75ff45395bb8",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "48e8c2104ab84cde23f4f2144bbe3de9be1e694c362711e981b52d52fa985b5b",
+      "contentSha256": "214ea2f464958633aca0144818b127130dc42fcd2f0352a095c2e02a8b1e2c31",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "files": [
+        {
+          "bytes": 8102,
+          "executable": false,
+          "role": "content",
+          "sha256": "f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/SKILL.md"
+        },
+        {
+          "bytes": 992,
+          "executable": false,
+          "role": "content",
+          "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/beats.md"
+        },
+        {
+          "bytes": 13272,
+          "executable": false,
+          "role": "content",
+          "sha256": "31f23ab377e9dcfb137940ee69be0cb579c970a4a2a4401653ffe65a7ded513c",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/cloud.md"
+        },
+        {
+          "bytes": 3665,
+          "executable": false,
+          "role": "content",
+          "sha256": "55c9d6268aef573f08d09521c6da74b147fd7698fcc002c75945d6970ebce9ce",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/cloudrun.md"
+        },
+        {
+          "bytes": 4378,
+          "executable": false,
+          "role": "content",
+          "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/compare-and-batch.md"
+        },
+        {
+          "bytes": 2092,
+          "executable": false,
+          "role": "content",
+          "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/conventions.md"
+        },
+        {
+          "bytes": 4411,
+          "executable": false,
+          "role": "content",
+          "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/doctor-browser.md"
+        },
+        {
+          "bytes": 2569,
+          "executable": false,
+          "role": "content",
+          "sha256": "d429363f8e7a88ecc2cc1001618b7358f22436537f2fc2c76c16b7a0813ecbf5",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/feedback.md"
+        },
+        {
+          "bytes": 6792,
+          "executable": false,
+          "role": "content",
+          "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/init-and-scaffold.md"
+        },
+        {
+          "bytes": 18270,
+          "executable": false,
+          "role": "content",
+          "sha256": "39afd65cdc7a8e50badbf55d2b5ab091b30c24846d1e1c99b2bee598dc7e440b",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/lambda.md"
+        },
+        {
+          "bytes": 20082,
+          "executable": false,
+          "role": "content",
+          "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/lint-validate-inspect.md"
+        },
+        {
+          "bytes": 36315,
+          "executable": false,
+          "role": "content",
+          "sha256": "228557a61948f3b039cef35032003f5fc9b0e6273e70d4efe0450bfb5247044a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/preview-render.md"
+        },
+        {
+          "bytes": 2748,
+          "executable": false,
+          "role": "content",
+          "sha256": "37d0fdda467582a3a8d8cd9d173d1f0012d6b7ce7c9d4f4ed1ea635587870217",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/unattended.md"
+        },
+        {
+          "bytes": 11896,
+          "executable": false,
+          "role": "content",
+          "sha256": "68a5a0f52d20248cbee60cc3da14a0028e7bf6b6b13d6f2d06002552ef54b1c6",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-cli/references/upgrade-info-misc.md"
+        }
+      ],
+      "id": "hyperframes.skill.hyperframes-cli",
+      "kind": "skill",
+      "name": "hyperframes-cli",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/format.md",
+          "sourcePath": "hyperframes-cli/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/motion.md",
+          "sourcePath": "hyperframes-cli/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "hyperframes-cli/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/format.md",
+          "sourcePath": "hyperframes-cli/references/cloud.md"
+        },
+        {
+          "path": "hyperframes/references/format.md",
+          "sourcePath": "hyperframes-cli/references/cloudrun.md"
+        },
+        {
+          "path": "hyperframes/references/format.md",
+          "sourcePath": "hyperframes-cli/references/lambda.md"
+        },
+        {
+          "path": "hyperframes/references/format.md",
+          "sourcePath": "hyperframes-cli/references/preview-render.md"
+        },
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "hyperframes-cli/references/unattended.md"
+        }
+      ],
+      "scanKey": "git-sha1:6100aad9f1fc9914e9a6099927b08a14ec32706b",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "2b53344d8617d33336a66ec7ac07f35f0f31261227fe501f961fdf48543b1636",
+      "contentSha256": "1646eb5b64cd239b92135af218fb8cc3e8ce006eb91e1492034b3594a7c87bae",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+      "files": [
+        {
+          "bytes": 4761,
+          "executable": false,
+          "role": "content",
+          "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/SKILL.md"
+        },
+        {
+          "bytes": 1232,
+          "executable": false,
+          "role": "content",
+          "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/examples/add-block.md"
+        },
+        {
+          "bytes": 1473,
+          "executable": false,
+          "role": "content",
+          "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/examples/add-component.md"
+        },
+        {
+          "bytes": 16390,
+          "executable": false,
+          "role": "content",
+          "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/component-quality-bar.md"
+        },
+        {
+          "bytes": 7337,
+          "executable": false,
+          "role": "content",
+          "sha256": "e48fd9cf6a3c53284d6ae95fd5137ce923493dab9bef8cbe9afeda91078b9e18",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/contributing.md"
+        },
+        {
+          "bytes": 1884,
+          "executable": false,
+          "role": "content",
+          "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/demo-html-pattern.md"
+        },
+        {
+          "bytes": 16593,
+          "executable": false,
+          "role": "content",
+          "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/discovery.md"
+        },
+        {
+          "bytes": 1519,
+          "executable": false,
+          "role": "content",
+          "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/install-locations.md"
+        },
+        {
+          "bytes": 9006,
+          "executable": false,
+          "role": "content",
+          "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/placeholder-material.md"
+        },
+        {
+          "bytes": 9362,
+          "executable": false,
+          "role": "content",
+          "sha256": "4997d28db94506e1c9dce40916c6bc464c73307bae3381f354ab244496af316d",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/search.md"
+        },
+        {
+          "bytes": 11451,
+          "executable": false,
+          "role": "content",
+          "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/templates.md"
+        },
+        {
+          "bytes": 2656,
+          "executable": false,
+          "role": "content",
+          "sha256": "34bf92a4d98c2535f699c141f3df4de4697353e95067d5e6b14a4a6cbb1b651a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/wiring-blocks.md"
+        },
+        {
+          "bytes": 1723,
+          "executable": false,
+          "role": "content",
+          "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
+          "sourceId": "hyperframes",
+          "sourcePath": "hyperframes-registry/references/wiring-components.md"
+        }
+      ],
+      "id": "hyperframes.skill.hyperframes-registry",
+      "kind": "skill",
+      "name": "hyperframes-registry",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "hyperframes-registry/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:36c5ff182a62d97203b7af84ace031a5b9ea02d6",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "f6741b81115ea2a825599660fc86cfc9fdd2f6f45ca19624856a5a5a4b87fc41",
+      "contentSha256": "18cb5b8120fd36e7d0b83ab46a7300c6b9a5ff870d39f1aa3854ed69e09ae43a",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+      "files": [
+        {
+          "bytes": 17,
+          "executable": false,
+          "role": "content",
+          "sha256": "a299ec0fcdb6bc6670cf9fb22eefe3fcc37730e2e554b7f54e25de88be1ede02",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/.gitignore"
+        },
+        {
+          "bytes": 5491,
+          "executable": false,
+          "role": "content",
+          "sha256": "4342c0a974e30faf53319ae66650b5aec0e2f4d69dbf9d79e8ee7cc13a60f11a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/SKILL.md"
+        },
+        {
+          "bytes": 1183,
+          "executable": false,
+          "role": "content",
+          "sha256": "79590c7738b0427b10f362f76b02cfd2643158a40e1d5fd787f9ac6b33bcf4ce",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/CREDITS.md"
+        },
+        {
+          "bytes": 27309,
+          "executable": false,
+          "role": "content",
+          "sha256": "74823b1b27703c56e0652db838f503c150ce9c2442d47d27430af3d5121d6d12",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/chime.mp3"
+        },
+        {
+          "bytes": 11702,
+          "executable": false,
+          "role": "content",
+          "sha256": "075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/click-soft.mp3"
+        },
+        {
+          "bytes": 11702,
+          "executable": false,
+          "role": "content",
+          "sha256": "075e17bdac5c13662a1c9530050e0046f81d4138e00eb3bf30427a7b4404103d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/click.mp3"
+        },
+        {
+          "bytes": 51827,
+          "executable": false,
+          "role": "content",
+          "sha256": "b4882e3941ca496b5038e7c7d64318419da9f69d3da9540a1c693adc639cf121",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/error.mp3"
+        },
+        {
+          "bytes": 84427,
+          "executable": false,
+          "role": "content",
+          "sha256": "760b72bdaad71f83350e2ef3a9d037daf58f44855a05a6cce25d990f1ffb888a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/glitch-1.mp3"
+        },
+        {
+          "bytes": 112128,
+          "executable": false,
+          "role": "content",
+          "sha256": "b326efdf687f18f68f0df7443a65b0ea7a4a1287dfe3143ea23707cc645257f1",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/glitch-2.mp3"
+        },
+        {
+          "bytes": 99072,
+          "executable": false,
+          "role": "content",
+          "sha256": "7ebe61cfd0d69a2d35d9ee3a88c26025101e999d5cc6bfb2df410f820b433042",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/glitch-3.mp3"
+        },
+        {
+          "bytes": 67709,
+          "executable": false,
+          "role": "content",
+          "sha256": "634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/impact-bass-1.mp3"
+        },
+        {
+          "bytes": 82944,
+          "executable": false,
+          "role": "content",
+          "sha256": "fb832995477784f44ba8533359d20caf706195b52117ecc2a33b3e63e3c1307b",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/impact-bass-2.mp3"
+        },
+        {
+          "bytes": 3909,
+          "executable": false,
+          "role": "content",
+          "sha256": "bcc892df0898bf466162f14233c3e92a8c1ea351f6affd8a3a7e56c9a760bb72",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/key-press.mp3"
+        },
+        {
+          "bytes": 3721,
+          "executable": false,
+          "role": "content",
+          "sha256": "1b1aae06c6e25412e1d217ebf1e646a0ed36410c0fcad11acdb8f5d5e5b7dc10",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/manifest.json"
+        },
+        {
+          "bytes": 78576,
+          "executable": false,
+          "role": "content",
+          "sha256": "b1559967dedb7994a82371f10cec9f7f3992e6b147b4cd88d62112bcdc3f9ba3",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/notification.mp3"
+        },
+        {
+          "bytes": 26400,
+          "executable": false,
+          "role": "content",
+          "sha256": "c54d088fa2709e6b3c9ce87594a9187d0d5338d3a8c683271f9c4353a8ee8c91",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/ping.mp3"
+        },
+        {
+          "bytes": 23040,
+          "executable": false,
+          "role": "content",
+          "sha256": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/pop.mp3"
+        },
+        {
+          "bytes": 321024,
+          "executable": false,
+          "role": "content",
+          "sha256": "d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/riser.mp3"
+        },
+        {
+          "bytes": 57678,
+          "executable": false,
+          "role": "content",
+          "sha256": "a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/sparkle.mp3"
+        },
+        {
+          "bytes": 26852,
+          "executable": false,
+          "role": "content",
+          "sha256": "944160652faeb7b32acc9341ede4d735a5c9a4ce3fe8509ef7eab91efb430487",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/typing.mp3"
+        },
+        {
+          "bytes": 177408,
+          "executable": false,
+          "role": "content",
+          "sha256": "0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/whoosh-cinematic.mp3"
+        },
+        {
+          "bytes": 18390,
+          "executable": false,
+          "role": "content",
+          "sha256": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/whoosh-short.mp3"
+        },
+        {
+          "bytes": 18390,
+          "executable": false,
+          "role": "content",
+          "sha256": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/assets/sfx/whoosh.mp3"
+        },
+        {
+          "bytes": 8269,
+          "executable": false,
+          "role": "content",
+          "sha256": "e924a32f90406b3029bf171d9549a65534746a543c54f16f10d3fe589a9fbbe1",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/bgm.md"
+        },
+        {
+          "bytes": 9422,
+          "executable": false,
+          "role": "content",
+          "sha256": "c1f159e6a99b5ed65812fbc777fabdbf8cb82dec7fcb2e970b9524653d96bb59",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/captions/authoring.md"
+        },
+        {
+          "bytes": 5480,
+          "executable": false,
+          "role": "content",
+          "sha256": "ee1b89fc53e7433e1c1192c24e09365a3894bae653d8061c2bbc4202c097250f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/captions/motion.md"
+        },
+        {
+          "bytes": 5439,
+          "executable": false,
+          "role": "content",
+          "sha256": "84c4d5181749022c00b6de62ffe95fe257598fb5f9111d9e8541d25a13836287",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/captions/transcript-handling.md"
+        },
+        {
+          "bytes": 8472,
+          "executable": false,
+          "role": "content",
+          "sha256": "fb6b38a25c6535c57a461bbe2ca681b38f18e5f09b1e904e4a0b5f6eca7a5b98",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/remove-background.md"
+        },
+        {
+          "bytes": 4799,
+          "executable": false,
+          "role": "content",
+          "sha256": "d0891f4a4c24cd47c4bcb57cad28418e496403a377c51eafed709bc094133eea",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/requirements.md"
+        },
+        {
+          "bytes": 4137,
+          "executable": false,
+          "role": "content",
+          "sha256": "b89b14e4d819594d07cf2899e3ca59ceafe743e77e7df46dafdbebe4effebe75",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/sfx.md"
+        },
+        {
+          "bytes": 2847,
+          "executable": false,
+          "role": "content",
+          "sha256": "5525a555f5356766a5e3333a945b5f90af51f63b2b98210d23e3a605a5de8703",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/transcribe.md"
+        },
+        {
+          "bytes": 1750,
+          "executable": false,
+          "role": "content",
+          "sha256": "15453b0400d145da7467c951b23c21ca01bfaa9339017516b731fed36cd663dd",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/tts-to-captions.md"
+        },
+        {
+          "bytes": 14680,
+          "executable": false,
+          "role": "content",
+          "sha256": "800feffe0c047cb58078c7f9b614948e9c53e40c4e91b764a9142b5691a70e63",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/references/tts.md"
+        },
+        {
+          "bytes": 15955,
+          "executable": false,
+          "role": "content",
+          "sha256": "d4814464fb37da642dbce89ed19cc2cab8e8c34ecf68234cc1f38371d1764557",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/audio.mjs"
+        },
+        {
+          "bytes": 12809,
+          "executable": false,
+          "role": "content",
+          "sha256": "913862cc06d4ba27256df459e1623713dfcc7851c4849338f4122fb82c028bd2",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/audio.test.mjs"
+        },
+        {
+          "bytes": 26790,
+          "executable": false,
+          "role": "content",
+          "sha256": "fe85ed38b0176f158c77b74f10aedee6c7c1229173bc5e0c9c9082bc9f82e81d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/carve.mjs"
+        },
+        {
+          "bytes": 29875,
+          "executable": false,
+          "role": "content",
+          "sha256": "bee16868cc730311b18fec0c04ca11d96a07c8f141e8827f1e5fb9865bbbdcfc",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/carve.test.mjs"
+        },
+        {
+          "bytes": 8925,
+          "executable": false,
+          "role": "content",
+          "sha256": "04e35ac64774addee4854db92e4a3bc331b056d76f73788a6f4f10e118887c7e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/extract-audio-data.py"
+        },
+        {
+          "bytes": 2309,
+          "executable": false,
+          "role": "content",
+          "sha256": "666f19603fb89233851fe54ae3a0f1dab463be481bb503190c2a5dc0688a7662",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/extract-audio-data.test.mjs"
+        },
+        {
+          "bytes": 4942,
+          "executable": false,
+          "role": "content",
+          "sha256": "994d02861e3822ee9ec389778351eb681f21a662b920cb6e787e035df6fbff09",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/gemini-pipeline.test.mjs"
+        },
+        {
+          "bytes": 5943,
+          "executable": true,
+          "role": "content",
+          "sha256": "abc532219674732c257883b883ff31e687f423d391af73d7b7e21b5753a8f65a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/heygen-tts.mjs"
+        },
+        {
+          "bytes": 9272,
+          "executable": false,
+          "role": "content",
+          "sha256": "8c91b044679a75639ff5cad55d5b390c352b3b7af37b1ceab4bac6e51c3ae675",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/heygen-tts.test.mjs"
+        },
+        {
+          "bytes": 3859,
+          "executable": false,
+          "role": "content",
+          "sha256": "1ab6d29860c106b49ca0c3dec408d99a8d3297a5bbc953d21f1148c3d8568064",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/heygen-voice.mjs"
+        },
+        {
+          "bytes": 8536,
+          "executable": false,
+          "role": "content",
+          "sha256": "d0920895246ee7679a424ffa36ed13d3f1bb7c03b8641c8bbb4a4efd4ede320b",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/heygen-voice.test.mjs"
+        },
+        {
+          "bytes": 20040,
+          "executable": false,
+          "role": "content",
+          "sha256": "ffcd2c2ddaeacbfbbfd40d532b087f7e0e9b4b1f736f5c6fae535989914ab7ac",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/audio-carve.mjs"
+        },
+        {
+          "bytes": 1166,
+          "executable": false,
+          "role": "content",
+          "sha256": "94e1b4cf242362eeb52bb8a5665b5b50fe4ffdc7854f4366b82e290c33d03890",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/audio-meta.mjs"
+        },
+        {
+          "bytes": 4591,
+          "executable": false,
+          "role": "content",
+          "sha256": "e6627824e12aec0c19c7d6f28cd8445ed6a341c846b873f467337e1af96e0e7a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/audio-meta.test.mjs"
+        },
+        {
+          "bytes": 236,
+          "executable": false,
+          "role": "content",
+          "sha256": "bb9debebdbd09724f6d07cd10b3982a076639664420ff8caf5f5a36ae7429a8c",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/bgm-volume.mjs"
+        },
+        {
+          "bytes": 7741,
+          "executable": false,
+          "role": "content",
+          "sha256": "ef30a27bf51f81f72bfe982596525b0d08c500dadbf061aa267158338b6fe90c",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/bgm.launch.test.mjs"
+        },
+        {
+          "bytes": 14194,
+          "executable": false,
+          "role": "content",
+          "sha256": "5ca10156135e61de142bc6ab517652076e840acfec0392e77fde22ec6dc6de10",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/bgm.mjs"
+        },
+        {
+          "bytes": 13422,
+          "executable": false,
+          "role": "content",
+          "sha256": "c54f28e576d24a77e964b1162b0654f2f3d484b4e9d363f90bef7d73d2d3ca09",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/bgm.test.mjs"
+        },
+        {
+          "bytes": 527,
+          "executable": false,
+          "role": "content",
+          "sha256": "36a28dc1a0528b5605cba29a593dd54a786ad6283611b09a634946b12a5ed32e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/concurrency.mjs"
+        },
+        {
+          "bytes": 1654,
+          "executable": false,
+          "role": "content",
+          "sha256": "daf0b162a9c3fc1a20cc22dff19566530e198459a10afcdf42ad39bec2426f55",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/concurrency.test.mjs"
+        },
+        {
+          "bytes": 1890,
+          "executable": false,
+          "role": "content",
+          "sha256": "e549d41642c0e13881d70fccb885ca0bf9a41e4db53a29a7d12443ef6413503f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-auth.mjs"
+        },
+        {
+          "bytes": 1981,
+          "executable": false,
+          "role": "content",
+          "sha256": "5ba85af3b5b46bfa04013f5d24b2c5b72dc7677b6cc5ef5ef926de82be4f8542",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-auth.py"
+        },
+        {
+          "bytes": 4675,
+          "executable": false,
+          "role": "content",
+          "sha256": "c63b96606de89bfa98309511d28938b8349341fd85de6138a73881f1a5e0e98a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-auth.test.mjs"
+        },
+        {
+          "bytes": 4430,
+          "executable": false,
+          "role": "content",
+          "sha256": "5f524492aa5d4fa77c45bfed0002a33045677bd1c28027ff80554c9911f32b66",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-auth_test.py"
+        },
+        {
+          "bytes": 5190,
+          "executable": false,
+          "role": "content",
+          "sha256": "560961701f6cf68e366be75218cc454711da7b3ee92f98f8a3322a24a7ecc3f1",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-tts.mjs"
+        },
+        {
+          "bytes": 10386,
+          "executable": false,
+          "role": "content",
+          "sha256": "a0d062e9ae1165e290f1612f29564b18a8f947feaa0682b64d06f916bd04f4d6",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/gemini-tts.test.mjs"
+        },
+        {
+          "bytes": 19306,
+          "executable": false,
+          "role": "content",
+          "sha256": "95bf08a065f5ede0bb947713d11886d6341c2f529e48f06f83a2bf2ae7e6b9ba",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/heygen.mjs"
+        },
+        {
+          "bytes": 35510,
+          "executable": false,
+          "role": "content",
+          "sha256": "66fb3bec5e426e226221099457e83fde879dfe817fd8ac1f5df2ed602d8b0163",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/heygen.test.mjs"
+        },
+        {
+          "bytes": 479,
+          "executable": false,
+          "role": "content",
+          "sha256": "61811e09110856e1439c29875e4a4ad7701ae45d4045f9d1dcb6a7929698e4c0",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/main-module.mjs"
+        },
+        {
+          "bytes": 2400,
+          "executable": false,
+          "role": "content",
+          "sha256": "279dd4cfcc8f519574fb0f506255b3cbe83863a6c77d62456c771dd25276afd2",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/media-input.mjs"
+        },
+        {
+          "bytes": 5182,
+          "executable": false,
+          "role": "content",
+          "sha256": "70dc13952b6edd363a27866a9275174bd4aca4b1ce2281e1ba09edbb02c6158f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/media-record.mjs"
+        },
+        {
+          "bytes": 12937,
+          "executable": false,
+          "role": "content",
+          "sha256": "c73d535f2a10f56e982155fd6d357d047818998d7553860772e17180c1d8fc6d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/media-record.test.mjs"
+        },
+        {
+          "bytes": 5714,
+          "executable": false,
+          "role": "content",
+          "sha256": "3a65a537f1a3cb097ef12915f81c81572062f38417046b2681e9b3964e96b84d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/openverse.mjs"
+        },
+        {
+          "bytes": 2285,
+          "executable": false,
+          "role": "content",
+          "sha256": "ce4962e06ee34c9588d4067ddabcfd640a9bea35bf155e1b25ee635cbb22f81a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/project-path.mjs"
+        },
+        {
+          "bytes": 3096,
+          "executable": false,
+          "role": "content",
+          "sha256": "61aeae52e51d95fe4a9caf646534b3670c54043bd3d8eb67a6b968ca1accc388",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/project-path.test.mjs"
+        },
+        {
+          "bytes": 4663,
+          "executable": false,
+          "role": "content",
+          "sha256": "576765c574f5cd94b4b6be515ae9bef871e558d166bbefdf34bfb29a92c2a1df",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/python.mjs"
+        },
+        {
+          "bytes": 8030,
+          "executable": false,
+          "role": "content",
+          "sha256": "089ccfc875f7df34f7ee109147b0d1c3b39152029b0ae5a798ff3aad661de398",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/python.test.mjs"
+        },
+        {
+          "bytes": 3629,
+          "executable": false,
+          "role": "content",
+          "sha256": "f27773182c6792a9276c44b75a04b7b219a1feae93e65bafb0430c5b3f6d227c",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/recording.mjs"
+        },
+        {
+          "bytes": 7372,
+          "executable": false,
+          "role": "content",
+          "sha256": "5c443cdf72bf14552f23a468e311b273e1448b49aeca385f2484995217f75d3f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/sfx.mjs"
+        },
+        {
+          "bytes": 12291,
+          "executable": false,
+          "role": "content",
+          "sha256": "b3eceebc0df5d48424d61b7a9cf8f568c06be9d89d1586e671f113caa296c932",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/sfx.test.mjs"
+        },
+        {
+          "bytes": 8135,
+          "executable": false,
+          "role": "content",
+          "sha256": "84a55fa612e58a3ab3a0bd9159d9f1e67f6287c1738c407944f16a83a1db2726",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/tts.cleanup.test.mjs"
+        },
+        {
+          "bytes": 19790,
+          "executable": false,
+          "role": "content",
+          "sha256": "cf98155691523f20674ff1948785a24531f910f005fab61b51015c6bf9c8cb5e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/tts.mjs"
+        },
+        {
+          "bytes": 6147,
+          "executable": false,
+          "role": "content",
+          "sha256": "40299540bdc679bae3c616418a156c64664fbf737d3e3e2198071e56c3cd1a57",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/tts.spawn.test.mjs"
+        },
+        {
+          "bytes": 10483,
+          "executable": false,
+          "role": "content",
+          "sha256": "91713e4eea55f1cb595039bae29a483614f88f9a87d266ea278c590a76188525",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/tts.test.mjs"
+        },
+        {
+          "bytes": 686,
+          "executable": false,
+          "role": "content",
+          "sha256": "16a45db14f36ba557654f8104df09481e9d34234aebcb4cdc1ff5213bed3d4e5",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/voice-credit.mjs"
+        },
+        {
+          "bytes": 946,
+          "executable": false,
+          "role": "content",
+          "sha256": "c7f3fccb3767b702ee3e99643fe8a44fa255c5a95999aef1535be6455cd2bd5a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lib/voice-credit.test.mjs"
+        },
+        {
+          "bytes": 7353,
+          "executable": false,
+          "role": "content",
+          "sha256": "69ee05c2072732b2523a097306550591ffd6df9d2c7b870a1ca10bebc3f20533",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lyria-recipe.py"
+        },
+        {
+          "bytes": 5021,
+          "executable": false,
+          "role": "content",
+          "sha256": "21f7aaef5d152e45c94428c4cc656af7042f5cd1ee37b0018ec6aed4f47ad2a8",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/lyria-recipe.test.mjs"
+        },
+        {
+          "bytes": 5574,
+          "executable": false,
+          "role": "content",
+          "sha256": "86629a7b03b2ceab1137457aa310c506ade174dbf5b7ad61bebb32ec061b4f50",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/media-input.test.mjs"
+        },
+        {
+          "bytes": 9455,
+          "executable": false,
+          "role": "content",
+          "sha256": "d26f7f8fc548ee07af6d8b4ee560c02ce78c02472064563e8f23d1d5180c6bdd",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/recording.test.mjs"
+        },
+        {
+          "bytes": 3436,
+          "executable": false,
+          "role": "content",
+          "sha256": "00187804c173b1325ac1a7c30e3834bb9fe73d0f75f9516d3de4abb5f201baea",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/trusted-program.test.mjs"
+        },
+        {
+          "bytes": 2829,
+          "executable": false,
+          "role": "content",
+          "sha256": "9f73bb01cb9a85ec9968d7b4868338725d19592d347401e65d595bbce4e38f33",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/trusted_program.py"
+        },
+        {
+          "bytes": 6977,
+          "executable": false,
+          "role": "content",
+          "sha256": "1dca37d91746d979ad63ae3f10a17d5d19e28ee65f042418723a6835e44a4107",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/wait-bgm.mjs"
+        },
+        {
+          "bytes": 15131,
+          "executable": false,
+          "role": "content",
+          "sha256": "edb8a5c5ca1954710be99cd375aab72dd45780feef2ac8792ea758d66721e811",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/audio/scripts/wait-bgm.test.mjs"
+        },
+        {
+          "bytes": 1087,
+          "executable": false,
+          "role": "content",
+          "sha256": "c06cbbf2aab80cbf8aa25c83497202a63107a61e083b6c199a89d513e8096a3b",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/luts/README.md"
+        },
+        {
+          "bytes": 1997,
+          "executable": false,
+          "role": "content",
+          "sha256": "988ac83c14bc3a9ef09aa6ab64459a0aa9e766e96361738136970ec89df1675a",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/luts/index.json"
+        },
+        {
+          "bytes": 3554,
+          "executable": false,
+          "role": "content",
+          "sha256": "b41de88dfb543530c708911110af777cd579a1bec92584bb779d627ea5b86a12",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/audio.md"
+        },
+        {
+          "bytes": 7150,
+          "executable": false,
+          "role": "content",
+          "sha256": "430e2b57dfb64c3acfbdd02317ba967ebb580d42b348686ccffbc175d3de8392",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/grading.md"
+        },
+        {
+          "bytes": 11553,
+          "executable": false,
+          "role": "content",
+          "sha256": "d20c9dee647c448285b524861c1c868b1e50e7273a2fefc7e1244aa5db6f9d0d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/heygen.md"
+        },
+        {
+          "bytes": 2626,
+          "executable": false,
+          "role": "content",
+          "sha256": "659271d787fe3bdd39f0bc32b1eeb03860b9c76c2672cb71b6bb8d4a88fe4385",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/local.md"
+        },
+        {
+          "bytes": 35868,
+          "executable": false,
+          "role": "content",
+          "sha256": "852e7e978af56c9e99ba14f19009da974cd78f99b399ca194dc416c31c49bda5",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/media-treatment-recipes.md"
+        },
+        {
+          "bytes": 14151,
+          "executable": false,
+          "role": "content",
+          "sha256": "32b9b3bb6fb3838829ff08dc5650b2eb065086b4bd5db9c431e9629a38e93385",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/media-treatments.md"
+        },
+        {
+          "bytes": 3828,
+          "executable": false,
+          "role": "content",
+          "sha256": "55477edafb7f9c8294cafd3f1633b7a1820d538695c0868f9c3ddb6b418dadbc",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/memory.md"
+        },
+        {
+          "bytes": 6545,
+          "executable": false,
+          "role": "content",
+          "sha256": "3651b66e86874b21e9636de65be5a4581f4f394f3c8fc02ddc9128f4dcfa107c",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/meta.md"
+        },
+        {
+          "bytes": 4707,
+          "executable": false,
+          "role": "content",
+          "sha256": "4c6b9387a4f936573de696da40c64700c3d591f56be73a18dff5ae2dbf1e4b92",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/mixing.md"
+        },
+        {
+          "bytes": 16153,
+          "executable": false,
+          "role": "content",
+          "sha256": "e5a52fe98376a1215680dec8c6393f6d5b55055ecdcfb7d07db356904c518603",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/operations.md"
+        },
+        {
+          "bytes": 10100,
+          "executable": false,
+          "role": "content",
+          "sha256": "676115ab007793b127ab535c7b26ea1bd3a0a10c21806ceaf595b92eb15b3c2c",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/resolve.md"
+        },
+        {
+          "bytes": 9331,
+          "executable": false,
+          "role": "content",
+          "sha256": "5cc3c135398435afa6a06e3ba533da871c07d7c5aa2a4dd4d4d5520c119f284b",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/setup-providers.md"
+        },
+        {
+          "bytes": 4200,
+          "executable": false,
+          "role": "content",
+          "sha256": "bdc30ad1ff84ebe7f5ca835acb9f47b33717e041ea79b41c6f0db489b86094a7",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/references/telemetry-dashboard.md"
+        },
+        {
+          "bytes": 4189,
+          "executable": false,
+          "role": "content",
+          "sha256": "829ec336c53c25b2629ef551cb990264e478a3a131a43a90d50f474de47ed741",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/audio-duck.mjs"
+        },
+        {
+          "bytes": 1610,
+          "executable": false,
+          "role": "content",
+          "sha256": "3263a2e82b06560d2c0ea9f7e41b3fe46bec624b70c539ccb121b880dae2250e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/compatibility.test.mjs"
+        },
+        {
+          "bytes": 10676,
+          "executable": false,
+          "role": "content",
+          "sha256": "5c8f8e70d5f94f1022a0da92265ebcb9cb8f3178a841dbeca6a30f263ac9fcb8",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/dither.mjs"
+        },
+        {
+          "bytes": 6786,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a1e3c6ce0d9544bcf191e7fbbd5457c21b3a663da35eb4d06aa859f78f24b2f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/dither.test.mjs"
+        },
+        {
+          "bytes": 14930,
+          "executable": false,
+          "role": "content",
+          "sha256": "7627a734cad20cbe2c66af1c7530feac3f7152e7eb70b41aef0aee1ac7e4eb7f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/eval.mjs"
+        },
+        {
+          "bytes": 1520,
+          "executable": false,
+          "role": "content",
+          "sha256": "a9d1679e2039be38cd1756a1011f813ae4be0577c2ff77b9ed411b99b1c94275",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/config-lock.mjs"
+        },
+        {
+          "bytes": 2243,
+          "executable": false,
+          "role": "content",
+          "sha256": "a3631bb426d64b73ac37c17ad63d10a01237a2810510762db5151634a17c047e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/credit-limit.mjs"
+        },
+        {
+          "bytes": 6381,
+          "executable": false,
+          "role": "content",
+          "sha256": "c395f49bdb602b29dfc1ea98b7f6d0d5d8781f00eca1c16d009d10e7ef0205be",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/cutlist.mjs"
+        },
+        {
+          "bytes": 3849,
+          "executable": false,
+          "role": "content",
+          "sha256": "0930aea672a8cb204d344902cb90442491a8979f9f554f9c7c61cd13666a6846",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/duck.mjs"
+        },
+        {
+          "bytes": 6631,
+          "executable": false,
+          "role": "content",
+          "sha256": "aa718fe95f98087979bab5ea31d68b8e45fbde0c5b874c6888ad21923fb45936",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/error-diffusion.mjs"
+        },
+        {
+          "bytes": 2018,
+          "executable": false,
+          "role": "content",
+          "sha256": "a837b5319a2e916682293509b1665681479868cf37c222c7014fad071d7d7514",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/index-gen.mjs"
+        },
+        {
+          "bytes": 2938,
+          "executable": false,
+          "role": "content",
+          "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/link-safe-write.mjs"
+        },
+        {
+          "bytes": 2185,
+          "executable": false,
+          "role": "content",
+          "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/literal-media-input.mjs"
+        },
+        {
+          "bytes": 10847,
+          "executable": false,
+          "role": "content",
+          "sha256": "cfe3fce374b728ec1b409be0ea853f65c19fe5f5258a3bfaa9a75cb17892d87b",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/manifest.mjs"
+        },
+        {
+          "bytes": 4855,
+          "executable": false,
+          "role": "content",
+          "sha256": "2e7bdca4fa97e183091fdacd6c45a450f2d23a8c30522025b0666fba04503619",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/media-fetch.mjs"
+        },
+        {
+          "bytes": 730,
+          "executable": false,
+          "role": "content",
+          "sha256": "7f69890d7b822f202b44ddec0d8176c767cd8b1da4dfc4d918599c6a05cfecb1",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/media-home.mjs"
+        },
+        {
+          "bytes": 3318,
+          "executable": false,
+          "role": "content",
+          "sha256": "03346ebeb0e70153050dc5f36f5bafa63807d8e9d823ebf95a4250e9858de6d4",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/npx-sync.mjs"
+        },
+        {
+          "bytes": 1149,
+          "executable": false,
+          "role": "content",
+          "sha256": "d5b66efe6cb8975beab2f523503113c3be3117e687ebc20695e7ab08c2ba1b4d",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/parakeet-words.mjs"
+        },
+        {
+          "bytes": 6944,
+          "executable": false,
+          "role": "content",
+          "sha256": "b72353cefa76f90c720dd35585b2f63c7f464f31edf2cc71e501a8b0e1a001d5",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/prefs-store.mjs"
+        },
+        {
+          "bytes": 19727,
+          "executable": false,
+          "role": "content",
+          "sha256": "dfa33ac7ae2f599ed9a8609bee783b898d9b2699d2f2a8ecd800b90aa5991df1",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/received-env.mjs"
+        },
+        {
+          "bytes": 17310,
+          "executable": false,
+          "role": "content",
+          "sha256": "3edf99f5d57e55036f46d1904b2dee41866fa296de71b62c54033dfae25a3706",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/recipe-store.mjs"
+        },
+        {
+          "bytes": 728,
+          "executable": false,
+          "role": "content",
+          "sha256": "53fe0cf3ace7a4e2a6be46d994b37938b93b5c4531026fbae97a288afbb6d06f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/telemetry-opt-out.mjs"
+        },
+        {
+          "bytes": 9004,
+          "executable": false,
+          "role": "content",
+          "sha256": "a3fe425655981a23e345e1f6b94c1d0d4a74e783d6be47e8dc9570e9966a6b46",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/telemetry.mjs"
+        },
+        {
+          "bytes": 3588,
+          "executable": false,
+          "role": "content",
+          "sha256": "6891b763999b03ee751359d82cb4daa2db33a2d6e91b5545157de6d6697832cf",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/telemetry.test.mjs"
+        },
+        {
+          "bytes": 833,
+          "executable": false,
+          "role": "content",
+          "sha256": "5db8ae7e6b49a64a5b9cf14112074c6a52c14fb2f44e6cfffb883379fbea3054",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/terminal-text.mjs"
+        },
+        {
+          "bytes": 911,
+          "executable": false,
+          "role": "content",
+          "sha256": "ee9c7ec28650cf0f6a0f1f21f1c6a1faa5e152337163cccc0cc9a109b3c99805",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/transcriptCutFade.mjs"
+        },
+        {
+          "bytes": 640,
+          "executable": false,
+          "role": "content",
+          "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/windows-exe-search.mjs"
+        },
+        {
+          "bytes": 728,
+          "executable": false,
+          "role": "content",
+          "sha256": "bfc1f93523d2fc8ce55580b262efcca537c7feabaf029c1c6f33433591377adb",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/words.mjs"
+        },
+        {
+          "bytes": 7350,
+          "executable": false,
+          "role": "content",
+          "sha256": "a0c6f53ac97ce71034f6bb397d1f1a359f042be668e28a479af31b2961fb3e1f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/memory-output.test.mjs"
+        },
+        {
+          "bytes": 2469,
+          "executable": false,
+          "role": "content",
+          "sha256": "11f00db875882d60af0ad8719bb913bcbf0b08ef5f1b32738276806237f51dcd",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/prefs.mjs"
+        },
+        {
+          "bytes": 4170,
+          "executable": false,
+          "role": "content",
+          "sha256": "2c5dfe9649ac6d01ba20e2e5aae33dcb4dcadbd7d8300ec97038feb85b63758e",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/recipe.mjs"
+        },
+        {
+          "bytes": 4508,
+          "executable": false,
+          "role": "content",
+          "sha256": "e80c1cc31f95d43f82fc27ddb056f7af52612a325793b75347299c5f46f834c8",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/resolve-plugin.test.mjs"
+        },
+        {
+          "bytes": 786,
+          "executable": false,
+          "role": "content",
+          "sha256": "e9a38245675017a9ea5cf1893fbbec9288c6f6ae8dd531c602959a1a5ddd6f36",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/resolve.mjs"
+        },
+        {
+          "bytes": 8465,
+          "executable": false,
+          "role": "content",
+          "sha256": "31a6df767bb8fedb93fe82a948bd8c3501b776c096d760c81cfaef5901f35374",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/transcribe.mjs"
+        },
+        {
+          "bytes": 9725,
+          "executable": false,
+          "role": "content",
+          "sha256": "0bd7ea1262c543c751dbf744a3887902da2fa72cf6cee9626dfd8123027f12b9",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/transcribe.test.mjs"
+        },
+        {
+          "bytes": 12643,
+          "executable": false,
+          "role": "content",
+          "sha256": "386672114ee6d845f1f9057ea58ca7e904983f80e8b3c463901e8673fae48cb4",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/transcript-cut.mjs"
+        },
+        {
+          "bytes": 15075,
+          "executable": false,
+          "role": "content",
+          "sha256": "8deb7addc714e7612ba65aca0e89025c8e2f2482192c5a4afc4123c00615bcf9",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/transcript-cut.test.mjs"
+        }
+      ],
+      "id": "hyperframes.skill.media-use",
+      "kind": "skill",
+      "name": "media-use",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "media-use/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/captions.md",
+          "sourcePath": "media-use/references/local.md"
+        }
+      ],
+      "scanKey": "git-sha1:7ae801ff44970fb2ca1d5f94f0f380120ffbeffb",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "0f0502acc63b115534fb6d906b3f61221b72179ad49b3eaeccd91c6ae3e548db",
+      "contentSha256": "e6dfff03ba2b26fc0ed056496330be8b0e3bd65635837e210446fbe172525630",
+      "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
+      "files": [
+        {
+          "bytes": 5368,
+          "executable": false,
+          "role": "content",
+          "sha256": "f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/SKILL.md"
+        },
+        {
+          "bytes": 0,
+          "executable": false,
+          "role": "content",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/.gitkeep"
+        },
+        {
+          "bytes": 16,
+          "executable": false,
+          "role": "content",
+          "sha256": "975bd96543101813e4923824631bbca68bfba96107a4c872a74def48d8b001e6",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/.gitignore"
+        },
+        {
+          "bytes": 8790,
+          "executable": true,
+          "role": "content",
+          "sha256": "b8811b07b51df1bb5c24afc2c7f6ad27f80ca3e2c90fd8f9970ce900ef0f809b",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/run.sh"
+        },
+        {
+          "bytes": 128,
+          "executable": false,
+          "role": "content",
+          "sha256": "dfeca00985d7133f301ce322e69359f20b7df359c9724067fcee6079b605ab8e",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/.gitignore"
+        },
+        {
+          "bytes": 2191,
+          "executable": false,
+          "role": "content",
+          "sha256": "6d11a1012e3e0b48caed58350f86c1a3ee8a3031b1390472e78ca303e4a35f15",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/README.md"
+        },
+        {
+          "bytes": 1791,
+          "executable": false,
+          "role": "content",
+          "sha256": "7bae1fbcd11d3bc18d3b83fc2604da2d84845578dc6fb2f181c9f927550b6cd3",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/expected.json"
+        },
+        {
+          "bytes": 1099,
+          "executable": false,
+          "role": "content",
+          "sha256": "94012cda014dc1007badb8c9cf02850410e3d080e74a07ab214fb9b9fc0893d7",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/compositions/title.html"
+        },
+        {
+          "bytes": 1147,
+          "executable": false,
+          "role": "content",
+          "sha256": "ea04e4d0c59b5792ce729521c82290c44c058255aa30718de104c2e4882d3268",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/index.html"
+        },
+        {
+          "bytes": 296,
+          "executable": false,
+          "role": "content",
+          "sha256": "f9037f73cfc4bc7ad28fcd4bb140d7e6fa6cccf282e52bc27164ccc56a40cf9c",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/package.json"
+        },
+        {
+          "bytes": 497,
+          "executable": false,
+          "role": "content",
+          "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/remotion.config.ts"
+        },
+        {
+          "bytes": 259,
+          "executable": false,
+          "role": "content",
+          "sha256": "e3e158828c415ba90c158755d997eff6d5034e4ccd5c16dec7c5f271bcb3cc06",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/Root.tsx"
+        },
+        {
+          "bytes": 773,
+          "executable": false,
+          "role": "content",
+          "sha256": "6ffcc488718b52a5206332881186331a9424e9c14d06c64ecc8219bff7718f8f",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/TitleCard.tsx"
+        },
+        {
+          "bytes": 109,
+          "executable": false,
+          "role": "content",
+          "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/index.ts"
+        },
+        {
+          "bytes": 337,
+          "executable": false,
+          "role": "content",
+          "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/tsconfig.json"
+        },
+        {
+          "bytes": 215,
+          "executable": false,
+          "role": "content",
+          "sha256": "cbb4f717d6250eaee0f2c345417c80ef82b7db570d37f1128ad2c02f7788727e",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/.gitignore"
+        },
+        {
+          "bytes": 3272,
+          "executable": false,
+          "role": "content",
+          "sha256": "53fe6c23d8ab34c5bbbc2ccde1a50f7e65214b235b75a0419ea973e7cb625d24",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/README.md"
+        },
+        {
+          "bytes": 2117,
+          "executable": false,
+          "role": "content",
+          "sha256": "aefb204abb7faa5b33da4d1f686164438b92e50f4b6daa9c0da3f8cb193e632f",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/expected.json"
+        },
+        {
+          "bytes": 1152,
+          "executable": false,
+          "role": "content",
+          "sha256": "ee628f2c828c8f321be8e0b31c821a19e7971ec77fab5be457bc1b2960114bb3",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-1.html"
+        },
+        {
+          "bytes": 1158,
+          "executable": false,
+          "role": "content",
+          "sha256": "a315bd07762052858eabf1570c42398f9417c5c30c1b94fc6c44a10063c48b9d",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-2.html"
+        },
+        {
+          "bytes": 1004,
+          "executable": false,
+          "role": "content",
+          "sha256": "2e5eb665cacc575e9c8dc45d004db9dfab2407fc140e9200117c947aa1cbe521",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-3.html"
+        },
+        {
+          "bytes": 1819,
+          "executable": false,
+          "role": "content",
+          "sha256": "1aa68e478eb8d4ad01564806bd245d840a9ea33d2c4b0cc4cd6a49ff28d58a70",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/index.html"
+        },
+        {
+          "bytes": 298,
+          "executable": false,
+          "role": "content",
+          "sha256": "54130e2f8e546c5a0d22e8f90cb08e13d3c0e4efa0bf258796f0503c47e87a58",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/package.json"
+        },
+        {
+          "bytes": 497,
+          "executable": false,
+          "role": "content",
+          "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/remotion.config.ts"
+        },
+        {
+          "bytes": 2367,
+          "executable": false,
+          "role": "content",
+          "sha256": "a6c10fcbe7668cd0b8aca25d1423e53be4acb6cf37e51fa03bd73b8152a60fc8",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/MultiScene.tsx"
+        },
+        {
+          "bytes": 264,
+          "executable": false,
+          "role": "content",
+          "sha256": "0d17fc76061ebcddfeabeea2caeb721b0f0fe7d2c6cd1e2fea116d5832dc49c1",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/Root.tsx"
+        },
+        {
+          "bytes": 109,
+          "executable": false,
+          "role": "content",
+          "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/index.ts"
+        },
+        {
+          "bytes": 337,
+          "executable": false,
+          "role": "content",
+          "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/tsconfig.json"
+        },
+        {
+          "bytes": 1244,
+          "executable": true,
+          "role": "content",
+          "sha256": "312bf8f2958afd8ebc21dc73479eef4b92c30623584b99293614b984965a553c",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh"
+        },
+        {
+          "bytes": 128,
+          "executable": false,
+          "role": "content",
+          "sha256": "dfeca00985d7133f301ce322e69359f20b7df359c9724067fcee6079b605ab8e",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/.gitignore"
+        },
+        {
+          "bytes": 5089,
+          "executable": false,
+          "role": "content",
+          "sha256": "2a03db3d8f40250810e645c90cdb5202ee4751f205c68260de3f2cffbf6539be",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/README.md"
+        },
+        {
+          "bytes": 3343,
+          "executable": false,
+          "role": "content",
+          "sha256": "4ec6f9818a55252ddb82072c4ff8cdd8b0e6abc593cfc3042072aee39b205cc1",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/expected.json"
+        },
+        {
+          "bytes": 1648,
+          "executable": false,
+          "role": "content",
+          "sha256": "dd79cb58bb73be0a10d168cd1a157889180e8627e9487d23d82db0c6298bac25",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-1.html"
+        },
+        {
+          "bytes": 3043,
+          "executable": false,
+          "role": "content",
+          "sha256": "8f79201c4ad2cca45c3a9c4079c91f250d46c1e4765371c503e233d2d48b3dcc",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-2.html"
+        },
+        {
+          "bytes": 1654,
+          "executable": false,
+          "role": "content",
+          "sha256": "93996c065ac3ea39cde3e89cd96c798901f01ff106c0598172a21e5fb94ee8e8",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-3.html"
+        },
+        {
+          "bytes": 1757,
+          "executable": false,
+          "role": "content",
+          "sha256": "340d555c8ea9637fa5b30f55e42edba4264e92cdb3b22a5cd1c083a54711f038",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/index.html"
+        },
+        {
+          "bytes": 318,
+          "executable": false,
+          "role": "content",
+          "sha256": "c3e3079555d56273b78860129cd2540752232356f12bcdc4af6ae52d848beb8e",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/package.json"
+        },
+        {
+          "bytes": 497,
+          "executable": false,
+          "role": "content",
+          "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/remotion.config.ts"
+        },
+        {
+          "bytes": 681,
+          "executable": false,
+          "role": "content",
+          "sha256": "113fdac2ac92f90f135abbcc1e24ace0fd2ff50f861c93db94599f82771f1985",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Root.tsx"
+        },
+        {
+          "bytes": 970,
+          "executable": false,
+          "role": "content",
+          "sha256": "151be9c45dbb626de4ad148f6a099b94b8cf1e717b79e98f9409a398cf4d8bb6",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Stargazed.tsx"
+        },
+        {
+          "bytes": 740,
+          "executable": false,
+          "role": "content",
+          "sha256": "0f10007f91bc101fc4ad583b2456b6283cdf08b15a64f0028e43d45f1e3fd4b0",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/AnimatedNumber.tsx"
+        },
+        {
+          "bytes": 1474,
+          "executable": false,
+          "role": "content",
+          "sha256": "e22d82bcdac1848059667ad9dc78f748337743cefa13fbb2514d0df20054b5d7",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/StatCard.tsx"
+        },
+        {
+          "bytes": 1154,
+          "executable": false,
+          "role": "content",
+          "sha256": "356978f113c97f9ca3fb7dd81b830d1abf91bad67b36a7fb10641816e2df9b34",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/UnderlinedText.tsx"
+        },
+        {
+          "bytes": 109,
+          "executable": false,
+          "role": "content",
+          "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/index.ts"
+        },
+        {
+          "bytes": 423,
+          "executable": false,
+          "role": "content",
+          "sha256": "356071b5cb883c9c637ccb97a17732839d885e4a3cdac31d2734a474050036e0",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/OutroScene.tsx"
+        },
+        {
+          "bytes": 676,
+          "executable": false,
+          "role": "content",
+          "sha256": "6a7b3f777ce4762f54fe86961f2050b696a4810d06616cf3bd0db6d9addcad38",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/StatsScene.tsx"
+        },
+        {
+          "bytes": 1230,
+          "executable": false,
+          "role": "content",
+          "sha256": "24cabaabcd364c3e434aa8ac46929830c54eca3edaf355c143f0bac8b1d851c3",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/TitleScene.tsx"
+        },
+        {
+          "bytes": 337,
+          "executable": false,
+          "role": "content",
+          "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/tsconfig.json"
+        },
+        {
+          "bytes": 2825,
+          "executable": false,
+          "role": "content",
+          "sha256": "1ecada7bc9e9313d188cc3e1d2c731ab5e41f4ab7b9ee157dfec91a63afe4b9d",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/README.md"
+        },
+        {
+          "bytes": 1000,
+          "executable": false,
+          "role": "content",
+          "sha256": "9e22cd1f74df87f34a0c3682e4aa7e948c582b4031b6226a054e384d609cc816",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/01-use-state.tsx"
+        },
+        {
+          "bytes": 954,
+          "executable": false,
+          "role": "content",
+          "sha256": "5fb0307fd81f712a2e8109940201af26f925acab1d840b0f9539e1a8b615d077",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/02-use-effect-deps.tsx"
+        },
+        {
+          "bytes": 1128,
+          "executable": false,
+          "role": "content",
+          "sha256": "62cf1868ef9bbef0bc2173118a0e90e894cb94f5dfa54ab8ad632c0a3da7fa0f",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/03-async-metadata.tsx"
+        },
+        {
+          "bytes": 1183,
+          "executable": false,
+          "role": "content",
+          "sha256": "74b145ed7e3c0568dda453f01b9ec6cdaec37478791a5edd3941447f1490f5e3",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/04-third-party-react.tsx"
+        },
+        {
+          "bytes": 1425,
+          "executable": false,
+          "role": "content",
+          "sha256": "961b9d599dab03e167775a14ee23cbee2d0c80ff8da4da34818d9433603c7ad8",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/05-lambda-config.tsx"
+        },
+        {
+          "bytes": 1387,
+          "executable": false,
+          "role": "content",
+          "sha256": "38a93a2eeb5a4935afc56fba76eef263885e357901331e96a001f68417c269d4",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/06-warnings-only.tsx"
+        },
+        {
+          "bytes": 1094,
+          "executable": false,
+          "role": "content",
+          "sha256": "eafc07dfb99f2e78246663219ea251a2b98f1a6daff94d8689aa4f8a34fab41c",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/07-custom-hook.tsx"
+        },
+        {
+          "bytes": 1166,
+          "executable": false,
+          "role": "content",
+          "sha256": "4a3c2c65c563ff4af123dee0a90082a1e408f7fbfd6c14795940821956d2baa1",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/08-mixed.tsx"
+        },
+        {
+          "bytes": 2784,
+          "executable": false,
+          "role": "content",
+          "sha256": "fff7f57d87ec185c3f4b95debabcb1c8dd3ea8012af7b6b3a83486900fc095c5",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/expected.json"
+        },
+        {
+          "bytes": 3534,
+          "executable": true,
+          "role": "content",
+          "sha256": "75abb2f5a9d39591e75712113fd2a9ebe6bcae911b7bda33a1209aff101446b7",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh"
+        },
+        {
+          "bytes": 16476,
+          "executable": false,
+          "role": "content",
+          "sha256": "9f92de58615a32e45032e6d06edd1027bec3bc098a5f9f7cf67e76b24a4950f5",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/api-map.md"
+        },
+        {
+          "bytes": 5403,
+          "executable": false,
+          "role": "content",
+          "sha256": "047472599b5f38502f8419839740e3fcb2198ddba96211d70331c4ad3b6774c7",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/escape-hatch.md"
+        },
+        {
+          "bytes": 4832,
+          "executable": false,
+          "role": "content",
+          "sha256": "53791ea415844b513d360212663f6487e990afed2754b57637f03918690abeea",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/eval.md"
+        },
+        {
+          "bytes": 3246,
+          "executable": false,
+          "role": "content",
+          "sha256": "c7f59567c1f6d560c8c6f95577a86fabfafdc7517a5d7eaebb73d564ad955ad6",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/fonts.md"
+        },
+        {
+          "bytes": 5042,
+          "executable": false,
+          "role": "content",
+          "sha256": "fe5f721523952b454ca5a7bc7bc0579d81f1cd4a1dfb3d010b327f3d1963f4bc",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/limitations.md"
+        },
+        {
+          "bytes": 5044,
+          "executable": false,
+          "role": "content",
+          "sha256": "1f6b46fb926e07e2a2e629f902da0ec9385a4fdf956660013805f470f5bfafde",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/lottie.md"
+        },
+        {
+          "bytes": 4528,
+          "executable": false,
+          "role": "content",
+          "sha256": "0e9861f959298f7171ec709399a236b4575e9530d095a87224bca3365bfb0947",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/media.md"
+        },
+        {
+          "bytes": 4916,
+          "executable": false,
+          "role": "content",
+          "sha256": "eabfa937f1613fb5d14e6e1d160d48864682c04edd5ff843d179fa9e786f362a",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/parameters.md"
+        },
+        {
+          "bytes": 6992,
+          "executable": false,
+          "role": "content",
+          "sha256": "67899c16e5970bc675e8dbcc523d41ed0cbd9d9644974a8af3353ef231aad30e",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/sequencing.md"
+        },
+        {
+          "bytes": 7021,
+          "executable": false,
+          "role": "content",
+          "sha256": "597bad21c9229ef790c2e122879cdbf6e7fc11aa1e3694d5ede0014a1e734192",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/timing.md"
+        },
+        {
+          "bytes": 4500,
+          "executable": false,
+          "role": "content",
+          "sha256": "4d32d654ba5872fc8e55f0559415f61feafcdf20f1918ae724e4d14b76486873",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/references/transitions.md"
+        },
+        {
+          "bytes": 0,
+          "executable": false,
+          "role": "content",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/.gitkeep"
+        },
+        {
+          "bytes": 12978,
+          "executable": true,
+          "role": "content",
+          "sha256": "6043611ad04ce16d2ef5596822eb2887e865ed9759c8e528471b994dff7d88b1",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/lint_source.py"
+        },
+        {
+          "bytes": 939,
+          "executable": false,
+          "role": "content",
+          "sha256": "f860a1b0d1cb67f6ca64e0bf2d980e1dbbb8cf620603e04ec58d20172acf536f",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/tests/boxSizing.test.mjs"
+        },
+        {
+          "bytes": 2819,
+          "executable": false,
+          "role": "content",
+          "sha256": "cf6b8d09047a07ccf564e4881fefcc254db821b43ed6e09f77950ad654a31f38",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/tests/corpusCli.test.mjs"
+        },
+        {
+          "bytes": 1853,
+          "executable": false,
+          "role": "content",
+          "sha256": "e12bc7d06340b71cebbdbc8aae9f948a21f7487dbccafcdea6be9f1936f7e4c0",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/tests/fixtures/blocker.tsx"
+        },
+        {
+          "bytes": 1379,
+          "executable": false,
+          "role": "content",
+          "sha256": "912f5a176e8b4eee7acbdf9a9334e1edcb14f6859cab397846ed8a63f13d080d",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/tests/fixtures/clean.tsx"
+        },
+        {
+          "bytes": 1495,
+          "executable": true,
+          "role": "content",
+          "sha256": "2ba20a80cf6082004ee6dc043b90cde7361eff4affd2d66460bdfe9fbdf20fa0",
+          "sourceId": "hyperframes",
+          "sourcePath": "remotion-to-hyperframes/scripts/tests/smoke.sh"
+        }
+      ],
+      "id": "hyperframes.skill.remotion-to-hyperframes",
+      "kind": "skill",
+      "name": "remotion-to-hyperframes",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "remotion-to-hyperframes/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/runtimes.md",
+          "sourcePath": "remotion-to-hyperframes/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:46c2da706d8ffcb86f58d801319982988d0d2371",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "3d8e2b5f37b92969634366574f7cb8f7590370ee99532e473e49ac4e3b3e2759",
+      "contentSha256": "0fd97e79a383ce443a3fb83cfb21cf16b5a58abe01518890a05953f7b03e3db4",
+      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
+      "files": [
+        {
+          "bytes": 5469,
+          "executable": false,
+          "role": "content",
+          "sha256": "9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7",
+          "sourceId": "hyperframes",
+          "sourcePath": "reverse-any-video/SKILL.md"
+        },
+        {
+          "bytes": 2599,
+          "executable": false,
+          "role": "content",
+          "sha256": "98fac6e20f30a0c8b0f5ab22475e7305808e64839876273142f8d1d860f296f2",
+          "sourceId": "hyperframes",
+          "sourcePath": "reverse-any-video/references/animated.md"
+        },
+        {
+          "bytes": 4292,
+          "executable": false,
+          "role": "content",
+          "sha256": "be8b2100b0a50c0f4a770d58b43b7e46538d472f9e87e0847b2d2f1f6700e5df",
+          "sourceId": "hyperframes",
+          "sourcePath": "reverse-any-video/references/match.md"
+        },
+        {
+          "bytes": 4057,
+          "executable": false,
+          "role": "content",
+          "sha256": "8a6468815e339dca6a9a24b72d95e2ac478f4598ceb226080dbae5e9e7c57870",
+          "sourceId": "hyperframes",
+          "sourcePath": "reverse-any-video/references/people.md"
+        },
+        {
+          "bytes": 7261,
+          "executable": false,
+          "role": "content",
+          "sha256": "02223a74f6e639914882bebff81c8186fb512cfc416bf37e73ab365bf7949a8d",
+          "sourceId": "hyperframes",
+          "sourcePath": "reverse-any-video/references/start.md"
+        }
+      ],
+      "id": "hyperframes.skill.reverse-any-video",
+      "kind": "skill",
+      "name": "reverse-any-video",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "reverse-any-video/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:b422f0ff8cc86b5cc77e5aa86a885a84b65f1a36",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "03156534b37d0f0d019925f4b295c4660760e78766d5ffad7382623016773a6a",
+      "contentSha256": "e2486ff9b8134d6d16b6d4747e7e886b522423778d96537b143a7122547c270b",
+      "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+      "files": [
+        {
+          "bytes": 5257,
+          "executable": false,
+          "role": "content",
+          "sha256": "d6f1cc17e75d86614ef55e9c06fa61df34080de92f77992c0a889edd54e89c27",
+          "sourceId": "hyperframes",
+          "sourcePath": "slideshow/SKILL.md"
+        },
+        {
+          "bytes": 44277,
+          "executable": false,
+          "role": "content",
+          "sha256": "0f12d69a9c05a801291d923c7b1dbe666b29f3b68f6bb73d7c80681ae09df7e9",
+          "sourceId": "hyperframes",
+          "sourcePath": "slideshow/references/standalone-harness.md"
+        }
+      ],
+      "id": "hyperframes.skill.slideshow",
+      "kind": "skill",
+      "name": "slideshow",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "slideshow/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:ed9c0b1adc98f77732c649595c18b92456a91e84",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "aef5e621abac2d9590af27ab8eb8fbac87f7807cfb8efd321da6f1abf6a1efa5",
+      "contentSha256": "a1e284f1c512a64de4d4bccf2be306ab34966e6c3b41abec9a282fb699ecb7b6",
+      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
+      "files": [
+        {
+          "bytes": 5452,
+          "executable": false,
+          "role": "content",
+          "sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1",
+          "sourceId": "hyperframes",
+          "sourcePath": "style-sampling/SKILL.md"
+        },
+        {
+          "bytes": 11179,
+          "executable": false,
+          "role": "content",
+          "sha256": "22b1cb108fb689622295ccc9ef633ddd18dc56fd09905c34ab52a620bd8a716c",
+          "sourceId": "hyperframes",
+          "sourcePath": "style-sampling/references/remix.md"
+        }
+      ],
+      "id": "hyperframes.skill.style-sampling",
+      "kind": "skill",
+      "name": "style-sampling",
+      "pathReferences": [
+        {
+          "path": "hyperframes/references/look.md",
+          "sourcePath": "style-sampling/SKILL.md"
+        },
+        {
+          "path": "hyperframes/references/plugin-installation.md",
+          "sourcePath": "style-sampling/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:b39844c8bb0852558573c17a8cf4ccb368b62a20",
+      "userOnly": false
+    }
+  ],
+  "schema": "urn:aihq:catalog:content:0.2.0",
+  "sources": [
+    {
+      "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+      "id": "hyperframes",
+      "kind": "git",
+      "notices": [],
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "subpath": "skills"
+    },
+    {
+      "id": "hyperframes-license",
+      "kind": "authored",
+      "notices": [
+        {
+          "covers": "/",
+          "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+          "sourcePath": "LICENSE"
+        }
+      ],
+      "noticesFor": [
+        "hyperframes.skill.figma",
+        "hyperframes.skill.hyperframes",
+        "hyperframes.skill.hyperframes-cli",
+        "hyperframes.skill.hyperframes-registry",
+        "hyperframes.skill.media-use",
+        "hyperframes.skill.remotion-to-hyperframes",
+        "hyperframes.skill.reverse-any-video",
+        "hyperframes.skill.slideshow",
+        "hyperframes.skill.style-sampling"
+      ]
+    }
+  ]
+}

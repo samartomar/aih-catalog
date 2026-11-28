@@ -71,7 +71,7 @@
     "repository": "https://github.com/anthropics/skills"
   },
   "gstack": {
-    "commit": "e6dd567349e85506127c2f4cf69a0392923c032c",
+    "commit": "bbe63d1de3541162005afad40450860e791a0d61",
     "entries": [
       {
         "path": "LICENSE",
@@ -127,7 +127,7 @@
     "repository": "https://github.com/garrytan/gstack"
   },
   "guide": {
-    "commit": "c89adaad320d679c905e7122b908c1bc9c8c1904",
+    "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
     "entries": [
       {
         "path": "LICENSE",

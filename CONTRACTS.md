@@ -1,7 +1,7 @@
 # Catalog contracts
 
 This document describes what `@aihq/catalog` 0.1.0 reads, records and returns. The
-`/contracts` entry point publishes one JSON Schema (draft 2020-12) per format as `schemas`,
+`/contracts` entry point publishes one JSON Schema (draft 2020-12) per supported format version as `schemas`,
 one valid and one invalid document per schema as `fixtures`, and the nine shipped tool
 profiles as `toolProfiles`. A schema describes shape. The format's reader is the authority:
 it also recomputes digests, checks ordering and uniqueness and resolves references between
@@ -10,13 +10,13 @@ fields, so a document can conform to its schema and still read `invalid`.
 ## Formats
 
 Every document names its format in `schema` with a URN of the form
-`urn:aihq:catalog:<name>:0.1.0`. A reader returns `unsupported-version` for another version of
+`urn:aihq:catalog:<name>:<version>`. A reader returns `unsupported-version` for an unimplemented version of
 its own format and `invalid` for anything else. There are no aliases for earlier names.
 
 | Format | `schema` | Reader | Accepted bytes |
 | --- | --- | --- | --- |
 | Source-link result | `urn:aihq:catalog:source-link:0.1.0` | returned by `parseSourceLink` | not read |
-| Content | `urn:aihq:catalog:content:0.1.0` | `readContent`, `readContentFile` | strict JSON |
+| Content | `urn:aihq:catalog:content:0.1.0`, `urn:aihq:catalog:content:0.2.0` | `readContent`, `readContentFile` | strict JSON |
 | Tool profile | `urn:aihq:catalog:tool-profile:0.1.0` | `readToolProfile` | strict JSON |
 | Recipe | `urn:aihq:catalog:recipe:0.1.0` | `readRecipe(pluginJson, recipeJson)` | strict JSON |
 | Qualification | `urn:aihq:catalog:qualification:0.1.0` | `readQualification` | canonical only |
@@ -45,8 +45,20 @@ loopback http.
 
 ### Content
 
-One framework's content: `framework {id, name}`, `sources`, `items`, and optionally `bundles`
-and `plugins`.
+One framework's content includes `framework {id, name}`, `sources`, `items`, and optionally
+`bundles` and `plugins`.
+
+Content 0.2.0 also accepts `framework.category`, the primary purpose the author assigns to the
+collection. The accepted values are `workflow-framework`, `guidance`, `domain-skills` and
+`ai-setup`. The [coverage report](docs/scan-coverage.md) displays Category alongside each
+item's Type. Omit the field to leave the collection uncategorized. `readContent` preserves it
+when present and returns the same framework identity either way. Category leaves item IDs,
+content and behaviour digests, and Scan keys unchanged.
+
+Pass `framework: { id, name, category }` to `buildContent` to write version 0.2.0. Calls
+without a category keep writing version 0.1.0. The current reader accepts both versions.
+Readers that implement only 0.1.0 return `unsupported-version` for 0.2.0. The schema and fixture
+keys are `content` for 0.1.0 and `content-0.2.0` for 0.2.0.
 
 - **Sources** are `git` (an https repository address such as `https://<host>/<owner>/<repo>`,
   with no credentials, query or fragment; exact commit; optional subpath), `npm` (package and
@@ -295,7 +307,8 @@ Each entry point exports the functions and data above, plus these additions:
 | --- | --- | --- |
 | `/source` | `isNoticePath`, `noticeCovers` | Whether a source path is a licence or notice file, and the folder it covers |
 | `/reader` | `aihContent` | Catalog's own authored content (source `aih`): the duplicate resolver agent a mixing plan adds |
-| `/contracts` | `formats` | The five format URNs, by format name |
+| `/contracts` | `formats` | Supported format URNs, including `content` for 0.1.0 and `contentV020` for 0.2.0 |
+| `/contracts` | `frameworkCategories`, `FrameworkCategory` | Accepted framework category values and their type |
 | `/contracts` | `toolProfiles` | The nine shipped tool profiles, as exact document text for `readToolProfile` |
 | `/contracts` | `leftOverReasons` | The reasons `findItems` gives a file it leaves over |
 | `/contracts` | `limits.documentDepth`, `limits.toolProfileBytes`, `limits.recipeBytes`, `limits.qualificationBytes` | Limits on the formats Catalog reads, beside the source and content limits |
