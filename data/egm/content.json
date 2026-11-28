@@ -166,6 +166,7 @@
     }
   ],
   "framework": {
+    "category": "workflow-framework",
     "id": "egm",
     "name": "Elephant-Goldfish Model"
   },
@@ -1365,7 +1366,7 @@
       "sourceId": "egm"
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "46933754e63c0424daa9c270d7e0734245d79560",

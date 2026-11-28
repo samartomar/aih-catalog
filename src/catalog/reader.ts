@@ -67,6 +67,7 @@ export type {
 export type {
   Content,
   ContentSource,
+  Framework,
   Item,
   ItemFile,
   Notice,
@@ -130,17 +131,18 @@ export type ReadToolProfileResult =
   | Refused;
 
 /**
- * Reads one document of `format` (its current URN; another version of the same format is
- * `unsupported-version`) within its byte limit, then checks it with `problemsOf`.
+ * Reads a document within its byte limit, then checks it with `problemsOf`. An unimplemented
+ * version of the same format is `unsupported-version`.
  */
 function readDocument(
   bytes: Uint8Array,
-  format: string,
+  format: string | readonly [string, ...string[]],
   maxBytes: LimitName,
   problemsOf: (value: unknown) => readonly { path: string; message: string }[],
   spelling: "canonical" | "strict" = "strict",
 ): { status: "ok"; value: unknown } | Invalid | UnsupportedVersion | Refused {
-  const family = format.slice(0, format.lastIndexOf(":") + 1);
+  const supported: readonly [string, ...string[]] = typeof format === "string" ? [format] : format;
+  const family = supported[0].slice(0, supported[0].lastIndexOf(":") + 1);
   let value: unknown;
   try {
     const bounds = { maxBytes: limits[maxBytes], maxDepth: limits.documentDepth };
@@ -164,7 +166,7 @@ function readDocument(
     };
   }
   const schema = (value as { schema?: unknown } | null)?.schema;
-  if (typeof schema === "string" && schema.startsWith(family) && schema !== format) {
+  if (typeof schema === "string" && schema.startsWith(family) && !supported.includes(schema)) {
     return { status: "unsupported-version", schema };
   }
   const problems = problemsOf(value);
@@ -178,7 +180,12 @@ function readDocument(
  * record shape and record-derived digests checked.
  */
 export function readContent(bytes: Uint8Array): ReadContentResult {
-  const result = readDocument(bytes, formats.content, "contentFileBytes", contentProblems);
+  const result = readDocument(
+    bytes,
+    [formats.content, formats.contentV020],
+    "contentFileBytes",
+    contentProblems,
+  );
   if (result.status !== "ok") return result;
   const content = result.value as Content;
   rememberValidatedContent(content);

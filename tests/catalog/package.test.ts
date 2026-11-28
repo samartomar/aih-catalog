@@ -55,6 +55,7 @@ const RUNTIME_EXPORTS = {
   contracts: [
     "fixtures",
     "formats",
+    "frameworkCategories",
     "kinds",
     "leftOverReasons",
     "limits",

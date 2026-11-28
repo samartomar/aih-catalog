@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "ai-setup",
     "id": "cbm",
     "name": "codebase-memory-mcp"
   },
@@ -372,7 +373,7 @@
       "startupSeconds": 45
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "a7158ac2f48ca646b4527341b76f930f2aeff87e",

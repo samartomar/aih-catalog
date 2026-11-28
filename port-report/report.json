@@ -112,72 +112,72 @@
   },
   "frameworks": {
     "anthropic": {
-      "contentSha256": "e32b807e2b273d2fcd3a01b055a8ae082a6d0bd626042248da1115e3cfc8e15d",
+      "contentSha256": "721563b598bdf47b98f8deedc5919dfaaccde8e1eb0b58f8bdf4a0c764eb9fbb",
       "items": 18,
       "section": "remaining"
     },
     "cbm": {
-      "contentSha256": "09c60e4704db66175a6f108580699c737836a4d9a547d0449392bbcd6c417137",
+      "contentSha256": "d9379a1ee1f49ff9e9242cda064412a7a632bdfd9ba9bf7474e142df74e1b890",
       "items": 2,
       "section": "aiSetup"
     },
     "crg": {
-      "contentSha256": "dcc22290ed07cdd998319e7eac2333f29b854734aba7709ad1bf66543596b713",
+      "contentSha256": "99fec870ecc7578deb477b25204ec181dc7dad2d8639a8c41e1f90720222c56e",
       "items": 9,
       "section": "aiSetup"
     },
     "ecc": {
-      "contentSha256": "2d6fd354ad6ccd0ee8df97283a94d52b159cdbd2020ae54c6ead32109f7e9841",
+      "contentSha256": "f043fe7b309090ec463228d137d6862dfa60755f9cd6a6f17f7c7f94e085b224",
       "items": 698,
       "section": "maintained"
     },
     "egm": {
-      "contentSha256": "9e667a8f22fdf6bf2600a011ee371bd9503f932b7f1e6ccaceb7da300511733d",
+      "contentSha256": "6f14978071adda1e0db2d0364d32a27c0127b53010943be463c08dfb8c453346",
       "items": 18,
       "section": "remaining"
     },
     "extensions": {
-      "contentSha256": "541aaa217ae6952af7850e63258fa79cd2fe8dbc2f5a0d4ae704e68682c76482",
+      "contentSha256": "6373099243b8524e045b597b3115011ab1f26fc59d755a3a09e18e32bf8e7744",
       "items": 66,
       "section": "maintained"
     },
     "gstack": {
-      "contentSha256": "725db2470e1e0f7b4a86a7596032d7d001c4b24625dffc0784339b96bad5957d",
+      "contentSha256": "30ac69bc14fa12ddc3115a10284c41571c58998c456f22a0a9ac103efab6248f",
       "items": 61,
       "section": "remaining"
     },
     "guide": {
-      "contentSha256": "e0bd9ba3c76c825c43f68dad36740df0aafeb70534791cd4dd6c3ce434d8e187",
+      "contentSha256": "b0adc21e9fb889b6fd11b98e2952705d8a67d1a172a5c6e5e96214b0b3a8a6b2",
       "items": 2,
       "section": "remaining"
     },
     "modern-web-guidance": {
-      "contentSha256": "ffe7ed0d486158e621bbbdad79ed81c7d927e1d871e9affc46be64c2e6b1451d",
+      "contentSha256": "f8b62cb9967ba72b23d3f0dbc182486bb3be73a279f9c1676e35f580e5c8fd6b",
       "items": 2,
       "section": "remaining"
     },
     "project-basics": {
-      "contentSha256": "5bced590c7239b93a833edb75699b73562700280af2bb4eb91fe323b4084ccb7",
+      "contentSha256": "e5db0a0e555525a9b9efd4dcfa0b1115a9a2fe970c3d9ad0c1846d04bdb72640",
       "items": 3,
       "section": "maintained"
     },
     "pstack": {
-      "contentSha256": "1db0dfea1b3fec78c1d534d475be72f191fb2b0b52be196e3c3799ba775d650a",
+      "contentSha256": "47357c05dff4e5ba64bced1ac6d05bb3ed9b87cfb6f97d79850ea689a6df4978",
       "items": 61,
       "section": "remaining"
     },
     "serena": {
-      "contentSha256": "66a9383472782079b21c434166797ad843fd3f1c7b8ea107a1f1e707a411a074",
+      "contentSha256": "c6fd154cf992cdd28224da09c45739ea1dd176ebc1738b48c5a44cb409903ba8",
       "items": 2,
       "section": "aiSetup"
     },
     "superpowers": {
-      "contentSha256": "96caf576295f12892caf833227f886bece1fddd902a1383cfd516cb26afadc14",
+      "contentSha256": "7efe1da7c11d6f37458f258abf4bc7f4aa0c5055a4642602420e75a8d1f11194",
       "items": 17,
       "section": "maintained"
     },
     "web-artifacts": {
-      "contentSha256": "6e472d14b2776b79632b594c547e94903f166f42e01bb394c0c5d7fc38978a93",
+      "contentSha256": "7276ca31dfef839534e00d43e2fd773495db8792d3b06dee35e9f4eb0e1db2cf",
       "items": 1,
       "section": "remaining"
     }

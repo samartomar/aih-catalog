@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "workflow-framework",
     "id": "pstack",
     "name": "pstack"
   },
@@ -10120,7 +10121,7 @@
       "userOnly": true
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",

@@ -1,5 +1,6 @@
 {
   "framework": {
+    "category": "guidance",
     "id": "modern-web-guidance",
     "name": "Google Chrome Modern Web Guidance"
   },
@@ -1919,7 +1920,7 @@
       "userOnly": false
     }
   ],
-  "schema": "urn:aihq:catalog:content:0.1.0",
+  "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
       "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
