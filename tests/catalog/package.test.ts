@@ -1,5 +1,4 @@
 import { spawnSync } from "node:child_process";
-import { createHash } from "node:crypto";
 import {
   copyFileSync,
   existsSync,
@@ -21,8 +20,6 @@ import * as source from "../../src/catalog/source.js";
 const root = resolve(import.meta.dirname, "../..");
 const manifest = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
 const ENTRY_POINTS = ["contracts", "node", "producer", "reader", "source"];
-const SCAN_TARBALL = "vendor/aihq-scan-0.0.0-dev.1.tgz";
-const SCAN_SHA256 = "828032528d6a195ca5ff6f2e6be9cf049ebc329461e1efa38d92ecff3f1d5e9e";
 
 /** The local npm CLI next to this Node; never npx. */
 function npmCli(): string {
@@ -115,24 +112,19 @@ describe("the package exposes exactly the five entry points", () => {
     expect(manifest.version).toBe("0.0.0-dev.1");
   });
 
-  it("ships no local-path dependency; development resolves Scan from the vendored tarball", () => {
+  it("ships no local-path dependency and locks Scan to its published registry release", () => {
     const shipped = { ...manifest.dependencies, ...manifest.optionalDependencies };
     for (const [name, spec] of Object.entries(shipped))
       expect(String(spec), name).not.toMatch(/^(?:file:|link:|\.|\/|git|https?:)/);
-    expect(manifest.dependencies["@aihq/scan"]).toBe("0.0.0-dev.1");
+    expect(manifest.dependencies["@aihq/scan"]).toBe("0.1.0");
     expect(manifest.bundleDependencies ?? manifest.bundledDependencies).toBeUndefined();
-    expect(manifest.devDependencies["@aihq/scan"]).toBe(`file:${SCAN_TARBALL}`);
-    const tarball = readFileSync(join(root, SCAN_TARBALL));
-    expect(createHash("sha256").update(tarball).digest("hex")).toBe(SCAN_SHA256);
-    // The documents that quote it quote this value, and no other sha256 of the tarball.
-    for (const name of ["README.md", "CONTRIBUTING.md"])
-      expect(readFileSync(join(root, name), "utf8"), name).toContain(SCAN_SHA256);
+    expect(manifest.devDependencies["@aihq/scan"]).toBeUndefined();
     const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
     const locked = lock.packages["node_modules/@aihq/scan"];
-    expect(locked.version).toBe("0.0.0-dev.1");
-    expect(locked.resolved).toBe(`file:${SCAN_TARBALL}`);
+    expect(locked.version).toBe("0.1.0");
+    expect(locked.resolved).toBe("https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz");
     expect(locked.integrity).toBe(
-      `sha512-${createHash("sha512").update(tarball).digest("base64")}`,
+      "sha512-CQsL5CgQZ10GuCvGbHdXFBWPsEYEiBlLsDALrqpw5aNBGzfx3jdSoy9JGEyafCo2a3++vjNJ/odcfi6EBSBhuw==",
     );
   });
 

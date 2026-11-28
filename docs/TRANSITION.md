@@ -63,6 +63,4 @@ reconciles the three section reports with the committed data and lists the known
   the data-commit gate requires separate matching trusted-evidence verification. Recipes are
   published once they name the admitted data commit.
   Extensions has no base recipe until its package declares its per-client routes.
-- **Scan on the registry.** Until `@aihq/scan@0.1.0` is published, consumers install the
-  vendored Scan tarball beside Catalog ([README](../README.md#install)).
 - **Publication.** The package refuses publication ([RELEASING.md](../RELEASING.md)).

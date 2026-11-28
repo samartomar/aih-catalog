@@ -10,13 +10,13 @@
 // rebuilds and compares instead of writing.
 //
 // usage: npm run port:ai-setup [-- --check]
-import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
-import { devNull, tmpdir } from "node:os";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildContent, checkContent } from "../dist/catalog/producer.js";
 import { readQualification } from "../dist/catalog/reader.js";
 import { findItems } from "../dist/catalog/source.js";
+import { readPinnedGitFiles } from "./lib/pinned-git.mjs";
 import { canonical, discoveredFile, encoder, portTool, root, sha256, shaOf } from "./lib/port.mjs";
 
 for (const arg of process.argv.slice(2))
@@ -57,69 +57,11 @@ const { out, fail, writeOrCompare } = portTool("port-ai-setup", { check });
 
 // --- Reading the pinned files --------------------------------------------------------------
 
-const gitEnv = () => {
-  const env = Object.fromEntries(
-    Object.entries(process.env).filter(([key]) => !key.startsWith("GIT_")),
-  );
-  return { ...env, GIT_CONFIG_NOSYSTEM: "1", GIT_CONFIG_GLOBAL: devNull, GIT_TERMINAL_PROMPT: "0" };
-};
-function git(cwd, args, input) {
-  const result = spawnSync(
-    "git",
-    [
-      "-c",
-      `core.hooksPath=${devNull}`,
-      "-c",
-      "core.fsmonitor=false",
-      "-c",
-      "protocol.allow=never",
-      "-c",
-      "protocol.https.allow=always",
-      ...args,
-    ],
-    { cwd, env: gitEnv(), input, maxBuffer: 256 * 1024 * 1024 },
-  );
-  if (result.status !== 0) fail(`git ${args.join(" ")}: ${String(result.stderr).slice(0, 500)}`);
-  return result.stdout;
-}
-
 /** The files under `prefixes` at the pin, with modes, sha256 and bytes, read without a checkout. */
 function pinnedFiles(name, work, prefixes) {
-  const pin = PINS[name];
-  const repo = join(work, name);
-  mkdirSync(repo);
-  git(repo, ["init", "-q", "--bare", "--template="]);
-  git(repo, [
-    "fetch",
-    "-q",
-    "--depth=1",
-    "--no-tags",
-    "--filter=blob:none",
-    pin.repository,
-    pin.commit,
-  ]);
-  const tags = String(
-    git(repo, ["ls-remote", pin.repository, `refs/tags/${pin.tag}`, `refs/tags/${pin.tag}^{}`]),
+  return readPinnedGitFiles(PINS[name], join(work, name), (path) =>
+    prefixes.some((prefix) => path === prefix || path.startsWith(prefix)),
   );
-  const tagged = tags
-    .split("\n")
-    .filter(Boolean)
-    .map((line) => line.split("\t")[0]);
-  if (!tagged.includes(pin.commit)) fail(`${name} ${pin.tag} no longer names ${pin.commit}`);
-  const listing = String(git(repo, ["ls-tree", "-r", "-z", pin.commit]))
-    .split("\0")
-    .filter(Boolean);
-  const files = [];
-  for (const line of listing) {
-    const [meta, path] = line.split("\t");
-    const [mode, type] = meta.split(" ");
-    if (type !== "blob" || !prefixes.some((prefix) => path === prefix || path.startsWith(prefix)))
-      continue;
-    if (mode !== "100644" && mode !== "100755") fail(`${name} ${path} has mode ${mode}`);
-    const bytes = new Uint8Array(git(repo, ["cat-file", "blob", `${pin.commit}:${path}`]));
-    files.push({ path, mode, sha256: sha256(bytes), bytes });
-  }
-  return files.sort((left, right) => (left.path < right.path ? -1 : 1));
 }
 
 const fileOf = (files, path) => files.find((file) => file.path === path) ?? fail(`missing ${path}`);

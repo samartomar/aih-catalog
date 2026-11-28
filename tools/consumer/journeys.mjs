@@ -5,7 +5,7 @@
  * installed package's public entry points and `@aihq/scan/contracts`.
  *
  * Every row names its basis: `fixture` (files the journey writes, or pinned upstream fixture
- * bytes), `candidate-data` (the committed data/ at the packed commit; admission is external)
+ * bytes), `registry` (public npm install), `candidate-data` (committed data/ at the packed commit)
  * or `upstream` (real bytes at the recorded pins, fetched only with --network). None of them
  * establishes native client support, a real qualification or accepted production data.
  */
@@ -298,7 +298,7 @@ function superpowersRecipe(routes, extra = {}) {
       "upstream: each plugin step's scan key is the pinned plugin folder's",
       async () => {
         const record = content("superpowers").plugins.find((entry) => entry.path === "/");
-        const upstream = files("upstream/superpowers");
+        const upstream = files(prepared.sourceFolders.superpowers.superpowers);
         const recorded = new Set(record.files.map((file) => file.sourcePath));
         const key = await scanKeyOf(
           upstream
@@ -512,7 +512,7 @@ const draft = (id) =>
     bytes: file.bytes,
   }));
   const upstreamPlan = network
-    ? files("upstream/ecc").map((file) => ({
+    ? files(prepared.sourceFolders.ecc.ecc).map((file) => ({
         sourceId: "ecc",
         sourcePath: file.path,
         bytes: file.bytes,
@@ -1682,7 +1682,7 @@ function qualifiedFixtures(frozen, trio) {
       async () => {
         const ecc = content("ecc");
         const all = [
-          ...files("upstream/ecc", "ecc"),
+          ...files(prepared.sourceFolders.ecc.ecc, "ecc"),
           ...files("data/ecc/generated", "ecc-generated"),
         ];
         const checked = await checkContent(ecc, all);
@@ -2398,6 +2398,74 @@ const regression = (id, title, basis) => journey(id, title, basis);
   regressions.push(r.finish());
 }
 
+{
+  const r = regression("released-scan", "The packed Catalog installs released Scan", "registry");
+  await r.check("the consumer receives Scan 0.1.0 from the public registry", () => {
+    const lock = JSON.parse(readFileSync(join(process.cwd(), "package-lock.json"), "utf8"));
+    const installed = lock.packages["node_modules/@aihq/scan"];
+    assert.equal(installed.version, "0.1.0");
+    assert.equal(installed.resolved, "https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz");
+    assert.equal(lock.packages[""].dependencies["@aihq/scan"], undefined);
+    assert.equal(lock.packages["node_modules/@aihq/catalog"].dependencies["@aihq/scan"], "0.1.0");
+    const manifest = JSON.parse(
+      readFileSync(join(process.cwd(), "node_modules/@aihq/scan/package.json"), "utf8"),
+    );
+    assert.equal(manifest.version, "0.1.0");
+  });
+  regressions.push(r.finish());
+}
+
+if (network) {
+  const r = regression(
+    "scan-key-inventory",
+    "Released Scan reproduces the committed Catalog key inventory",
+    "upstream",
+  );
+  const keys = new Set();
+  for (const framework of readdirSync(join(inputs, "data"), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== "qualifications")
+    .map((entry) => entry.name)
+    .sort())
+    await r.check(
+      `${framework}: re-derive every recorded key from its files and modes`,
+      async () => {
+        const document = content(framework);
+        const folders = prepared.sourceFolders?.[framework];
+        assert.ok(folders, `${framework}: sources were not prepared`);
+        const supplied = Object.entries(folders).flatMap(([sourceId, path]) => [
+          ...files(path, sourceId),
+          ...(prepared.specialFiles[path] ?? []).map((file) => ({ ...file, sourceId })),
+        ]);
+        const byFile = new Map(supplied.map((file) => [`${file.sourceId}/${file.path}`, file]));
+        for (const item of document.items) {
+          for (const file of [
+            ...item.files,
+            ...Object.values(item.editions ?? {}).flatMap((edition) => edition.files),
+          ]) {
+            assert.equal(
+              byFile.get(`${file.sourceId}/${file.sourcePath}`)?.mode,
+              file.executable ? "100755" : "100644",
+              `${item.id}: ${file.sourceId}/${file.sourcePath} mode`,
+            );
+          }
+        }
+        const checked = await checkContent(document, supplied);
+        assert.equal(checked.status, "ok", JSON.stringify(checked).slice(0, 800));
+        for (const part of [
+          ...document.items.flatMap((item) => [item, ...Object.values(item.editions ?? {})]),
+          ...(document.bundles ?? []),
+          ...(document.plugins ?? []),
+        ]) {
+          if (part.scanKey) keys.add(part.scanKey);
+          if (part.folderScanKey) keys.add(part.folderScanKey);
+        }
+      },
+    );
+  r.note(`${keys.size} distinct Scan keys across items, editions, bundles and plugin folders`);
+  r.note(`Sorted Scan key inventory sha256 ${sha([...keys].sort().join("\n"))}`);
+  regressions.push(r.finish());
+}
+
 // What this replay cannot establish.
 missingProof.push(
   "Native use: no client loaded any planned layout; plugin presence checks stay none.",
@@ -2405,11 +2473,10 @@ missingProof.push(
   "This packed-consumer check does not verify production scan admission; separate matching trusted-evidence verification is required.",
   "Recipe publication: no recipe is published with a real data commit; the journeys write their recipes and use the drafted ones in the port report.",
   "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists.",
-  "Registry install: @aihq/scan 0.0.0-dev.1 is not on the npm registry; consumers install the vendored tarball.",
   ...(network
     ? []
     : [
-        "Upstream bytes: run with --network to re-derive ECC's scan keys and Superpowers' plugin key from the real pins.",
+        "Upstream bytes: run with --network to re-derive the complete Catalog Scan key inventory from the real pins.",
       ]),
 );
 

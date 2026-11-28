@@ -135,14 +135,11 @@ item one disposition and lists the known limits.
 
 ## Install
 
-Catalog needs Node `>=26.12.1 <27`. Its one runtime dependency besides `yaml` is
-`@aihq/scan@0.0.0-dev.1`, which is not on the npm registry yet. Until it is, install the Scan
-tarball kept in this repository (`vendor/aihq-scan-0.0.0-dev.1.tgz`, sha256
-`828032528d6a195ca5ff6f2e6be9cf049ebc329461e1efa38d92ecff3f1d5e9e`) together with a Catalog
-tarball you built:
+Catalog needs Node `>=26.12.1 <27` and npm `>=11.20.0`. Installing a Catalog tarball fetches
+the exact `@aihq/scan@0.1.0` release and other dependencies from the npm registry.
 
 ```sh
-npm install --ignore-scripts ./aihq-scan-0.0.0-dev.1.tgz ./aihq-catalog-0.0.0-dev.1.tgz
+npm install --ignore-scripts ./aihq-catalog-0.0.0-dev.1.tgz
 ```
 
 Catalog uses only `scanKeyOf` from `@aihq/scan/contracts`, so content scan keys and Scan's

@@ -1,24 +1,24 @@
 #!/usr/bin/env node
 /**
  * Packed public-consumer validation: packs this checkout with `npm pack`, installs the exact
- * tarball beside the vendored Scan tarball into a disposable consumer outside the repository,
+ * tarball into a disposable consumer outside the repository with its registry dependencies,
  * and replays the fifteen acceptance journeys and the consumer regressions there, importing
- * only the package's public entry points.
+ * only the packages' public entry points.
  *
  *   npm run check:consumer                 replay and print the results (exit 1 on a failure)
  *   npm run check:consumer -- --write      also write validation/packed-consumer.json
- *   npm run check:consumer -- --network    also fetch the real upstream pins (scan-key checks)
+ *   npm run check:consumer -- --network    also re-derive all Scan keys from the pinned sources
  *   npm run check:consumer -- --keep       keep the disposable consumer and print its folder
  *
- * Inputs reach the consumer only through the package's own `fetchSource`, from this
- * repository's Git history at the packed commit. The journeys run under Node's permission
+ * Catalog data and fixtures reach the consumer through `fetchSource` from Git history at
+ * the packed commit. The journeys run under Node's permission
  * model: no child process, no worker, no network, and writes only inside the consumer's work
  * folder. `--write` refuses a dirty checkout, so the recorded commit is the packed source.
  *
  * Each row is `passed`, `failed` (exit 1), `open` (a recorded gap against the journey's
  * expected result, with its reason; it fails once it starts passing so the record is updated)
  * or `pending` (proof this replay cannot give, such as a real qualification). Each names its
- * basis: fixture, committed candidate data or real upstream bytes. None of them establishes
+ * basis: fixture, registry, committed candidate data or real upstream bytes. None establishes
  * native client support, a real qualification or accepted production data.
  */
 import { spawnSync } from "node:child_process";
@@ -54,7 +54,6 @@ const args = new Set(process.argv.slice(2));
 for (const arg of args)
   if (!["--write", "--network", "--keep"].includes(arg)) fail(`unknown option ${arg}`);
 const RESULTS = "validation/packed-consumer.json";
-const SCAN_TARBALL = "vendor/aihq-scan-0.0.0-dev.1.tgz";
 
 if (Number(process.versions.node.split(".")[0]) !== 26)
   fail(`Node 26 is required (running ${process.versions.node})`);
@@ -127,33 +126,46 @@ try {
   const tarballBytes = readFileSync(tarball);
   const integrity = `sha512-${createHash("sha512").update(tarballBytes).digest("base64")}`;
   if (integrity !== packed.integrity) fail("npm's reported integrity differs from the tarball");
-  const scanBytes = readFileSync(join(root, SCAN_TARBALL));
-
-  // A consumer outside the repository: its own package.json, a lock seeded with only the
-  // exact runtime artifacts the tarballs declare (so the install works offline from npm's
-  // cache), plus the JSON Schema validator a consumer would use for the published schemas.
+  // A consumer outside the repository with a fresh npm cache. Catalog's manifest is what
+  // brings in Scan. Ajv validates the published schemas in the journeys.
   const consumer = join(work, "consumer");
-  seedConsumer(consumer);
+  mkdirSync(consumer);
+  const manifest = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
+  writeFileSync(
+    join(consumer, "package.json"),
+    JSON.stringify({
+      name: "aih-catalog-packed-consumer",
+      private: true,
+      type: "module",
+      dependencies: { ajv: manifest.devDependencies.ajv },
+    }),
+  );
   cpSync(tarball, join(consumer, "aihq-catalog.tgz"));
-  cpSync(join(root, SCAN_TARBALL), join(consumer, "aihq-scan.tgz"));
   run(
     process.execPath,
     [
       npm,
       "install",
       "--ignore-scripts",
-      "--offline",
       "--no-audit",
       "--no-fund",
-      "./aihq-scan.tgz",
+      "--registry=https://registry.npmjs.org",
+      `--cache=${join(work, "npm-cache")}`,
       "./aihq-catalog.tgz",
     ],
     { cwd: consumer },
   );
+  const installed = JSON.parse(readFileSync(join(consumer, "package-lock.json"), "utf8"));
+  const scan = installed.packages["node_modules/@aihq/scan"];
+  const locked = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
+  if (scan?.integrity !== locked.packages["node_modules/@aihq/scan"].integrity)
+    fail("the consumer's Scan integrity differs from the Catalog lockfile");
   const scenario = join(consumer, "scenario");
   cpSync(join(root, "tools", "consumer"), scenario, { recursive: true });
+  mkdirSync(join(consumer, "lib"));
+  cpSync(join(root, "tools", "lib", "pinned-git.mjs"), join(consumer, "lib", "pinned-git.mjs"));
 
-  // Phase 1 (may spawn git through the package's own fetchSource): acquire the inputs.
+  // Phase 1 acquires inputs at their Git pins before the confined replay.
   const inputs = join(consumer, "inputs");
   const prepared = JSON.parse(
     run(process.execPath, [join(scenario, "prepare.mjs")], {
@@ -203,7 +215,11 @@ try {
       bytes: tarballBytes.length,
       entries: packed.entryCount,
     },
-    scan: { package: "@aihq/scan@0.0.0-dev.1", sha256: sha256(scanBytes) },
+    scan: {
+      package: `@aihq/scan@${scan.version}`,
+      resolved: scan.resolved,
+      integrity: scan.integrity,
+    },
     runtime: { node: process.versions.node, npm: run(process.execPath, [npm, "--version"]).trim() },
     inputs: {
       ...prepared.identity,
@@ -218,6 +234,7 @@ try {
     network: args.has("--network"),
     basis: {
       fixture: "synthetic files written by the journey, or pinned upstream fixture bytes",
+      registry: "public npm registry dependencies installed with a fresh cache",
       "candidate-data":
         "committed data/ at the packed commit: unadmitted candidate data, not trusted production data",
       upstream: "real upstream bytes fetched at the recorded pins (--network only)",
@@ -271,43 +288,6 @@ try {
   process.exitCode = failed.length > 0 ? 1 : 0;
 } finally {
   if (!keep) rmSync(work, { recursive: true, force: true });
-}
-
-function seedConsumer(consumer) {
-  const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
-  if (lock.lockfileVersion !== 3) fail("the consumer seed requires the committed v3 lock");
-  const manifest = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
-  const scanManifest = JSON.parse(
-    run("tar", ["-xOzf", join(root, SCAN_TARBALL), "package/package.json"]),
-  );
-  const wanted = [
-    ...Object.keys(manifest.dependencies).filter((name) => name !== "@aihq/scan"),
-    ...Object.keys(scanManifest.dependencies ?? {}),
-    "ajv",
-  ];
-  const packages = {};
-  const visit = (name) => {
-    const key = `node_modules/${name}`;
-    if (packages[key]) return;
-    const entry = lock.packages[key];
-    if (!entry?.resolved?.startsWith("https://")) fail(`no registry lock entry for ${name}`);
-    const { dev: _dev, devOptional: _devOptional, ...kept } = entry;
-    packages[key] = kept;
-    for (const dependency of Object.keys(entry.dependencies ?? {})) visit(dependency);
-  };
-  for (const name of wanted) visit(name);
-  const identity = { name: "aih-catalog-packed-consumer", version: "0.0.0" };
-  const dependencies = { ajv: lock.packages["node_modules/ajv"].version };
-  mkdirSync(consumer, { recursive: true });
-  writeFileSync(
-    join(consumer, "package.json"),
-    `${JSON.stringify({ ...identity, private: true, type: "module", dependencies }, null, 2)}\n`,
-  );
-  packages[""] = { ...identity, dependencies };
-  writeFileSync(
-    join(consumer, "package-lock.json"),
-    `${JSON.stringify({ ...identity, lockfileVersion: 3, requires: true, packages }, null, 2)}\n`,
-  );
 }
 
 function printTable(results) {
