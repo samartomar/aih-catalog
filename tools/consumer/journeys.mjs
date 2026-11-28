@@ -1777,7 +1777,7 @@ function commonFolder(paths, kind) {
 {
   const j = journey(
     15,
-    "Exports: five entry points, five schemas, ten fixtures; nothing removed is importable",
+    "Exports: five entry points, versioned schemas and fixtures; nothing removed is importable",
     "fixture",
   );
   const require = createRequire(join(process.cwd(), "package.json"));
@@ -1848,19 +1848,26 @@ function commonFolder(paths, kind) {
         assert.ok(!removed.includes(key) && !key.startsWith("compareRelease"), `${name}.${key}`);
   });
   await j.check(
-    "/contracts gives exactly five schemas and ten fixtures; valid ones read ok, invalid ones invalid",
+    "/contracts gives a valid and invalid fixture for every supported format version",
     () => {
-      const names = ["content", "qualification", "recipe", "source-link", "tool-profile"];
+      const names = [
+        "content",
+        "content-0.2.0",
+        "qualification",
+        "recipe",
+        "source-link",
+        "tool-profile",
+      ];
       assert.deepEqual(Object.keys(contracts.schemas).sort(), names);
       assert.deepEqual(
         Object.keys(contracts.fixtures).sort(),
-        names.flatMap((name) => [`${name}-invalid`, `${name}-valid`]),
+        names.flatMap((name) => [`${name}-invalid`, `${name}-valid`]).sort(),
       );
       const Ajv2020 = require("ajv/dist/2020.js").default;
       const ajv = new Ajv2020({ allErrors: true, strictTypes: false });
       const readAs = (name, body) => {
         const bytes = encoder.encode(body);
-        if (name === "content") return readContent(bytes).status;
+        if (name === "content" || name === "content-0.2.0") return readContent(bytes).status;
         if (name === "tool-profile") return reader.readToolProfile(bytes).status;
         if (name === "qualification") return readQualification(bytes).status;
         if (name === "recipe") return readRecipe(canonical(ctx.plugin), bytes).status;
@@ -1868,7 +1875,12 @@ function commonFolder(paths, kind) {
       };
       for (const name of names) {
         const schema = contracts.schemas[name];
-        assert.equal(schema.$id, `urn:aihq:catalog:${name}:0.1.0`);
+        assert.equal(
+          schema.$id,
+          name === "content-0.2.0"
+            ? "urn:aihq:catalog:content:0.2.0"
+            : `urn:aihq:catalog:${name}:0.1.0`,
+        );
         const validate = ajv.compile(schema);
         assert.equal(readAs(name, contracts.fixtures[`${name}-valid`]), "ok", `${name}-valid`);
         assert.ok(
@@ -1909,14 +1921,23 @@ function commonFolder(paths, kind) {
       ]);
       const Ajv2020 = require("ajv/dist/2020.js").default;
       const ajv = new Ajv2020({ allErrors: true, strictTypes: false });
-      const contentSchema = ajv.compile(contracts.schemas.content);
+      const contentSchemas = new Map(
+        [contracts.schemas.content, contracts.schemas["content-0.2.0"]].map((schema) => [
+          schema.$id,
+          ajv.compile(schema),
+        ]),
+      );
       for (const framework of readdirSync(join(inputs, "data")).filter(
         (name) => name !== "qualifications",
-      ))
+      )) {
+        const document = json(`data/${framework}/content.json`);
+        const contentSchema = contentSchemas.get(document.schema);
+        assert.ok(contentSchema, `${framework}: unknown schema ${document.schema}`);
         assert.ok(
-          contentSchema(json(`data/${framework}/content.json`)),
+          contentSchema(document),
           `${framework}: ${JSON.stringify(contentSchema.errors?.slice(0, 2))}`,
         );
+      }
       const qualificationSchema = ajv.compile(contracts.schemas.qualification);
       for (const name of qualificationFiles)
         assert.ok(qualificationSchema(json(`data/qualifications/${name}`)), name);
@@ -1931,6 +1952,76 @@ function commonFolder(paths, kind) {
 // =============================================================================================
 // Consumer regressions, each through the packed public exports.
 const regression = (id, title, basis) => journey(id, title, basis);
+{
+  const r = regression(
+    "collection-category",
+    "The packed producer and reader preserve collection Category and item identities",
+    "fixture",
+  );
+  await r.check(
+    "only the framework metadata changes when Category is assigned or changed",
+    async () => {
+      const root = writeTree(join(work, "category-fixture"), OWN_FOLDER);
+      const read = readLocalSource(root);
+      assert.equal(read.status, "ok");
+      const found = findItems(read.files, { framework: "category-fixture" });
+      const framework = { id: "category-fixture", name: "Collection" };
+      const legacy = await buildContent(read.source, read.files, found.items, { framework });
+      assert.equal(legacy.status, "ok");
+      assert.equal(legacy.content.schema, "urn:aihq:catalog:content:0.1.0");
+      assert.deepEqual(readContent(legacy.bytes).content?.framework, framework);
+      assert.ok(legacy.content.items.some((item) => item.scanKey));
+      for (const category of ["workflow-framework", "guidance", "domain-skills", "ai-setup"]) {
+        const categorized = await buildContent(read.source, read.files, found.items, {
+          framework: { ...framework, category },
+        });
+        assert.equal(categorized.status, "ok");
+        const parsed = readContent(categorized.bytes);
+        assert.equal(parsed.status, "ok");
+        assert.deepEqual(parsed.content, {
+          ...legacy.content,
+          schema: "urn:aihq:catalog:content:0.2.0",
+          framework: { ...framework, category },
+        });
+      }
+    },
+  );
+  await r.check(
+    "older and new documents can omit Category, and unknown input stays explicit",
+    async () => {
+      const existing = JSON.parse(contracts.fixtures["content-valid"]);
+      const current = { ...existing, schema: "urn:aihq:catalog:content:0.2.0" };
+      const parsed = readContent(canonical(current));
+      assert.equal(parsed.status, "ok");
+      assert.deepEqual(parsed.content.framework, existing.framework);
+      const categorized = { ...existing.framework, category: "guidance" };
+      assert.equal(
+        readContent(canonical({ ...existing, framework: categorized })).status,
+        "invalid",
+      );
+      assert.equal(
+        readContent(canonical({ ...current, framework: { ...categorized, category: null } }))
+          .status,
+        "invalid",
+      );
+      assert.equal(
+        readContent(canonical({ ...current, framework: { ...categorized, extra: true } })).status,
+        "invalid",
+      );
+      const schema = "urn:aihq:catalog:content:0.3.0";
+      assert.deepEqual(readContent(canonical({ ...current, schema })), {
+        status: "unsupported-version",
+        schema,
+      });
+      const invalid = await buildContent({ kind: "authored" }, [], [], {
+        framework: { ...categorized, category: "uncategorized" },
+      });
+      assert.equal(invalid.status, "invalid");
+      assert.ok(invalid.problems.some(({ path }) => path === "/framework/category"));
+    },
+  );
+  regressions.push(r.finish());
+}
 {
   const r = regression(
     "contextual-availability",
@@ -2185,6 +2276,7 @@ const regression = (id, title, basis) => journey(id, title, basis);
     assert.deepEqual(contracts.formats, {
       ...contracts.formats,
       content: "urn:aihq:catalog:content:0.1.0",
+      contentV020: "urn:aihq:catalog:content:0.2.0",
       toolProfile: "urn:aihq:catalog:tool-profile:0.1.0",
       recipe: "urn:aihq:catalog:recipe:0.1.0",
       qualification: "urn:aihq:catalog:qualification:0.1.0",

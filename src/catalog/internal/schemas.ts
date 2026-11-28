@@ -1,5 +1,5 @@
 /**
- * The five published JSON Schemas (draft 2020-12), one per format. They describe the shape
+ * The published JSON Schemas (draft 2020-12), one per format version. They describe the shape
  * the readers admit; the readers also check what a schema cannot express (recomputed digests,
  * sorted and unique lists, cross-references between fields and canonical bytes), so a document
  * that conforms can still read `invalid`. Patterns are the readers' own expressions. Pure data.
@@ -7,9 +7,12 @@
 
 import { PRIOR } from "./ai-setup.js";
 import {
+  CATEGORIZED_CONTENT_FORMAT,
+  CONTENT_FORMAT,
   DATE,
   EXACT_VERSION,
   FRAMEWORK_ID,
+  frameworkCategories,
   ID_SEGMENT,
   INPUT_NAME,
   INSTALL_NAME,
@@ -242,23 +245,27 @@ const REQUIRED_BY_KIND: Readonly<Record<string, readonly string[]>> = {
   "ai-setup": ["aiSetup"],
 };
 
-const content: Schema = {
-  $schema: DRAFT,
-  $id: "urn:aihq:catalog:content:0.1.0",
-  title: "Catalog content",
-  description:
-    "One framework's sources, items, runtime bundles and recorded plugin folders, at exact pins.",
-  ...record(
+const contentRecord = (format: string, framework: Schema) =>
+  record(
     {
-      schema: constant("urn:aihq:catalog:content:0.1.0"),
-      framework: record({ id: ref("frameworkId"), name: text(200) }),
+      schema: constant(format),
+      framework,
       sources: list(ref("source")),
       items: list(ref("item")),
       bundles: list(ref("bundle")),
       plugins: list(ref("plugin")),
     },
     ["schema", "framework", "sources", "items"],
-  ),
+  );
+const frameworkFields = { id: ref("frameworkId"), name: text(200) };
+
+const content: Schema = {
+  $schema: DRAFT,
+  $id: CONTENT_FORMAT,
+  title: "Catalog content",
+  description:
+    "One framework's sources, items, runtime bundles and recorded plugin folders, at exact pins.",
+  ...contentRecord(CONTENT_FORMAT, record(frameworkFields)),
   $defs: {
     ...shared,
     scanKey: pattern(SCAN_KEY),
@@ -902,6 +909,14 @@ const sourceLink: Schema = {
 export const schemaDocuments = {
   "source-link": sourceLink,
   content,
+  "content-0.2.0": {
+    ...content,
+    $id: CATEGORIZED_CONTENT_FORMAT,
+    ...contentRecord(
+      CATEGORIZED_CONTENT_FORMAT,
+      record({ ...frameworkFields, category: choice(...frameworkCategories) }, ["id", "name"]),
+    ),
+  },
   "tool-profile": toolProfile,
   recipe,
   qualification,

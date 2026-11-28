@@ -14,9 +14,12 @@ profile's own `version`, and plans record the profile versions they used.
 
 ## Formats
 
-Each format names itself in `schema` as `urn:aihq:catalog:<name>:0.1.0`. A reader accepts
+Each format names itself in `schema` as `urn:aihq:catalog:<name>:<version>`. A reader accepts
 only the versions it implements and returns `unsupported-version` for another version of its
 own format; it never ignores fields it does not know. A format change publishes its new
 schema and fixtures together with the reader that reads it.
+
+The content reader accepts 0.1.0 and 0.2.0. The producer writes 0.2.0 when the framework
+has a [Category](CONTRACTS.md#content), and 0.1.0 otherwise.
 
 The package carries the temporary prerelease version 0.0.0-dev.1 until 0.1.0, its first release, is adopted ([RELEASING.md](RELEASING.md)).

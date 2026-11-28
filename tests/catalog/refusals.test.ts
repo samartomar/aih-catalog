@@ -253,10 +253,10 @@ describe("changed bytes", () => {
     expect(
       readContent(
         new TextEncoder().encode(
-          text.replace("urn:aihq:catalog:content:0.1.0", "urn:aihq:catalog:content:0.2.0"),
+          text.replace("urn:aihq:catalog:content:0.1.0", "urn:aihq:catalog:content:0.3.0"),
         ),
       ),
-    ).toEqual({ status: "unsupported-version", schema: "urn:aihq:catalog:content:0.2.0" });
+    ).toEqual({ status: "unsupported-version", schema: "urn:aihq:catalog:content:0.3.0" });
   });
 });
 

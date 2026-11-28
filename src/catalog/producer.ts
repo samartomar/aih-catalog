@@ -27,6 +27,7 @@ import {
   type Edition,
   type FetchedSource,
   FRAMEWORK_ID,
+  type Framework,
   ID_SEGMENT,
   INPUT_NAME,
   INSTALL_NAME,
@@ -836,7 +837,7 @@ export async function buildContent(
   files: readonly SourceFile[],
   items: readonly DiscoveredItem[],
   options: {
-    readonly framework: string | { readonly id: string; readonly name: string };
+    readonly framework: string | Framework;
     readonly sourceId?: string;
     /**
      * Folders of the source (`/` for all of it) to record as upstream plugin folders, each
@@ -982,9 +983,10 @@ export async function buildContent(
     }
   if (problems.length > 0) return { status: "invalid", problems };
   if (generated.length > 0) sources.push({ id: generatedId, kind: "authored", notices: [] });
+  const { id, name, category } = framework;
   const content: Content = {
-    schema: formats.content,
-    framework: { id: framework.id, name: framework.name },
+    schema: category === undefined ? formats.content : formats.contentV020,
+    framework: { id, name, ...(category === undefined ? {} : { category }) },
     sources,
     items: built.sort((left, right) => compareCodeUnits(left.id, right.id)),
     ...(bundles.size > 0

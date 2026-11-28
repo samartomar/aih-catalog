@@ -159,9 +159,27 @@ export interface PluginFolder {
   readonly folderScanKey?: string;
 }
 
+export const CONTENT_FORMAT = "urn:aihq:catalog:content:0.1.0";
+export const CATEGORIZED_CONTENT_FORMAT = "urn:aihq:catalog:content:0.2.0";
+
+/** The primary purpose an author assigns to a collection. */
+export const frameworkCategories = Object.freeze([
+  "workflow-framework",
+  "guidance",
+  "domain-skills",
+  "ai-setup",
+] as const);
+export type FrameworkCategory = (typeof frameworkCategories)[number];
+
+export interface Framework {
+  readonly id: string;
+  readonly name: string;
+  readonly category?: FrameworkCategory;
+}
+
 export interface Content {
   readonly schema: string;
-  readonly framework: { readonly id: string; readonly name: string };
+  readonly framework: Framework;
   readonly sources: readonly ContentSource[];
   readonly items: readonly Item[];
   readonly bundles?: readonly Bundle[];

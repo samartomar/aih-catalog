@@ -1,16 +1,17 @@
 /**
- * The ten published fixtures: one valid and one invalid document per schema, as the exact
+ * The published fixtures: one valid and one invalid document per schema, as the exact
  * canonical text a reader admits. Each valid fixture reads `ok` and conforms to its schema;
  * each invalid one reads `invalid` and does not conform. Pure data.
  */
 import { canonicalDocument } from "./json.js";
+import { CATEGORIZED_CONTENT_FORMAT, CONTENT_FORMAT } from "./model.js";
 
 const EXAMPLE_REPOSITORY = "https://github.com/example-org/example-skills";
 const EXAMPLE_COMMIT = "0123456789abcdef0123456789abcdef01234567";
 
 /** Built by `buildContent` from a three-file Git source: a skill, a rule and a licence. */
 const content = {
-  schema: "urn:aihq:catalog:content:0.1.0",
+  schema: CONTENT_FORMAT,
   framework: { id: "example", name: "Example skills" },
   sources: [
     {
@@ -192,6 +193,11 @@ const sourceLink = {
 };
 
 const [rule, skill] = content.items;
+const categorizedContent = {
+  ...content,
+  schema: CATEGORIZED_CONTENT_FORMAT,
+  framework: { ...content.framework, category: "domain-skills" },
+};
 
 export const fixtureTexts = {
   "content-valid": canonicalDocument(content),
@@ -199,6 +205,11 @@ export const fixtureTexts = {
   "content-invalid": canonicalDocument({
     ...content,
     items: [rule, { ...skill, name: "Review Notes" }],
+  }),
+  "content-0.2.0-valid": canonicalDocument(categorizedContent),
+  "content-0.2.0-invalid": canonicalDocument({
+    ...categorizedContent,
+    framework: { ...categorizedContent.framework, category: "uncategorized" },
   }),
   "qualification-valid": canonicalDocument(qualification),
   /** Source archives describe build inputs; they cannot replace installed closure wheels. */
