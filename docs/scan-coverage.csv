@@ -27,6 +27,8 @@
 "Anthropic skills","domain-skills","document-skills","Full plugin folder","anthropic.plugin.document-skills:full-folder","git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925","Published","Partial only"
 "Anthropic skills","domain-skills","example-skills","Plugin","anthropic.plugin.example-skills","git-sha1:b6558596b06c5a9cd33f8d4a21669b228d869eb3","Published","Partial only"
 "Anthropic skills","domain-skills","example-skills","Full plugin folder","anthropic.plugin.example-skills:full-folder","git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925","Published","Partial only"
+"Archify","domain-skills","archify","Skill","archify.skill.archify","git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5","Published","Partial only"
+"Archify","domain-skills","archify-pr","Skill","archify.skill.archify-pr","git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef","Published","Partial only"
 "codebase-memory-mcp","ai-setup","codebase-memory-mcp","AI setup","cbm.ai-setup.codebase-memory-mcp","","See qualifications",""
 "codebase-memory-mcp","ai-setup","codebase-memory-mcp","MCP server","cbm.mcp.codebase-memory-mcp","git-sha1:25f74e538b311cae9659e3535c8873676ca7d768","Published","Complete"
 "Context7","ai-setup","context7","MCP server","context7.mcp.context7","git-sha1:e4ee8cb1296ad00a9cbbdc5cf6c675b8a6cd1e55","Published","Complete"
