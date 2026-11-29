@@ -630,6 +630,14 @@
       "kind": "skill"
     },
     {
+      "item": "archify.skill.archify",
+      "kind": "skill"
+    },
+    {
+      "item": "archify.skill.archify-pr",
+      "kind": "skill"
+    },
+    {
       "item": "openspec.skill.openspec",
       "kind": "skill"
     },
@@ -714,6 +722,7 @@
   },
   "contentItems": {
     "anthropic": 18,
+    "archify": 2,
     "context7": 2,
     "egm": 18,
     "gstack": 61,
@@ -726,11 +735,11 @@
     "web-artifacts": 1
   },
   "counts": {
-    "contentItems": 188,
+    "contentItems": 190,
     "dropped": 22,
     "earlierItems": 96,
     "mapped": 69,
-    "newItems": 172,
+    "newItems": 174,
     "notice": 3,
     "split": 2,
     "upstreamOnly": 1
@@ -2901,6 +2910,7 @@
     "egm",
     "hyperframes",
     "impeccable",
+    "archify",
     "openspec",
     "context7"
   ],
@@ -3022,25 +3032,7 @@
   ],
   "offerings": {
     "archify": {
-      "assessmentReceipts": {
-        "reviewedParser": "972ac45b36dcc8bf067c482721d6f629ed635c778327979af05c767356048dd4",
-        "standard": "2edfda157df3ece0aa7301e3e8128d5b6afa92901d7216a926131c116f92d59c"
-      },
       "category": "domain-skills",
-      "disposition": "deferred",
-      "evaluatedItems": [
-        {
-          "id": "archify.skill.archify",
-          "scanKey": "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5"
-        },
-        {
-          "dependencies": [
-            "archify.skill.archify"
-          ],
-          "id": "archify.skill.archify-pr",
-          "scanKey": "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef"
-        }
-      ],
       "licence": "Apache-2.0 with MIT and third-party notices",
       "name": "Archify",
       "omitted": {
@@ -3051,7 +3043,7 @@
         "archify/",
         "archify-pr/"
       ],
-      "reason": "Both supported assessments of Archify core reached released Scan's 10-minute limit. Missing detector output is ineligible for trusted partial intake. The PR skill requires core's runtime and is deferred with it.",
+      "route": "items",
       "setup": "Choose core Archify with the PR companion. Preserve the sibling skill layout and use a client with Node.js for the bundled renderer and validator."
     },
     "context7": {
@@ -3125,6 +3117,10 @@
   },
   "pathReferences": {
     "anthropic": {
+      "items": 0,
+      "references": 0
+    },
+    "archify": {
       "items": 0,
       "references": 0
     },
