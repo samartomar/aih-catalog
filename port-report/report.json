@@ -116,6 +116,11 @@
       "items": 18,
       "section": "remaining"
     },
+    "archify": {
+      "contentSha256": "51dee07032cddf969770f8aae650fc506052ab4bb587e51784426bdffdc23339",
+      "items": 2,
+      "section": "remaining"
+    },
     "cbm": {
       "contentSha256": "6152f18418ae0567e108adac0a6872dcec144728b4ac4eb0afe220d3054f0d4d",
       "items": 2,
@@ -299,6 +304,20 @@
   ],
   "refresh": {
     "added": [
+      {
+        "behaviourSha256": "d41089212bbbdaa1acc54dcd0e223833e8ccf859bc9410d12b656d68ba8cba17",
+        "contentSha256": "1fbbb57d64454ed2825cc45fad010f594cf850133bfde455c276d82968e4756b",
+        "kind": "skill",
+        "reference": "archify.skill.archify",
+        "scanKey": "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5"
+      },
+      {
+        "behaviourSha256": "414ab8ecce6b834e2262d156cd5ef7e2a7094eea53ea04baa2cc1a2ac27850d6",
+        "contentSha256": "7cb0fb3cefc447dde2132d46caea9377d9b68cca62e3987d0790f3cea4456eb7",
+        "kind": "skill",
+        "reference": "archify.skill.archify-pr",
+        "scanKey": "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef"
+      },
       {
         "behaviourSha256": "46d730b24ddbba39e8f0664b8b5d430687aac1a45d420593d51813f72a70a980",
         "contentSha256": "368d449b5af75c25dd8853cfe1ec23a1f25548e79f712ab4494c05dcda892313",
@@ -790,6 +809,7 @@
     "removed": [],
     "reused": {
       "anthropic": 28,
+      "archify": 0,
       "cbm": 1,
       "context7": 0,
       "crg": 2,
@@ -838,13 +858,13 @@
     },
     "remaining": {
       "path": "port-report/remaining.json",
-      "sha256": "f7a35d638146e1adc0e68421767096fe061b77c66d21dc303664190f9bf835fe"
+      "sha256": "1dbc08465c0cb08f3e8a2cf8c4517a124211fcabb7e29d021827a4db0d339f29"
     }
   },
   "totals": {
     "draftRecipes": 11,
-    "frameworks": 18,
-    "items": 987,
+    "frameworks": 19,
+    "items": 989,
     "qualifications": 13
   }
 }

@@ -118,30 +118,6 @@ const facts = {
   },
 };
 
-export const deferredOfferings = {
-  archify: {
-    ...facts.archify,
-    disposition: "deferred",
-    reason:
-      "Both supported assessments of Archify core reached released Scan's 10-minute limit. Missing detector output is ineligible for trusted partial intake. The PR skill requires core's runtime and is deferred with it.",
-    evaluatedItems: [
-      {
-        id: "archify.skill.archify",
-        scanKey: "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5",
-      },
-      {
-        id: "archify.skill.archify-pr",
-        scanKey: "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef",
-        dependencies: ["archify.skill.archify"],
-      },
-    ],
-    assessmentReceipts: {
-      standard: "2edfda157df3ece0aa7301e3e8128d5b6afa92901d7216a926131c116f92d59c",
-      reviewedParser: "972ac45b36dcc8bf067c482721d6f629ed635c778327979af05c767356048dd4",
-    },
-  },
-};
-
 const licenceHash = "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8";
 function hyperframesNotice(items) {
   const id = "hyperframes-license";
@@ -166,9 +142,12 @@ function scopedSource(fetched, id, subpath) {
   return { id, source: { ...fetched.source, subpath }, files };
 }
 
-function rootNotices(fetched, id, items) {
-  const files = fetched.files.filter(({ path }) => path === "LICENSE" || path === "NOTICE.md");
-  if (!files.some(({ path }) => path === "LICENSE")) throw new Error(`Missing ${id} licence`);
+function rootNotices(fetched, id, items, required = ["LICENSE"], optional = ["NOTICE.md"]) {
+  const files = fetched.files.filter(
+    ({ path }) => required.includes(path) || optional.includes(path),
+  );
+  for (const path of required)
+    if (!files.some((file) => file.path === path)) throw new Error(`Missing ${id} ${path}`);
   return {
     id: `${id}-notices`,
     source: fetched.source,
@@ -219,8 +198,31 @@ function impeccable(fetched) {
   };
 }
 
+function archify(fetched) {
+  const primary = scopedSource(fetched, "archify", "archify");
+  const companion = scopedSource(fetched, "archify-pr", "archify-pr");
+  const core = skill(primary, "archify");
+  const items = [
+    core,
+    {
+      ...skill(companion, "archify-pr"),
+      id: "archify.skill.archify-pr",
+      dependencies: [core.id],
+    },
+  ];
+  const notices = rootNotices(
+    fetched,
+    "archify",
+    items,
+    ["LICENSE", "LICENSE-MIT", "NOTICE", "THIRD_PARTY_NOTICES.md"],
+    [],
+  );
+  return { primary, items, sources: [companion, notices] };
+}
+
 function offeringLayout(id, fetched, fail) {
   if (id === "impeccable") return impeccable(fetched);
+  if (id === "archify") return archify(fetched);
   const primary =
     id === "openspec"
       ? scopedSource(fetched, id, "skills")
@@ -246,9 +248,8 @@ function offeringLayout(id, fetched, fail) {
 }
 
 export async function portOfferings(work, fail) {
-  const selectable = Object.entries(offeringPins).filter(([id]) => !(id in deferredOfferings));
   const results = await Promise.all(
-    selectable.map(async ([id, pin]) => {
+    Object.entries(offeringPins).map(async ([id, pin]) => {
       const { name, category, paths, ...disposition } = facts[id];
       const { commit, ...source } = pin;
       const fetched = await fetchSource({ kind: "git", ...source, ref: commit }, { outDir: work });

@@ -1,7 +1,7 @@
 {
   "candidate": {
     "package": "@aihq/catalog@0.0.0-dev.1",
-    "sourceCommit": "b171648407926ca146484a6841ec6fa073bcc9f6",
+    "sourceCommit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
     "sourceClean": true,
     "file": "aihq-catalog-0.0.0-dev.1.tgz",
     "sha256": "672f98b3264742ba9d501e050ccd959f5dfdcb417f24444d4251759ebe744fbb",
@@ -21,23 +21,23 @@
   "inputs": {
     "data": {
       "kind": "git",
-      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
+      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
       "subpath": "data",
-      "files": 114,
-      "sha256": "6c790d064219f1a87c3038f66ab80d9199f3faf6033e5a13976eaef14215012d",
+      "files": 115,
+      "sha256": "e7417bd6931aacf4c98806aa1fcfd860e9901cd51e57c03e361fef90dee813d5",
       "skipped": 0
     },
     "port-report": {
       "kind": "git",
-      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
+      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
       "subpath": "port-report",
       "files": 4,
-      "sha256": "2571e63b57598efd665cec6a2fc050d77e980aa67fe7231fea9079f8cc6039cc",
+      "sha256": "7403b447e7e9d86191d67bca17673c14e4ea78f8e89efde097bd96b059f7f209",
       "skipped": 0
     },
     "tests/fixtures": {
       "kind": "git",
-      "commit": "b171648407926ca146484a6841ec6fa073bcc9f6",
+      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
       "subpath": "tests/fixtures",
       "files": 275,
       "sha256": "a639a649a5d050f4f8de43746025c4a511f1a8d01f7bd18729bbba200dd7f315",
@@ -50,6 +50,24 @@
         "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "files": 448,
         "sha256": "e35b070e8de61379e6f126d0482cdd06e8effec181eee7950d61112f0a55dd7f",
+        "skipped": 0
+      },
+      "upstream/archify/archify": {
+        "kind": "git",
+        "repository": "https://github.com/tt-a1i/archify",
+        "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+        "subpath": "archify",
+        "files": 601,
+        "sha256": "f8b19f4ff58c865ed24eb41ffccc2ff5a6a88114a88065090d7999f248e2b28b",
+        "skipped": 0
+      },
+      "upstream/archify/archify-pr": {
+        "kind": "git",
+        "repository": "https://github.com/tt-a1i/archify",
+        "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+        "subpath": "archify-pr",
+        "files": 4,
+        "sha256": "affba713906f828ff9242c29e685117b01d6fe668f4e9a7f85bf617bd4135575",
         "skipped": 0
       },
       "upstream/cbm/cbm": {
@@ -350,7 +368,7 @@
       ],
       "pending": [],
       "plans": {
-        "superpowers-user": "bca7fcc56ad58dc189a8b885c996d851967052048df4799c1e2b4c8e5ba64785"
+        "superpowers-user": "3ca166d90d65751d05b710b718cc3dd7ccb49538491fad3fe536362e350b6c78"
       }
     },
     {
@@ -393,7 +411,7 @@
         "Status incomplete (the journey states no status): 115 path references, 0 unavailable item/client pairs, 0 clashes."
       ],
       "plans": {
-        "ecc-kiro": "9f9ae039ef250c0f14247ad33e33d51f1a530cfd48d0334b1055ec25ab67e905"
+        "ecc-kiro": "d6138407194cfb4d99ca740040e84c8008e52041a8da9e8dbdbb75ebf6d0dee3"
       }
     },
     {
@@ -612,7 +630,7 @@
         "With dsh the plan is incomplete; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
       ],
       "plans": {
-        "egm-project": "0c58eb1ecb47f9b0b870475954bef2350211531839f596becef9012627404ada"
+        "egm-project": "9642cc6737b64fd3ce79a5932702a8da8008c15df6a213fb9e75ce36edd7eb4e"
       }
     },
     {
@@ -650,7 +668,7 @@
         "Clean first-time installation remains unproven: the real qualification covers configured-fixture direct MCP sessions with Serena ide context and a separately prepared Python language server. Source-built wheels require caller artifact custody; consumer transport, auxiliary runtime provisioning and named-client loading are separate proof."
       ],
       "plans": {
-        "trio-linux-x64": "61b2a7da181f37c4b0a7c0146283d6f719c04126f4844dc22235437469710ff5"
+        "trio-linux-x64": "26952600849ac40d699c76e0046a763a427becf15b5f2a4f3f4257cf1da960bb"
       }
     },
     {
@@ -981,6 +999,10 @@
           "status": "passed"
         },
         {
+          "name": "archify: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
           "name": "cbm: re-derive every recorded key from its files and modes",
           "status": "passed"
         },
@@ -1051,8 +1073,8 @@
       ],
       "pending": [],
       "notes": [
-        "1103 distinct Scan keys across items, editions, bundles and plugin folders",
-        "Sorted Scan key inventory sha256 e677a27ffdb3e9fbc0d929bf1e0bb19ad8f2d0c30fefdecfc3762b72378037a0"
+        "1105 distinct Scan keys across items, editions, bundles and plugin folders",
+        "Sorted Scan key inventory sha256 d561ea3a80f9ec031dc969ba2ff3e771a04a8bc99f5afc6733323d538ae79d17"
       ]
     }
   ],

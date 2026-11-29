@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { planInstall, readContent } from "../../src/catalog/reader.js";
@@ -72,16 +72,46 @@ describe("the inspected Catalog offerings", () => {
     });
   });
 
-  it("preserves Archify's evaluation and defers both the core and PR skill together", () => {
-    expect(existsSync(join(root, "data/archify/content.json"))).toBe(false);
-    const report = JSON.parse(readFileSync(join(root, "port-report/remaining.json"), "utf8"));
-    expect(report.offerings.archify).toMatchObject({
-      category: "domain-skills",
-      disposition: "deferred",
-      evaluatedItems: [
-        { id: "archify.skill.archify" },
-        { id: "archify.skill.archify-pr", dependencies: ["archify.skill.archify"] },
-      ],
+  it("keeps both exact Archify skills and their notices together in a PR skill plan", () => {
+    const family = content("archify");
+    expect(family.framework.category).toBe("domain-skills");
+    expect(family.items.map(({ id, scanKey, files }) => [id, scanKey, files.length])).toEqual([
+      ["archify.skill.archify", "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5", 601],
+      ["archify.skill.archify-pr", "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef", 4],
+    ]);
+    expect(
+      planInstall(["archify.skill.archify-pr"], [family], [profile("codex")], {
+        scope: "project",
+        data: null,
+      }),
+    ).toMatchObject({
+      status: "incomplete",
+      missing: expect.arrayContaining([
+        expect.objectContaining({ reason: "dependency-not-selected" }),
+      ]),
+    });
+    expect(
+      planInstall(
+        family.items.map(({ id }) => id),
+        [family],
+        [profile("codex")],
+        {
+          scope: "project",
+          data: null,
+        },
+      ),
+    ).toMatchObject({
+      status: "ok",
+      plan: expect.arrayContaining([
+        expect.objectContaining({ op: "write", path: ".agents/skills/archify/SKILL.md" }),
+        expect.objectContaining({ op: "write", path: ".agents/skills/archify-pr/SKILL.md" }),
+        ...["LICENSE", "LICENSE-MIT", "NOTICE", "THIRD_PARTY_NOTICES.md"].map((file) =>
+          expect.objectContaining({
+            op: "write",
+            path: `.aihq/notices/archify/archify-notices/${file}`,
+          }),
+        ),
+      ]),
     });
   });
 

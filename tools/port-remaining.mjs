@@ -30,7 +30,7 @@ import {
   textOf,
   under,
 } from "./lib/port.mjs";
-import { deferredOfferings, offeringPins, portOfferings } from "./port-offerings.mjs";
+import { offeringPins, portOfferings } from "./port-offerings.mjs";
 
 for (const arg of process.argv.slice(2))
   if (arg !== "--check") {
@@ -967,14 +967,11 @@ try {
     pins: PINS,
     dispositions: entries.sort((left, right) => (left.earlier.id < right.earlier.id ? -1 : 1)),
     added,
-    offerings: {
-      ...Object.fromEntries(
-        Object.entries(results)
-          .filter(([, result]) => result.offering !== undefined)
-          .map(([family, { offering }]) => [family, offering]),
-      ),
-      ...deferredOfferings,
-    },
+    offerings: Object.fromEntries(
+      Object.entries(results)
+        .filter(([, result]) => result.offering !== undefined)
+        .map(([family, { offering }]) => [family, offering]),
+    ),
     notPorted: NOT_PORTED,
     unrepresentable: Object.fromEntries([...results.anthropic.unrepresentable].sort()),
     upstreamOnlyReasons: Object.fromEntries(

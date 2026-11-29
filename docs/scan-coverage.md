@@ -1,8 +1,8 @@
 # Catalog Scan coverage
 
-**1,007 of 1,103 Catalog versions with complete inspection · 96 with partial inspection only · 0 awaiting a published scan**
+**1,007 of 1,105 Catalog versions with complete inspection · 98 with partial inspection only · 0 awaiting a published scan**
 
-This snapshot covers 987 items across 18 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
+This snapshot covers 989 items across 19 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
 
 - **Published scans** show the scan's risk rating and whether inspection was complete or partial for its selected tools. Static scans use file-based checks. AI scans also use a model. The installation decision stays with you or your organization.
 - **No published scan yet** means this snapshot found no public report for that version.
@@ -16,8 +16,9 @@ Items and editions that share the same files, paths and modes count as one versi
 
 | Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All families** | — | 987 | 1,103 | 1,007 | 96 | 0 | 3 |
+| **All families** | — | 989 | 1,105 | 1,007 | 98 | 0 | 3 |
 | [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 7 | 0 | 0 |
+| [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 2 | 0 | 0 |
 | [codebase-memory-mcp](#family-cbm) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
 | [Context7](#family-context7) | AI setup | 2 | 2 | 2 | 0 | 0 | 0 |
 | [code-review-graph](#family-crg) | AI setup | 10 | 9 | 9 | 0 | 0 | 1 |
@@ -74,6 +75,15 @@ Choose a family and search for the item's name. Each date links to the release f
 | document-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 | example-skills | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
 | example-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+
+<a name="family-archify"></a>
+
+### Archify
+
+| Name | Category | Type | Published scans |
+| --- | --- | --- | --- |
+| archify | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 29, 2026][release-9]) |
+| archify-pr | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 29, 2026][release-9]) |
 
 <a name="family-cbm"></a>
 
@@ -1384,7 +1394,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 ## Sources and refresh
 
-- Catalog data revision [`b17164840792`](https://github.com/samartomar/aih-catalog/tree/b171648407926ca146484a6841ec6fa073bcc9f6/data).
+- Catalog data revision [`cd794085a9ed`](https://github.com/samartomar/aih-catalog/tree/cd794085a9ed45518c556dc78093e9f9cd4cad98/data).
 - [Nov 4, 2026][release-1] (`scan-catalog-results-20261104-e935f39b9f3148a5`). Index SHA-256 `8f26f56299fdcb8ab449f5f045a81e8d445a5bc7cb4a1e5ac7fc1ee23192eb27`.
 - [Nov 25, 2026][release-2] (`scan-catalog-results-20261125-static-r2-4c41927d737cbb61`). Index SHA-256 `3dbccb92bfc9a8d66c4d5162cb612750cf784da5690cc49ff6b2dc2865b3787f`.
 - [Nov 26, 2026][release-3] (`scan-catalog-results-20261126-ai-r1-d49d470d4176a239`). Index SHA-256 `5bb4c3f2370101db3f825942ee6f1aa8c8bd78d83db64e783867fb8780c0bb93`.
@@ -1393,6 +1403,7 @@ Choose a family and search for the item's name. Each date links to the release f
 - [Nov 27, 2026][release-6] (`scan-catalog-results-20261126-static-r1-c59b6c6883bbab06`). Index SHA-256 `3c03f297ccedef6aad1e677c2af733696f74cc58a5e0f0fe96b6efcec44ad82e`.
 - [Nov 27, 2026][release-7] (`scan-catalog-results-20261127-reviewed-static-r1-c518a5f49aa9040d`). Index SHA-256 `989f1951e8ae1fb731b90d00a19b09e58b22f61f6f0791736b76f7911532dc1c`.
 - [Nov 28, 2026][release-8] (`scan-catalog-results-20261128-refresh-static-r1-0682de7d5ac1c01c`). Index SHA-256 `5096f0ef90e02110d6e87b5ac80ab20f60b49d3a946f1117aa63e77ac02e1453`.
+- [Nov 29, 2026][release-9] (`scan-catalog-results-20261129-archify-static-r1-e090f055981aad18`). Index SHA-256 `91d440fd4c4d001888aeaa08e6b9faf71e9911895f08aa9f9038e73584f73cdc`.
 
 The generator checks SHA-256 for each downloaded index, archive and summary. It matches summaries by exact Scan key and shows the newest revision for each scan type. For signature verification and more on what a rating or completeness means, see [Scan's instructions](https://github.com/samartomar/aih-scan#signing-and-verification).
 
@@ -1407,7 +1418,7 @@ node tools/catalog-scan-coverage.mjs --write
 To reproduce this snapshot, run the same generator with the exact revision and release tags. It prints the Markdown to standard output. Add `--csv` to print the lookup instead.
 
 ```sh
-node tools/catalog-scan-coverage.mjs --catalog b171648407926ca146484a6841ec6fa073bcc9f6 \
+node tools/catalog-scan-coverage.mjs --catalog cd794085a9ed45518c556dc78093e9f9cd4cad98 \
   --release scan-catalog-results-20261104-e935f39b9f3148a5 \
   --release scan-catalog-results-20261125-static-r2-4c41927d737cbb61 \
   --release scan-catalog-results-20261126-ai-r1-d49d470d4176a239 \
@@ -1415,7 +1426,8 @@ node tools/catalog-scan-coverage.mjs --catalog b171648407926ca146484a6841ec6fa07
   --release scan-catalog-results-20261126-static-r1-30f45461de2c9123 \
   --release scan-catalog-results-20261126-static-r1-c59b6c6883bbab06 \
   --release scan-catalog-results-20261127-reviewed-static-r1-c518a5f49aa9040d \
-  --release scan-catalog-results-20261128-refresh-static-r1-0682de7d5ac1c01c
+  --release scan-catalog-results-20261128-refresh-static-r1-0682de7d5ac1c01c \
+  --release scan-catalog-results-20261129-archify-static-r1-e090f055981aad18
 ```
 
 [release-1]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261104-e935f39b9f3148a5
@@ -1426,3 +1438,4 @@ node tools/catalog-scan-coverage.mjs --catalog b171648407926ca146484a6841ec6fa07
 [release-6]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261126-static-r1-c59b6c6883bbab06
 [release-7]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261127-reviewed-static-r1-c518a5f49aa9040d
 [release-8]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261128-refresh-static-r1-0682de7d5ac1c01c
+[release-9]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261129-archify-static-r1-e090f055981aad18
