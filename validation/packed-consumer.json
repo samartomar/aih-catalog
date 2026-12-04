@@ -1,7 +1,7 @@
 {
   "candidate": {
     "package": "@aihq/catalog@0.0.0-dev.1",
-    "sourceCommit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
+    "sourceCommit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
     "sourceClean": true,
     "file": "aihq-catalog-0.0.0-dev.1.tgz",
     "sha256": "672f98b3264742ba9d501e050ccd959f5dfdcb417f24444d4251759ebe744fbb",
@@ -21,23 +21,23 @@
   "inputs": {
     "data": {
       "kind": "git",
-      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
+      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
       "subpath": "data",
-      "files": 115,
-      "sha256": "e7417bd6931aacf4c98806aa1fcfd860e9901cd51e57c03e361fef90dee813d5",
+      "files": 116,
+      "sha256": "ed8c885564655e234b521b859a2a248a9aba5a5d07925c9b23c71610efb959c5",
       "skipped": 0
     },
     "port-report": {
       "kind": "git",
-      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
+      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
       "subpath": "port-report",
       "files": 4,
-      "sha256": "7403b447e7e9d86191d67bca17673c14e4ea78f8e89efde097bd96b059f7f209",
+      "sha256": "ea52efb65eb9b3b5d9e1717cd39b14c76d491fdd975137aaf94ad39c54ea2d84",
       "skipped": 0
     },
     "tests/fixtures": {
       "kind": "git",
-      "commit": "cd794085a9ed45518c556dc78093e9f9cd4cad98",
+      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
       "subpath": "tests/fixtures",
       "files": 275,
       "sha256": "a639a649a5d050f4f8de43746025c4a511f1a8d01f7bd18729bbba200dd7f315",
@@ -143,6 +143,15 @@
         "subpath": "skills",
         "files": 343,
         "sha256": "f8ae0083962718c2be2387557858dc793f847097782fb5ea599d8ea84c7fa038",
+        "skipped": 0
+      },
+      "upstream/i-have-adhd/i-have-adhd": {
+        "kind": "git",
+        "repository": "https://github.com/ayghri/i-have-adhd",
+        "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        "subpath": "skills/i-have-adhd",
+        "files": 3,
+        "sha256": "590312092c5d3653406f3aff7577c1cf52be50c6b511fa60fd29a0e6892f4b22",
         "skipped": 0
       },
       "upstream/impeccable/impeccable": {
@@ -368,7 +377,7 @@
       ],
       "pending": [],
       "plans": {
-        "superpowers-user": "3ca166d90d65751d05b710b718cc3dd7ccb49538491fad3fe536362e350b6c78"
+        "superpowers-user": "7b1cfd9980da6a404ad12dda098d7fd7f20ccd3ab52f349a0eb58df4df2011a8"
       }
     },
     {
@@ -411,7 +420,7 @@
         "Status incomplete (the journey states no status): 115 path references, 0 unavailable item/client pairs, 0 clashes."
       ],
       "plans": {
-        "ecc-kiro": "d6138407194cfb4d99ca740040e84c8008e52041a8da9e8dbdbb75ebf6d0dee3"
+        "ecc-kiro": "edb89b8abd88bba37a1fa565a2709239e3e2271c73122c284204c2ff418f94fd"
       }
     },
     {
@@ -630,7 +639,7 @@
         "With dsh the plan is incomplete; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
       ],
       "plans": {
-        "egm-project": "9642cc6737b64fd3ce79a5932702a8da8008c15df6a213fb9e75ce36edd7eb4e"
+        "egm-project": "42cc3ba304acf428c576c66260f23e3078c37851688ce48d27740b90c1e443a7"
       }
     },
     {
@@ -668,7 +677,7 @@
         "Clean first-time installation remains unproven: the real qualification covers configured-fixture direct MCP sessions with Serena ide context and a separately prepared Python language server. Source-built wheels require caller artifact custody; consumer transport, auxiliary runtime provisioning and named-client loading are separate proof."
       ],
       "plans": {
-        "trio-linux-x64": "26952600849ac40d699c76e0046a763a427becf15b5f2a4f3f4257cf1da960bb"
+        "trio-linux-x64": "6c1a71a021c407d07e4b76db45442309c7c3b6afb0e59fdce6ecb8604dc450a6"
       }
     },
     {
@@ -1039,6 +1048,10 @@
           "status": "passed"
         },
         {
+          "name": "i-have-adhd: re-derive every recorded key from its files and modes",
+          "status": "passed"
+        },
+        {
           "name": "impeccable: re-derive every recorded key from its files and modes",
           "status": "passed"
         },
@@ -1073,8 +1086,8 @@
       ],
       "pending": [],
       "notes": [
-        "1105 distinct Scan keys across items, editions, bundles and plugin folders",
-        "Sorted Scan key inventory sha256 d561ea3a80f9ec031dc969ba2ff3e771a04a8bc99f5afc6733323d538ae79d17"
+        "1106 distinct Scan keys across items, editions, bundles and plugin folders",
+        "Sorted Scan key inventory sha256 a0ccfd42c0e1b2aa73806119256bdb57bf460c1e358f357eded8d57a6e092106"
       ]
     }
   ],
