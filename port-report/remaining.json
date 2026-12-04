@@ -3098,7 +3098,7 @@
         "skills/i-have-adhd/"
       ],
       "route": "items",
-      "setup": "The standalone skill is manually invoked. Catalog uses the canonical skill for Cursor as well. Codex receives the upstream agents/openai.yaml with the manual-invocation policy. OpenCode uses the Catalog-rendered project command; its profile has no user-scope manual-invocation route."
+      "setup": "Antigravity, Claude Code, Codex, GitHub Copilot, Cursor, dsh and Kimi receive the manually invoked standalone skill at project and user scope. Codex also receives the upstream agents/openai.yaml with its manual-invocation policy. Kiro receives rendered prompts and manual steering at both scopes. OpenCode receives a rendered project command; its profile has no user-scope manual-invocation route."
     },
     "impeccable": {
       "category": "domain-skills",
