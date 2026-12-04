@@ -19,6 +19,10 @@ export const offeringPins = {
     repository: "https://github.com/tt-a1i/archify",
     commit: "b42e7d7fd769f47159b5894609b25201b4ce6064",
   },
+  "i-have-adhd": {
+    repository: "https://github.com/ayghri/i-have-adhd",
+    commit: "08ef2113990e2578f5f3097763211f0d53dc0f87",
+  },
   openspec: {
     repository: "https://github.com/Fission-AI/OpenSpec",
     commit: "dff0188f8bfb526cd19390331fc3dfb10381fb88",
@@ -84,6 +88,22 @@ const facts = {
         "Repository maintenance skills; the public install names archify and archify-pr.",
       "DeepSeek Harness plugin":
         "A separately published npm plugin with different prerequisites and outputs.",
+    },
+  },
+  "i-have-adhd": {
+    name: "I Have ADHD",
+    category: "domain-skills",
+    licence: "MIT",
+    paths: ["skills/i-have-adhd/"],
+    setup:
+      "Antigravity, Claude Code, Codex, GitHub Copilot, Cursor, dsh and Kimi receive the manually invoked standalone skill at project and user scope. Codex also receives the upstream agents/openai.yaml with its manual-invocation policy. Kiro receives rendered prompts and manual steering at both scopes. OpenCode receives a rendered project command; its profile has no user-scope manual-invocation route.",
+    omitted: {
+      ".cursor/skills/i-have-adhd/":
+        "The separate upstream Cursor mirror has its own Scan result. The Catalog route uses the canonical standalone skill documented by upstream.",
+      "agents/gemini.toml":
+        "The standalone skill tree includes the upstream Gemini command. Catalog has no Gemini CLI profile, so it is not placed in plans.",
+      "native plugins, hooks and extensions":
+        "These separate installation routes include client-specific or always-on behavior outside the standalone skill.",
     },
   },
   openspec: {
@@ -220,9 +240,29 @@ function archify(fetched) {
   return { primary, items, sources: [companion, notices] };
 }
 
+function iHaveAdhd(fetched) {
+  const id = "i-have-adhd";
+  const primary = scopedSource(fetched, id, "skills/i-have-adhd");
+  const clientFiles = {
+    "agents/openai.yaml": "codex",
+    "agents/gemini.toml": "gemini",
+  };
+  const items = [
+    {
+      ...skill(primary, id),
+      files: primary.files.map((file) => {
+        const cli = clientFiles[file.path];
+        return discoveredFile(id, file, cli === undefined ? {} : { cli });
+      }),
+    },
+  ];
+  return { primary, items, sources: [rootNotices(fetched, id, items, ["LICENSE"], [])] };
+}
+
 function offeringLayout(id, fetched, fail) {
   if (id === "impeccable") return impeccable(fetched);
   if (id === "archify") return archify(fetched);
+  if (id === "i-have-adhd") return iHaveAdhd(fetched);
   const primary =
     id === "openspec"
       ? scopedSource(fetched, id, "skills")
