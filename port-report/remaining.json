@@ -638,6 +638,10 @@
       "kind": "skill"
     },
     {
+      "item": "i-have-adhd.skill.i-have-adhd",
+      "kind": "skill"
+    },
+    {
       "item": "openspec.skill.openspec",
       "kind": "skill"
     },
@@ -728,6 +732,7 @@
     "gstack": 61,
     "guide": 2,
     "hyperframes": 9,
+    "i-have-adhd": 1,
     "impeccable": 1,
     "modern-web-guidance": 2,
     "openspec": 13,
@@ -735,11 +740,11 @@
     "web-artifacts": 1
   },
   "counts": {
-    "contentItems": 190,
+    "contentItems": 191,
     "dropped": 22,
     "earlierItems": 96,
     "mapped": 69,
-    "newItems": 174,
+    "newItems": 175,
     "notice": 3,
     "split": 2,
     "upstreamOnly": 1
@@ -2911,6 +2916,7 @@
     "hyperframes",
     "impeccable",
     "archify",
+    "i-have-adhd",
     "openspec",
     "context7"
   ],
@@ -3079,6 +3085,21 @@
       "route": "items",
       "setup": "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.9.105, which was not published at inspection; the latest registry release checked was 0.9.104."
     },
+    "i-have-adhd": {
+      "category": "domain-skills",
+      "licence": "MIT",
+      "name": "I Have ADHD",
+      "omitted": {
+        ".cursor/skills/i-have-adhd/": "The separate upstream Cursor mirror has its own Scan result. The Catalog route uses the canonical standalone skill documented by upstream.",
+        "agents/gemini.toml": "The standalone skill tree includes the upstream Gemini command. Catalog has no Gemini CLI profile, so it is not placed in plans.",
+        "native plugins, hooks and extensions": "These separate installation routes include client-specific or always-on behavior outside the standalone skill."
+      },
+      "paths": [
+        "skills/i-have-adhd/"
+      ],
+      "route": "items",
+      "setup": "Antigravity, Claude Code, Codex, GitHub Copilot, Cursor, dsh and Kimi receive the manually invoked standalone skill at project and user scope. Codex also receives the upstream agents/openai.yaml with its manual-invocation policy. Kiro receives rendered prompts and manual steering at both scopes. OpenCode receives a rendered project command; its profile has no user-scope manual-invocation route."
+    },
     "impeccable": {
       "category": "domain-skills",
       "licence": "Apache-2.0",
@@ -3144,6 +3165,10 @@
       "items": 9,
       "references": 19
     },
+    "i-have-adhd": {
+      "items": 0,
+      "references": 0
+    },
     "impeccable": {
       "items": 0,
       "references": 0
@@ -3194,6 +3219,10 @@
       "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
       "repository": "https://github.com/heygen-com/hyperframes",
       "subpath": "skills"
+    },
+    "i-have-adhd": {
+      "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+      "repository": "https://github.com/ayghri/i-have-adhd"
     },
     "impeccable": {
       "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",

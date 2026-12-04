@@ -115,6 +115,49 @@ describe("the inspected Catalog offerings", () => {
     });
   });
 
+  it("plans the exact I Have ADHD skill and its notice for a combined client selection", () => {
+    const family = content("i-have-adhd");
+    expect(family.framework).toMatchObject({ name: "I Have ADHD", category: "domain-skills" });
+    expect(family.sources).toContainEqual(
+      expect.objectContaining({
+        repository: "https://github.com/ayghri/i-have-adhd",
+        commit: "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        subpath: "skills/i-have-adhd",
+      }),
+    );
+    expect(family.items).toMatchObject([
+      {
+        id: "i-have-adhd.skill.i-have-adhd",
+        scanKey: "git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914",
+        userOnly: true,
+        files: expect.arrayContaining([
+          expect.objectContaining({ sourcePath: "SKILL.md" }),
+          expect.objectContaining({ sourcePath: "agents/openai.yaml", cli: "codex" }),
+          expect.objectContaining({ sourcePath: "agents/gemini.toml", cli: "gemini" }),
+        ]),
+      },
+    ]);
+    expect(family.items[0]?.files).toHaveLength(3);
+    expect(family.items[0]?.editions).toBeUndefined();
+
+    const planned = planInstall(
+      ["i-have-adhd.skill.i-have-adhd"],
+      [family],
+      [profile("codex"), profile("cursor")],
+      { scope: "project", data: null },
+    );
+    expect(planned.status).toBe("ok");
+    if (planned.status !== "ok") throw new Error(JSON.stringify(planned));
+    expect(planned.plan.map(({ op }) => op)).toEqual(["write", "write", "write"]);
+    expect(planned.plan).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ path: ".agents/skills/i-have-adhd/SKILL.md" }),
+        expect.objectContaining({ path: ".agents/skills/i-have-adhd/agents/openai.yaml" }),
+        expect.objectContaining({ path: ".aihq/notices/i-have-adhd/i-have-adhd-notices/LICENSE" }),
+      ]),
+    );
+  });
+
   it("places OpenSpec's public workflow skills without an installer step", () => {
     const family = content("openspec");
     expect(family.sources[0]?.subpath).toBe("skills");

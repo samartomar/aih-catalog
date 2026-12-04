@@ -1047,6 +1047,7 @@
 "HyperFrames","domain-skills","reverse-any-video","Skill","hyperframes.skill.reverse-any-video","git-sha1:b422f0ff8cc86b5cc77e5aa86a885a84b65f1a36","Published","Complete"
 "HyperFrames","domain-skills","slideshow","Skill","hyperframes.skill.slideshow","git-sha1:ed9c0b1adc98f77732c649595c18b92456a91e84","Published","Partial only"
 "HyperFrames","domain-skills","style-sampling","Skill","hyperframes.skill.style-sampling","git-sha1:b39844c8bb0852558573c17a8cf4ccb368b62a20","Published","Complete"
+"I Have ADHD","domain-skills","i-have-adhd","Skill","i-have-adhd.skill.i-have-adhd","git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914","Published","Complete"
 "Impeccable","domain-skills","impeccable","Skill","impeccable.skill.impeccable","git-sha1:235e068f9d3fc2402691a14e3e0f4b8ca4b070cb","Published","Partial only"
 "Impeccable","domain-skills","impeccable","Antigravity edition","impeccable.skill.impeccable@antigravity","git-sha1:a8caf0eef6f268a1a8ed977270275b836a1ef467","Published","Partial only"
 "Impeccable","domain-skills","impeccable","Claude Code edition","impeccable.skill.impeccable@claude-code","git-sha1:e36698e60a001ebf0b86d102912c7e1de5cdd658","Published","Partial only"

@@ -166,6 +166,11 @@
       "items": 9,
       "section": "remaining"
     },
+    "i-have-adhd": {
+      "contentSha256": "1baa438f26152f6d11366dd62420dee31aaedb9f40489e1321db253c8bc87c2f",
+      "items": 1,
+      "section": "remaining"
+    },
     "impeccable": {
       "contentSha256": "ded3fc78d88de70cf07aa7bd62ee56cafe5f22f10a4134a6c751312229915272",
       "items": 1,
@@ -408,6 +413,13 @@
         "kind": "skill",
         "reference": "hyperframes.skill.style-sampling",
         "scanKey": "git-sha1:b39844c8bb0852558573c17a8cf4ccb368b62a20"
+      },
+      {
+        "behaviourSha256": "9724a1f37ea7e41e0e17920796137019d50907732ee3435ae2099dbd75708900",
+        "contentSha256": "dfd3d3d3354d67e8685f4d1e95488d1fae5d294b2b019f1e37ad1592884a101c",
+        "kind": "skill",
+        "reference": "i-have-adhd.skill.i-have-adhd",
+        "scanKey": "git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914"
       },
       {
         "behaviourSha256": "299b657c1e5f50621ea372cc38ca05d38ccadb507f159d1a877f9622c32889c2",
@@ -819,6 +831,7 @@
       "gstack": 55,
       "guide": 4,
       "hyperframes": 0,
+      "i-have-adhd": 0,
       "impeccable": 0,
       "modern-web-guidance": 2,
       "openspec": 0,
@@ -858,13 +871,13 @@
     },
     "remaining": {
       "path": "port-report/remaining.json",
-      "sha256": "1dbc08465c0cb08f3e8a2cf8c4517a124211fcabb7e29d021827a4db0d339f29"
+      "sha256": "18fcca2449e65761933137689268537e6bfac221d7f356f97035891fc5fe1c23"
     }
   },
   "totals": {
     "draftRecipes": 11,
-    "frameworks": 19,
-    "items": 989,
+    "frameworks": 20,
+    "items": 990,
     "qualifications": 13
   }
 }

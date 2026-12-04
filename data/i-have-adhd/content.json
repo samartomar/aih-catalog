@@ -1,0 +1,75 @@
+{
+  "framework": {
+    "category": "domain-skills",
+    "id": "i-have-adhd",
+    "name": "I Have ADHD"
+  },
+  "items": [
+    {
+      "arguments": false,
+      "behaviourSha256": "9724a1f37ea7e41e0e17920796137019d50907732ee3435ae2099dbd75708900",
+      "contentSha256": "dfd3d3d3354d67e8685f4d1e95488d1fae5d294b2b019f1e37ad1592884a101c",
+      "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+      "files": [
+        {
+          "bytes": 7201,
+          "executable": false,
+          "role": "content",
+          "sha256": "88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3",
+          "sourceId": "i-have-adhd",
+          "sourcePath": "SKILL.md"
+        },
+        {
+          "bytes": 2157,
+          "cli": "gemini",
+          "executable": false,
+          "role": "content",
+          "sha256": "5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62",
+          "sourceId": "i-have-adhd",
+          "sourcePath": "agents/gemini.toml"
+        },
+        {
+          "bytes": 238,
+          "cli": "codex",
+          "executable": false,
+          "role": "content",
+          "sha256": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f",
+          "sourceId": "i-have-adhd",
+          "sourcePath": "agents/openai.yaml"
+        }
+      ],
+      "id": "i-have-adhd.skill.i-have-adhd",
+      "kind": "skill",
+      "name": "i-have-adhd",
+      "scanKey": "git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914",
+      "userOnly": true
+    }
+  ],
+  "schema": "urn:aihq:catalog:content:0.2.0",
+  "sources": [
+    {
+      "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+      "id": "i-have-adhd",
+      "kind": "git",
+      "notices": [],
+      "repository": "https://github.com/ayghri/i-have-adhd",
+      "subpath": "skills/i-have-adhd"
+    },
+    {
+      "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+      "id": "i-have-adhd-notices",
+      "kind": "git",
+      "notices": [
+        {
+          "covers": "/",
+          "sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
+          "sourcePath": "LICENSE"
+        }
+      ],
+      "noticesFor": [
+        "i-have-adhd.skill.i-have-adhd"
+      ],
+      "repository": "https://github.com/ayghri/i-have-adhd"
+    }
+  ]
+}
