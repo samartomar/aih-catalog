@@ -1,7 +1,7 @@
 {
   "candidate": {
     "package": "@aihq/catalog@0.0.0-dev.1",
-    "sourceCommit": "a8f69805830c31347e6fca84ceb21edf282400a5",
+    "sourceCommit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
     "sourceClean": true,
     "file": "aihq-catalog-0.0.0-dev.1.tgz",
     "sha256": "672f98b3264742ba9d501e050ccd959f5dfdcb417f24444d4251759ebe744fbb",
@@ -21,26 +21,26 @@
   "inputs": {
     "data": {
       "kind": "git",
-      "commit": "a8f69805830c31347e6fca84ceb21edf282400a5",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "data",
       "files": 116,
-      "sha256": "7bad0f8bfbe497cae328eb200bda3ecf9a8de2f9fd4436a6eeadfe0c838c90cb",
+      "sha256": "9c9fc8b0e81d56223a6506dc289ccc8e0dd1f303771c17f883f94cdfc06f7440",
       "skipped": 0
     },
     "port-report": {
       "kind": "git",
-      "commit": "a8f69805830c31347e6fca84ceb21edf282400a5",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "port-report",
       "files": 4,
-      "sha256": "8c9346115f50e989395ab05770f6623a46b6cd8ede5964bcefc7da491999e0c3",
+      "sha256": "ea66c1cbf9e1da1f50a5bd5982ad8a7c7b3f0b96a9710a8c9437d942ff9208a2",
       "skipped": 0
     },
     "tests/fixtures": {
       "kind": "git",
-      "commit": "a8f69805830c31347e6fca84ceb21edf282400a5",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "tests/fixtures",
-      "files": 300,
-      "sha256": "13c447ef06359f610309c04a949017c7ba6df5e91417d05501b1f71f24a138c6",
+      "files": 302,
+      "sha256": "14f9efda71e7d7dfc2ad333622a029b548d9263fd7aed0b984593595e0e4e09c",
       "skipped": 0
     },
     "upstream": {
@@ -123,9 +123,9 @@
       "upstream/extensions/matt": {
         "kind": "git",
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+        "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
         "files": 244,
-        "sha256": "3cd08188935659aa5d9243821b0c8ee64bde8e4b8bb664ca5fabcf39b2e3ae8f",
+        "sha256": "cc67ea7c2c86dfe5529614b7a3026babbb5144ddca9157d8f8fd42dfb70be8a3",
         "skipped": 0
       },
       "upstream/gstack/gstack": {
@@ -377,7 +377,7 @@
       ],
       "pending": [],
       "plans": {
-        "superpowers-user": "66620280c82710d83578e7d930e8832d77ff2aab8832f3644e8457511b3b4659"
+        "superpowers-user": "f82d73520c6001605a449f1a855164b05c849c2791c291bb6b7b78a785d7d991"
       }
     },
     {
@@ -420,7 +420,7 @@
         "Status incomplete (the journey states no status): 115 path references, 0 unavailable item/client pairs, 0 clashes."
       ],
       "plans": {
-        "ecc-kiro": "22a68776b14b82975d0f9fcaed1eaa636ddbde09e73aff3670af63cfbccf50a2"
+        "ecc-kiro": "66539fe5c1f874e1055b31e0ae200c9db356855263bfcbe3cab86d80e86d7874"
       }
     },
     {
@@ -597,7 +597,7 @@
       "id": 11,
       "title": "EGM at project scope: local plugin, bundle layout, bundle-root rule, dsh, bundle removed",
       "basis": "candidate-data",
-      "outcome": "open",
+      "outcome": "passed",
       "checks": [
         {
           "name": "Claude gets the local plugin in .aihq/plugins/egm/ and a settings merge",
@@ -616,14 +616,8 @@
           "status": "passed"
         },
         {
-          "name": "copy clients report the unresolved resolver reference",
+          "name": "copy clients resolve the format reference in the packed runtime",
           "status": "passed"
-        },
-        {
-          "name": "copy plan completeness",
-          "status": "open",
-          "reason": "The resolver reference named by EGM skills is absent from the upstream runtime allowlist.",
-          "detail": "Expected values to be strictly equal: 'incomplete' !== 'ok' "
         },
         {
           "name": "with dsh added: the same .agents layout, the rule in AGENTS.md, personas unavailable",
@@ -636,10 +630,10 @@
       ],
       "pending": [],
       "notes": [
-        "With dsh the plan is incomplete; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
+        "With dsh the plan is ok; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
       ],
       "plans": {
-        "egm-project": "9038e3e85469ae3bb28f500f24d84d4518d1aeb3834f4fc253431e92b39672c7"
+        "egm-project": "2f1f49ff85589fae56a937e4efdbcaa9562542014f5e0fad659e19695b58d5d8"
       }
     },
     {
@@ -677,7 +671,7 @@
         "Clean first-time installation remains unproven: the real qualification covers configured-fixture direct MCP sessions with Serena ide context and a separately prepared Python language server. Source-built wheels require caller artifact custody; consumer transport, auxiliary runtime provisioning and named-client loading are separate proof."
       ],
       "plans": {
-        "trio-linux-x64": "9e5bfd3d3b6d213bf82615fc6c86f55902561193823b44cfc70606ced43bfcdf"
+        "trio-linux-x64": "d95ce12de892872af128a5103d7a5f15d26229afa08ecf6d6666f66c436084aa"
       }
     },
     {
@@ -1087,7 +1081,7 @@
       "pending": [],
       "notes": [
         "1112 distinct Scan keys across items, editions, bundles and plugin folders",
-        "Sorted Scan key inventory sha256 8726f401ddbad6ced1e1ea462f0e3aa517d5a81b63d552040a1e37ff5cfa8d9f"
+        "Sorted Scan key inventory sha256 30a1c2c657ee8c86a733f589b472d7ed3d0bddc7b75d281f409b66c7df902287"
       ]
     }
   ],
