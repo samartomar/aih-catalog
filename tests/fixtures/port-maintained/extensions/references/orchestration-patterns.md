@@ -116,7 +116,7 @@ main agent → research sub-agent (reads 50 files) → digest → main agent con
 
 ## Claude Code compatibility
 
-This catalog is harness-agnostic, but most readers will run it on Claude Code. Here's how each pattern maps onto Claude Code's primitives — and where the platform enforces our rules for us.
+This catalog is harness-agnostic. The following sections show how the patterns map onto Claude Code's subagents and Agent Teams.
 
 ### Where personas live
 
@@ -138,14 +138,16 @@ Claude Code has two parallelism primitives. Pattern 3 (parallel fan-out with mer
 
 One subtlety: the `skills` and `mcpServers` frontmatter fields in a persona are honored when it runs as a subagent but **ignored when it runs as a teammate** — teammates load skills and MCP servers from your project and user settings, the same as a regular session. If a persona depends on a specific skill or MCP server being loaded, configure it at the session level so it's available in both modes.
 
-### Platform-enforced rules
+### Delegation rules
 
-Two rules in this catalog aren't just convention — Claude Code enforces them:
+The main session invokes personas directly and synthesizes their reports.
+Personas flag follow-up work in their reports and leave any further delegation
+to the main session. Keep a single layer of personas as described in
+anti-patterns B and D.
 
-- **"Subagents cannot spawn other subagents"** (verbatim from the docs). Anti-pattern B (persona-calls-persona) and Anti-pattern D (deep persona trees) cannot exist on Claude Code by construction.
-- **"No nested teams"** — teammates cannot spawn their own teams. Same anti-patterns blocked at the team level.
-
-This means you can adopt the patterns in this catalog without worrying about contributors accidentally building the anti-patterns. They'll just fail to load.
+Claude Code supports [nested subagents](https://code.claude.com/docs/en/sub-agents#let-subagents-spawn-their-own-subagents).
+Claude Code [Agent Teams](https://code.claude.com/docs/en/agent-teams#limitations)
+prohibit nested teams.
 
 ### Built-in subagents to know about
 

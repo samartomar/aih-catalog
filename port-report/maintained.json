@@ -321,6 +321,14 @@
       "kind": "skill"
     },
     {
+      "item": "extensions.skill.in-progress.ea",
+      "kind": "skill"
+    },
+    {
+      "item": "extensions.skill.in-progress.perfect-docs",
+      "kind": "skill"
+    },
+    {
       "item": "extensions.skill.in-progress.software-factory",
       "kind": "skill"
     },
@@ -345,10 +353,10 @@
   "counts": {
     "bundle": 1,
     "contentItems": 785,
-    "dropped": 24,
+    "dropped": 26,
     "edition": 43,
-    "mapped": 684,
-    "newItems": 79,
+    "mapped": 682,
+    "newItems": 81,
     "notice": 3,
     "steering": 22
   },
@@ -3143,7 +3151,7 @@
         ]
       },
       "disposition": "dropped",
-      "note": "the selected ECC revision no longer declares this item",
+      "note": "the selected upstream revision no longer declares this item",
       "reason": "removed-upstream"
     },
     {
@@ -5038,7 +5046,7 @@
         ]
       },
       "disposition": "dropped",
-      "note": "the selected ECC revision no longer declares this item",
+      "note": "the selected upstream revision no longer declares this item",
       "reason": "removed-upstream"
     },
     {
@@ -6847,7 +6855,7 @@
         ]
       },
       "disposition": "dropped",
-      "note": "the selected ECC revision no longer declares this item",
+      "note": "the selected upstream revision no longer declares this item",
       "reason": "removed-upstream"
     },
     {
@@ -8771,8 +8779,9 @@
           "skills/in-progress/chief-of-staff/agents/openai.yaml"
         ]
       },
-      "disposition": "mapped",
-      "item": "extensions.skill.in-progress.chief-of-staff"
+      "disposition": "dropped",
+      "note": "the selected mattpocock/skills revision no longer declares this item",
+      "reason": "removed-upstream"
     },
     {
       "baseline": {
@@ -9458,8 +9467,9 @@
           "skills/setup-pre-commit/agents/openai.yaml"
         ]
       },
-      "disposition": "mapped",
-      "item": "extensions.skill.setup-pre-commit"
+      "disposition": "dropped",
+      "note": "the selected upstream revision no longer declares this item",
+      "reason": "removed-upstream"
     },
     {
       "baseline": {
@@ -9901,11 +9911,11 @@
       "repository": "https://github.com/affaan-m/ECC"
     },
     "extensions": {
-      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+      "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
       "repository": "https://github.com/samartomar/aih-extensions"
     },
     "matt": {
-      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "repository": "https://github.com/mattpocock/skills"
     },
     "superpowers": {

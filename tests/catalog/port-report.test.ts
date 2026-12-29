@@ -61,7 +61,7 @@ describe("the complete port report", () => {
     });
     const counts = Object.values(report.baseline.dispositions as Record<string, number>);
     expect(counts.reduce((total, count) => total + count, 0)).toBe(777);
-    expect(report.baseline.dispositions.dropped).toBe(24);
+    expect(report.baseline.dispositions.dropped).toBe(26);
   });
 
   it("maps every disposition to an item that is in the committed data", () => {
@@ -126,11 +126,18 @@ describe("the complete port report", () => {
       }),
       current: expect.objectContaining({
         reference: "gstack.skill.design-html",
-        scanKey: "git-sha1:16b1242eab01194d13db16b4eccdffebf7064075",
+        scanKey: "git-sha1:2c6f5fe4930ea52f03c6311041f52f665f0e2ece",
       }),
     });
-    expect(refresh.removed).toEqual([]);
-    expect(refresh.reused.pstack).toBe(122);
+    // Removed upstream at the adopted pins: two extensions skills and three gstack skills.
+    expect(refresh.removed.map((entry: { reference: string }) => entry.reference)).toEqual([
+      "extensions.skill.in-progress.chief-of-staff",
+      "extensions.skill.setup-pre-commit",
+      "gstack.skill.design-review",
+      "gstack.skill.qa",
+      "gstack.skill.qa-only",
+    ]);
+    expect(refresh.reused.pstack).toBe(116);
   });
 
   it("keeps the recorded deferred and native limits", () => {

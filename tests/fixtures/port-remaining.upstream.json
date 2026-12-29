@@ -1,6 +1,7 @@
 {
   "anthropic": {
-    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "repository": "https://github.com/anthropics/skills",
     "entries": [
       {
         "path": ".claude-plugin/marketplace.json",
@@ -11,6 +12,81 @@
         "path": "THIRD_PARTY_NOTICES.md",
         "mode": "100644",
         "blob": "ffef92c48b351a3ed036556ed32dda934e8cf41a"
+      },
+      {
+        "path": "skills/academy-guide/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/algorithmic-art/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/brand-guidelines/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/canvas-design/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/claude-api/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/discernment-nudge/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/docx/LICENSE.txt",
+        "mode": "100644",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "skills/frontend-design/LICENSE.txt",
+        "mode": "100644",
+        "blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+      },
+      {
+        "path": "skills/internal-comms/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/mcp-builder/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/pdf/LICENSE.txt",
+        "mode": "100644",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "skills/pptx/LICENSE.txt",
+        "mode": "100644",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "skills/skill-creator/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/slack-gif-creator/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+      },
+      {
+        "path": "skills/theme-factory/LICENSE.txt",
+        "mode": "100644",
+        "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
       },
       {
         "path": "skills/web-artifacts-builder/LICENSE.txt",
@@ -66,12 +142,17 @@
         "path": "skills/webapp-testing/scripts/with_server.py",
         "mode": "100755",
         "blob": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d"
+      },
+      {
+        "path": "skills/xlsx/LICENSE.txt",
+        "mode": "100644",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
       }
-    ],
-    "repository": "https://github.com/anthropics/skills"
+    ]
   },
   "gstack": {
-    "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+    "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
+    "repository": "https://github.com/garrytan/gstack",
     "entries": [
       {
         "path": "LICENSE",
@@ -81,17 +162,17 @@
       {
         "path": "NOTICE.md",
         "mode": "100644",
-        "blob": "68e9070ebd199f0a512624a766903b637cdd9dc9"
+        "blob": "80bd20650c6cba22662310624ce5751ec316adae"
       },
       {
         "path": "guard/SKILL.md",
         "mode": "100644",
-        "blob": "a6c1230e297f4e5175d66d8aa70ee383b4923d79"
+        "blob": "9e8981d4a0fbcab7f4efad508a815652b22fe564"
       },
       {
         "path": "guard/SKILL.md.tmpl",
         "mode": "100644",
-        "blob": "4bb6184292620f5128ea12c923445cc84870d6e1"
+        "blob": "05b267c41e2bb804075700cf8ff53381b8785059"
       },
       {
         "path": "licenses/Apache-2.0.txt",
@@ -109,6 +190,11 @@
         "blob": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa"
       },
       {
+        "path": "licenses/MIT-ibelick.txt",
+        "mode": "100644",
+        "blob": "cac7c466df604fc44527fd89d9662626bab57354"
+      },
+      {
         "path": "licenses/MIT-pstack.txt",
         "mode": "100644",
         "blob": "6b5400237fdf6545be0b8fae370d6f2fcff8fb25"
@@ -122,12 +208,17 @@
         "path": "licenses/MIT-tstack.txt",
         "mode": "100644",
         "blob": "eccbd9f1c676d8cbb191a5064c48118492b74125"
+      },
+      {
+        "path": "plugins/gstack/LICENSE",
+        "mode": "100644",
+        "blob": "35029511144443297cad2d26e4bac17d0e352f93"
       }
-    ],
-    "repository": "https://github.com/garrytan/gstack"
+    ]
   },
   "guide": {
-    "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
+    "repository": "https://github.com/samartomar/aih-extensions",
     "entries": [
       {
         "path": "LICENSE",
@@ -154,11 +245,12 @@
         "mode": "100644",
         "blob": "d2c778f94b3e1a8c090f341fc9259f5ca725971b"
       }
-    ],
-    "repository": "https://github.com/samartomar/aih-extensions"
+    ]
   },
   "pstack": {
-    "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+    "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "subpath": "pstack",
+    "repository": "https://github.com/cursor/plugins",
     "entries": [
       {
         "path": "LICENSE",
@@ -175,12 +267,12 @@
         "mode": "100644",
         "blob": "e908a7c6221cdb06d381b4621e265745955d4b2d"
       }
-    ],
-    "repository": "https://github.com/cursor/plugins",
-    "subpath": "pstack"
+    ]
   },
   "pstack-claude": {
-    "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+    "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "subpath": "harness/pstack/claude-code",
+    "repository": "https://github.com/cursor/plugins",
     "entries": [
       {
         "path": "agents/comment-sicko.md",
@@ -197,19 +289,17 @@
         "mode": "100644",
         "blob": "17d19f7e529601b9b8bef6e53f0cda3dd01c7c33"
       }
-    ],
-    "repository": "https://github.com/cursor/plugins",
-    "subpath": "harness/pstack/claude-code"
+    ]
   },
   "shadcn-notice": {
-    "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+    "commit": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
+    "repository": "https://github.com/shadcn-ui/ui",
     "entries": [
       {
         "path": "LICENSE.md",
         "mode": "100644",
         "blob": "fad4d887a681dd49233e5ed01ee2c7a1513089a0"
       }
-    ],
-    "repository": "https://github.com/shadcn-ui/ui"
+    ]
   }
 }

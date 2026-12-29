@@ -1,7 +1,7 @@
 {
   "candidate": {
     "package": "@aihq/catalog@0.0.0-dev.1",
-    "sourceCommit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
+    "sourceCommit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
     "sourceClean": true,
     "file": "aihq-catalog-0.0.0-dev.1.tgz",
     "sha256": "672f98b3264742ba9d501e050ccd959f5dfdcb417f24444d4251759ebe744fbb",
@@ -15,59 +15,59 @@
     "integrity": "sha512-CQsL5CgQZ10GuCvGbHdXFBWPsEYEiBlLsDALrqpw5aNBGzfx3jdSoy9JGEyafCo2a3++vjNJ/odcfi6EBSBhuw=="
   },
   "runtime": {
-    "node": "26.12.1",
-    "npm": "11.20.0"
+    "node": "26.15.1",
+    "npm": "11.21.3"
   },
   "inputs": {
     "data": {
       "kind": "git",
-      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "data",
       "files": 116,
-      "sha256": "ed8c885564655e234b521b859a2a248a9aba5a5d07925c9b23c71610efb959c5",
+      "sha256": "9c9fc8b0e81d56223a6506dc289ccc8e0dd1f303771c17f883f94cdfc06f7440",
       "skipped": 0
     },
     "port-report": {
       "kind": "git",
-      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "port-report",
       "files": 4,
-      "sha256": "ea52efb65eb9b3b5d9e1717cd39b14c76d491fdd975137aaf94ad39c54ea2d84",
+      "sha256": "ea66c1cbf9e1da1f50a5bd5982ad8a7c7b3f0b96a9710a8c9437d942ff9208a2",
       "skipped": 0
     },
     "tests/fixtures": {
       "kind": "git",
-      "commit": "4716bffcca6f053260e7eead2cabcb11a8a6d9cf",
+      "commit": "f45bb87d2af644a3043ac19fd87963ede5e17661",
       "subpath": "tests/fixtures",
-      "files": 275,
-      "sha256": "a639a649a5d050f4f8de43746025c4a511f1a8d01f7bd18729bbba200dd7f315",
+      "files": 302,
+      "sha256": "14f9efda71e7d7dfc2ad333622a029b548d9263fd7aed0b984593595e0e4e09c",
       "skipped": 0
     },
     "upstream": {
       "upstream/anthropic/anthropic": {
         "kind": "git",
         "repository": "https://github.com/anthropics/skills",
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-        "files": 448,
-        "sha256": "e35b070e8de61379e6f126d0482cdd06e8effec181eee7950d61112f0a55dd7f",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "files": 484,
+        "sha256": "18df918e69a61037f215eeb368fc4efd036cd9c7e225f468a28aa8cec54cda01",
         "skipped": 0
       },
       "upstream/archify/archify": {
         "kind": "git",
         "repository": "https://github.com/tt-a1i/archify",
-        "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+        "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
         "subpath": "archify",
-        "files": 601,
-        "sha256": "f8b19f4ff58c865ed24eb41ffccc2ff5a6a88114a88065090d7999f248e2b28b",
+        "files": 814,
+        "sha256": "8662fd49b09f27f9f50e914f95bf9bbe0416a3164f069db7542d4cd2121ac1e9",
         "skipped": 0
       },
       "upstream/archify/archify-pr": {
         "kind": "git",
         "repository": "https://github.com/tt-a1i/archify",
-        "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+        "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
         "subpath": "archify-pr",
         "files": 4,
-        "sha256": "affba713906f828ff9242c29e685117b01d6fe668f4e9a7f85bf617bd4135575",
+        "sha256": "81b2413ffbf6f99369ffdef3bed3e815713ad0aab92e424f33627950851fd7f8",
         "skipped": 0
       },
       "upstream/cbm/cbm": {
@@ -83,9 +83,9 @@
       "upstream/context7/context7": {
         "kind": "git",
         "repository": "https://github.com/upstash/context7",
-        "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
-        "files": 661,
-        "sha256": "80f6504d8e1845e2aeaf3d8857e15d5c63dd4b98c50d7d0a19b25ba60d2f249a",
+        "commit": "b7915d6cb5a7862d889c4b28b25bc2051ad3ea83",
+        "files": 691,
+        "sha256": "a4b14667b361154fa1361a8a0fc370d316f67d1cbc5a69ddfcb7b5652f58ce3f",
         "skipped": 0
       },
       "upstream/crg/crg": {
@@ -107,158 +107,158 @@
       "upstream/egm/egm": {
         "kind": "git",
         "repository": "https://github.com/google/elephant-goldfish-model",
-        "commit": "46933754e63c0424daa9c270d7e0734245d79560",
-        "files": 291,
-        "sha256": "83eb7aeaa53b7779b3a768c1134a713f8782089617ef7c82a865596957fabbb7",
+        "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
+        "files": 367,
+        "sha256": "9018ce7f9f73eeae869a06c16b2e8bc46070535a0241cd3f3f4e4b6f36dfc0cd",
         "skipped": 0
       },
       "upstream/extensions/extensions": {
         "kind": "git",
         "repository": "https://github.com/samartomar/aih-extensions",
-        "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
-        "files": 166,
-        "sha256": "49c351df8e2c557b2e6dfa134950b323d2b776381cf3c78ebd52ad35e8eb04ec",
+        "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
+        "files": 167,
+        "sha256": "119ac1acf698df871550610ac2d484a5af6b488f167cda561089e7a84c94e917",
         "skipped": 0
       },
       "upstream/extensions/matt": {
         "kind": "git",
         "repository": "https://github.com/mattpocock/skills",
-        "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-        "files": 190,
-        "sha256": "13d24f676c64df2821b35ae2460c741e03a4ec4c903636716b0be843e1c741c9",
+        "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+        "files": 244,
+        "sha256": "cc67ea7c2c86dfe5529614b7a3026babbb5144ddca9157d8f8fd42dfb70be8a3",
         "skipped": 0
       },
       "upstream/gstack/gstack": {
         "kind": "git",
         "repository": "https://github.com/garrytan/gstack",
-        "commit": "bbe63d1de3541162005afad40450860e791a0d61",
-        "files": 5220,
-        "sha256": "faa0b2976f33dc3f30599e103dda9fe306888df0009831cae3ce04311c218609",
+        "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
+        "files": 5032,
+        "sha256": "0dab09e323d8541f6dfe06a15fef9b790cf02713ac84c87f1cf210725941a552",
         "skipped": 0
       },
       "upstream/hyperframes/hyperframes": {
         "kind": "git",
         "repository": "https://github.com/heygen-com/hyperframes",
-        "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+        "commit": "ffe5b0575bdb924da8acb0cea7967397909d2119",
         "subpath": "skills",
-        "files": 343,
-        "sha256": "f8ae0083962718c2be2387557858dc793f847097782fb5ea599d8ea84c7fa038",
+        "files": 393,
+        "sha256": "cd89174700baa2a0538adbb48d790ec1c8324098bb1bccedf86b9d7bd3e7bc55",
         "skipped": 0
       },
       "upstream/i-have-adhd/i-have-adhd": {
         "kind": "git",
         "repository": "https://github.com/ayghri/i-have-adhd",
-        "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
         "subpath": "skills/i-have-adhd",
         "files": 3,
-        "sha256": "590312092c5d3653406f3aff7577c1cf52be50c6b511fa60fd29a0e6892f4b22",
+        "sha256": "2a780e2620f08d0ab3f0a19cdcd76f86ed2c40f6e713f183181c1ecf25d8d292",
         "skipped": 0
       },
       "upstream/impeccable/impeccable": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".agents/skills/impeccable",
-        "files": 69,
-        "sha256": "2b4c8ee1820eb265add624a3a8cbf05d2b00453aa069df71d0c4cafb50e89065",
+        "files": 68,
+        "sha256": "0dfd720a9466980caf5df8b61e80d65bb69e72d325874db3382cc4e6bcd7324a",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-antigravity": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".agent/skills/impeccable",
-        "files": 63,
-        "sha256": "b8c6c67573d6ddaa4e493db119e0227b156dfd040caed6ef794f9f7dee1bd51e",
+        "files": 62,
+        "sha256": "6f62a5dd99835fabc8fd731621552faf4c74d9fc37264e441a4375ffef879890",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-claude-code": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".claude/skills/impeccable",
-        "files": 63,
-        "sha256": "f10d009df67ed6d37f1eb09043934927a3041cd51518dfc80092a7754b9f8bab",
+        "files": 62,
+        "sha256": "2cbfea431ba2acd90e617dbdc716ba4a55bca0e4d58bad6b3953bc02b464cb18",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-copilot": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".github/skills/impeccable",
-        "files": 63,
-        "sha256": "efe7690bec8e09bc2a8356b384f89ecbd2e416638149390e81bec7364f647d94",
+        "files": 62,
+        "sha256": "9b8306528c63b53f30931615613c9c9b111a62c4d9139437d9a0e41da4ed93fa",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-cursor": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".cursor/skills/impeccable",
-        "files": 63,
-        "sha256": "1e0a4d3bdda5621dc7306ee381c5db1db97b748d2bad3d99bd6235ef80aa48d5",
+        "files": 62,
+        "sha256": "1977e6492936f30a2d3599eb2cd8f24d7e7cae7590cfa3b2a208851316ebe8ba",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-dsh": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".dsh/skills/impeccable",
-        "files": 63,
-        "sha256": "50b8213e30df348b5177dcc66999f71b72f300798d79876f140dd1a07def41fe",
+        "files": 68,
+        "sha256": "1df52b94486b6c3cb9121599e01099bc783b728db15b5560ca0d8e87b4074f1c",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-kiro": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".kiro/skills/impeccable",
-        "files": 63,
-        "sha256": "3e9e3b3d501e74658c9cde7d9231c6c275995d22bc1c4db9e639ce7f0b6f2180",
+        "files": 62,
+        "sha256": "fcf8dc7dd0e9fda83f9ac4487d643830508c418d4ed72c60232a63e297e1bbf1",
         "skipped": 0
       },
       "upstream/impeccable/impeccable-opencode": {
         "kind": "git",
         "repository": "https://github.com/pbakaus/impeccable",
-        "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+        "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
         "subpath": ".opencode/skills/impeccable",
-        "files": 63,
-        "sha256": "259f878ded044d967de3eabff6f9a6762527f190df11c5ebe10bbe6797dfca80",
+        "files": 62,
+        "sha256": "e0b48cccbdbd69bf69df359bada9f5203e6a956a5c97dd1639165e0efe68ef93",
         "skipped": 0
       },
       "upstream/modern-web-guidance/modern-web-guidance": {
         "kind": "git",
         "repository": "https://github.com/GoogleChrome/modern-web-guidance",
-        "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-        "files": 267,
-        "sha256": "c67a3021cd8530a654edb17d323b9663e8bdf5a471e5c117fff55fc63ef9d184",
+        "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+        "files": 273,
+        "sha256": "ce1c0e68dede1fe0d0d4bc64dd8ac5f4838a9e3eec5b84909825e39e4311463c",
         "skipped": 0
       },
       "upstream/openspec/openspec": {
         "kind": "git",
         "repository": "https://github.com/Fission-AI/OpenSpec",
-        "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+        "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
         "subpath": "skills",
-        "files": 17,
-        "sha256": "952046a8b55074e9c4ef5a7b2a895e8c1e77ccc83782d205b1f21f7f095bb2d4",
+        "files": 38,
+        "sha256": "6405418ecd6e2101de03efb2e20598abd5dac5aad1f4f809ad1ffab3d72d3419",
         "skipped": 0
       },
       "upstream/pstack/pstack": {
         "kind": "git",
         "repository": "https://github.com/cursor/plugins",
-        "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+        "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
         "subpath": "pstack",
-        "files": 554,
-        "sha256": "4e1dd21ae6af05c3ebaa8bd28ffe9b60bbe7c2e70035f354ddd127f58395b19f",
+        "files": 643,
+        "sha256": "0ea20d094a03457a2a91aa0ddb1d0da89e89eff36f572567a1664bc52c55630a",
         "skipped": 0
       },
       "upstream/pstack/pstack-claude": {
         "kind": "git",
         "repository": "https://github.com/cursor/plugins",
-        "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+        "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
         "subpath": "harness/pstack/claude-code",
-        "files": 540,
-        "sha256": "2b765252d80dc23e2498352ed69a60b28520356f67813f17817c44495d650027",
+        "files": 629,
+        "sha256": "b4ba6360720c14b36b49ebad76027cd2855d1c172a68e0b186790b3dc2b7797a",
         "skipped": 0
       },
       "upstream/serena/serena": {
@@ -377,7 +377,7 @@
       ],
       "pending": [],
       "plans": {
-        "superpowers-user": "7b1cfd9980da6a404ad12dda098d7fd7f20ccd3ab52f349a0eb58df4df2011a8"
+        "superpowers-user": "f82d73520c6001605a449f1a855164b05c849c2791c291bb6b7b78a785d7d991"
       }
     },
     {
@@ -420,7 +420,7 @@
         "Status incomplete (the journey states no status): 115 path references, 0 unavailable item/client pairs, 0 clashes."
       ],
       "plans": {
-        "ecc-kiro": "edb89b8abd88bba37a1fa565a2709239e3e2271c73122c284204c2ff418f94fd"
+        "ecc-kiro": "66539fe5c1f874e1055b31e0ae200c9db356855263bfcbe3cab86d80e86d7874"
       }
     },
     {
@@ -597,7 +597,7 @@
       "id": 11,
       "title": "EGM at project scope: local plugin, bundle layout, bundle-root rule, dsh, bundle removed",
       "basis": "candidate-data",
-      "outcome": "open",
+      "outcome": "passed",
       "checks": [
         {
           "name": "Claude gets the local plugin in .aihq/plugins/egm/ and a settings merge",
@@ -612,18 +612,12 @@
           "status": "passed"
         },
         {
-          "name": "all eight skills are user-only, and the bundle-root rule is at each client's always-on place",
+          "name": "all nine skills are user-only, and the bundle-root rule is at each client's always-on place",
           "status": "passed"
         },
         {
-          "name": "copy clients report the optional project index reference",
+          "name": "copy clients resolve the format reference in the packed runtime",
           "status": "passed"
-        },
-        {
-          "name": "copy plan completeness",
-          "status": "open",
-          "reason": "The optional project index mentioned by EGM is absent from the upstream runtime allowlist.",
-          "detail": "Expected values to be strictly equal: 'incomplete' !== 'ok' "
         },
         {
           "name": "with dsh added: the same .agents layout, the rule in AGENTS.md, personas unavailable",
@@ -636,10 +630,10 @@
       ],
       "pending": [],
       "notes": [
-        "With dsh the plan is incomplete; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
+        "With dsh the plan is ok; the journey states no status for that variant (completeness does not force clients the upstream does not install on, while a selected agent a client cannot take blocks)."
       ],
       "plans": {
-        "egm-project": "42cc3ba304acf428c576c66260f23e3078c37851688ce48d27740b90c1e443a7"
+        "egm-project": "2f1f49ff85589fae56a937e4efdbcaa9562542014f5e0fad659e19695b58d5d8"
       }
     },
     {
@@ -677,7 +671,7 @@
         "Clean first-time installation remains unproven: the real qualification covers configured-fixture direct MCP sessions with Serena ide context and a separately prepared Python language server. Source-built wheels require caller artifact custody; consumer transport, auxiliary runtime provisioning and named-client loading are separate proof."
       ],
       "plans": {
-        "trio-linux-x64": "6c1a71a021c407d07e4b76db45442309c7c3b6afb0e59fdce6ecb8604dc450a6"
+        "trio-linux-x64": "d95ce12de892872af128a5103d7a5f15d26229afa08ecf6d6666f66c436084aa"
       }
     },
     {
@@ -1086,8 +1080,8 @@
       ],
       "pending": [],
       "notes": [
-        "1106 distinct Scan keys across items, editions, bundles and plugin folders",
-        "Sorted Scan key inventory sha256 a0ccfd42c0e1b2aa73806119256bdb57bf460c1e358f357eded8d57a6e092106"
+        "1112 distinct Scan keys across items, editions, bundles and plugin folders",
+        "Sorted Scan key inventory sha256 30a1c2c657ee8c86a733f589b472d7ed3d0bddc7b75d281f409b66c7df902287"
       ]
     }
   ],

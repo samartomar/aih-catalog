@@ -3,63 +3,63 @@
     {
       "files": [
         {
-          "bytes": 1706,
+          "bytes": 1862,
           "executable": false,
-          "sha256": "5c2fa484754f8d582669500d16d5728fe95daff8bd964f8e7f09142c6a666bfc",
+          "sha256": "28f24717be88d9544411b8af209ea562c8ccc90739dfa056103376cbe0e285e9",
           "sourcePath": "agents/bootstrap_orchestrator.md"
         },
         {
-          "bytes": 4683,
+          "bytes": 5279,
           "executable": false,
-          "sha256": "d80db07e449b57b3b3776d1401cca72a54b6b65a0ab218b86f9064ee4b8167bc",
+          "sha256": "59b92f8c96f6a692db8caccd258f2944a3351080b09a3ecc134d4a4806b307b5",
           "sourcePath": "agents/codebase_details.md"
         },
         {
-          "bytes": 4748,
+          "bytes": 5273,
           "executable": false,
-          "sha256": "974f4972f717dc7b102a9b1407b3a625749149f2ae905727241e919f43cc3fa5",
+          "sha256": "47165050f363e456908cd587adf62dd68e42eb96da92f7e109610fea6c74a0d5",
           "sourcePath": "agents/comprehension.md"
         },
         {
-          "bytes": 3843,
+          "bytes": 4375,
           "executable": false,
-          "sha256": "cee6294735ce2bd4fea19245852b6eb07cbe8ede7e72a4bfc829f586e4a39d0f",
+          "sha256": "9b29855cb542334f1750373fe677462ba11dc82a58140dc753d6378c8e70adf4",
           "sourcePath": "agents/design_critic.md"
         },
         {
-          "bytes": 3929,
+          "bytes": 4519,
           "executable": false,
-          "sha256": "1f6aa61cfe7cb86dc94943ab3b3fd339e5baba533937198fd10edb06dfa64e8f",
+          "sha256": "1eaf203a1ebdd6d5dabcd854ce19eba9732cb2afd3e6658e9e79840c8617a703",
           "sourcePath": "agents/implementation_readiness.md"
         },
         {
-          "bytes": 7355,
+          "bytes": 7858,
           "executable": false,
-          "sha256": "e766638298dfa42859172df62d1c0a4faa9ade143bcfc92837b5843a684e1da4",
+          "sha256": "05ffee9ae2af747ef49e867d9def082e463fdd1f016e9cacf7851a6967d71d3f",
           "sourcePath": "agents/inventive_catalyst.md"
         },
         {
-          "bytes": 3954,
+          "bytes": 4285,
           "executable": false,
-          "sha256": "f0d4fe6faee4e388366b7d653fe353a9b09f45ca1bf5dae29280e351cda7da87",
+          "sha256": "506d84c9e8717d3e60f217385434915213adcbdb44ea345a59ae7808df46efca",
           "sourcePath": "agents/structural.md"
         },
         {
-          "bytes": 4879,
+          "bytes": 6331,
           "executable": false,
-          "sha256": "9330780622baaef8dc683ea78efb3ff8e4583e3dde7ab6092b84df50e8c9ea58",
+          "sha256": "b27ea869983aa6f1e45d184fe96caf7c9df653aaf15a268a1acf671a2078b17d",
           "sourcePath": "agents/style.md"
         },
         {
-          "bytes": 4860,
+          "bytes": 7582,
           "executable": false,
-          "sha256": "44d1288c03ec829acafd8af0226ce1d0603f4cf04e9f8438b5b36a451be8f8b6",
+          "sha256": "ec6f861511463b87cc46fb27ebef61b4d443dae72b1508c119116db68ae685ff",
           "sourcePath": "agents/synthesizer.md"
         },
         {
-          "bytes": 4903,
+          "bytes": 5317,
           "executable": false,
-          "sha256": "adc9d7b7db4c304866e61d5e5e446502231abe188ce64656939305e07ae7995f",
+          "sha256": "8e4b797de90b3251ecd77b911ea19aebea47199bf11f9e479e4f888d248f4731",
           "sourcePath": "agents/zoom_out.md"
         },
         {
@@ -69,63 +69,63 @@
           "sourcePath": "docs/assets/readme-header.svg"
         },
         {
-          "bytes": 10489,
+          "bytes": 10702,
           "executable": false,
-          "sha256": "7c8be13c296e582467dec6141a18387168ffc1e32d4e0ece4c29b2af5c631350",
+          "sha256": "69ecee739892021723b58c2e838e41366b55ca5a923c325486ad100a5acc2680",
           "sourcePath": "docs/claude.md"
         },
         {
-          "bytes": 7230,
+          "bytes": 10621,
           "executable": false,
-          "sha256": "91be58251456904c2542ee1299d1096b569cbc08afdcf24c671eb09b32d09bfc",
+          "sha256": "69cc0c47d13928e191a382381c709846675358f439b1ac867bf6ceb7cd92942c",
           "sourcePath": "docs/codex.md"
         },
         {
-          "bytes": 2755,
+          "bytes": 10300,
           "executable": false,
-          "sha256": "e8cb380b8295dfa4ae6c5a2f0bb86a3b0fde58b65f5ce6dc7dc2527ebc4e4ef5",
+          "sha256": "b89515f09e6ecbd9ee639e5a0597e5243b8ec5fd241dc8b9e49093579b0cdb87",
           "sourcePath": "docs/faq.md"
         },
         {
-          "bytes": 9826,
+          "bytes": 11777,
           "executable": false,
-          "sha256": "a8456d2e7c3458d56e8ef4232e08a23934a1a22647a2df9066f02eb07ca85dda",
+          "sha256": "0f6f5584aa8e0ef0d18968fcc94073476dd4b3642bb97b62b088998b0272b41a",
           "sourcePath": "docs/getting_started.md"
         },
         {
-          "bytes": 15099,
+          "bytes": 21543,
           "executable": false,
-          "sha256": "f2b1f49dcff0ff2884471d2ec2278fbbb980ee4b24d39a82c52e26fae2aeac71",
+          "sha256": "c3cafa32b2a047ec7d194e5e622818297194665e836891faf42542ea7fb50739",
           "sourcePath": "docs/harnesses.md"
         },
         {
-          "bytes": 5259,
+          "bytes": 5521,
           "executable": false,
-          "sha256": "5ebb17daf9cec8c9802e62e8ba98345b29ddb44bfa0c9638a9859539d10a86c4",
+          "sha256": "0da0431d00235bf907ee0c26601aeb1ef7b285431f5f29c2970c4b57bb528dd1",
           "sourcePath": "docs/index.md"
         },
         {
-          "bytes": 2188,
+          "bytes": 3155,
           "executable": false,
-          "sha256": "9d55a0a1d860787e07be7c6c5fb23f898b0a798b8975a39676f0845465df8583",
+          "sha256": "e35ce381451db00cf8f81bf983e4692bde4634a6a7ac57bc7f2ce27bb1440f03",
           "sourcePath": "docs/privacy.md"
         },
         {
-          "bytes": 4275,
+          "bytes": 8905,
           "executable": false,
-          "sha256": "4e4be91d5da7e62d36f3aaffd438f9a4915323564e9b95eb3c02eaa7bd11a7af",
+          "sha256": "f35417ac5e831ab7c5db926b3d0a52d4df4ca9aa65bf4f48e295f13952344e75",
           "sourcePath": "docs/releases.md"
         },
         {
-          "bytes": 887,
+          "bytes": 1028,
           "executable": false,
-          "sha256": "109c89969542dd5919c3f50f1bcf569c7668a505bff10439044135526e1a6b01",
+          "sha256": "f7daeeaadd23769eec9eab9b99617d39440f8255de1de8215aae49548be7db21",
           "sourcePath": "resources/README.md"
         },
         {
-          "bytes": 1659,
+          "bytes": 1836,
           "executable": false,
-          "sha256": "8e9821e7bfd7c074dd1cec7ba02e3ea09a3fd32e35b91a1463a37c1ee3b9d6a4",
+          "sha256": "960411bb01bc5b25ff43d964f0a6eca6d8e1349a7ff0d3f0baa59a482e85da5e",
           "sourcePath": "resources/document_standards/feature-spec-standard.md"
         },
         {
@@ -153,15 +153,33 @@
           "sourcePath": "resources/document_standards/zoom-out-standard.md"
         },
         {
-          "bytes": 7831,
+          "bytes": 9372,
           "executable": false,
-          "sha256": "268462ff295605a350435221f009f863b1bef352a1bfdcd8278692af17ba31f9",
+          "sha256": "fcf89fc1d5d0883fc749bddd961c0e2be34916b9dc61371960b96b0fe0b33ca2",
           "sourcePath": "resources/execution_instructions.md"
+        },
+        {
+          "bytes": 9369,
+          "executable": false,
+          "sha256": "3c3df72ebeec1f7c931342b4c386e39375d9e018f1ca9e7dc17bcd69ebb57f7f",
+          "sourcePath": "resources/formats/classic.md"
+        },
+        {
+          "bytes": 27079,
+          "executable": false,
+          "sha256": "c3a33bbc31797072df0a070adcb1eb98a07a010a455933c0f96b66dccc3dfbb6",
+          "sourcePath": "resources/formats/openspec.md"
+        },
+        {
+          "bytes": 9455,
+          "executable": false,
+          "sha256": "92cd5509731ce5538d5419083a9c4407a9f40da242fce21eb92eceda47052206",
+          "sourcePath": "resources/formats/resolver.md"
         }
       ],
       "id": "egm.runtime",
       "layout": "skills/<name>/",
-      "scanKey": "git-sha1:c23c36c74e5bac71422bfabc4c2d09d6793421de",
+      "scanKey": "git-sha1:b09535081d2d349af9581a43e5c1ae18e3a1405c",
       "sourceId": "egm"
     }
   ],
@@ -175,16 +193,16 @@
       "agent": {
         "prompt": "agents/bootstrap_orchestrator.md"
       },
-      "behaviourSha256": "188087a7051c39bc8d0528d82f4f71adde757e01b27627602af4f1ee4b4b56f1",
+      "behaviourSha256": "de4a78915eed784279ecde18d669a49083c8881e2b4ed7473a1f010369569c91",
       "bundle": "egm.runtime",
-      "contentSha256": "2aa143f42b8508539058b370f1ae0733f2ae67b34df827401cbd97f1af48e434",
+      "contentSha256": "d9ebdd6bf3af51c8f890ed795a27a8a2b0a5845423112cfe9f108a303b05b013",
       "description": "Orchestrates directory README documentation, partitions subtrees, and coordinates worker subagents.",
       "files": [
         {
-          "bytes": 1706,
+          "bytes": 1862,
           "executable": false,
           "role": "content",
-          "sha256": "5c2fa484754f8d582669500d16d5728fe95daff8bd964f8e7f09142c6a666bfc",
+          "sha256": "28f24717be88d9544411b8af209ea562c8ccc90739dfa056103376cbe0e285e9",
           "sourceId": "egm",
           "sourcePath": "agents/bootstrap_orchestrator.md"
         }
@@ -192,22 +210,22 @@
       "id": "egm.agent.bootstrap_orchestrator",
       "kind": "agent",
       "name": "egm-bootstrap-orchestrator",
-      "scanKey": "git-sha1:826c3309369c05e95a912b040f49fe25c11d813b"
+      "scanKey": "git-sha1:2f57ba13a4ac6d93ece5143fb9874f98f499fb33"
     },
     {
       "agent": {
         "prompt": "agents/codebase_details.md"
       },
-      "behaviourSha256": "0894eee09bfe1e9fbe95cd3d8eade80f9d258b79d813da1e1fba395fb6a29b7f",
+      "behaviourSha256": "ac713c9e8009dace25bd4da81771c908d14a78181af167dc5f196484852cb916",
       "bundle": "egm.runtime",
-      "contentSha256": "f911a3a9b19197a552170440aadaa28330f62f6d3db5ece26e4d9a7e52e076c9",
+      "contentSha256": "4a8e40992510d176c852fb1ee3c84e243a1c699da8e49a0e273186472e2440cb",
       "description": "Pedantic Technical Quality Auditor verifying that documentation accurately and exhaustively matches actual codebase implementation and existing library reuse opportunities.",
       "files": [
         {
-          "bytes": 4683,
+          "bytes": 5279,
           "executable": false,
           "role": "content",
-          "sha256": "d80db07e449b57b3b3776d1401cca72a54b6b65a0ab218b86f9064ee4b8167bc",
+          "sha256": "59b92f8c96f6a692db8caccd258f2944a3351080b09a3ecc134d4a4806b307b5",
           "sourceId": "egm",
           "sourcePath": "agents/codebase_details.md"
         }
@@ -215,22 +233,22 @@
       "id": "egm.agent.codebase_details",
       "kind": "agent",
       "name": "egm-codebase-details",
-      "scanKey": "git-sha1:8f70df1662ab41b9d9b1ec4d9193d0f32b67ab75"
+      "scanKey": "git-sha1:5c888594a5ca1f0ac9245a65362c6804f3292624"
     },
     {
       "agent": {
         "prompt": "agents/comprehension.md"
       },
-      "behaviourSha256": "377e8430d3b5366ba73cdba2cfee19ffd08c40a57cf79adf7cd400518d22b9b7",
+      "behaviourSha256": "223e059fe342623d324793b8660f7467f232820a038c72a39c55f20f420dece1",
       "bundle": "egm.runtime",
-      "contentSha256": "0fbf19006b4d2e98c7c947d1036c5236484a7f26e1d8563dbe074aba1f109d4a",
+      "contentSha256": "e49caace01cd3f8ab4be6af51ddd4f684ae17303162cd809ca70aad6c60009e3",
       "description": "Naive Reader persona auditing documents with zero assumed institutional knowledge, flagging undefined terms, acronyms, and comprehension gaps.",
       "files": [
         {
-          "bytes": 4748,
+          "bytes": 5273,
           "executable": false,
           "role": "content",
-          "sha256": "974f4972f717dc7b102a9b1407b3a625749149f2ae905727241e919f43cc3fa5",
+          "sha256": "47165050f363e456908cd587adf62dd68e42eb96da92f7e109610fea6c74a0d5",
           "sourceId": "egm",
           "sourcePath": "agents/comprehension.md"
         }
@@ -238,22 +256,22 @@
       "id": "egm.agent.comprehension",
       "kind": "agent",
       "name": "egm-comprehension",
-      "scanKey": "git-sha1:17c18ce0ec15090aa9a1b1e558328bb7ca18189b"
+      "scanKey": "git-sha1:c5e8fb2f29e859842f866b67215cdf1abd976725"
     },
     {
       "agent": {
         "prompt": "agents/design_critic.md"
       },
-      "behaviourSha256": "31401b7069b6abdafbc4fc6c797ba0baf21c78b9bf52cb4cdf5fbcf396ffd76e",
+      "behaviourSha256": "71fa56d34c1ce572402b6548c8eb6286a68570e6ecb341b2e9ff358c19f878c3",
       "bundle": "egm.runtime",
-      "contentSha256": "2960c870be919b583328a640250c23b513899526153799f29599fc1ffc3ac5b3",
+      "contentSha256": "6d782c843a1d836a417cfa2f8374dbfd637990b9bba230b43f79f644cd8e68fd",
       "description": "Hostile Design Critic persona focused on system architecture, scalability, infrastructure economics, and unmitigated risks.",
       "files": [
         {
-          "bytes": 3843,
+          "bytes": 4375,
           "executable": false,
           "role": "content",
-          "sha256": "cee6294735ce2bd4fea19245852b6eb07cbe8ede7e72a4bfc829f586e4a39d0f",
+          "sha256": "9b29855cb542334f1750373fe677462ba11dc82a58140dc753d6378c8e70adf4",
           "sourceId": "egm",
           "sourcePath": "agents/design_critic.md"
         }
@@ -261,22 +279,22 @@
       "id": "egm.agent.design_critic",
       "kind": "agent",
       "name": "egm-design",
-      "scanKey": "git-sha1:595150172ef31fc8018fc1e0a36440bb156a121c"
+      "scanKey": "git-sha1:c661fdc2dd5995091aca74e5c13fd7bc1be207c0"
     },
     {
       "agent": {
         "prompt": "agents/implementation_readiness.md"
       },
-      "behaviourSha256": "05d7c8ab33e104dc803505e3f2918061cfc536f22b12d4e2af98ff6a583ad6e5",
+      "behaviourSha256": "c48fa7aa7ed11c706a1f206cc2f9d7d647ed3d56829a0bbf42a5c49fea81b64a",
       "bundle": "egm.runtime",
-      "contentSha256": "3b1b5b0a6f9469ad57f1cc3797b864cdb770e38b45c23ec27f3b68dfb3b00e45",
+      "contentSha256": "4849d4c0ea541b8de122f06ae99c4c049b4d9a4f04a56e548042f0e068f77065",
       "description": "Pragmatic Tech Lead persona verifying that implementation plans contain unambiguous, fully actionable execution instructions without leaving design decisions to the implementer.",
       "files": [
         {
-          "bytes": 3929,
+          "bytes": 4519,
           "executable": false,
           "role": "content",
-          "sha256": "1f6aa61cfe7cb86dc94943ab3b3fd339e5baba533937198fd10edb06dfa64e8f",
+          "sha256": "1eaf203a1ebdd6d5dabcd854ce19eba9732cb2afd3e6658e9e79840c8617a703",
           "sourceId": "egm",
           "sourcePath": "agents/implementation_readiness.md"
         }
@@ -284,22 +302,22 @@
       "id": "egm.agent.implementation_readiness",
       "kind": "agent",
       "name": "egm-implementation-readiness",
-      "scanKey": "git-sha1:3495e497e5cc0e4dd35f51223a31922a6d067b5c"
+      "scanKey": "git-sha1:2199d979d024b69fd17e0f97fb85d6001a39872e"
     },
     {
       "agent": {
         "prompt": "agents/inventive_catalyst.md"
       },
-      "behaviourSha256": "f7e4ec7a22d5c787c8c1d2eb5a9c6eaf8a789b6363757dff1634634602a2c656",
+      "behaviourSha256": "fddf195c85aae7e10b32f345d7b0e8c392bf081584a7fc1fddc15ccf2ff3a9f9",
       "bundle": "egm.runtime",
-      "contentSha256": "9ff89b9122249f1dce19943285e81420fa749487cd15f5bed60f14237ac06e39",
+      "contentSha256": "fb5e349d6433f764fe3f4b83693f709a7711dd437781be3283214706b2f004c5",
       "description": "Inventive problem-solving Goldfish persona applying TRIZ principles to identify and eliminate system-level contradictions without compromise.",
       "files": [
         {
-          "bytes": 7355,
+          "bytes": 7858,
           "executable": false,
           "role": "content",
-          "sha256": "e766638298dfa42859172df62d1c0a4faa9ade143bcfc92837b5843a684e1da4",
+          "sha256": "05ffee9ae2af747ef49e867d9def082e463fdd1f016e9cacf7851a6967d71d3f",
           "sourceId": "egm",
           "sourcePath": "agents/inventive_catalyst.md"
         }
@@ -307,22 +325,22 @@
       "id": "egm.agent.inventive_catalyst",
       "kind": "agent",
       "name": "egm-inventive-catalyst",
-      "scanKey": "git-sha1:9f340167e48b686025e539ff2cff73302198e247"
+      "scanKey": "git-sha1:de4b53099b0c14767ef6061ae8b6a8e72ab386b2"
     },
     {
       "agent": {
         "prompt": "agents/structural.md"
       },
-      "behaviourSha256": "8a4e243b4ab935f29791d1b27b3c982cf7baa2471d7882793632cedcc3b5551c",
+      "behaviourSha256": "1c8b6ce4c65eccf59089006b5a714f018875db703bcc0de83309a0693fcf09e1",
       "bundle": "egm.runtime",
-      "contentSha256": "88ab3f0957a21890df2138cbf590ed806b47082ff73a0583336072e3c0c82474",
+      "contentSha256": "5b142d5c64417203e7216d37989bfce8f2642a9ee5f1fed6a71bdfe393a21f5b",
       "description": "Structural Layout Validator and Document Architect persona focused on symmetry, heading hierarchy, formatting, and template compliance.",
       "files": [
         {
-          "bytes": 3954,
+          "bytes": 4285,
           "executable": false,
           "role": "content",
-          "sha256": "f0d4fe6faee4e388366b7d653fe353a9b09f45ca1bf5dae29280e351cda7da87",
+          "sha256": "506d84c9e8717d3e60f217385434915213adcbdb44ea345a59ae7808df46efca",
           "sourceId": "egm",
           "sourcePath": "agents/structural.md"
         }
@@ -330,22 +348,22 @@
       "id": "egm.agent.structural",
       "kind": "agent",
       "name": "egm-structural",
-      "scanKey": "git-sha1:1942b9a74a78b3d27210f11a9ba39ffcd7bebc5b"
+      "scanKey": "git-sha1:4b300028a18edc5e833dfed3979c1cd8e99be141"
     },
     {
       "agent": {
         "prompt": "agents/style.md"
       },
-      "behaviourSha256": "af98028d3201ab3121f4066552e489862111a7dc05e4cf1c0127b5ac7f23efc2",
+      "behaviourSha256": "b0dc7e114fb15b21ab5d1efbe4ee858855641d7d964068e524227a9266482eaa",
       "bundle": "egm.runtime",
-      "contentSha256": "dc4a54a85340d0d0385c3b8073bf837f8012ab1184bad2e2c82922b8fc073456",
+      "contentSha256": "63bd815bfb6c2ecca58ec83ed5a459d9e52427b2d69f6938253929e6192fd1e3",
       "description": "Technical Copy Editor persona focused on clarity, precision, brevity, objective framing, and stripping fluff.",
       "files": [
         {
-          "bytes": 4879,
+          "bytes": 6331,
           "executable": false,
           "role": "content",
-          "sha256": "9330780622baaef8dc683ea78efb3ff8e4583e3dde7ab6092b84df50e8c9ea58",
+          "sha256": "b27ea869983aa6f1e45d184fe96caf7c9df653aaf15a268a1acf671a2078b17d",
           "sourceId": "egm",
           "sourcePath": "agents/style.md"
         }
@@ -353,22 +371,22 @@
       "id": "egm.agent.style",
       "kind": "agent",
       "name": "egm-style",
-      "scanKey": "git-sha1:a20868f93a70d26de134c1315e2b900f594affc0"
+      "scanKey": "git-sha1:b9c97dc0fe320e083f02ba3af69f400bb7747f78"
     },
     {
       "agent": {
         "prompt": "agents/synthesizer.md"
       },
-      "behaviourSha256": "bb92621f95d3c2e6310292da5a9a8df93e3542a20c29a7c5bb80e19bab505d88",
+      "behaviourSha256": "e8c196bf3597225c4788704e10e2cefc584fc8584f393f6df1eebf9f4f1d38bf",
       "bundle": "egm.runtime",
-      "contentSha256": "b2a97946ae62747667bb650d34291843e64e5b2430cba5e4971d1aec789be256",
+      "contentSha256": "ec101037cb0efcddc9175bb1cf6ee1d32099b069f4898e00bbec9b2ef9a0328f",
       "description": "Intermediate Swarm Compiler and Aggregator coordinating parallel Goldfish reviewers, deduplicating findings, and compiling deliverable reports.",
       "files": [
         {
-          "bytes": 4860,
+          "bytes": 7582,
           "executable": false,
           "role": "content",
-          "sha256": "44d1288c03ec829acafd8af0226ce1d0603f4cf04e9f8438b5b36a451be8f8b6",
+          "sha256": "ec6f861511463b87cc46fb27ebef61b4d443dae72b1508c119116db68ae685ff",
           "sourceId": "egm",
           "sourcePath": "agents/synthesizer.md"
         }
@@ -376,22 +394,28 @@
       "id": "egm.agent.synthesizer",
       "kind": "agent",
       "name": "egm-synthesizer",
-      "scanKey": "git-sha1:93d0c43e9d8ebeb4b17d35a5979a1753b89d0ce7"
+      "pathReferences": [
+        {
+          "path": "docs/harnesses.md",
+          "sourcePath": "agents/synthesizer.md"
+        }
+      ],
+      "scanKey": "git-sha1:1c8523b3d67628a83a5aac42aef6834c8b00cb3b"
     },
     {
       "agent": {
         "prompt": "agents/zoom_out.md"
       },
-      "behaviourSha256": "6e516a018c44e11aca0bd637bd92706823ab13017630c984b1404935cd06d2f7",
+      "behaviourSha256": "86d50fd4f7a6e91f66acc648555a8d294428d861d3aee6f8a5468a159e3b456c",
       "bundle": "egm.runtime",
-      "contentSha256": "b7b047243154eb8efa40f501aa5199efda55f6945d3c5fc42dbbeb332e931757",
+      "contentSha256": "d100fe58fccdd96b8170d581f69408e361d9ea5e3774926c82e7536c9aa76307",
       "description": "Skeptical Architect persona focused on high-altitude simplicity, minimalism, YAGNI, and codebase reuse.",
       "files": [
         {
-          "bytes": 4903,
+          "bytes": 5317,
           "executable": false,
           "role": "content",
-          "sha256": "adc9d7b7db4c304866e61d5e5e446502231abe188ce64656939305e07ae7995f",
+          "sha256": "8e4b797de90b3251ecd77b911ea19aebea47199bf11f9e479e4f888d248f4731",
           "sourceId": "egm",
           "sourcePath": "agents/zoom_out.md"
         }
@@ -405,20 +429,68 @@
           "sourcePath": "agents/zoom_out.md"
         }
       ],
-      "scanKey": "git-sha1:1928b9e5addd231ddf51f8fb95ed75877df5fcc3"
+      "scanKey": "git-sha1:255e6af42fdd4e106d605e9b82923232b5ff17fb"
     },
     {
       "arguments": false,
-      "behaviourSha256": "d997c9d0d6b6d3b86ea7b6cc5fd8fd21e21329ee8816af47c183649df26fe9da",
+      "behaviourSha256": "08ed8d32d15321f39c50a58d01c9930c99ed9c8a1f658452eeaf709ea930ef56",
       "bundle": "egm.runtime",
-      "contentSha256": "52938fb0ef0b089f3addf8afd46e07f72d9b5ca8026d4a45d7603458267b8b38",
+      "contentSha256": "92ea76827c39d1095caff4074621d4e39848d7749e93d35bb926343997913b8a",
+      "description": "Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or draft. Adapt guidance to stated preferences and observed familiarity.",
+      "files": [
+        {
+          "bytes": 6052,
+          "executable": false,
+          "role": "content",
+          "sha256": "fcedbbd58048c61a7d428abb12254a73f2c01cd7c0da826a7bd5fc4d56db9d82",
+          "sourceId": "egm",
+          "sourcePath": "skills/egm/SKILL.md"
+        },
+        {
+          "bytes": 957,
+          "executable": false,
+          "role": "content",
+          "sha256": "5f46524d809f67f435326805bc69e056f639f9c385877e8b23caad027bfab705",
+          "sourceId": "egm",
+          "sourcePath": "skills/egm/agents/openai.yaml"
+        },
+        {
+          "bytes": 1003,
+          "executable": false,
+          "role": "content",
+          "sha256": "224dfd77640ed4a3e85ff1d5f2378f13556407625456ceda625646fcaa765f24",
+          "sourceId": "egm",
+          "sourcePath": "skills/egm/assets/icon.svg"
+        }
+      ],
+      "id": "egm.skill.egm",
+      "kind": "skill",
+      "name": "egm",
+      "pathReferences": [
+        {
+          "path": "docs/claude.md",
+          "sourcePath": "skills/egm/SKILL.md"
+        },
+        {
+          "path": "docs/codex.md",
+          "sourcePath": "skills/egm/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:4b0dbe56849be05defdad4dd590269b64d57724c",
+      "userOnly": true
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "05bca3b30a30a7a3e3c9777257fb8aa1f6a52360f59b883cd026dd35b6dedf40",
+      "bundle": "egm.runtime",
+      "contentSha256": "e03bb8e566762e4d13709fcab4e9e0dcec993e6d1fc367a7e16a1ef42682eb6a",
       "description": "Bootstrap directory README.md files across a repository subtree.",
       "files": [
         {
-          "bytes": 12900,
+          "bytes": 14258,
           "executable": false,
           "role": "content",
-          "sha256": "f52d9984fbc71f1d6f866a1bc5a4e579799ed1ad1a7e945640ded2f14c4c31e5",
+          "sha256": "854608eadc334176f9eaf83ef38976ea45967b403161c2283fe29123fbf2262e",
           "sourceId": "egm",
           "sourcePath": "skills/egm-bootstrap/SKILL.md"
         },
@@ -447,10 +519,10 @@
           "sourcePath": "skills/egm-bootstrap/references/templates.md"
         },
         {
-          "bytes": 568,
+          "bytes": 906,
           "executable": false,
           "role": "content",
-          "sha256": "f18a3822f60a0f117e1582cccac78a90cf14154afca811d4e81ea3fe562e52a5",
+          "sha256": "f5fcc188feeb22a44ab6642f1102ac829f08bf41e779c854c28be55bb8748ccb",
           "sourceId": "egm",
           "sourcePath": "skills/egm-bootstrap/references/worker-return.schema.json"
         }
@@ -484,21 +556,21 @@
           "sourcePath": "skills/egm-bootstrap/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:c41ca36bcacc1f2073e8215fcd27c7096ede4bca",
+      "scanKey": "git-sha1:07e415f1c6ea5af9c655d7a34634f0c8600477ee",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "5bd28e67f0736c9ad678d23b3c7b15a3dbcf4ebe50c4c1bc4848765a6b137b0a",
+      "behaviourSha256": "9691fb1069bab3a657017bcf9e8ffb1e2015bcda1f62e09900c56881093e0020",
       "bundle": "egm.runtime",
-      "contentSha256": "bc52db9984e9b232a7dea7f3e6238945ffd701cd6a9f5b8beb2a883159f82089",
+      "contentSha256": "7c054da06ae92585ce507c5dcbe9f820aee25a2bd369a3fba6b090148130f6e9",
       "description": "Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft.",
       "files": [
         {
-          "bytes": 15284,
+          "bytes": 16084,
           "executable": false,
           "role": "content",
-          "sha256": "91818ced884e88573251354e2133f5463ad40e3db93147641fedc5b6229f4400",
+          "sha256": "c5c068585857e25a9372aaa2d2c4193f11e48385d5276cf1f24c560cbeae15b7",
           "sourceId": "egm",
           "sourcePath": "skills/egm-brainstorm/SKILL.md"
         },
@@ -536,29 +608,33 @@
           "sourcePath": "skills/egm-brainstorm/SKILL.md"
         },
         {
-          "path": "docs/designs/README.md",
+          "path": "docs/harnesses.md",
           "sourcePath": "skills/egm-brainstorm/SKILL.md"
         },
         {
-          "path": "docs/harnesses.md",
+          "path": "resources/execution_instructions.md",
+          "sourcePath": "skills/egm-brainstorm/SKILL.md"
+        },
+        {
+          "path": "resources/formats/resolver.md",
           "sourcePath": "skills/egm-brainstorm/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:b63d7e40a5cf63d8fd2d9e6491f741c1f7931810",
+      "scanKey": "git-sha1:416809e1749d98dafa494eac66bd3a3328200fcc",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "b8a6a04b6ab2fcbcae936d5386667eaf6b07a935b512ebfcfe0fcf031f75c95e",
+      "behaviourSha256": "03c05932d1b48ef5ad4fa16a40e27f45c419db813fc97afa9591aa36c7a0277b",
       "bundle": "egm.runtime",
-      "contentSha256": "b23830a6db1a5e2d8454ae99128d6910783b20eaa9a2591f6ffec7ccfc72052c",
+      "contentSha256": "433b1d26e8460597f052991c7dd2970f9c2649794ccc3af83e375f2db212c51d",
       "description": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution.",
       "files": [
         {
-          "bytes": 17578,
+          "bytes": 15763,
           "executable": false,
           "role": "content",
-          "sha256": "4e8dbe707a1dccbbb73c9d4a7d3e93548a8569fa3b2b09f3d59b5699d10364bc",
+          "sha256": "f05e3ba256189ba785527e48efaf63d8257cf5b0d6a54a8db98474b327369846",
           "sourceId": "egm",
           "sourcePath": "skills/egm-draft/SKILL.md"
         },
@@ -600,25 +676,33 @@
           "sourcePath": "skills/egm-draft/SKILL.md"
         },
         {
+          "path": "docs/harnesses.md",
+          "sourcePath": "skills/egm-draft/SKILL.md"
+        },
+        {
           "path": "resources/execution_instructions.md",
+          "sourcePath": "skills/egm-draft/SKILL.md"
+        },
+        {
+          "path": "resources/formats/resolver.md",
           "sourcePath": "skills/egm-draft/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:738b61a0ebb2bc0f36431f0ab9bc5f2237cf0727",
+      "scanKey": "git-sha1:fd996c28def57ceb5cec74448f4fb4c48ad7a095",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "9ffcca39ccf6655ffac7e9240a1cc5ab44a2355a4022edb65394fe17473443d6",
+      "behaviourSha256": "3424b3d11974e9a2143ff9070edfe90a3a5a3405ba85d284481258d60f71f4d1",
       "bundle": "egm.runtime",
-      "contentSha256": "98ce5ec405ed6166aa09fd15a996ce249d862d7c6edff6ff07fc8511c8f7e361",
+      "contentSha256": "dc621591dddd5357e771d59d2c4c0d4896701b961c9157fba0e806c1b7eb6ee3",
       "description": "Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory.",
       "files": [
         {
-          "bytes": 3169,
+          "bytes": 6504,
           "executable": false,
           "role": "content",
-          "sha256": "c000ffe2e77a9fe74ee6915b314e1547337c95c79a19014c44fd976dc6511476",
+          "sha256": "14a4dfaf341eb6e243c3b1fe626cf4fa56303b6391cd0f0fcaac9a28c9584a0e",
           "sourceId": "egm",
           "sourcePath": "skills/egm-drift-report/SKILL.md"
         },
@@ -650,23 +734,31 @@
         {
           "path": "docs/codex.md",
           "sourcePath": "skills/egm-drift-report/SKILL.md"
+        },
+        {
+          "path": "resources/execution_instructions.md",
+          "sourcePath": "skills/egm-drift-report/SKILL.md"
+        },
+        {
+          "path": "resources/formats/resolver.md",
+          "sourcePath": "skills/egm-drift-report/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:ad6637cce6888a85b8f7f489495e7ac3f81774b1",
+      "scanKey": "git-sha1:e19614decea5638c4588d33314abfa4bc2992a0f",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "661dd970e4100607e8ac2cd69f9b66792b886166b4e93ad6abf6d51974fd038b",
+      "behaviourSha256": "455f82e98ab351232b4978352053c80729f585240d10703ec0b3cc0dc2b82f1e",
       "bundle": "egm.runtime",
-      "contentSha256": "9ffeb6a50a8cbbdfa4edb7a5a1207ba5db03ff0516a461ac9a8a3f3c5a566202",
+      "contentSha256": "b1ee9a737d4b2c0c85a7f50c258c6bdf57b38ada01ff3f47197450ced9eb2651",
       "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).",
       "files": [
         {
-          "bytes": 24446,
+          "bytes": 24516,
           "executable": false,
           "role": "content",
-          "sha256": "753e3aa8b4e578bfb55c8761ce00943d2b341ec92c0474c75acfd269ddbe14d1",
+          "sha256": "a4401aa29c381a386951b2046147ef26f8a50437eb58fd5e9a13029fb1a3f7f2",
           "sourceId": "egm",
           "sourcePath": "skills/egm-lite/SKILL.md"
         },
@@ -700,21 +792,21 @@
           "sourcePath": "skills/egm-lite/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:9457ad9d9c8a52c0b004541866db587bf4316b6b",
+      "scanKey": "git-sha1:bf7617cca366d7ca075d3fb60bd260dcd624913f",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "d13b6879d97772b09f3509ab48ffbc41e4aa5036f311805b8389a0eb8138d775",
+      "behaviourSha256": "87559afc9f3a5729d148c0741a6c190e0942eeae974be3298616a3377392dec0",
       "bundle": "egm.runtime",
-      "contentSha256": "f8634932a20692bfdbba5518d6d9ef17e898b3e1fcfdf489c55ae8faf9aba9ea",
+      "contentSha256": "c39893b8357478ed058bf234e18ff5f81d5148a800ef6f492f852a6c47980a93",
       "description": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.",
       "files": [
         {
-          "bytes": 8541,
+          "bytes": 12798,
           "executable": false,
           "role": "content",
-          "sha256": "fe12b8712f88b51780d817e6c8f0ac5e7a29961ee111d0fd19bfc2f738d2f531",
+          "sha256": "93b5091d654748a77ab50229a7b8010464f1548414af6be1ebca82651f5ffa4e",
           "sourceId": "egm",
           "sourcePath": "skills/egm-resolve/SKILL.md"
         },
@@ -746,23 +838,35 @@
         {
           "path": "docs/codex.md",
           "sourcePath": "skills/egm-resolve/SKILL.md"
+        },
+        {
+          "path": "docs/harnesses.md",
+          "sourcePath": "skills/egm-resolve/SKILL.md"
+        },
+        {
+          "path": "resources/execution_instructions.md",
+          "sourcePath": "skills/egm-resolve/SKILL.md"
+        },
+        {
+          "path": "resources/formats/resolver.md",
+          "sourcePath": "skills/egm-resolve/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:74c82d2a52a4b183d1f046127b0312d454d6c43e",
+      "scanKey": "git-sha1:f5bc2f916364838ca326a06af483208d030bb425",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "97e9e0d60b2ad3adfef61dcade08151aacd10f9193b121617dad55ae10a8fde6",
+      "behaviourSha256": "98b5639c6f9dce03d4ffbdb1b297aeb6b440d08df4f9209c787f5f3d64d4a2e6",
       "bundle": "egm.runtime",
-      "contentSha256": "7a027b8ae82474bb57198b10f23987411c08f9968bdd4a0af3eaba73083857dc",
+      "contentSha256": "012d8abb31693a1fe71ac6769552f7668514399dcbb1eb74a6c6f1c955746da0",
       "description": "Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness.",
       "files": [
         {
-          "bytes": 13420,
+          "bytes": 17676,
           "executable": false,
           "role": "content",
-          "sha256": "97504ffb02193bb8405d609565cc6134f10708149334b45137bbc9d82ceec4ce",
+          "sha256": "1d9c92c3ddd1913ebba14ae2cb114d45f25106d10dbd7cade9f5bcd65cc3294e",
           "sourceId": "egm",
           "sourcePath": "skills/egm-review/SKILL.md"
         },
@@ -816,6 +920,10 @@
           "sourcePath": "skills/egm-review/SKILL.md"
         },
         {
+          "path": "resources/formats/resolver.md",
+          "sourcePath": "skills/egm-review/SKILL.md"
+        },
+        {
           "path": "skills/egm-resolve/SKILL.md",
           "sourcePath": "skills/egm-review/SKILL.md"
         },
@@ -824,21 +932,21 @@
           "sourcePath": "skills/egm-review/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:3c148d5d74ffa0421c6fe54e1fd0ec8e2412c715",
+      "scanKey": "git-sha1:0e066e7f8aab2bf3477031688a775bf93b6f57fe",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "fc829312fa15dd4dad8477b5056f1b9316234f4bc88891b78874d1a417830a86",
+      "behaviourSha256": "88af57b85186ceb8a95184f1c2081d7257a0df12a1ef0d43d210cad4081b59db",
       "bundle": "egm.runtime",
-      "contentSha256": "acb1b7fe56e04e2242feceb6eadf102fbca41557002053cf5eb0b171ea4ecb78",
+      "contentSha256": "bc657c8d8162cc39146ad68d28160116ba31d63c4edd3d8169a9e40cb5251eb7",
       "description": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature specifications, implementation plans, or verifying document completeness and tone.",
       "files": [
         {
-          "bytes": 10325,
+          "bytes": 14284,
           "executable": false,
           "role": "content",
-          "sha256": "844b174055d32a7394f1096964a289987272109fff531a080fc9c3c9acef26fa",
+          "sha256": "eccb67fe7822700292047df03e82f739811c839cffc7d93e36c6d2f9182c9fe2",
           "sourceId": "egm",
           "sourcePath": "skills/egm-review-loop/SKILL.md"
         },
@@ -886,9 +994,17 @@
         {
           "path": "resources/document_standards/implementation-readiness-standard.md",
           "sourcePath": "skills/egm-review-loop/SKILL.md"
+        },
+        {
+          "path": "resources/execution_instructions.md",
+          "sourcePath": "skills/egm-review-loop/SKILL.md"
+        },
+        {
+          "path": "resources/formats/resolver.md",
+          "sourcePath": "skills/egm-review-loop/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:dec215a584f2f9d00a2b62edd5bc210ec218dee1",
+      "scanKey": "git-sha1:229e71c631d38b97cfcec5eedadeab892dd7c3e8",
       "userOnly": true
     }
   ],
@@ -950,9 +1066,9 @@
           "sourcePath": ".claude-plugin/agents/style.md"
         },
         {
-          "bytes": 1214,
+          "bytes": 1573,
           "executable": false,
-          "sha256": "91f93f5023467dec7a4c85a2d0761db457b55aa25076b8de356eaa1481b42706",
+          "sha256": "e3665a3523e53e3fc241bdac29bbeb9b60e34db7b3821d891b319ae27a2124b8",
           "sourcePath": ".claude-plugin/agents/synthesizer.md"
         },
         {
@@ -976,13 +1092,13 @@
         {
           "bytes": 1302,
           "executable": false,
-          "sha256": "c293a6b23b39886db490fc59700f51ba65354f72c47e3a7465bdf40421e5bb72",
+          "sha256": "19b1cabe0ccb664616c2648fa0ed72bfc033f3ffcf95b21f2f31f85e3a56dd44",
           "sourcePath": ".claude-plugin/plugin.json"
         },
         {
-          "bytes": 1778,
+          "bytes": 1667,
           "executable": false,
-          "sha256": "00857f0b0d51a7680db0e6b70fea909244e8d8ee4831831811d15ae73a3b9f1c",
+          "sha256": "507fbb35e81dfd6416fb8d637fc96a31d1c182cb8f049b363e9492affafd4ab9",
           "sourcePath": ".codex-plugin/plugin.json"
         },
         {
@@ -992,69 +1108,69 @@
           "sourcePath": "LICENSE"
         },
         {
-          "bytes": 9933,
+          "bytes": 13685,
           "executable": false,
-          "sha256": "2bd6e36f3f4fa64fffaf61dbef3b8fae9b8fe97bdba76c8d0f01cd75f85621c8",
+          "sha256": "bfef034395dd00994c7d90f46e7f284d6f8ac8103c637873fd6038fc7519b3dd",
           "sourcePath": "README.md"
         },
         {
-          "bytes": 1706,
+          "bytes": 1862,
           "executable": false,
-          "sha256": "5c2fa484754f8d582669500d16d5728fe95daff8bd964f8e7f09142c6a666bfc",
+          "sha256": "28f24717be88d9544411b8af209ea562c8ccc90739dfa056103376cbe0e285e9",
           "sourcePath": "agents/bootstrap_orchestrator.md"
         },
         {
-          "bytes": 4683,
+          "bytes": 5279,
           "executable": false,
-          "sha256": "d80db07e449b57b3b3776d1401cca72a54b6b65a0ab218b86f9064ee4b8167bc",
+          "sha256": "59b92f8c96f6a692db8caccd258f2944a3351080b09a3ecc134d4a4806b307b5",
           "sourcePath": "agents/codebase_details.md"
         },
         {
-          "bytes": 4748,
+          "bytes": 5273,
           "executable": false,
-          "sha256": "974f4972f717dc7b102a9b1407b3a625749149f2ae905727241e919f43cc3fa5",
+          "sha256": "47165050f363e456908cd587adf62dd68e42eb96da92f7e109610fea6c74a0d5",
           "sourcePath": "agents/comprehension.md"
         },
         {
-          "bytes": 3843,
+          "bytes": 4375,
           "executable": false,
-          "sha256": "cee6294735ce2bd4fea19245852b6eb07cbe8ede7e72a4bfc829f586e4a39d0f",
+          "sha256": "9b29855cb542334f1750373fe677462ba11dc82a58140dc753d6378c8e70adf4",
           "sourcePath": "agents/design_critic.md"
         },
         {
-          "bytes": 3929,
+          "bytes": 4519,
           "executable": false,
-          "sha256": "1f6aa61cfe7cb86dc94943ab3b3fd339e5baba533937198fd10edb06dfa64e8f",
+          "sha256": "1eaf203a1ebdd6d5dabcd854ce19eba9732cb2afd3e6658e9e79840c8617a703",
           "sourcePath": "agents/implementation_readiness.md"
         },
         {
-          "bytes": 7355,
+          "bytes": 7858,
           "executable": false,
-          "sha256": "e766638298dfa42859172df62d1c0a4faa9ade143bcfc92837b5843a684e1da4",
+          "sha256": "05ffee9ae2af747ef49e867d9def082e463fdd1f016e9cacf7851a6967d71d3f",
           "sourcePath": "agents/inventive_catalyst.md"
         },
         {
-          "bytes": 3954,
+          "bytes": 4285,
           "executable": false,
-          "sha256": "f0d4fe6faee4e388366b7d653fe353a9b09f45ca1bf5dae29280e351cda7da87",
+          "sha256": "506d84c9e8717d3e60f217385434915213adcbdb44ea345a59ae7808df46efca",
           "sourcePath": "agents/structural.md"
         },
         {
-          "bytes": 4879,
+          "bytes": 6331,
           "executable": false,
-          "sha256": "9330780622baaef8dc683ea78efb3ff8e4583e3dde7ab6092b84df50e8c9ea58",
+          "sha256": "b27ea869983aa6f1e45d184fe96caf7c9df653aaf15a268a1acf671a2078b17d",
           "sourcePath": "agents/style.md"
         },
         {
-          "bytes": 4860,
+          "bytes": 7582,
           "executable": false,
-          "sha256": "44d1288c03ec829acafd8af0226ce1d0603f4cf04e9f8438b5b36a451be8f8b6",
+          "sha256": "ec6f861511463b87cc46fb27ebef61b4d443dae72b1508c119116db68ae685ff",
           "sourcePath": "agents/synthesizer.md"
         },
         {
-          "bytes": 4903,
+          "bytes": 5317,
           "executable": false,
-          "sha256": "adc9d7b7db4c304866e61d5e5e446502231abe188ce64656939305e07ae7995f",
+          "sha256": "8e4b797de90b3251ecd77b911ea19aebea47199bf11f9e479e4f888d248f4731",
           "sourcePath": "agents/zoom_out.md"
         },
         {
@@ -1070,69 +1186,69 @@
           "sourcePath": "docs/assets/readme-header.svg"
         },
         {
-          "bytes": 10489,
+          "bytes": 10702,
           "executable": false,
-          "sha256": "7c8be13c296e582467dec6141a18387168ffc1e32d4e0ece4c29b2af5c631350",
+          "sha256": "69ecee739892021723b58c2e838e41366b55ca5a923c325486ad100a5acc2680",
           "sourcePath": "docs/claude.md"
         },
         {
-          "bytes": 7230,
+          "bytes": 10621,
           "executable": false,
-          "sha256": "91be58251456904c2542ee1299d1096b569cbc08afdcf24c671eb09b32d09bfc",
+          "sha256": "69cc0c47d13928e191a382381c709846675358f439b1ac867bf6ceb7cd92942c",
           "sourcePath": "docs/codex.md"
         },
         {
-          "bytes": 2755,
+          "bytes": 10300,
           "executable": false,
-          "sha256": "e8cb380b8295dfa4ae6c5a2f0bb86a3b0fde58b65f5ce6dc7dc2527ebc4e4ef5",
+          "sha256": "b89515f09e6ecbd9ee639e5a0597e5243b8ec5fd241dc8b9e49093579b0cdb87",
           "sourcePath": "docs/faq.md"
         },
         {
-          "bytes": 9826,
+          "bytes": 11777,
           "executable": false,
-          "sha256": "a8456d2e7c3458d56e8ef4232e08a23934a1a22647a2df9066f02eb07ca85dda",
+          "sha256": "0f6f5584aa8e0ef0d18968fcc94073476dd4b3642bb97b62b088998b0272b41a",
           "sourcePath": "docs/getting_started.md"
         },
         {
-          "bytes": 15099,
+          "bytes": 21543,
           "executable": false,
-          "sha256": "f2b1f49dcff0ff2884471d2ec2278fbbb980ee4b24d39a82c52e26fae2aeac71",
+          "sha256": "c3cafa32b2a047ec7d194e5e622818297194665e836891faf42542ea7fb50739",
           "sourcePath": "docs/harnesses.md"
         },
         {
-          "bytes": 5259,
+          "bytes": 5521,
           "executable": false,
-          "sha256": "5ebb17daf9cec8c9802e62e8ba98345b29ddb44bfa0c9638a9859539d10a86c4",
+          "sha256": "0da0431d00235bf907ee0c26601aeb1ef7b285431f5f29c2970c4b57bb528dd1",
           "sourcePath": "docs/index.md"
         },
         {
-          "bytes": 2188,
+          "bytes": 3155,
           "executable": false,
-          "sha256": "9d55a0a1d860787e07be7c6c5fb23f898b0a798b8975a39676f0845465df8583",
+          "sha256": "e35ce381451db00cf8f81bf983e4692bde4634a6a7ac57bc7f2ce27bb1440f03",
           "sourcePath": "docs/privacy.md"
         },
         {
-          "bytes": 4275,
+          "bytes": 8905,
           "executable": false,
-          "sha256": "4e4be91d5da7e62d36f3aaffd438f9a4915323564e9b95eb3c02eaa7bd11a7af",
+          "sha256": "f35417ac5e831ab7c5db926b3d0a52d4df4ca9aa65bf4f48e295f13952344e75",
           "sourcePath": "docs/releases.md"
         },
         {
-          "bytes": 1958,
+          "bytes": 1843,
           "executable": false,
-          "sha256": "a2bf6305031cca9fd84cc79bd22dff426a34945703c76b9c72f9cb38d0825d3e",
+          "sha256": "1b122c4a162be6ee3fd9f249f3bcaf37dd33ea15048e0b24180cb7f1c7c397ea",
           "sourcePath": "plugin.json"
         },
         {
-          "bytes": 887,
+          "bytes": 1028,
           "executable": false,
-          "sha256": "109c89969542dd5919c3f50f1bcf569c7668a505bff10439044135526e1a6b01",
+          "sha256": "f7daeeaadd23769eec9eab9b99617d39440f8255de1de8215aae49548be7db21",
           "sourcePath": "resources/README.md"
         },
         {
-          "bytes": 1659,
+          "bytes": 1836,
           "executable": false,
-          "sha256": "8e9821e7bfd7c074dd1cec7ba02e3ea09a3fd32e35b91a1463a37c1ee3b9d6a4",
+          "sha256": "960411bb01bc5b25ff43d964f0a6eca6d8e1349a7ff0d3f0baa59a482e85da5e",
           "sourcePath": "resources/document_standards/feature-spec-standard.md"
         },
         {
@@ -1160,15 +1276,33 @@
           "sourcePath": "resources/document_standards/zoom-out-standard.md"
         },
         {
-          "bytes": 7831,
+          "bytes": 9372,
           "executable": false,
-          "sha256": "268462ff295605a350435221f009f863b1bef352a1bfdcd8278692af17ba31f9",
+          "sha256": "fcf89fc1d5d0883fc749bddd961c0e2be34916b9dc61371960b96b0fe0b33ca2",
           "sourcePath": "resources/execution_instructions.md"
         },
         {
-          "bytes": 12900,
+          "bytes": 9369,
           "executable": false,
-          "sha256": "f52d9984fbc71f1d6f866a1bc5a4e579799ed1ad1a7e945640ded2f14c4c31e5",
+          "sha256": "3c3df72ebeec1f7c931342b4c386e39375d9e018f1ca9e7dc17bcd69ebb57f7f",
+          "sourcePath": "resources/formats/classic.md"
+        },
+        {
+          "bytes": 27079,
+          "executable": false,
+          "sha256": "c3a33bbc31797072df0a070adcb1eb98a07a010a455933c0f96b66dccc3dfbb6",
+          "sourcePath": "resources/formats/openspec.md"
+        },
+        {
+          "bytes": 9455,
+          "executable": false,
+          "sha256": "92cd5509731ce5538d5419083a9c4407a9f40da242fce21eb92eceda47052206",
+          "sourcePath": "resources/formats/resolver.md"
+        },
+        {
+          "bytes": 14258,
+          "executable": false,
+          "sha256": "854608eadc334176f9eaf83ef38976ea45967b403161c2283fe29123fbf2262e",
           "sourcePath": "skills/egm-bootstrap/SKILL.md"
         },
         {
@@ -1190,15 +1324,15 @@
           "sourcePath": "skills/egm-bootstrap/references/templates.md"
         },
         {
-          "bytes": 568,
+          "bytes": 906,
           "executable": false,
-          "sha256": "f18a3822f60a0f117e1582cccac78a90cf14154afca811d4e81ea3fe562e52a5",
+          "sha256": "f5fcc188feeb22a44ab6642f1102ac829f08bf41e779c854c28be55bb8748ccb",
           "sourcePath": "skills/egm-bootstrap/references/worker-return.schema.json"
         },
         {
-          "bytes": 15284,
+          "bytes": 16084,
           "executable": false,
-          "sha256": "91818ced884e88573251354e2133f5463ad40e3db93147641fedc5b6229f4400",
+          "sha256": "c5c068585857e25a9372aaa2d2c4193f11e48385d5276cf1f24c560cbeae15b7",
           "sourcePath": "skills/egm-brainstorm/SKILL.md"
         },
         {
@@ -1214,9 +1348,9 @@
           "sourcePath": "skills/egm-brainstorm/assets/icon.svg"
         },
         {
-          "bytes": 17578,
+          "bytes": 15763,
           "executable": false,
-          "sha256": "4e8dbe707a1dccbbb73c9d4a7d3e93548a8569fa3b2b09f3d59b5699d10364bc",
+          "sha256": "f05e3ba256189ba785527e48efaf63d8257cf5b0d6a54a8db98474b327369846",
           "sourcePath": "skills/egm-draft/SKILL.md"
         },
         {
@@ -1238,9 +1372,9 @@
           "sourcePath": "skills/egm-draft/references/design_doc.md"
         },
         {
-          "bytes": 3169,
+          "bytes": 6504,
           "executable": false,
-          "sha256": "c000ffe2e77a9fe74ee6915b314e1547337c95c79a19014c44fd976dc6511476",
+          "sha256": "14a4dfaf341eb6e243c3b1fe626cf4fa56303b6391cd0f0fcaac9a28c9584a0e",
           "sourcePath": "skills/egm-drift-report/SKILL.md"
         },
         {
@@ -1256,9 +1390,9 @@
           "sourcePath": "skills/egm-drift-report/assets/icon.svg"
         },
         {
-          "bytes": 24446,
+          "bytes": 24516,
           "executable": false,
-          "sha256": "753e3aa8b4e578bfb55c8761ce00943d2b341ec92c0474c75acfd269ddbe14d1",
+          "sha256": "a4401aa29c381a386951b2046147ef26f8a50437eb58fd5e9a13029fb1a3f7f2",
           "sourcePath": "skills/egm-lite/SKILL.md"
         },
         {
@@ -1274,9 +1408,9 @@
           "sourcePath": "skills/egm-lite/assets/icon.svg"
         },
         {
-          "bytes": 8541,
+          "bytes": 12798,
           "executable": false,
-          "sha256": "fe12b8712f88b51780d817e6c8f0ac5e7a29961ee111d0fd19bfc2f738d2f531",
+          "sha256": "93b5091d654748a77ab50229a7b8010464f1548414af6be1ebca82651f5ffa4e",
           "sourcePath": "skills/egm-resolve/SKILL.md"
         },
         {
@@ -1292,9 +1426,9 @@
           "sourcePath": "skills/egm-resolve/assets/icon.svg"
         },
         {
-          "bytes": 10325,
+          "bytes": 14284,
           "executable": false,
-          "sha256": "844b174055d32a7394f1096964a289987272109fff531a080fc9c3c9acef26fa",
+          "sha256": "eccb67fe7822700292047df03e82f739811c839cffc7d93e36c6d2f9182c9fe2",
           "sourcePath": "skills/egm-review-loop/SKILL.md"
         },
         {
@@ -1310,9 +1444,9 @@
           "sourcePath": "skills/egm-review-loop/assets/icon.svg"
         },
         {
-          "bytes": 13420,
+          "bytes": 17676,
           "executable": false,
-          "sha256": "97504ffb02193bb8405d609565cc6134f10708149334b45137bbc9d82ceec4ce",
+          "sha256": "1d9c92c3ddd1913ebba14ae2cb114d45f25106d10dbd7cade9f5bcd65cc3294e",
           "sourcePath": "skills/egm-review/SKILL.md"
         },
         {
@@ -1326,9 +1460,27 @@
           "executable": false,
           "sha256": "02154028864bd8547a45d7c9f55c59f95cb4ce3f57ecb3426f67034ab97d022f",
           "sourcePath": "skills/egm-review/assets/icon.svg"
+        },
+        {
+          "bytes": 6052,
+          "executable": false,
+          "sha256": "fcedbbd58048c61a7d428abb12254a73f2c01cd7c0da826a7bd5fc4d56db9d82",
+          "sourcePath": "skills/egm/SKILL.md"
+        },
+        {
+          "bytes": 957,
+          "executable": false,
+          "sha256": "5f46524d809f67f435326805bc69e056f639f9c385877e8b23caad027bfab705",
+          "sourcePath": "skills/egm/agents/openai.yaml"
+        },
+        {
+          "bytes": 1003,
+          "executable": false,
+          "sha256": "224dfd77640ed4a3e85ff1d5f2378f13556407625456ceda625646fcaa765f24",
+          "sourcePath": "skills/egm/assets/icon.svg"
         }
       ],
-      "folderScanKey": "git-sha1:327b35f4fb73dfa293c5cff9159a254ed251ee8c",
+      "folderScanKey": "git-sha1:d4cdbf9ca62b2f9a4e9984db17151c1c68b81f99",
       "include": [
         ".agents/plugins/marketplace.json",
         ".claude-plugin/agents/*.md",
@@ -1354,6 +1506,7 @@
         "plugin.json",
         "resources/*.md",
         "resources/document_standards/*.md",
+        "resources/formats/*.md",
         "skills/*/SKILL.md",
         "skills/*/agents/openai.yaml",
         "skills/*/assets/*.png",
@@ -1362,14 +1515,14 @@
         "skills/*/references/*.md"
       ],
       "path": "/",
-      "scanKey": "git-sha1:236997cf020f877ebdd7344b9a6bd7694d642d2b",
+      "scanKey": "git-sha1:c11abaa7ff52a7b32f19e82a479aec7f5d416fb9",
       "sourceId": "egm"
     }
   ],
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+      "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
       "id": "egm",
       "kind": "git",
       "notices": [

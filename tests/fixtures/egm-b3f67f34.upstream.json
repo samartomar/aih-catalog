@@ -1,0 +1,500 @@
+{
+  "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
+  "entries": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "mode": "100644",
+      "blob": "f2d8d4e1649f219b8d5964c8df01acc927b5b731"
+    },
+    {
+      "path": ".claude-plugin/agents/bootstrap_orchestrator.md",
+      "mode": "100644",
+      "blob": "f3290f4f43e306b6433bce99081f825738415f45"
+    },
+    {
+      "path": ".claude-plugin/agents/codebase_details.md",
+      "mode": "100644",
+      "blob": "ae07930c57cfb5d4aabcdb171bfbcc3f23f7a066"
+    },
+    {
+      "path": ".claude-plugin/agents/comprehension.md",
+      "mode": "100644",
+      "blob": "545b5f07f9614b31da00bc87eb5bed497c968c08"
+    },
+    {
+      "path": ".claude-plugin/agents/design_critic.md",
+      "mode": "100644",
+      "blob": "855987f73d4ce60a510134767dc9e58ab81ff1e3"
+    },
+    {
+      "path": ".claude-plugin/agents/implementation_readiness.md",
+      "mode": "100644",
+      "blob": "9cb4d74c05441bdfca8399c8a718f7fbf1c3431c"
+    },
+    {
+      "path": ".claude-plugin/agents/inventive_catalyst.md",
+      "mode": "100644",
+      "blob": "4c98a22cd93f0f44668a26930df4b730ff88966e"
+    },
+    {
+      "path": ".claude-plugin/agents/structural.md",
+      "mode": "100644",
+      "blob": "3c01832450e50f94ade18abebbecccc2784bb4e7"
+    },
+    {
+      "path": ".claude-plugin/agents/style.md",
+      "mode": "100644",
+      "blob": "e70269beb68206cfb6a5d786847648d327db565b"
+    },
+    {
+      "path": ".claude-plugin/agents/synthesizer.md",
+      "mode": "100644",
+      "blob": "49d024b5965bdf18e764414189d68adeff10d527"
+    },
+    {
+      "path": ".claude-plugin/agents/zoom_out.md",
+      "mode": "100644",
+      "blob": "cca33916ff1d22e7110b4f1195e5f7036732245b"
+    },
+    {
+      "path": ".claude-plugin/icon.png",
+      "mode": "100644",
+      "blob": "febc2b243aad89121686b6d8ad82e0c14021d45f"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "mode": "100644",
+      "blob": "c45cf268a20624bf8900d0dbf1e240dc9ae2098c"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "mode": "100644",
+      "blob": "a4cdf8e61ad1dfe9f97019dfc7a6e321fa491443"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "mode": "100644",
+      "blob": "597bddd28d3bb443fc166bb865a3327146ac1e75"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "blob": "95d211d8cefdf80919e0ee4b387de89727624ebf"
+    },
+    {
+      "path": "TESTING.md",
+      "mode": "100644",
+      "blob": "6b4297980f3c8cb2e5328dc9d0c85b0cd3f20aca"
+    },
+    {
+      "path": "agents/bootstrap_orchestrator.md",
+      "mode": "100644",
+      "blob": "1ef9ed3041bcba8a418a8b4ebff187a851d0e2f2"
+    },
+    {
+      "path": "agents/codebase_details.md",
+      "mode": "100644",
+      "blob": "8c42a1f49d8371caefa83187a5013e2802ef6fc4"
+    },
+    {
+      "path": "agents/comprehension.md",
+      "mode": "100644",
+      "blob": "bdf5ad3fdf4065185c7a5694d6e85f8e4cf3711c"
+    },
+    {
+      "path": "agents/design_critic.md",
+      "mode": "100644",
+      "blob": "6c0b2c6f0a1ac6206c79bce34b6c41022f64fba5"
+    },
+    {
+      "path": "agents/implementation_readiness.md",
+      "mode": "100644",
+      "blob": "04d178b23c776cbe5e8a9688aefc7a2095c80758"
+    },
+    {
+      "path": "agents/inventive_catalyst.md",
+      "mode": "100644",
+      "blob": "a13bddd4035519ef8356fb0dbf434a91f5be3dde"
+    },
+    {
+      "path": "agents/structural.md",
+      "mode": "100644",
+      "blob": "5d530b5ef6e5754ad4c92fbf8130da9bf190a39f"
+    },
+    {
+      "path": "agents/style.md",
+      "mode": "100644",
+      "blob": "6030219798b0bff9946f5be66cd534eb463b640b"
+    },
+    {
+      "path": "agents/synthesizer.md",
+      "mode": "100644",
+      "blob": "3c9595f5a4b5be58236e722a0085edfb3fe2e566"
+    },
+    {
+      "path": "agents/zoom_out.md",
+      "mode": "100644",
+      "blob": "2cde9a3915379d19dee7217f43d7e9c0dda81ebb"
+    },
+    {
+      "path": "assets/icon.svg",
+      "mode": "100644",
+      "blob": "f5d50f68896aff669ef8b88295e84c0986f047d6"
+    },
+    {
+      "path": "docs/assets/readme-header.svg",
+      "mode": "100644",
+      "blob": "22f9e5c5c8d4517f302f4f5861f6435fad2be257"
+    },
+    {
+      "path": "docs/claude.md",
+      "mode": "100644",
+      "blob": "6b9a6d7ba482ae5fdc79731a78ab31aae2f40d73"
+    },
+    {
+      "path": "docs/codex.md",
+      "mode": "100644",
+      "blob": "f2aed13eaa666b0d0617f8b402c80c987993a8c4"
+    },
+    {
+      "path": "docs/faq.md",
+      "mode": "100644",
+      "blob": "d1d62532e946ef48cde8563a4f9238290f154f88"
+    },
+    {
+      "path": "docs/getting_started.md",
+      "mode": "100644",
+      "blob": "f0a75b4b8be6e2f22220d89160790897e0cc4c48"
+    },
+    {
+      "path": "docs/harnesses.md",
+      "mode": "100644",
+      "blob": "0385b427c9e3c84ed7b4f3005f4b449e2e8deb48"
+    },
+    {
+      "path": "docs/index.md",
+      "mode": "100644",
+      "blob": "30f482529bbf920607bd491a4778e8432725178d"
+    },
+    {
+      "path": "docs/privacy.md",
+      "mode": "100644",
+      "blob": "1ed680a012844e1405fe7e58d74114a794d75586"
+    },
+    {
+      "path": "docs/releases.md",
+      "mode": "100644",
+      "blob": "e5d7244c48516eadbc9496a7bdf5904cf026aafe"
+    },
+    {
+      "path": "plugin.json",
+      "mode": "100644",
+      "blob": "06bf4fec1a359e5c784e8162d731ae9de5f44dd3"
+    },
+    {
+      "path": "resources/README.md",
+      "mode": "100644",
+      "blob": "306492d0271a97cb0c725ac6889696f2842550a4"
+    },
+    {
+      "path": "resources/document_standards/feature-spec-standard.md",
+      "mode": "100644",
+      "blob": "9986afface5727b0782458b3af7d42369e0396e3"
+    },
+    {
+      "path": "resources/document_standards/heilmeier-standard.md",
+      "mode": "100644",
+      "blob": "d9e93541ad2c3b107e016a85c26e952d5a6ec327"
+    },
+    {
+      "path": "resources/document_standards/implementation-readiness-standard.md",
+      "mode": "100644",
+      "blob": "d883d34cba92a1edb30984ef64eca3548f079643"
+    },
+    {
+      "path": "resources/document_standards/re-implementation-standard.md",
+      "mode": "100644",
+      "blob": "ff97b3a1e97a0c1885c7c2aeab03f29a0695762d"
+    },
+    {
+      "path": "resources/document_standards/zoom-out-standard.md",
+      "mode": "100644",
+      "blob": "de01edd8c458730241dea17a2d7bcaad153c9f94"
+    },
+    {
+      "path": "resources/execution_instructions.md",
+      "mode": "100644",
+      "blob": "d6b6bb0182e27ed29036ed148f3b698bdd938095"
+    },
+    {
+      "path": "resources/formats/classic.md",
+      "mode": "100644",
+      "blob": "3e8cd95a58562805871ce706e9f71471d38ea43d"
+    },
+    {
+      "path": "resources/formats/openspec.md",
+      "mode": "100644",
+      "blob": "c73ae025ba14e2805efc4b2c9015a0d2d305ea82"
+    },
+    {
+      "path": "resources/formats/resolver.md",
+      "mode": "100644",
+      "blob": "4a179410a24854c8cb96ec44569b0099817120e2"
+    },
+    {
+      "path": "scripts/pack_plugin.py",
+      "mode": "100644",
+      "blob": "4ea6c643136298dd84e6bc9b75cfde309ef62594"
+    },
+    {
+      "path": "skills/egm-bootstrap/SKILL.md",
+      "mode": "100644",
+      "blob": "b22bc467cb21cab9c3c062387341b41e3955d47b"
+    },
+    {
+      "path": "skills/egm-bootstrap/TEST.md",
+      "mode": "100644",
+      "blob": "d39c1d9305bc95672d86205cee59f96a8562f967"
+    },
+    {
+      "path": "skills/egm-bootstrap/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "e6d6e6a9d0e0aa1d19ff39e3f259603c150b692a"
+    },
+    {
+      "path": "skills/egm-bootstrap/assets/icon.svg",
+      "mode": "100644",
+      "blob": "eb0ec3b534793dde8004c0c84c3ada0d88794881"
+    },
+    {
+      "path": "skills/egm-bootstrap/references/templates.md",
+      "mode": "100644",
+      "blob": "44028363808e33faddf0d0a371e8c43a86839bfe"
+    },
+    {
+      "path": "skills/egm-bootstrap/references/worker-return.schema.json",
+      "mode": "100644",
+      "blob": "f77ac5df2bbc42d6e45b93e6ea393b0be0d51301"
+    },
+    {
+      "path": "skills/egm-bootstrap/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "c2f6d69b68187ec7e11538ba61f89c0b5c5417c6"
+    },
+    {
+      "path": "skills/egm-brainstorm/SKILL.md",
+      "mode": "100644",
+      "blob": "18862e461d5be44803b07c25dc5a2990d8ad3eaa"
+    },
+    {
+      "path": "skills/egm-brainstorm/TEST.md",
+      "mode": "100644",
+      "blob": "61fe2bdc94c7bcfe109f4a76b14e6865c2017fe4"
+    },
+    {
+      "path": "skills/egm-brainstorm/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "55348cd560481e16e5d280de744e3b4d7fad2960"
+    },
+    {
+      "path": "skills/egm-brainstorm/assets/icon.svg",
+      "mode": "100644",
+      "blob": "b2b09c6af551d1e1c4f6484001fd9ddc382c86d9"
+    },
+    {
+      "path": "skills/egm-brainstorm/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "87ecf392d4fac7f97b66007a305357add2d14e4b"
+    },
+    {
+      "path": "skills/egm-draft/SKILL.md",
+      "mode": "100644",
+      "blob": "8ce09f5622fb9684571fe8b182d82cb2fb657188"
+    },
+    {
+      "path": "skills/egm-draft/TEST.md",
+      "mode": "100644",
+      "blob": "610dfd157536ef917a18759ec6330506e9476f54"
+    },
+    {
+      "path": "skills/egm-draft/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "c9695a889a5e31504d9294a46c7bda22fea829e2"
+    },
+    {
+      "path": "skills/egm-draft/assets/icon.svg",
+      "mode": "100644",
+      "blob": "d388c78b0aeeeb71b6748fce2a2b7111360710f6"
+    },
+    {
+      "path": "skills/egm-draft/references/design_doc.md",
+      "mode": "100644",
+      "blob": "1cf4afdc73d641954530cd68d5f318ac20d20155"
+    },
+    {
+      "path": "skills/egm-draft/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "370d9dd3d2a4091b08d9dfef7e994bce5b25aa96"
+    },
+    {
+      "path": "skills/egm-drift-report/SKILL.md",
+      "mode": "100644",
+      "blob": "a37264bacf83c78986c2712c731e11fc5050b1bc"
+    },
+    {
+      "path": "skills/egm-drift-report/TEST.md",
+      "mode": "100644",
+      "blob": "00f5cc2dbc8fe403977a7741616776b0245d5223"
+    },
+    {
+      "path": "skills/egm-drift-report/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "f03ed6233c9149f5bbd7bc540d785bf89fef840d"
+    },
+    {
+      "path": "skills/egm-drift-report/assets/icon.svg",
+      "mode": "100644",
+      "blob": "a9120e6fafd7f46a1e65b0142786529655a87886"
+    },
+    {
+      "path": "skills/egm-drift-report/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "6e9f1113efe750e87f5334cc56558633ecd5a739"
+    },
+    {
+      "path": "skills/egm-lite/SKILL.md",
+      "mode": "100644",
+      "blob": "6b9b816ed5e20e1e397479621d9b89afdce4290b"
+    },
+    {
+      "path": "skills/egm-lite/TEST.md",
+      "mode": "100644",
+      "blob": "d754fceedbdb393303331b7cec73240c0545238c"
+    },
+    {
+      "path": "skills/egm-lite/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "f6c6ec3ea23da30788d5443d5f92e7fbcf47685f"
+    },
+    {
+      "path": "skills/egm-lite/assets/icon.svg",
+      "mode": "100644",
+      "blob": "52bd58ae0090deb596e44622964350116201ee44"
+    },
+    {
+      "path": "skills/egm-lite/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "e6deb1a9491c03cf0126dedf51cc1a786f78ab04"
+    },
+    {
+      "path": "skills/egm-resolve/SKILL.md",
+      "mode": "100644",
+      "blob": "3f8506ff503f8477758514a316faedade32d3811"
+    },
+    {
+      "path": "skills/egm-resolve/TEST.md",
+      "mode": "100644",
+      "blob": "8cd1a76c08747788ea0888f18385745b25200157"
+    },
+    {
+      "path": "skills/egm-resolve/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "e75a197b52b6da6f6acabfa683d0abed13ea4f32"
+    },
+    {
+      "path": "skills/egm-resolve/assets/icon.svg",
+      "mode": "100644",
+      "blob": "0dd1809295e10fc4e9fc9604eeeffef31b7a8cc3"
+    },
+    {
+      "path": "skills/egm-resolve/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "0627e4e99f56d76942c58a2efeebf354b0908265"
+    },
+    {
+      "path": "skills/egm-review-loop/SKILL.md",
+      "mode": "100644",
+      "blob": "4b516cd0cb735235ac11b53a60b1f617d7cf602d"
+    },
+    {
+      "path": "skills/egm-review-loop/TEST.md",
+      "mode": "100644",
+      "blob": "2d097993e94d2de1e1552e098037b83f7f085d90"
+    },
+    {
+      "path": "skills/egm-review-loop/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "e69abce4e88e2f8ae7d7e8b0b8347b24305c7dcf"
+    },
+    {
+      "path": "skills/egm-review-loop/assets/icon.svg",
+      "mode": "100644",
+      "blob": "b08f86131b1f7bfa9c0b29616056f8c567fff51e"
+    },
+    {
+      "path": "skills/egm-review-loop/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "61322b3d8661c1c222c40d460bfca4040b05df82"
+    },
+    {
+      "path": "skills/egm-review/SKILL.md",
+      "mode": "100644",
+      "blob": "35f5058db857c963a22958157c589033f393fc88"
+    },
+    {
+      "path": "skills/egm-review/TEST.md",
+      "mode": "100644",
+      "blob": "f74f865f61874796fce2fbec7aaf790f245071fc"
+    },
+    {
+      "path": "skills/egm-review/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "974d61dc961bfb67c245c1d83dbefd4189e8570c"
+    },
+    {
+      "path": "skills/egm-review/assets/icon.svg",
+      "mode": "100644",
+      "blob": "36f385934ed2241dcfe5c47bf95e167c70b360f6"
+    },
+    {
+      "path": "skills/egm-review/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "40bc0dae9842d1af03799ce98ef4d44ad8544db7"
+    },
+    {
+      "path": "skills/egm/SKILL.md",
+      "mode": "100644",
+      "blob": "292bbd16610fcdc59a04adef70c9620893d7e371"
+    },
+    {
+      "path": "skills/egm/TEST.md",
+      "mode": "100644",
+      "blob": "95a8a20bd6b2ed0b7740565a773393d3ef28d180"
+    },
+    {
+      "path": "skills/egm/agents/openai.yaml",
+      "mode": "100644",
+      "blob": "28f83a14804b6dc9472c84d40e71da31c1c16832"
+    },
+    {
+      "path": "skills/egm/assets/icon.svg",
+      "mode": "100644",
+      "blob": "f5d50f68896aff669ef8b88295e84c0986f047d6"
+    },
+    {
+      "path": "skills/egm/test_scenarios.yaml",
+      "mode": "100644",
+      "blob": "ff817c6f284d37fc92f365ec3a7b4003b0747c6d"
+    }
+  ],
+  "licence": "Apache-2.0",
+  "note": "Exact bytes of these upstream files at the commit, copied unmodified for tests. Everything else in the upstream tree is left out.",
+  "repository": "https://github.com/google/elephant-goldfish-model",
+  "tag": null,
+  "tree": "d4cdbf9ca62b2f9a4e9984db17151c1c68b81f99"
+}

@@ -8,28 +8,28 @@ import { discoveredFile, root, sha256 } from "./lib/port.mjs";
 export const offeringPins = {
   hyperframes: {
     repository: "https://github.com/heygen-com/hyperframes",
-    commit: "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+    commit: "ffe5b0575bdb924da8acb0cea7967397909d2119",
     subpath: "skills",
   },
   impeccable: {
     repository: "https://github.com/pbakaus/impeccable",
-    commit: "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+    commit: "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
   },
   archify: {
     repository: "https://github.com/tt-a1i/archify",
-    commit: "b42e7d7fd769f47159b5894609b25201b4ce6064",
+    commit: "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
   },
   "i-have-adhd": {
     repository: "https://github.com/ayghri/i-have-adhd",
-    commit: "08ef2113990e2578f5f3097763211f0d53dc0f87",
+    commit: "658a9d0ff51e087300d864d8fa3569426337f997",
   },
   openspec: {
     repository: "https://github.com/Fission-AI/OpenSpec",
-    commit: "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+    commit: "7c853de78c51fc31a2728296f38eae754b9798d5",
   },
   context7: {
     repository: "https://github.com/upstash/context7",
-    commit: "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+    commit: "b7915d6cb5a7862d889c4b28b25bc2051ad3ea83",
   },
 };
 
@@ -40,7 +40,8 @@ const facts = {
     licence: "Apache-2.0",
     paths: ["skills/*/"],
     setup:
-      "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.9.105, which was not published at inspection; the latest registry release checked was 0.9.104.",
+      // CLI version checked 2026-12-28 against pinned packages/cli/package.json and npm package hyperframes.
+      "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.10.81, and the npm package hyperframes 0.10.81 is published and requires Node.js 22.19.0 or later.",
     omitted: {
       "native plugin and hosted MCP":
         "The plugin covers the full repository with links and files outside the skill source limit. The separate hosted MCP is not part of the standalone skill installation.",
@@ -49,6 +50,8 @@ const facts = {
         "Git mode 120000 outside the public skills subtree.",
       ".agents/skills/ and .claude/skills/":
         "Contributor skills excluded by the upstream public skill picker.",
+      "skills/community/":
+        "On-demand community skills, which upstream README (checked 2026-12-28) excludes from default npx hyperframes skills and plugin bundles; agent-wrapped also references media-use/audio/scripts/trusted_program.py outside its folder.",
       "registry/blocks/":
         "On-demand runtime component registry, not part of the standalone skill distribution.",
     },
@@ -68,7 +71,8 @@ const facts = {
       ".opencode/skills/impeccable/",
     ],
     setup:
-      "Catalog places the standalone skill. For the separate 4.11.1 installer and detector, upstream declares Node.js 18.19.0 or later. The OpenCode slash command also uses upstream's command file, outside the skill.",
+      // Installer version and engine range checked 2026-12-28 against pinned package.json and npm impeccable.
+      "Catalog places the standalone skill. For the separate 4.13.22 installer and detector, upstream declares Node.js 18.19.0 or later. The OpenCode slash command also uses upstream's command file, outside the skill.",
     omitted: {
       "native plugins, hooks and subagents":
         "The documented manual skill installation excludes auto-running detector hooks and subagents. The first hook run can download the detector engine.",
@@ -112,7 +116,8 @@ const facts = {
     licence: "MIT",
     paths: ["skills/openspec*/"],
     setup:
-      "Use the OpenSpec CLI to prepare the project with openspec init --tools none, which leaves client skill placement to Catalog. The registry package @fission-ai/openspec 2.2.0 requires Node.js 22.20.0 or later.",
+      // Registry version and engine range checked 2026-12-28 against pinned package.json and npm.
+      "Use the OpenSpec CLI to prepare the project with openspec init --tools none, which leaves client skill placement to Catalog. The registry package @fission-ai/openspec 2.5.0 requires Node.js 22.20.0 or later.",
     omitted: {
       ".agents/skills/ and test/fixtures/":
         "Repository-maintenance skills and historical generated exports are outside the public workflow.",
@@ -272,7 +277,10 @@ function offeringLayout(id, fetched, fail) {
       ? primary.files.filter(
           ({ path }) => path === "server.json" || path.startsWith("skills/context7-mcp/"),
         )
-      : primary.files;
+      : id === "hyperframes"
+        ? // Top-level standalone skills only; skills/community/ is upstream's on-demand community set.
+          primary.files.filter(({ path }) => !path.startsWith("community/"))
+        : primary.files;
   const found = findItems(selection, { framework: id });
   if (found.status !== "ok") fail(`discovering ${id}: ${JSON.stringify(found).slice(0, 2000)}`);
   const items =

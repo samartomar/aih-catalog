@@ -7,17 +7,17 @@
   "items": [
     {
       "arguments": false,
-      "behaviourSha256": "299b657c1e5f50621ea372cc38ca05d38ccadb507f159d1a877f9622c32889c2",
-      "contentSha256": "a985da3c3ab10e8cce710d9ce7f061c740a380c2f2115bdc2da6b908aa0ff00e",
+      "behaviourSha256": "ef739b62080a1faed3bd8fd34b7c18dab4ccd8f4c841679812fb74343b1901af",
+      "contentSha256": "af430a9cf359503e4f44a9006da27d13b44a119ce0dff2b05df1ff71d53867a8",
       "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks.",
       "editions": {
         "antigravity": {
           "files": [
             {
-              "bytes": 12933,
+              "bytes": 8453,
               "executable": false,
               "role": "content",
-              "sha256": "101b6c651c16a3c38d2936165b33ab094778fa09da1ed795fb0b5ba995473043",
+              "sha256": "af5ecb2da2652843330ae7f543df4bd35e2acb361021c8f30a4e179b67b3ec46",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "SKILL.md"
             },
@@ -46,34 +46,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8751,
+              "bytes": 8759,
               "executable": false,
               "role": "content",
-              "sha256": "91b67a811413286ce04b1fe70fac51a3242a2ee167e080630e238eaa6289a807",
+              "sha256": "7f50ca6102a4c7c28d311ac9b4c2714712aeca97bf339d8b51bb158794e4ff56",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12405,
+              "bytes": 12706,
               "executable": false,
               "role": "content",
-              "sha256": "81e9e245db914951d0b04fff87d615f74d51db3793389e8dbf2b990d516b9d19",
+              "sha256": "21607a37db5227a951e54276bb6a228af90060dc21dbe9a2731897a27008b9ea",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9097,
+              "bytes": 9278,
               "executable": false,
               "role": "content",
-              "sha256": "8d5cf429741ad261d0295f42ba38a92996c1c64b8b9fe02a45e3b30659ef808d",
+              "sha256": "2043904968880e6ace574858c90ccafc2ece8f951f0860aa416cd62bedc4a23e",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3476,
+              "bytes": 3465,
               "executable": false,
               "role": "content",
-              "sha256": "37565671b09d983ea1ad83a9e9190bc37255d93c68445958c6facecc7e0f7c4f",
+              "sha256": "17fba38fb088b183418531eeaa278a0dce6e2cc94afa824389ad4d710a0ade4b",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/bolder.md"
             },
@@ -102,10 +102,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4747,
+              "bytes": 4025,
               "executable": false,
               "role": "content",
-              "sha256": "17ed948ed478a357192c535cd8fcda59494baf84a200ccf7f6c3d6ad1d66ef80",
+              "sha256": "6165f4fa7057151d5fa9bbf9c7a1b6338634ccc306a78e7f1bd7a94cafa1e730",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -126,10 +126,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27895,
+              "bytes": 20104,
               "executable": false,
               "role": "content",
-              "sha256": "7a8bdeab750fecbfe0a491bc73a2d095ebe689be12b2539c50bd39ee84bc719f",
+              "sha256": "cc2723dafc8c3521b29c4fd801ee42cfa8342a1e7565ea28461d9e7849c186fd",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/critique.md"
             },
@@ -158,10 +158,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -190,18 +190,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6031,
+              "bytes": 3867,
               "executable": false,
               "role": "content",
-              "sha256": "30bc12969f6b205adc5b94ba37e0bc2331acc82ec597e9174f5c0b3046c109c9",
+              "sha256": "973598837e736e30c02ced340a966e9fa59dea7ebccd3d96eabe8a9524e19eb8",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28307,
+              "bytes": 13842,
               "executable": false,
               "role": "content",
-              "sha256": "b7e5cb9e62f66e344c97cb6f175f4a21de333dfe349f7895f8f1ec4838458695",
+              "sha256": "4564c222c516d1f07e2a87af41959f2a9616df33511916a9c1ee362620d38c3c",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/document.md"
             },
@@ -214,42 +214,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7594,
+              "bytes": 8130,
               "executable": false,
               "role": "content",
-              "sha256": "53e109bf171c586726b9c8c8b05eff4b6e8c174afe266d3f2a61dc1400c3b656",
-              "sourceId": "impeccable-antigravity",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13391,
-              "executable": false,
-              "role": "content",
-              "sha256": "b82ea3f88f1b0faa80091122b51f0d06cd47c3dcfa2a86ea04c2ab24750b5811",
+              "sha256": "c3f3c0f8aa330ea212dfffed587c5abeb3d8fceaf321fb3c6d50a630b4c2255c",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17748,
+              "bytes": 10573,
               "executable": false,
               "role": "content",
-              "sha256": "ba45554170b2a8dee69e4fd889e93dfdb9e78b0468f50e9041c5969889be2677",
+              "sha256": "b70596442231361e92fa4c206f1ea9ccb83c531a3c7ed5b8a2ebd0a3e099246b",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12139,
+              "bytes": 8741,
               "executable": false,
               "role": "content",
-              "sha256": "68cc1a8e5c94b401084bc0e110309003b82d7d1ab4e71f1ce6153d7d1361945e",
+              "sha256": "373a69f3cae145a9b4e97096da036fb2d9e6bb76dd7582b3ce8eb6d7ce830016",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/init.md"
             },
@@ -262,26 +254,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5160,
+              "bytes": 5180,
               "executable": false,
               "role": "content",
-              "sha256": "d7211a816aa8ca1111701930f7cdab82b4c8caa94c9a37522c1d7945209b01c2",
+              "sha256": "dcd3098bc2f8a9f249a4c322637b2d880b488b4d7fb50452994e75a573a9a93a",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8446,
+              "bytes": 5920,
               "executable": false,
               "role": "content",
-              "sha256": "e5e715e7fc4a50090e305d752d2bd24ff6dd0b636415a857e7db39e7398e079f",
+              "sha256": "75aed0c2878b1cd7465f5fa544f1cc7318ec857471815f1bd12906ee87329970",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42301,
+              "bytes": 24190,
               "executable": false,
               "role": "content",
-              "sha256": "826faf835750cd7b37931ce0651bd741bdbd0bf76752a39d26a4b55f85e84e65",
+              "sha256": "b66ad9c50bc62c998705ab64a4817cb49612067c2a98700790c99ae3f86df372",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/live.md"
             },
@@ -310,26 +302,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14546,
+              "bytes": 14587,
               "executable": false,
               "role": "content",
-              "sha256": "08159167ebb47bf3b775cb6037c264b792fea0b5e7b399df50e5e3415824e3fb",
+              "sha256": "a92452165d23c22b43aebedd179c9ea55200153113e30bfe4e8fa9db91acacba",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20024,
+              "bytes": 20916,
               "executable": false,
               "role": "content",
-              "sha256": "807ad36b631f679a0740bcd55e4e43458ee3c45f7f955a452c3a2055ffc3d3ae",
+              "sha256": "6c35d5a94cb9f13dabf0f98e85840375c49cbe71dcb03582f2eafdc7d1f6df47",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34573,
+              "bytes": 22990,
               "executable": false,
               "role": "content",
-              "sha256": "63ce4b5401c10bb863c46fa76ce9de26dc84818386641f215a6a64b6a321a874",
+              "sha256": "37ef3429e923d6533853174cf4539f1829c590b2965182e56496618480b39fee",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/new-work.md"
             },
@@ -342,10 +334,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/operate.md"
             },
@@ -366,10 +358,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6725,
+              "bytes": 5835,
               "executable": false,
               "role": "content",
-              "sha256": "a22a5acc7b4da65093284095d73c2e4c0e2c5731b7c34d3f651e3770773c9e2c",
+              "sha256": "c66e708c6018a394527b473d188a4bf39385c401696af47e2b755e3989ab2b65",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/polish.md"
             },
@@ -390,34 +382,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3334,
+              "bytes": 3467,
               "executable": false,
               "role": "content",
-              "sha256": "c06effcdc60859157208d3b7ee23d56160f2386f6a2dfa2514ba82fe21828ae0",
+              "sha256": "c1056cc08ed0452ae42bd19e9577d9f733855c0f3866f67a8c73ff10f3a2b7db",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7034,
+              "bytes": 7054,
               "executable": false,
               "role": "content",
-              "sha256": "e7029b539f8480a808fb11afbd4c6d78cd4367f2ec46578c6e1fe30b9b11f08f",
+              "sha256": "5a6af8b34cfaa807e137ea5dfb529f785fd44ab4faccbc58d5992d6beafcafcc",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14052,
+              "bytes": 14095,
               "executable": false,
               "role": "content",
-              "sha256": "196c7309c41980f4a4da651c057d3832f29c12050d84d4abfbaf5983ff8123b1",
+              "sha256": "f46815d9d06292acb1decab07b03082a228908b7237ad07700cac4bc2b884add",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "reference/visualize.md"
             },
@@ -425,7 +417,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "scripts/VERSION"
             },
@@ -457,23 +449,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -502,10 +494,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-antigravity",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -518,15 +510,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:a8caf0eef6f268a1a8ed977270275b836a1ef467"
+          "scanKey": "git-sha1:a0d7875231dfc9f3f65c42b5027468518d859ffa"
         },
         "claude-code": {
           "files": [
             {
-              "bytes": 12679,
+              "bytes": 8198,
               "executable": false,
               "role": "content",
-              "sha256": "f96bf8981c3c1c4cfa997c94823e7a3882ccb9df00af29532c29f82f661de6bb",
+              "sha256": "60c6951607fd8baf393d49ddf512eb43ef0445f1a172b519af9cc3f62621a710",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "SKILL.md"
             },
@@ -555,34 +547,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8753,
+              "bytes": 8761,
               "executable": false,
               "role": "content",
-              "sha256": "bcfeac70dae3a796e79eb126a44d0b41bd7235a0a734159ebd3adbfcec37b1f8",
+              "sha256": "564070a983ccca80e172178003b4cd6341e919d99ab7f9c46432ac962209b83f",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12407,
+              "bytes": 12708,
               "executable": false,
               "role": "content",
-              "sha256": "ccd0c3c3a932edf6cc8b2e31d44b62b908acd0c9d01d1a86e9bfa6e2ada40072",
+              "sha256": "686904efec732259bbb782eb25f97cb9f123c7e6950119ffa58b5d9e2ed09df6",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9098,
+              "bytes": 9279,
               "executable": false,
               "role": "content",
-              "sha256": "d47edf03d1a53910fdf89860c31eb847af2e3fbe479dc23caf732673fd49b709",
+              "sha256": "4085e20bb01ace9032dbce1f35d32c117e9f6cf4489e0b248cd72b0858cf7db5",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3497,
+              "bytes": 3486,
               "executable": false,
               "role": "content",
-              "sha256": "bd217b7bc011c2346ce94902071ecd940aa017e8f563539e31c1ad38ce256401",
+              "sha256": "7c8a1bc801a49c2c2e51765bb663d5b8bc5b3cd0021876844a5ded9e07c780cc",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/bolder.md"
             },
@@ -611,10 +603,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4749,
+              "bytes": 4027,
               "executable": false,
               "role": "content",
-              "sha256": "9ed569418edc4a348ca6ac85cc2436e95e9ebfa624cabd352b809b7c1f2ff8b7",
+              "sha256": "a4d75df8d960659913eb7ff665c319bfdc3afa19623e5403454560002fed90ab",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -635,10 +627,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27923,
+              "bytes": 20133,
               "executable": false,
               "role": "content",
-              "sha256": "33adc1f7a3a247bfa29e5ca0480b7ef6ad9a03610130b75a58b4ba3e706bc665",
+              "sha256": "d4e8516e85bb8e7e603de93eea3c6269880c3770a7e90755ebc02c29c2d9aac1",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/critique.md"
             },
@@ -667,10 +659,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -699,18 +691,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6034,
+              "bytes": 3870,
               "executable": false,
               "role": "content",
-              "sha256": "729b2d4779652b14f0dd8ac4c128583ab54199a3c6fa35936ba74a8653ef98a9",
+              "sha256": "90d7ece9c5b92251aa743b4870cd63cff8f7d53b7afdebd2c3041b250b9f0fd1",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28328,
+              "bytes": 13864,
               "executable": false,
               "role": "content",
-              "sha256": "6a729b362d2a63ba7a17d14a122fa35963d0cf5923121204cc59708edd004a7b",
+              "sha256": "de6586aba5089b57551da38f799fefef3d8c54d16f0c131bf22a8492413e97d9",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/document.md"
             },
@@ -723,42 +715,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7598,
+              "bytes": 8157,
               "executable": false,
               "role": "content",
-              "sha256": "8be7197e4b7c1d858b3c350827e7ae79cb598186a034ece2fc26f62e3d48f990",
-              "sourceId": "impeccable-claude-code",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13418,
-              "executable": false,
-              "role": "content",
-              "sha256": "d85a316324bcd676a1b81a7adf1f321d997885829fedc038145af9558a5a680c",
+              "sha256": "40694df2d6826bfed818ca4cd9dc3e277fc4f388da4ca9e3d248694a07498427",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17759,
+              "bytes": 10583,
               "executable": false,
               "role": "content",
-              "sha256": "d9bbd42c311ed28c38be9fc4dc460a23ed6042c6b8911cdb73df8b746da27718",
+              "sha256": "ebd4bb0e81c27875adf008fcc6804d18bf0624f5e91012d220ea3bfaa9fadb63",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12160,
+              "bytes": 8762,
               "executable": false,
               "role": "content",
-              "sha256": "72dfec68faf7fc58097d18961e7e1650af099b257a3b241bea813b00beae37a0",
+              "sha256": "c21fbad192978ab7901187fbaa84deddbf6da06df04b8abb318a47fe398b2e91",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/init.md"
             },
@@ -771,26 +755,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5161,
+              "bytes": 5181,
               "executable": false,
               "role": "content",
-              "sha256": "64802d14087fc96b38ef3881fef8098b36068d07f3b942031637b18eef3dd2af",
+              "sha256": "ee406671565e206eb2ed69dc921bb3e3dbd30863c0607f462ed65b390d198055",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8447,
+              "bytes": 5921,
               "executable": false,
               "role": "content",
-              "sha256": "ceddbcf4515c3c45f5a2bb57c188a620f0cf8001f2288df73c58d530f895689e",
+              "sha256": "55b437e94bc847adee50315ce1ffe78267e11092cddc2a4dbba7ef15780cc423",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42316,
+              "bytes": 24205,
               "executable": false,
               "role": "content",
-              "sha256": "a6282b24748668803b1756581e0b845d95d1bfed35611ea1401c248deb4a5fd5",
+              "sha256": "1b183147f1b06cc61c667dfab84fdf59d88a17dfa9df04b485177d1b3572e183",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/live.md"
             },
@@ -819,26 +803,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14549,
+              "bytes": 14590,
               "executable": false,
               "role": "content",
-              "sha256": "71a592003a996a4833ee027b128c36a93a98cfddb69e12754397f3d9ebdb4136",
+              "sha256": "54370543dab4e003a4637cecd63490dc5ec8d268e2d18aa57314a6fdd4d89010",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20026,
+              "bytes": 20918,
               "executable": false,
               "role": "content",
-              "sha256": "9a5e6d6e6d5a5563f84c3c535bc556f8daf06a093e3f5013cad6c81de96e2f4f",
+              "sha256": "3c6432cc408211b8ae57325df80feb788b55f3db9a19126a733bbc7a43b7e9e0",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 35236,
+              "bytes": 23654,
               "executable": false,
               "role": "content",
-              "sha256": "710c72eab7a172a9edd8f8b6ae1de2c8783e8f6cb0dddc58937d7ff0e8d6c876",
+              "sha256": "3e4a4925754b06a57f92d04a35ac016229d01715cb4487530ac5fb46a5da7c5a",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/new-work.md"
             },
@@ -851,10 +835,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/operate.md"
             },
@@ -875,10 +859,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6728,
+              "bytes": 5840,
               "executable": false,
               "role": "content",
-              "sha256": "48b1b024c2c2d168197570382ecd7e19e5c25983fc7c014ee79d53de5517037a",
+              "sha256": "db2196c470fd1c9ec8fc463220be9ecc58ac7b4588d6f4f52711f9e359956b31",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/polish.md"
             },
@@ -899,34 +883,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3336,
+              "bytes": 3469,
               "executable": false,
               "role": "content",
-              "sha256": "56285b28b0ffe471761c2ad062d3f933ed2346ca1b617f1323a30fed99a1a852",
+              "sha256": "6f2c2af465340992b8866e6f037712cf109b9fc3c54111afb997947ee405e05a",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7035,
+              "bytes": 7055,
               "executable": false,
               "role": "content",
-              "sha256": "1c6cf66f66276da34b52f059cf64bfbb1e4020bab27cc3fd11ce399e58edcb8f",
+              "sha256": "62a04df778967da932a786763b998f128b673ec50255641c9c6516baab208040",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14053,
+              "bytes": 14096,
               "executable": false,
               "role": "content",
-              "sha256": "3138cd268dd74f2726c480b4172742a36eb84b4a0ca9b55b644b409491389e6c",
+              "sha256": "7a7f5c1d27b06a8526506311c9c65ce2767315d54004e9bb699fdf5ab9921721",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "reference/visualize.md"
             },
@@ -934,7 +918,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "scripts/VERSION"
             },
@@ -966,23 +950,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -1011,10 +995,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-claude-code",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -1027,15 +1011,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:e36698e60a001ebf0b86d102912c7e1de5cdd658"
+          "scanKey": "git-sha1:8ebd029efc52cf59a165977728d538043d28d561"
         },
         "copilot": {
           "files": [
             {
-              "bytes": 13080,
+              "bytes": 8599,
               "executable": false,
               "role": "content",
-              "sha256": "5a58fc5c54f6bd869af01c008103289d2839b621b333c8e217872c4ef2392c48",
+              "sha256": "2be6bc1838c3ff569be14e1526673cae0525ae65ace4f2798727b14324a72c26",
               "sourceId": "impeccable-copilot",
               "sourcePath": "SKILL.md"
             },
@@ -1064,34 +1048,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8753,
+              "bytes": 8761,
               "executable": false,
               "role": "content",
-              "sha256": "8f00ecf99ef6ba0808b8f56c0b5f20abbba823c5c19ddfcdda4db3b28ef313e7",
+              "sha256": "bba0bd0b35b7baa8648516e4cf03d67d86dd672ff27fae50ca86155104de2ea9",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12407,
+              "bytes": 12708,
               "executable": false,
               "role": "content",
-              "sha256": "61f0b2871644ba6b2e800d75aa630ad3b3441bb51ad1f583f0e121b59e791192",
+              "sha256": "15d6f9d320a657e884aa5844ec57bdfc1e792c1be71569c06eb168254acbb634",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9098,
+              "bytes": 9279,
               "executable": false,
               "role": "content",
-              "sha256": "a95ddce11d94efbe9d987f1cd1bec7089a2b9fefe0e3a0b763e22660ddbbfff2",
+              "sha256": "b065bb321a97d63f14f4db85b7819e08e06a1adc0d9d8e7cce8549a3c386fdcd",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3476,
+              "bytes": 3465,
               "executable": false,
               "role": "content",
-              "sha256": "37565671b09d983ea1ad83a9e9190bc37255d93c68445958c6facecc7e0f7c4f",
+              "sha256": "17fba38fb088b183418531eeaa278a0dce6e2cc94afa824389ad4d710a0ade4b",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/bolder.md"
             },
@@ -1120,10 +1104,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4749,
+              "bytes": 4027,
               "executable": false,
               "role": "content",
-              "sha256": "038012bbe7dbd7bca95c6b7d3bf87b80c915c5f87e9ea32bcbf75bac1b09aed9",
+              "sha256": "5de06e105a2d82421dcc293e7b28713084f1cdf24e076f73acc2d42edb0b0972",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -1144,10 +1128,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27902,
+              "bytes": 20112,
               "executable": false,
               "role": "content",
-              "sha256": "5458389164bb4e5734ce245c27cc47ce990be43821c7051e2ad47458f8a818ad",
+              "sha256": "7277c823e5348cdfaa7166058ad23ce045b81a5869e7449c633726adceec84d3",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/critique.md"
             },
@@ -1176,10 +1160,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -1208,18 +1192,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6034,
+              "bytes": 3870,
               "executable": false,
               "role": "content",
-              "sha256": "c85c118af04fd601f5b17ab27107af90f10c41f5ef8270fc45b9b81824d8876e",
+              "sha256": "e5ca4cf8874fae9d9fce9327bc7f0f16a1e4322ee3cd9db59bf3094ea36bd30e",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28307,
+              "bytes": 13843,
               "executable": false,
               "role": "content",
-              "sha256": "b7e5cb9e62f66e344c97cb6f175f4a21de333dfe349f7895f8f1ec4838458695",
+              "sha256": "09555f25592e6d43156ee3c98607f49a0f55b6a3952219f700698bad33f1192f",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/document.md"
             },
@@ -1232,42 +1216,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7598,
+              "bytes": 8136,
               "executable": false,
               "role": "content",
-              "sha256": "31193bcc19baea752ada138fde50f183998a372e94105b80e4727dc88dbd4cf7",
-              "sourceId": "impeccable-copilot",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13397,
-              "executable": false,
-              "role": "content",
-              "sha256": "8aa1db55a56ca9ea58cdd30ad8127e3838cc54e6df4d507a13115b88d0e9c22e",
+              "sha256": "2e28e1c9972395762cdbece031545ef0597418814e89c394e1ef60b21282aca0",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17759,
+              "bytes": 10583,
               "executable": false,
               "role": "content",
-              "sha256": "0a613c3d7c77a44b0cca9c21460f7e7d1617ab2f6991ffcb7608ef2872e3cf01",
+              "sha256": "695768078d64ade055b24eeb4cd9d858273556dec4d48343b551483ab3037558",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12139,
+              "bytes": 8741,
               "executable": false,
               "role": "content",
-              "sha256": "68cc1a8e5c94b401084bc0e110309003b82d7d1ab4e71f1ce6153d7d1361945e",
+              "sha256": "373a69f3cae145a9b4e97096da036fb2d9e6bb76dd7582b3ce8eb6d7ce830016",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/init.md"
             },
@@ -1280,26 +1256,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5161,
+              "bytes": 5181,
               "executable": false,
               "role": "content",
-              "sha256": "3e3b6fdc6afbc2c2a734d08d6a18b393b7139c56f28f91f82e13e5555b98018a",
+              "sha256": "703bbc14bf3d7896c601a722810a6c9fb6ecdfbf2874c58bf08c0f697c745da2",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8447,
+              "bytes": 5921,
               "executable": false,
               "role": "content",
-              "sha256": "ec372810c1f8ec4938c5c24e568ff95468b2047ed583e6b788e32c4587e168a2",
+              "sha256": "36c157a3f825c0b3720427638d80618cfc3b6a80f5f5979b5c78f4045fe0c6b4",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42316,
+              "bytes": 24018,
               "executable": false,
               "role": "content",
-              "sha256": "dfb1795dcd8f783a61750bbc054665c8ac41d3bd14001a9d2277787c5b599a11",
+              "sha256": "3728e970ed10da105ae1d952ca2c67ab2aff8155a224da6f90bdd2c9fd4f3fac",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/live.md"
             },
@@ -1328,26 +1304,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14549,
+              "bytes": 14590,
               "executable": false,
               "role": "content",
-              "sha256": "4b262f01fa1a43f5e18eab0e2da95509c00687e203fb828b50e115fdc5682440",
+              "sha256": "89c2b6d66b7c15c50f491f8f10339c4933687a3072506b54f882279349428d9e",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20026,
+              "bytes": 20918,
               "executable": false,
               "role": "content",
-              "sha256": "7e9e978c4f4a68c38021cfd926b3f7bc139e38e471776c712672116c941efb62",
+              "sha256": "f88e7fbdffa8d115f711965917f83f1e23cdec9ef91c9ca42e4b314553a2a5fe",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34582,
+              "bytes": 23000,
               "executable": false,
               "role": "content",
-              "sha256": "0ea02463fddf04b9c404b8c236eebeafa6ba0ccb9dce71a87ddc56441066f674",
+              "sha256": "28dcf6f45cfa2c7a2384f02f5abf1e05760397585ca3a71203c9ed4b0a8f085f",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/new-work.md"
             },
@@ -1360,10 +1336,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/operate.md"
             },
@@ -1384,10 +1360,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6728,
+              "bytes": 5840,
               "executable": false,
               "role": "content",
-              "sha256": "c7121a68e02fd7f0c59df4edbbe590a8ce831006031427595a7d13709896bdc7",
+              "sha256": "df07a9237481fdcae3260380bf31e8ba5a44676019e9cecaf9af1e219f8ea0e5",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/polish.md"
             },
@@ -1408,34 +1384,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3336,
+              "bytes": 3469,
               "executable": false,
               "role": "content",
-              "sha256": "19b439d7d16e139357459d3874f739ea94dbdffeb2a0e201df1620ed1e40574d",
+              "sha256": "fa1e2d6a0c74cfe5c69712b02f526f336794995255dc412c418e815bd63e876a",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7035,
+              "bytes": 7055,
               "executable": false,
               "role": "content",
-              "sha256": "5bb21a7c5b594a3ac1c36463043af673138d1a6593ca8a9799c273595f362a35",
+              "sha256": "bdfcbb884f38277d36c03dc01d00a0bb3e61304a375aa0b319c8ea5e1de4613f",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14053,
+              "bytes": 14096,
               "executable": false,
               "role": "content",
-              "sha256": "d39084cdf24bd1b9038e56aa5996ea8c11f6586c0f897c4d13b1cf88b46fe979",
+              "sha256": "3209c38475269931ef7da04b588f0319bda6bb9f1dac3a53843b8cf12620a19b",
               "sourceId": "impeccable-copilot",
               "sourcePath": "reference/visualize.md"
             },
@@ -1443,7 +1419,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-copilot",
               "sourcePath": "scripts/VERSION"
             },
@@ -1475,23 +1451,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-copilot",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-copilot",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-copilot",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -1520,10 +1496,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-copilot",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -1536,15 +1512,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:d775a64969680b0432d1a5907aa86ee13d0c3c72"
+          "scanKey": "git-sha1:bf04f592a1ca7059dad36294febfb24da762a784"
         },
         "cursor": {
           "files": [
             {
-              "bytes": 12841,
+              "bytes": 8360,
               "executable": false,
               "role": "content",
-              "sha256": "17c2659cc6cbb7950852de3fb38f43db8fc2ab859b520c93cc2e0c1b6ea03e49",
+              "sha256": "bf3ffaa59d367b67eca070176e543630af38a2a91c1c645abab640923c970b13",
               "sourceId": "impeccable-cursor",
               "sourcePath": "SKILL.md"
             },
@@ -1573,34 +1549,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8753,
+              "bytes": 8761,
               "executable": false,
               "role": "content",
-              "sha256": "4afc1856657e9a8a1b6232a511d48a1fbf448390e5da0c93cfd50769390ffa9e",
+              "sha256": "6f88262d1ceae3d68c29737b37ccd7fb291f0fc4c89e773a245f15ca3cb558d3",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12407,
+              "bytes": 12708,
               "executable": false,
               "role": "content",
-              "sha256": "4624111f58a5a3244df69e7e1132ec3353860db487bd8929e8503e9384482afd",
+              "sha256": "af63d3bf89059a5b611d14adda807c8b97c1a9cd59c778e682c5865690a5ae86",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9098,
+              "bytes": 9279,
               "executable": false,
               "role": "content",
-              "sha256": "6a9ff75307066f6770fabd30dbe3aa0ab6893bd6706f1d24237c190cba0d7faf",
+              "sha256": "98b2dce8abf173b3c2e219641c11e3723043b4ed6a0dbce7ebe013a3994936db",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3476,
+              "bytes": 3465,
               "executable": false,
               "role": "content",
-              "sha256": "37565671b09d983ea1ad83a9e9190bc37255d93c68445958c6facecc7e0f7c4f",
+              "sha256": "17fba38fb088b183418531eeaa278a0dce6e2cc94afa824389ad4d710a0ade4b",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/bolder.md"
             },
@@ -1629,10 +1605,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4749,
+              "bytes": 4027,
               "executable": false,
               "role": "content",
-              "sha256": "ce586beaa7d5bd92e6c0b4927689a94ceea87a140f2bf80049bef5d4472d29cd",
+              "sha256": "1626d904936b3ce2764ded1877dda56522c7ffa14693dde195e7a5ccd491c9a8",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -1653,10 +1629,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27902,
+              "bytes": 20112,
               "executable": false,
               "role": "content",
-              "sha256": "ee624dde262933eb5b2774a798dcaa67e9e78da6940fd6e3c476f84f8b79b1ba",
+              "sha256": "7ea5f9ad87dde3fe044fdd1b93409115c29acab47f0d28adcb5b6f953d20f4ba",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/critique.md"
             },
@@ -1685,10 +1661,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -1717,18 +1693,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6034,
+              "bytes": 3870,
               "executable": false,
               "role": "content",
-              "sha256": "e7b4b7c1ca16934a2ae9080b3ba0aa845849d8a34126238a7cd949c7a1df0234",
+              "sha256": "d0e546a4f7669c1626ee28b49c2fcd04c6c656d4c81d55f46ffeb15dddbd6425",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28307,
+              "bytes": 13843,
               "executable": false,
               "role": "content",
-              "sha256": "b7e5cb9e62f66e344c97cb6f175f4a21de333dfe349f7895f8f1ec4838458695",
+              "sha256": "258de33d58f4aa69641fedd1c1941ede4dc17521271cf483979fc0ce5473d0c9",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/document.md"
             },
@@ -1741,42 +1717,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7598,
+              "bytes": 8136,
               "executable": false,
               "role": "content",
-              "sha256": "a760ac846bcacd147e594d5c4027475eb9e23ff92bf08bf7464b2f097c487467",
-              "sourceId": "impeccable-cursor",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13397,
-              "executable": false,
-              "role": "content",
-              "sha256": "afed1f21bc6e43cb600f8ace02471f4546f45d26f19b8e2e4a010d8ce9e52eb9",
+              "sha256": "83de386af983d7b860b4b7533d9fbe2c474d03f80bb02de96fe2477faf0a9097",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17759,
+              "bytes": 10583,
               "executable": false,
               "role": "content",
-              "sha256": "9bb2ecd16d2b7af9fbf6cfe31e343ce6e446ea9090bf7044ae599c6e43ab17f0",
+              "sha256": "66df3c6e0f2066332104d6007e1dd0abf046f350f5384cb9bc6865a5d9c4bc49",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12139,
+              "bytes": 8741,
               "executable": false,
               "role": "content",
-              "sha256": "68cc1a8e5c94b401084bc0e110309003b82d7d1ab4e71f1ce6153d7d1361945e",
+              "sha256": "373a69f3cae145a9b4e97096da036fb2d9e6bb76dd7582b3ce8eb6d7ce830016",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/init.md"
             },
@@ -1789,26 +1757,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5161,
+              "bytes": 5181,
               "executable": false,
               "role": "content",
-              "sha256": "47b3461f6f76db80fdc49fc7542552d65fed24edc8d30d903cb76aefbad0ed05",
+              "sha256": "82baacadfc492b998c224e80d777939c24700d6cf80fde285677ab8747076abf",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8447,
+              "bytes": 5921,
               "executable": false,
               "role": "content",
-              "sha256": "a16da4db7523272a64c51b7e0c0118a756a6a9a6e316588357574a84b7fecc63",
+              "sha256": "485e318c9799851c173cd5434a0bc546ca3d538b4ec6c997847a94613ce7264b",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42316,
+              "bytes": 24018,
               "executable": false,
               "role": "content",
-              "sha256": "8ea7b63149e0438e54de05e58221e815d68f7025cae084f7a7a96a17a2b91add",
+              "sha256": "3225ca79fd721f59e910eaa030b1d8e1147e9d1f815d049f2ecd5f3420bde379",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/live.md"
             },
@@ -1837,26 +1805,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14549,
+              "bytes": 14590,
               "executable": false,
               "role": "content",
-              "sha256": "59a046209cb8a703e26b88fd270d989c92ea113ff8747731c05b8ee830a78f87",
+              "sha256": "352300f41e42376463d8444cbcfacbaec259be0ea86c1ed823af808965e3cf22",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20026,
+              "bytes": 20918,
               "executable": false,
               "role": "content",
-              "sha256": "fabf1c46771aebb5724e5420aa658828f8fa285abf8bd59715c55cb677aa00fe",
+              "sha256": "8540e06cd945f8e846c97200eafa7118833322047542b4caa5a0fbb75bab99ca",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34582,
+              "bytes": 23000,
               "executable": false,
               "role": "content",
-              "sha256": "38505c5d4bba6e76c0ec9e81658a7c0207eae951a38e27fde245de9773338fce",
+              "sha256": "8ea3ffbc56ed1dcba9d1a446e55773402f99078d6ab090becc3b71ef324ddd69",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/new-work.md"
             },
@@ -1869,10 +1837,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/operate.md"
             },
@@ -1893,10 +1861,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6728,
+              "bytes": 5840,
               "executable": false,
               "role": "content",
-              "sha256": "7b4de2d5d363cc166164261499bdbd4473e6381b19688cd675a6e04f0cf4cba3",
+              "sha256": "c42a92f963f082980019e149b182c1297cac3cead089bd6ba8984683a717ceec",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/polish.md"
             },
@@ -1917,34 +1885,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3336,
+              "bytes": 3469,
               "executable": false,
               "role": "content",
-              "sha256": "a892e337eee548d53252abb72ba5aa85cbcf556ffd8dc74e05534652c010d574",
+              "sha256": "9b3f0cc442cab5943d2d1764428aed503721a3f7052905be18736072668ddc2a",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7035,
+              "bytes": 7055,
               "executable": false,
               "role": "content",
-              "sha256": "73a2f3e607892b68a2c0e25d4c8596c2adc312225703fac7a2ee7c3238c93fa8",
+              "sha256": "48ea095d0d8afa15bbd0af046c2896fee2a42438cd634875898f287a019f1606",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14053,
+              "bytes": 14096,
               "executable": false,
               "role": "content",
-              "sha256": "af3f8d69eebed931b8f0d31c7bc731509a7cd41a91e0a6077331e4a7ba709ec8",
+              "sha256": "1da8ccfc5902d280071f9e7940948ea384269d5a11b48969f23857aa164d38f7",
               "sourceId": "impeccable-cursor",
               "sourcePath": "reference/visualize.md"
             },
@@ -1952,7 +1920,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-cursor",
               "sourcePath": "scripts/VERSION"
             },
@@ -1984,23 +1952,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-cursor",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-cursor",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-cursor",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -2029,10 +1997,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-cursor",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -2045,17 +2013,65 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:1e7aad7881054580fdfd880059a762becab64621"
+          "scanKey": "git-sha1:8835c0731e20f63942eaf6fc4f3f426367acb979"
         },
         "dsh": {
           "files": [
             {
-              "bytes": 12844,
+              "bytes": 8366,
               "executable": false,
               "role": "content",
-              "sha256": "721a4442e846d2d97e26e8f0139bee7ace0b454636d3ff7ef96701e998e476d3",
+              "sha256": "c3915bdfe1af49de03284f48edb1268691e90bb9c726b0f2c3238640c3f76bd7",
               "sourceId": "impeccable-dsh",
               "sourcePath": "SKILL.md"
+            },
+            {
+              "bytes": 3785,
+              "executable": false,
+              "role": "content",
+              "sha256": "ec3cd9301fc60fd3f7e7bfb81b50358b294a3fd216ce072b4f8c0af0c421cb31",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/README.md"
+            },
+            {
+              "bytes": 454,
+              "executable": false,
+              "role": "content",
+              "sha256": "58657da574cbd20ca9fbe8fe3c5f642db0bee9609c6e59ead36a3523dd91cf48",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/cordis.patch.yml"
+            },
+            {
+              "bytes": 492,
+              "executable": false,
+              "role": "content",
+              "sha256": "9b1f934a2d284d44eba08d7db3d78c645b1d6269acd995f871dde8df5688b6f2",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/icon.svg"
+            },
+            {
+              "bytes": 13449,
+              "executable": false,
+              "role": "content",
+              "sha256": "0f784341c5f0bc40c705222bdd0d84c782fc69d6bdf035ec0f8cb0dc50bb9405",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/index.js"
+            },
+            {
+              "bytes": 300,
+              "executable": false,
+              "role": "content",
+              "sha256": "d4744b491b6bcd149aaabf37f5150e9d31e68af877370c5c8e10e5f4577e1a8d",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/locale/en.json"
+            },
+            {
+              "bytes": 565,
+              "executable": false,
+              "role": "content",
+              "sha256": "8df688b7ace8bdc824d220f342ce3b75f5d6513eaf17f9279b328b9ee06f9c5f",
+              "sourceId": "impeccable-dsh",
+              "sourcePath": "dsh-plugin/package.json"
             },
             {
               "bytes": 11375,
@@ -2082,34 +2098,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8747,
+              "bytes": 8755,
               "executable": false,
               "role": "content",
-              "sha256": "14359766fab9ebff4830d762077986b2f88647cd3ab1bebc4e8e68a5c687ccca",
+              "sha256": "a6795257272e5de4ae5386bb0921472733f6da82f0493b1438197396a4c07df7",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12401,
+              "bytes": 12702,
               "executable": false,
               "role": "content",
-              "sha256": "917d3dc816c76c2be99909722294dc00f8abdd56eada090999c8e60d53d594ce",
+              "sha256": "9842c4b6f7362443954d10d6b03a350a52974983596710e9d6856dd2977b9391",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9095,
+              "bytes": 9276,
               "executable": false,
               "role": "content",
-              "sha256": "f56795d9d157d499f91f5ee140d5622fb115eafa7ba7cc362df1772024c5f00a",
+              "sha256": "4f055bb1adb6f933012d7057ab8da8f1d740f6fb1ba84bdacafba51aaeda7b95",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3499,
+              "bytes": 3488,
               "executable": false,
               "role": "content",
-              "sha256": "7851254fd5728314310b9d4cff3bb6e714c78f37472ccf496b8cd78ca1f0b236",
+              "sha256": "090ac3851d095cc7ccd1d933bc32e9478f62bb0f636eb423f55e0faaa7a087a8",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/bolder.md"
             },
@@ -2138,10 +2154,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4743,
+              "bytes": 4021,
               "executable": false,
               "role": "content",
-              "sha256": "1d70348cc01e1cde63f0c9b9fab053b9768a87a1d29b8cfae876eb486caa7724",
+              "sha256": "27169d5a18adbe539651c307558f59bb7a4be944486f54b7737ec4d7e4476b73",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -2162,10 +2178,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27904,
+              "bytes": 20111,
               "executable": false,
               "role": "content",
-              "sha256": "efefa22aaa755c73d981ffa0d6d5ab7c206f965c8b6c5a9a2b403524a77768a3",
+              "sha256": "b371945c029591a9407ce3ca79c4d17d6afbec51e51e9ea26c78a1b74863eb53",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/critique.md"
             },
@@ -2194,10 +2210,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -2226,18 +2242,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6025,
+              "bytes": 3861,
               "executable": false,
               "role": "content",
-              "sha256": "3cb860efcc03140fdbc6f75ad0ac8acc382449da963fa528e9ab476d4799c32a",
+              "sha256": "570d89f4fd3695dfe9b1388ae3779e8c71ed1e0e7ddda3c88a0f7bc97d7df557",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28330,
+              "bytes": 13863,
               "executable": false,
               "role": "content",
-              "sha256": "9af839e4ec052a8fae37f0738ae2b9d3ba37bc1d90952cbbe645019dd16b8f45",
+              "sha256": "7e2ccbe40bf986a237f96f4097aa1bcf8a3ef64a821c9c346fb41577755885c4",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/document.md"
             },
@@ -2250,42 +2266,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7586,
+              "bytes": 8141,
               "executable": false,
               "role": "content",
-              "sha256": "ebb4992fe9f1c80675d6de3f80946a52675ce46213367781c6473315d30b8846",
-              "sourceId": "impeccable-dsh",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13402,
-              "executable": false,
-              "role": "content",
-              "sha256": "a24854236ccb82cd84ba4cae8bd8a3b9f625ababdd3c4471522c2a4ae4fee0fe",
+              "sha256": "aa80240c3c36033f25bc45455f87789f16eccf405e58a4a9699a7c082af3a32f",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17726,
+              "bytes": 10553,
               "executable": false,
               "role": "content",
-              "sha256": "777f0ca1e30147cd58e633090d9d8f53f36e402a0c0b6a464409322b4a0080c0",
+              "sha256": "d6fc697e9a8da440144787e519d0a39d22a643bdb2e8295fb80d51454d11f66d",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12162,
+              "bytes": 8764,
               "executable": false,
               "role": "content",
-              "sha256": "251291d9b2de9429709709c5668a54c5b8e45de042d335d7bcfe242b5a7c030f",
+              "sha256": "5fce991e783df51026be174c12c0294ca8d44faa96d8777c560ec5222de79523",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/init.md"
             },
@@ -2298,26 +2306,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5158,
+              "bytes": 5178,
               "executable": false,
               "role": "content",
-              "sha256": "8c34f78d71ac02c99303c7e0ca9ef30341aa9ecdeb75804dcba7e36a127914c1",
+              "sha256": "6868f3622472ced555e6e9cb575363a8f41cb875c57b3efe38dc12972f4b9411",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8444,
+              "bytes": 5918,
               "executable": false,
               "role": "content",
-              "sha256": "559eb962768d8c8939d851ed3dae4edfab134fecde08dd7d4ab44b177bc280a4",
+              "sha256": "0ed50748b9e9f58e72add67d203b64695c45e648095da6ccb4e784054d8b9b26",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42271,
+              "bytes": 23976,
               "executable": false,
               "role": "content",
-              "sha256": "46431e0bcb8940ae2fa62278a59c774f936779a9dfa24fde1f23b06aee10638d",
+              "sha256": "75073e0704c126ee2c76bc188d1e7823bf78e8f1107bd8fbf7ce9c1069e1daa4",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/live.md"
             },
@@ -2346,26 +2354,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14540,
+              "bytes": 14581,
               "executable": false,
               "role": "content",
-              "sha256": "ae4fb01ed5c7a0a500a3ca487d923d29ce27faed8c7a11574e733e210891f88b",
+              "sha256": "9d35f8e7e55a33d0a5c76f8baa147d14ab669cff4d7b018e02670835010eb878",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20020,
+              "bytes": 20912,
               "executable": false,
               "role": "content",
-              "sha256": "6a5f53d97c6a4c4942a5396149db2270cf1b38974478a97d5162732f7da53998",
+              "sha256": "1c701e4078a3daa0ab3f346dcc7760b74ced48908b28e59ecdb9f0ccc788d751",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34578,
+              "bytes": 22993,
               "executable": false,
               "role": "content",
-              "sha256": "ae5c7daeed5377221ddb46addfb1ad439cb12db9029ed7abaeeefc101eb20fde",
+              "sha256": "070848b4a14b554286600208609e6c8de1bcf6e27d7c22e76b8d6d5896737eb7",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/new-work.md"
             },
@@ -2378,10 +2386,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/operate.md"
             },
@@ -2402,10 +2410,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6719,
+              "bytes": 5825,
               "executable": false,
               "role": "content",
-              "sha256": "ffca85ff278bbbe87a3cc9b9d234331f98792554eecca7204e7d858af9ce3be1",
+              "sha256": "e741f73e9a4f8896d46e7c526c2d7959cae5d7a99e3d44c3441265de561fcdcb",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/polish.md"
             },
@@ -2426,34 +2434,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3330,
+              "bytes": 3463,
               "executable": false,
               "role": "content",
-              "sha256": "400419aaa20f710e1a7e5ca1fce9e8bc995c4db84053f40cf778d987619e0210",
+              "sha256": "b9f6852061dd737ad34bee669fb051e2c0eb30fb1769c4f5ee477a7810e18bfc",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7032,
+              "bytes": 7052,
               "executable": false,
               "role": "content",
-              "sha256": "36f60cc48e1093a4e22905aeb3426476f2e36a4ecd779b12031dc33c013010ac",
+              "sha256": "fc3d6e25a5a9e969268113679120b0ee011f44558c8858fc224d0771e99a3910",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14050,
+              "bytes": 14093,
               "executable": false,
               "role": "content",
-              "sha256": "c31f746036fc0997e521d037c7d69d48195a42188842858bbbb41fee7425f9ae",
+              "sha256": "42735165d0c63ca5fddded0320b9418e6928e51ae8ebb0cc041d55bbf7043582",
               "sourceId": "impeccable-dsh",
               "sourcePath": "reference/visualize.md"
             },
@@ -2461,7 +2469,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-dsh",
               "sourcePath": "scripts/VERSION"
             },
@@ -2493,23 +2501,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-dsh",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-dsh",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-dsh",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -2538,10 +2546,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-dsh",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -2554,15 +2562,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:b61083f6c374ccf3d55435d9a99d7e9b9cdf2e05"
+          "scanKey": "git-sha1:44fff40697d134cb30971caac03f96607452b09c"
         },
         "kiro": {
           "files": [
             {
-              "bytes": 12829,
+              "bytes": 8350,
               "executable": false,
               "role": "content",
-              "sha256": "10ae8df1386664c15998fd6c04d0c67641058180be687c9ffbf824fa12fabdcf",
+              "sha256": "78e7816cfeaf011055b37e3db90c780663c9d3514426d9e2f22160532cafa7f4",
               "sourceId": "impeccable-kiro",
               "sourcePath": "SKILL.md"
             },
@@ -2591,34 +2599,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8749,
+              "bytes": 8757,
               "executable": false,
               "role": "content",
-              "sha256": "76e6c4fd50c38b39008aebf98f1246b3d09f6014a6f8772c09a82b03353c69c1",
+              "sha256": "c191b9099324bfc34191f30289b810c0380147ba06e09a1a8a7ea1d40a8c8485",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12403,
+              "bytes": 12704,
               "executable": false,
               "role": "content",
-              "sha256": "edd2fcb437d2df3c39c632c7244a32392eecc5c51416d619fbe838166f17b7c7",
+              "sha256": "bfae5dd4ceded269ce19b3c742eb7e8213deec26308f858cab5794a4aca50923",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9096,
+              "bytes": 9277,
               "executable": false,
               "role": "content",
-              "sha256": "46164857c4a637f6715004128febbeef20b1c7fe4fc6aeb18257e7c1ce842320",
+              "sha256": "50f43b1405990ff1695d22fd98572f9a4a2deb490e04709eb9ca5f52b3810335",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3476,
+              "bytes": 3465,
               "executable": false,
               "role": "content",
-              "sha256": "37565671b09d983ea1ad83a9e9190bc37255d93c68445958c6facecc7e0f7c4f",
+              "sha256": "17fba38fb088b183418531eeaa278a0dce6e2cc94afa824389ad4d710a0ade4b",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/bolder.md"
             },
@@ -2647,10 +2655,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4745,
+              "bytes": 4023,
               "executable": false,
               "role": "content",
-              "sha256": "e480db4ccb9fde2e54caa667a4300a9e9fa2794b99f7a37af39774dd25e4dfc9",
+              "sha256": "4ac9c04803ab1d6e905d62979e850c3a275e69e70f31bbe0eea7bcc0e379e61e",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -2671,10 +2679,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27888,
+              "bytes": 20096,
               "executable": false,
               "role": "content",
-              "sha256": "d7591acd50b8cb2cbb4f96968713c19c1974bb5d49d0de3c0e476b2fb1a79269",
+              "sha256": "0937eaa5093eaa5a30815087686c2c2938b90eef224146f930cf663b7c8a279c",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/critique.md"
             },
@@ -2703,10 +2711,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -2735,18 +2743,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6028,
+              "bytes": 3864,
               "executable": false,
               "role": "content",
-              "sha256": "063984fbe8c1c0f45e4229f72d041e279f24c0cc0202b96f82a1e01cbd92ee8a",
+              "sha256": "19f7c6a85d2f8708c5f613a3225a28690721d0524f8cd859791049b6a87b03f1",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28307,
+              "bytes": 13841,
               "executable": false,
               "role": "content",
-              "sha256": "b7e5cb9e62f66e344c97cb6f175f4a21de333dfe349f7895f8f1ec4838458695",
+              "sha256": "9dbcd8486bcc737e1e5268314e75e897ad1e330fbe59ecb669c63e2fecee3585",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/document.md"
             },
@@ -2759,42 +2767,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7590,
+              "bytes": 8124,
               "executable": false,
               "role": "content",
-              "sha256": "087548be7e732a39fbd264ba37ee0a2cf73c92987d44741ad3f410c0999ee56d",
-              "sourceId": "impeccable-kiro",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13385,
-              "executable": false,
-              "role": "content",
-              "sha256": "6b111f1b99c3ae18f5d7a35dff54dfe5ed385f9d74342e65d5e536ec4bafdf39",
+              "sha256": "23f6c071cd7a5f3a9e4c059a2cfb86585869132258e9f00960bb61874423e385",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17737,
+              "bytes": 10563,
               "executable": false,
               "role": "content",
-              "sha256": "c895f3bda60810f6087754c9d5583030b99daf6c717539b7d53361edf583a433",
+              "sha256": "82ca9c137db2c4540e277b5f674fa346de152514503c636a4e5cef84658d6170",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12139,
+              "bytes": 8741,
               "executable": false,
               "role": "content",
-              "sha256": "68cc1a8e5c94b401084bc0e110309003b82d7d1ab4e71f1ce6153d7d1361945e",
+              "sha256": "373a69f3cae145a9b4e97096da036fb2d9e6bb76dd7582b3ce8eb6d7ce830016",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/init.md"
             },
@@ -2807,26 +2807,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5159,
+              "bytes": 5179,
               "executable": false,
               "role": "content",
-              "sha256": "52e861ac390a62c4473ae0cf87ff18dd6d721afa6557910492dd8ed28bd9970d",
+              "sha256": "2c302850943f30d45f40a4a2d2fa6e23b2fa74e6b6a9008277c97bdd2879945d",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8445,
+              "bytes": 5919,
               "executable": false,
               "role": "content",
-              "sha256": "bde97e904dc31a93678fb0754872d28d61805a172cba4f5018d24c71578cc351",
+              "sha256": "8784ea1e844e8cb45da6da98679952700a370f1d10a2df1f69212362dbdcbef9",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42286,
+              "bytes": 23990,
               "executable": false,
               "role": "content",
-              "sha256": "d4f24ca405d5ccccdcfeb12712c0b8618088771a31a40b623baab7aa57214476",
+              "sha256": "10edaa240f6513a2606a5a653679b126faf30a8936f6ee74646c3a57aa5003b2",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/live.md"
             },
@@ -2855,26 +2855,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14543,
+              "bytes": 14584,
               "executable": false,
               "role": "content",
-              "sha256": "c7f8f8d495a7b0763f07e703b09ebd5cbdc1df357368d0d03359f8d24cb463c2",
+              "sha256": "3f592c1f2e9d738c8e5ee627a4439c2dc0a1321efeefba1ef9364e5f5af71c21",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20022,
+              "bytes": 20914,
               "executable": false,
               "role": "content",
-              "sha256": "36d56dba26f5773ee26083ebbd58692b827c25a031a02c38dadc45de8d329f8d",
+              "sha256": "de5f50d6cdb8ebd9c9a5ca97ba40891f892d7bc358ead0b1f5ce40516045b7ba",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34564,
+              "bytes": 22980,
               "executable": false,
               "role": "content",
-              "sha256": "86b294599acb9f34a9873d9a916c32d7216dc4eecfffe13483aea2d8451984c8",
+              "sha256": "1f6b23730756b26d01338eb0a2b77307fe7d2b233a663a823f47de79ab3a4ca6",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/new-work.md"
             },
@@ -2887,10 +2887,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/operate.md"
             },
@@ -2911,10 +2911,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6722,
+              "bytes": 5830,
               "executable": false,
               "role": "content",
-              "sha256": "6dcd880336e65bfeaf43f62e3fc7ddbbb333377524c4fb6d423f12e7be65bd41",
+              "sha256": "c4680b73db0a8391a5b099106d7b0aba770a8fd4eba946378e915bb36883f972",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/polish.md"
             },
@@ -2935,34 +2935,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3332,
+              "bytes": 3465,
               "executable": false,
               "role": "content",
-              "sha256": "223f08673b267f81d7586f686afe05d7cd7529a8e11ac37d979f95c2ceaae8ce",
+              "sha256": "1fe16d2a74285a338d2ad401fed12bd620e9085db5de411fadc5aa7824066ad8",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7033,
+              "bytes": 7053,
               "executable": false,
               "role": "content",
-              "sha256": "7eef7e52ec1e0384616152ada5834933d1452f76a9a161f164f60e4f84aa8586",
+              "sha256": "04323c72e06afd19c01a64a418ac75342d75b5d456f45218d3fecf1c41ef4eab",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14051,
+              "bytes": 14094,
               "executable": false,
               "role": "content",
-              "sha256": "709092983fd64065a0abdfe8779c8e41ec2e8ecab0467ea4d5a340d17e1657a3",
+              "sha256": "ac0d166eff6087e1d79aa160085489116b2f75a6156a0c9c7f92fc2b90f891aa",
               "sourceId": "impeccable-kiro",
               "sourcePath": "reference/visualize.md"
             },
@@ -2970,7 +2970,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-kiro",
               "sourcePath": "scripts/VERSION"
             },
@@ -3002,23 +3002,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-kiro",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-kiro",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-kiro",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -3047,10 +3047,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-kiro",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -3063,15 +3063,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:cbc3ce2a10f92ec431fceb3f8753893b76f869e8"
+          "scanKey": "git-sha1:883549a0726baf59e5bc2b1a8af2b46236f1fe75"
         },
         "opencode": {
           "files": [
             {
-              "bytes": 13193,
+              "bytes": 8710,
               "executable": false,
               "role": "content",
-              "sha256": "312e7d12a899b2d85edcdcb7ac7e38d3317a2ff9f49fc3c49af18940a63c222a",
+              "sha256": "6501b51be9acfa01121e4603fcb3a3c5e03b47227f8ebc6ca8d2f597fc5a9f7f",
               "sourceId": "impeccable-opencode",
               "sourcePath": "SKILL.md"
             },
@@ -3100,34 +3100,34 @@
               "sourcePath": "reference/android.md"
             },
             {
-              "bytes": 8757,
+              "bytes": 8765,
               "executable": false,
               "role": "content",
-              "sha256": "73f7c3ffcdde70cdc7244840fa5538e23c5ea7214b6617ffa430c0cb1ccafae6",
+              "sha256": "2dab01a59084de937f0802654c4cf74a8b84714a654962bbb2a3b9683bcd2e5a",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/animate.md"
             },
             {
-              "bytes": 12411,
+              "bytes": 12712,
               "executable": false,
               "role": "content",
-              "sha256": "b1657a64c226046d9f65e9a128326f16c13e767f2df87aab3a0e351e4561776b",
+              "sha256": "441b011812c3a381118e9fe3fa38702075e58b3e18f1358774c1503347b011f4",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/audit.md"
             },
             {
-              "bytes": 9100,
+              "bytes": 9281,
               "executable": false,
               "role": "content",
-              "sha256": "352f2f37d6f580b6c3ed4ae0b831766900ea9789b39eb0ef57b4aa9d3e499acf",
+              "sha256": "91ec719a4216d0575ae4e82b633b5483a7423108a84ef78a72c1b4fa46e02812",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/audit.native.md"
             },
             {
-              "bytes": 3492,
+              "bytes": 3481,
               "executable": false,
               "role": "content",
-              "sha256": "54ab55cc79d95c839ffc11f0559b74e509746fc82aad86399ac23697dec1331e",
+              "sha256": "784b1c50c0649b025f0199e74521849f9eb3958b0497f5377831d9f5386cfbef",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/bolder.md"
             },
@@ -3156,10 +3156,10 @@
               "sourcePath": "reference/component-review.md"
             },
             {
-              "bytes": 4753,
+              "bytes": 4031,
               "executable": false,
               "role": "content",
-              "sha256": "1ec65832689767fb093b46fa50e01ef3d30e2629d6d9c0c4702aac6cb7de8ec3",
+              "sha256": "b4fa61817e844c0a23e6f30bfb9d034363b2cfbbaa4f3289b0c3d1633e8a2595",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/craft-floor.md"
             },
@@ -3180,10 +3180,10 @@
               "sourcePath": "reference/critique-rubric.md"
             },
             {
-              "bytes": 27932,
+              "bytes": 20144,
               "executable": false,
               "role": "content",
-              "sha256": "04dbe8099f3588117a8e9c4dcf9d7e7c30f4156471fa8903d15011e2ef2efb88",
+              "sha256": "2e801115663c52dfb16876ca10e97b103f602084291b4649d09419b4242cf7db",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/critique.md"
             },
@@ -3212,10 +3212,10 @@
               "sourcePath": "reference/degraded/finish-reviewer.md"
             },
             {
-              "bytes": 7685,
+              "bytes": 6730,
               "executable": false,
               "role": "content",
-              "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+              "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/degraded/manual-edit-applier.md"
             },
@@ -3244,18 +3244,18 @@
               "sourcePath": "reference/distill.md"
             },
             {
-              "bytes": 6040,
+              "bytes": 3876,
               "executable": false,
               "role": "content",
-              "sha256": "67519749b1102cbff01ef3467c793485badd25af72d8c08c9c8267eba5eda039",
+              "sha256": "37d8850f5c2c4efcbc6b0920c564dbaacf6a8452aa97c1a5235cca560ad31644",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/doctor.md"
             },
             {
-              "bytes": 28323,
+              "bytes": 13861,
               "executable": false,
               "role": "content",
-              "sha256": "75b6318264545e76968fe3fbf721afed768d5a4948769f22fc2b33d5d03cbbba",
+              "sha256": "f31b04a7ca199d14dcaa52fe80a3fb141beb0b31a99cf9214784326fd7b72e44",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/document.md"
             },
@@ -3268,42 +3268,34 @@
               "sourcePath": "reference/extract.md"
             },
             {
-              "bytes": 7606,
+              "bytes": 8164,
               "executable": false,
               "role": "content",
-              "sha256": "37885d3bc6ca47c7efcef50a6ca4e9adbf372a8734731881153b1b7a9de79e3d",
-              "sourceId": "impeccable-opencode",
-              "sourcePath": "reference/foundations.md"
-            },
-            {
-              "bytes": 13425,
-              "executable": false,
-              "role": "content",
-              "sha256": "c901bfe983f4b4bed97e213d5428b3b7608c36dbe834ef0ca2572795a8499efc",
+              "sha256": "6cdee31ae601d43be6d455a33f7184bedb2be45c030cbf3369a127c7dd4072b3",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/generate.md"
             },
             {
-              "bytes": 10748,
+              "bytes": 11336,
               "executable": false,
               "role": "content",
-              "sha256": "98244db22d907a134cac0c94ffb829ba480ba61cfac67ae155ac2f46444da7c9",
+              "sha256": "865b1ddd58f96c2d1b90dcbb1109cd0e66183bfc3feccc9638ba5ba082e5dcab",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/harden.md"
             },
             {
-              "bytes": 17781,
+              "bytes": 10603,
               "executable": false,
               "role": "content",
-              "sha256": "cdcf03aa4fa63ca00252da272c1534abdbb70b23c823f362c38ea547864835a7",
+              "sha256": "ee6a072f421d286a186d82371533c6a9d13076c58b9e7e0bfb0677a3747a3519",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/hooks.md"
             },
             {
-              "bytes": 12155,
+              "bytes": 8757,
               "executable": false,
               "role": "content",
-              "sha256": "339ca0d7a799bf87028076f94b4d51688536765e2ef6f400b7c46d9a63e978d0",
+              "sha256": "7871d4e35b07cd4055535732ee3ac83a3f884cf2431e9d5c331f2e72814570c2",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/init.md"
             },
@@ -3316,26 +3308,26 @@
               "sourcePath": "reference/ios.md"
             },
             {
-              "bytes": 5163,
+              "bytes": 5183,
               "executable": false,
               "role": "content",
-              "sha256": "86d10faab62da852aa1f4304157871545c853da708b6fe61c80aefb552c1f300",
+              "sha256": "5884fa8d5d489333882e9b2a6f033f101e6f3c18913281f60307305eb692140e",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/layout.md"
             },
             {
-              "bytes": 8449,
+              "bytes": 5923,
               "executable": false,
               "role": "content",
-              "sha256": "72498377c7c579b2fa20124b295ce91246c1edb3980189316c252312262e2f86",
+              "sha256": "f772b564b957401a387086dec24103ad07a1785bc9d1bb1b0cea1fb8ab99e4aa",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/live-setup.md"
             },
             {
-              "bytes": 42346,
+              "bytes": 24046,
               "executable": false,
               "role": "content",
-              "sha256": "67fa17b9c75e270d23dad8f57c79d2a3a26c1af4865d91595d5b7340e5386404",
+              "sha256": "f66ae9ccbf4dfc8c5aa694d963680c5f305dcf92cce3dc4bf42ff118faa65980",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/live.md"
             },
@@ -3364,26 +3356,26 @@
               "sourcePath": "reference/mode-read.md"
             },
             {
-              "bytes": 14555,
+              "bytes": 14596,
               "executable": false,
               "role": "content",
-              "sha256": "7daaac2f5e4a225f5f743d6afa396035b101ae5b39b08fa9b0eea11870886769",
+              "sha256": "91368abc33565c570239fb6ad90bcfc13aafa7a6d4248375ae64f5602482e0a5",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/new-work-comp.md"
             },
             {
-              "bytes": 20030,
+              "bytes": 20922,
               "executable": false,
               "role": "content",
-              "sha256": "1fe13357953121da95c8ddd1329a85797172c265e5110540af606cb124d31458",
+              "sha256": "6b7e7786a123df08207687c08f1adc21fd15344cbfc8fef9414dc4c26fd2fc32",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/new-work-world.md"
             },
             {
-              "bytes": 34616,
+              "bytes": 23036,
               "executable": false,
               "role": "content",
-              "sha256": "3b0372841b451651c12cde3952d3e81da791723c247979a1e43ef885f1219aa3",
+              "sha256": "44237d135d6325720d403c0131dde8f896aedffb6b2bd5b4701e8fe04e2d85a9",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/new-work.md"
             },
@@ -3396,10 +3388,10 @@
               "sourcePath": "reference/onboard.md"
             },
             {
-              "bytes": 4145,
+              "bytes": 4307,
               "executable": false,
               "role": "content",
-              "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+              "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/operate.md"
             },
@@ -3420,10 +3412,10 @@
               "sourcePath": "reference/overdrive.md"
             },
             {
-              "bytes": 6734,
+              "bytes": 5850,
               "executable": false,
               "role": "content",
-              "sha256": "6ad8c93e63887b54d69588aacf21f80c05b47a073817f828317ebf91ffd3f4db",
+              "sha256": "088f7098d56e0410562cba41851d470e350069cd4973df3ca4ee28a5863c71f3",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/polish.md"
             },
@@ -3444,34 +3436,34 @@
               "sourcePath": "reference/region-map.md"
             },
             {
-              "bytes": 3340,
+              "bytes": 3473,
               "executable": false,
               "role": "content",
-              "sha256": "1c6258015ed02c522948f8f1a3b6457395a8f7954497b87c1cd83f1791f9f819",
+              "sha256": "03850a173ed5c484e12fb16fc4c43df1bbe51cf9a7310ae61d1444bcf50133a2",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/routing.md"
             },
             {
-              "bytes": 3547,
+              "bytes": 3684,
               "executable": false,
               "role": "content",
-              "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+              "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/shape.md"
             },
             {
-              "bytes": 7037,
+              "bytes": 7057,
               "executable": false,
               "role": "content",
-              "sha256": "d32d1b98a3829155cda22ca5de22c6bbf7146cbbd041fce8d4a5a0857267fdbc",
+              "sha256": "df860685e899a3674b038eb1fb022c2ad87f999d955f8f44c8c2da1584b5e197",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/typeset.md"
             },
             {
-              "bytes": 14055,
+              "bytes": 14098,
               "executable": false,
               "role": "content",
-              "sha256": "31b981f1a28bb0e3239b803a0be4607797daae122d147402187977ffaea52c68",
+              "sha256": "89917d84491d02d5614a5ac33b3b9c702c696a2d62b19765bb91c0959d7eeb8c",
               "sourceId": "impeccable-opencode",
               "sourcePath": "reference/visualize.md"
             },
@@ -3479,7 +3471,7 @@
               "bytes": 7,
               "executable": false,
               "role": "content",
-              "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+              "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
               "sourceId": "impeccable-opencode",
               "sourcePath": "scripts/VERSION"
             },
@@ -3511,23 +3503,23 @@
               "bytes": 787,
               "executable": false,
               "role": "content",
-              "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+              "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
               "sourceId": "impeccable-opencode",
               "sourcePath": "scripts/engine-checksums.txt"
             },
             {
-              "bytes": 14821,
+              "bytes": 32968,
               "executable": true,
               "role": "content",
-              "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+              "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
               "sourceId": "impeccable-opencode",
               "sourcePath": "scripts/impeccable"
             },
             {
-              "bytes": 15701,
+              "bytes": 32143,
               "executable": false,
               "role": "content",
-              "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+              "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
               "sourceId": "impeccable-opencode",
               "sourcePath": "scripts/impeccable.cmd"
             },
@@ -3556,10 +3548,10 @@
               "sourcePath": "scripts/live-browser-session.js"
             },
             {
-              "bytes": 566850,
+              "bytes": 569601,
               "executable": false,
               "role": "content",
-              "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+              "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
               "sourceId": "impeccable-opencode",
               "sourcePath": "scripts/live-browser.js"
             },
@@ -3572,15 +3564,15 @@
               "sourcePath": "scripts/modern-screenshot.umd.js"
             }
           ],
-          "scanKey": "git-sha1:5be661b197b6c7034e5c07e3ce369a25f3ae3810"
+          "scanKey": "git-sha1:7002f5f41db7b5c3d577d25bdd5ef75a49e891d0"
         }
       },
       "files": [
         {
-          "bytes": 12833,
+          "bytes": 8352,
           "executable": false,
           "role": "content",
-          "sha256": "0189a38e7190e66a938aa987b69709f27742d027fac11c940ffa8fe943fbc557",
+          "sha256": "732709dd6245a9d5d7dbfde137d33d1b70c7cb88074eb135aa603cb629248e4f",
           "sourceId": "impeccable",
           "sourcePath": "SKILL.md"
         },
@@ -3609,10 +3601,10 @@
           "sourcePath": "agents/impeccable_finish_reviewer.toml"
         },
         {
-          "bytes": 7472,
+          "bytes": 6517,
           "executable": false,
           "role": "content",
-          "sha256": "4b01f4eb8a49fb00bc88248735c3b5442beb1791ec71d98e6d203f268a24010b",
+          "sha256": "8e8b8ce35edcba399330cf3e902b2d7bf6b5023a1ef6c5d762c8dea2eae1fe4b",
           "sourceId": "impeccable",
           "sourcePath": "agents/impeccable_manual_edit_applier.toml"
         },
@@ -3657,34 +3649,34 @@
           "sourcePath": "reference/android.md"
         },
         {
-          "bytes": 8753,
+          "bytes": 8761,
           "executable": false,
           "role": "content",
-          "sha256": "d314f507b836dcc0b71d8080f0a0677af3f45bf732dbcb06f398b76cdf15fe29",
+          "sha256": "737325d1985d876ecd366ae7d25120c434711a7e9288dc24a6baa84d8b58e94c",
           "sourceId": "impeccable",
           "sourcePath": "reference/animate.md"
         },
         {
-          "bytes": 12407,
+          "bytes": 12708,
           "executable": false,
           "role": "content",
-          "sha256": "5d22e7c5d242f5aa966494fecd7d39af7542e592a9c6efbac1c7e067cba3c8f1",
+          "sha256": "360cb94a8f26a739f281144f024d21adc9f30e3d50d98e2e63cd24c9fd2bc2ce",
           "sourceId": "impeccable",
           "sourcePath": "reference/audit.md"
         },
         {
-          "bytes": 9098,
+          "bytes": 9279,
           "executable": false,
           "role": "content",
-          "sha256": "d57cb8a44fecd48fe60b47ea6b96c6d8f818a440bed7498317f9c716b1b1f424",
+          "sha256": "bac8d9ab8f08ecb5620b029a8ab4364be2ae59ff37aaa291308a1e501ade71fa",
           "sourceId": "impeccable",
           "sourcePath": "reference/audit.native.md"
         },
         {
-          "bytes": 3566,
+          "bytes": 3555,
           "executable": false,
           "role": "content",
-          "sha256": "05b78fb0595e4d5afbf5f17470c84e89cf82f205fea3a6e9b6d8d779b7c4aab1",
+          "sha256": "e8b19038cf77f744939b7052aa861f703e55207f507e9f180f0a6e5bc31e28f7",
           "sourceId": "impeccable",
           "sourcePath": "reference/bolder.md"
         },
@@ -3713,10 +3705,10 @@
           "sourcePath": "reference/component-review.md"
         },
         {
-          "bytes": 5765,
+          "bytes": 4846,
           "executable": false,
           "role": "content",
-          "sha256": "62127d8e29b9967b0f8c67f5e68a35574fd2f42a773e341243db8531c09981e7",
+          "sha256": "af89bf8e7209a4b35dec426ccab416cab543bd84740b729c42c10e309a6999bc",
           "sourceId": "impeccable",
           "sourcePath": "reference/craft-floor.md"
         },
@@ -3737,10 +3729,10 @@
           "sourcePath": "reference/critique-rubric.md"
         },
         {
-          "bytes": 31217,
+          "bytes": 22101,
           "executable": false,
           "role": "content",
-          "sha256": "fbe555927cb18d63da6f39520fe4b6830e51d3c3d8c5e024405ac0e0ea32f774",
+          "sha256": "6ed6d73ea2157762195ca928dc695a97784df37559423a473741893447188f03",
           "sourceId": "impeccable",
           "sourcePath": "reference/critique.md"
         },
@@ -3769,10 +3761,10 @@
           "sourcePath": "reference/degraded/finish-reviewer.md"
         },
         {
-          "bytes": 7685,
+          "bytes": 6730,
           "executable": false,
           "role": "content",
-          "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a",
+          "sha256": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
           "sourceId": "impeccable",
           "sourcePath": "reference/degraded/manual-edit-applier.md"
         },
@@ -3801,18 +3793,18 @@
           "sourcePath": "reference/distill.md"
         },
         {
-          "bytes": 6034,
+          "bytes": 3870,
           "executable": false,
           "role": "content",
-          "sha256": "dbe7c264136a573af05c037e9ec0ce8868c613eaee32bfae31986b83bb859075",
+          "sha256": "2d9d59bddb5cc675339f7558232414d2dcb89770c046b2e1f2a24c90d2e1204a",
           "sourceId": "impeccable",
           "sourcePath": "reference/doctor.md"
         },
         {
-          "bytes": 28397,
+          "bytes": 13933,
           "executable": false,
           "role": "content",
-          "sha256": "226b55902f9404a8862090f9f273e699a6088fb87dd034600bf0850dbc06ea5a",
+          "sha256": "9c4d4832367d8ae4f3d1618af057cb686f67a6f1dba0421916be8cca9d0b835b",
           "sourceId": "impeccable",
           "sourcePath": "reference/document.md"
         },
@@ -3825,42 +3817,34 @@
           "sourcePath": "reference/extract.md"
         },
         {
-          "bytes": 7598,
+          "bytes": 8226,
           "executable": false,
           "role": "content",
-          "sha256": "0d39efab1603887e258c982cc979861e8dcf25b306d2fa74bd4c847886b41d56",
-          "sourceId": "impeccable",
-          "sourcePath": "reference/foundations.md"
-        },
-        {
-          "bytes": 13487,
-          "executable": false,
-          "role": "content",
-          "sha256": "0a91b6c22ec59bfd5c8372199f1113e7481b56e7acaa51b1bce74aa091d9e111",
+          "sha256": "846a959a1fa43c2f458c1206bf970ea54a1325dd1452399d045f089cfa8b856f",
           "sourceId": "impeccable",
           "sourcePath": "reference/generate.md"
         },
         {
-          "bytes": 10748,
+          "bytes": 11336,
           "executable": false,
           "role": "content",
-          "sha256": "4167eb7fc456cdfe09ff0ac2dbcb5e59cee57e590137aab6cc8ec08aafb6d775",
+          "sha256": "741e1b8bb91b6fc8a9f6340c15c17275cae078c0e78518339a4ba83c3c6758bf",
           "sourceId": "impeccable",
           "sourcePath": "reference/harden.md"
         },
         {
-          "bytes": 17759,
+          "bytes": 10583,
           "executable": false,
           "role": "content",
-          "sha256": "6e4baca40d38a3829b5140b6f21c7cd30610c2ee11336966d758017fe94899f6",
+          "sha256": "60450a2e1cd212b0d37f2a567a8d88deec0256940a0248a242da61e902416159",
           "sourceId": "impeccable",
           "sourcePath": "reference/hooks.md"
         },
         {
-          "bytes": 12229,
+          "bytes": 8831,
           "executable": false,
           "role": "content",
-          "sha256": "c2826a6369f86a325e84edb324021753fa8331b86f22a23c884b0b36b7a15488",
+          "sha256": "e4cd83bbd95fe3326e2796e5a1ed69ef5ded138647af0b053e6b0b8141b23b0f",
           "sourceId": "impeccable",
           "sourcePath": "reference/init.md"
         },
@@ -3873,26 +3857,26 @@
           "sourcePath": "reference/ios.md"
         },
         {
-          "bytes": 5161,
+          "bytes": 5181,
           "executable": false,
           "role": "content",
-          "sha256": "0bc7d7971b3edf2acd0580e847458dc6d84129d90715b452799ace3bed815c7c",
+          "sha256": "9d5546711d51122cb47ec855a7e7f223bfb9ceed22f04fbd7add431c7dd26b02",
           "sourceId": "impeccable",
           "sourcePath": "reference/layout.md"
         },
         {
-          "bytes": 8447,
+          "bytes": 5921,
           "executable": false,
           "role": "content",
-          "sha256": "1b4178820b9ffe559cde6e3d63ac8a0cbab1e8aeb72e9ef4c6ef69e41aab436d",
+          "sha256": "13096bc58e6ed3e074ffd55cb6113f4eb7c0c12c50903aa4e71a7b5e225a354d",
           "sourceId": "impeccable",
           "sourcePath": "reference/live-setup.md"
         },
         {
-          "bytes": 42561,
+          "bytes": 24263,
           "executable": false,
           "role": "content",
-          "sha256": "4b1bf34fad075a7e783afcccbf25079ea7258e7fca05d9db62ba538bf78f9f83",
+          "sha256": "6809976fec758736fa66dbed6b09894ecfe1771ee1926c27c027e61afdea23be",
           "sourceId": "impeccable",
           "sourcePath": "reference/live.md"
         },
@@ -3921,26 +3905,26 @@
           "sourcePath": "reference/mode-read.md"
         },
         {
-          "bytes": 14549,
+          "bytes": 14590,
           "executable": false,
           "role": "content",
-          "sha256": "77fd20eb13d49dd72fec28f3b1bb38a2bcac926bba1cdb6e84c3b2e26ed7a93e",
+          "sha256": "af8b2b5776a5f673f6fb3ce8a7a2fe790b8df12a5723cb65f02fffbed8c38c5d",
           "sourceId": "impeccable",
           "sourcePath": "reference/new-work-comp.md"
         },
         {
-          "bytes": 20026,
+          "bytes": 20918,
           "executable": false,
           "role": "content",
-          "sha256": "08cd6e82acda3d0045e3afbcba48b6226a3a250aaa0f61cafad2ef6c2ac6d950",
+          "sha256": "eec16dec37dcbb915b04a33101e2566dcdbee987f0047fba9050ca385c944b93",
           "sourceId": "impeccable",
           "sourcePath": "reference/new-work-world.md"
         },
         {
-          "bytes": 34672,
+          "bytes": 23090,
           "executable": false,
           "role": "content",
-          "sha256": "2b05021336891a8df57574657dee6663d8c5fca854ec9779ca5d7abc0904eda7",
+          "sha256": "85686ca416f24746ebbed160813575f2d9fadc95d7276668b9cae535ab2992b1",
           "sourceId": "impeccable",
           "sourcePath": "reference/new-work.md"
         },
@@ -3953,10 +3937,10 @@
           "sourcePath": "reference/onboard.md"
         },
         {
-          "bytes": 4145,
+          "bytes": 4307,
           "executable": false,
           "role": "content",
-          "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+          "sha256": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
           "sourceId": "impeccable",
           "sourcePath": "reference/operate.md"
         },
@@ -3977,10 +3961,10 @@
           "sourcePath": "reference/overdrive.md"
         },
         {
-          "bytes": 6728,
+          "bytes": 5840,
           "executable": false,
           "role": "content",
-          "sha256": "5bd75477cbde13311b879b02d89d1bf6c592a7045a6ba6e89d6959018066f7d0",
+          "sha256": "5be27e675cf12b52b46ffaa3e67578f713dcfa4e0da0b5dd09bcab2e879b80c7",
           "sourceId": "impeccable",
           "sourcePath": "reference/polish.md"
         },
@@ -4001,34 +3985,34 @@
           "sourcePath": "reference/region-map.md"
         },
         {
-          "bytes": 3336,
+          "bytes": 3469,
           "executable": false,
           "role": "content",
-          "sha256": "77ae09542fbc10aa4e8b119d6fd19359908a47c13c30068d6a150bfdb50e3e10",
+          "sha256": "8c9aac06b4e6f61a7d9765fe2209791982400c8276dd3ae256c2381b5277a536",
           "sourceId": "impeccable",
           "sourcePath": "reference/routing.md"
         },
         {
-          "bytes": 3547,
+          "bytes": 3684,
           "executable": false,
           "role": "content",
-          "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+          "sha256": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
           "sourceId": "impeccable",
           "sourcePath": "reference/shape.md"
         },
         {
-          "bytes": 7035,
+          "bytes": 7055,
           "executable": false,
           "role": "content",
-          "sha256": "f943b43e009cedb13e97ab3c44049950b905b36b4325cfefc2155ea810d1b626",
+          "sha256": "e92e6b687dea48ee4b9e7456cd96d10828a79bae98ed0c31a2483cb3b7ce5ae1",
           "sourceId": "impeccable",
           "sourcePath": "reference/typeset.md"
         },
         {
-          "bytes": 14053,
+          "bytes": 14096,
           "executable": false,
           "role": "content",
-          "sha256": "4a32d4f3eb29db217c210135680896f3e26907b2a9d53cc0126279116520af80",
+          "sha256": "953a7c69e893d161b88789480bd21d33b583a3adfd71c7f6bdc387e78baad3ff",
           "sourceId": "impeccable",
           "sourcePath": "reference/visualize.md"
         },
@@ -4036,7 +4020,7 @@
           "bytes": 7,
           "executable": false,
           "role": "content",
-          "sha256": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+          "sha256": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
           "sourceId": "impeccable",
           "sourcePath": "scripts/VERSION"
         },
@@ -4068,23 +4052,23 @@
           "bytes": 787,
           "executable": false,
           "role": "content",
-          "sha256": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+          "sha256": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
           "sourceId": "impeccable",
           "sourcePath": "scripts/engine-checksums.txt"
         },
         {
-          "bytes": 14821,
+          "bytes": 32968,
           "executable": true,
           "role": "content",
-          "sha256": "4d405a06b9f13f0f92d08d4aa82cd66106a131b7d3dd5855531d09a6430db910",
+          "sha256": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
           "sourceId": "impeccable",
           "sourcePath": "scripts/impeccable"
         },
         {
-          "bytes": 15701,
+          "bytes": 32143,
           "executable": false,
           "role": "content",
-          "sha256": "7d575cecda58de038b5e9a6ca0ae0ec99f09514171ae3a51a36b1177ca1832b0",
+          "sha256": "2aec73107203ca9952e1bbda826967e43abce30733a380b1f427da6e162dae35",
           "sourceId": "impeccable",
           "sourcePath": "scripts/impeccable.cmd"
         },
@@ -4113,10 +4097,10 @@
           "sourcePath": "scripts/live-browser-session.js"
         },
         {
-          "bytes": 566850,
+          "bytes": 569601,
           "executable": false,
           "role": "content",
-          "sha256": "3d2a723589f9d4caeca2a96ea1d0f5a4a595a35426dbd0ea1688d78159cd099a",
+          "sha256": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
           "sourceId": "impeccable",
           "sourcePath": "scripts/live-browser.js"
         },
@@ -4132,14 +4116,14 @@
       "id": "impeccable.skill.impeccable",
       "kind": "skill",
       "name": "impeccable",
-      "scanKey": "git-sha1:235e068f9d3fc2402691a14e3e0f4b8ca4b070cb",
+      "scanKey": "git-sha1:fe1b22891578774781b095d8efe097dd0562662f",
       "userOnly": false
     }
   ],
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable",
       "kind": "git",
       "notices": [],
@@ -4147,7 +4131,7 @@
       "subpath": ".agents/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-antigravity",
       "kind": "git",
       "notices": [],
@@ -4155,7 +4139,7 @@
       "subpath": ".agent/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-claude-code",
       "kind": "git",
       "notices": [],
@@ -4163,7 +4147,7 @@
       "subpath": ".claude/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-copilot",
       "kind": "git",
       "notices": [],
@@ -4171,7 +4155,7 @@
       "subpath": ".github/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-cursor",
       "kind": "git",
       "notices": [],
@@ -4179,7 +4163,7 @@
       "subpath": ".cursor/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-dsh",
       "kind": "git",
       "notices": [],
@@ -4187,7 +4171,7 @@
       "subpath": ".dsh/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-kiro",
       "kind": "git",
       "notices": [],
@@ -4195,7 +4179,7 @@
       "subpath": ".kiro/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-opencode",
       "kind": "git",
       "notices": [],
@@ -4203,7 +4187,7 @@
       "subpath": ".opencode/skills/impeccable"
     },
     {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "id": "impeccable-notices",
       "kind": "git",
       "notices": [
@@ -4214,7 +4198,7 @@
         },
         {
           "covers": "/",
-          "sha256": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
+          "sha256": "8c71f64b2cfcfedcb927ae7e3ef2220279f5c516611d3f5487b291add8cc1308",
           "sourcePath": "NOTICE.md"
         }
       ],

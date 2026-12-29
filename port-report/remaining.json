@@ -114,6 +114,10 @@
       "kind": "skill"
     },
     {
+      "item": "pstack.skill.no-prose",
+      "kind": "skill"
+    },
+    {
       "item": "pstack.skill.poteto-help",
       "kind": "skill"
     },
@@ -306,7 +310,15 @@
       "kind": "skill"
     },
     {
+      "item": "gstack.skill.ci-audit",
+      "kind": "skill"
+    },
+    {
       "item": "gstack.skill.codex",
+      "kind": "skill"
+    },
+    {
+      "item": "gstack.skill.complexity-killer",
       "kind": "skill"
     },
     {
@@ -330,11 +342,11 @@
       "kind": "skill"
     },
     {
-      "item": "gstack.skill.design-review",
+      "item": "gstack.skill.design-shotgun",
       "kind": "skill"
     },
     {
-      "item": "gstack.skill.design-shotgun",
+      "item": "gstack.skill.design-taste",
       "kind": "skill"
     },
     {
@@ -347,6 +359,10 @@
     },
     {
       "item": "gstack.skill.diagram",
+      "kind": "skill"
+    },
+    {
+      "item": "gstack.skill.digital-twin",
       "kind": "skill"
     },
     {
@@ -414,6 +430,10 @@
       "kind": "skill"
     },
     {
+      "item": "gstack.skill.merge-queue",
+      "kind": "skill"
+    },
+    {
       "item": "gstack.skill.modernize",
       "kind": "skill"
     },
@@ -450,11 +470,7 @@
       "kind": "skill"
     },
     {
-      "item": "gstack.skill.qa",
-      "kind": "skill"
-    },
-    {
-      "item": "gstack.skill.qa-only",
+      "item": "gstack.skill.port",
       "kind": "skill"
     },
     {
@@ -556,6 +572,10 @@
     {
       "item": "egm.agent.zoom_out",
       "kind": "agent"
+    },
+    {
+      "item": "egm.skill.egm",
+      "kind": "skill"
     },
     {
       "item": "egm.skill.egm-bootstrap",
@@ -728,23 +748,23 @@
     "anthropic": 18,
     "archify": 2,
     "context7": 2,
-    "egm": 18,
-    "gstack": 61,
+    "egm": 19,
+    "gstack": 64,
     "guide": 2,
     "hyperframes": 9,
     "i-have-adhd": 1,
     "impeccable": 1,
     "modern-web-guidance": 2,
     "openspec": 13,
-    "pstack": 61,
+    "pstack": 62,
     "web-artifacts": 1
   },
   "counts": {
-    "contentItems": 191,
+    "contentItems": 196,
     "dropped": 22,
     "earlierItems": 96,
     "mapped": 69,
-    "newItems": 175,
+    "newItems": 180,
     "notice": 3,
     "split": 2,
     "upstreamOnly": 1
@@ -3077,13 +3097,14 @@
         "native plugin and hosted MCP": "The plugin covers the full repository with links and files outside the skill source limit. The separate hosted MCP is not part of the standalone skill installation.",
         "packages/cli/src/audio/scripts": "Git mode 120000 outside the public skills subtree.",
         "packages/producer/tests/render-symlinked-assets/src/shared": "Git mode 120000 outside the public skills subtree.",
-        "registry/blocks/": "On-demand runtime component registry, not part of the standalone skill distribution."
+        "registry/blocks/": "On-demand runtime component registry, not part of the standalone skill distribution.",
+        "skills/community/": "On-demand community skills, which upstream README (checked 2026-12-28) excludes from default npx hyperframes skills and plugin bundles; agent-wrapped also references media-use/audio/scripts/trusted_program.py outside its folder."
       },
       "paths": [
         "skills/*/"
       ],
       "route": "items",
-      "setup": "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.9.105, which was not published at inspection; the latest registry release checked was 0.9.104."
+      "setup": "The standalone skills are the nine documented public skills. Place related skills together when a skill names a sibling. The separate renderer needs the HyperFrames CLI, Node.js 22 or later, and FFmpeg. The inspected tree declares CLI 0.10.81, and the npm package hyperframes 0.10.81 is published and requires Node.js 22.19.0 or later."
     },
     "i-have-adhd": {
       "category": "domain-skills",
@@ -3119,7 +3140,7 @@
         ".opencode/skills/impeccable/"
       ],
       "route": "items",
-      "setup": "Catalog places the standalone skill. For the separate 4.11.1 installer and detector, upstream declares Node.js 18.19.0 or later. The OpenCode slash command also uses upstream's command file, outside the skill."
+      "setup": "Catalog places the standalone skill. For the separate 4.13.22 installer and detector, upstream declares Node.js 18.19.0 or later. The OpenCode slash command also uses upstream's command file, outside the skill."
     },
     "openspec": {
       "category": "workflow-framework",
@@ -3133,7 +3154,7 @@
         "skills/openspec*/"
       ],
       "route": "items",
-      "setup": "Use the OpenSpec CLI to prepare the project with openspec init --tools none, which leaves client skill placement to Catalog. The registry package @fission-ai/openspec 2.2.0 requires Node.js 22.20.0 or later."
+      "setup": "Use the OpenSpec CLI to prepare the project with openspec init --tools none, which leaves client skill placement to Catalog. The registry package @fission-ai/openspec 2.5.0 requires Node.js 22.20.0 or later."
     }
   },
   "pathReferences": {
@@ -3150,20 +3171,20 @@
       "references": 0
     },
     "egm": {
-      "items": 3,
-      "references": 4
+      "items": 2,
+      "references": 3
     },
     "gstack": {
-      "items": 53,
-      "references": 276
+      "items": 38,
+      "references": 135
     },
     "guide": {
       "items": 0,
       "references": 0
     },
     "hyperframes": {
-      "items": 9,
-      "references": 19
+      "items": 5,
+      "references": 12
     },
     "i-have-adhd": {
       "items": 0,
@@ -3182,8 +3203,8 @@
       "references": 0
     },
     "pstack": {
-      "items": 26,
-      "references": 119
+      "items": 27,
+      "references": 124
     },
     "web-artifacts": {
       "items": 0,
@@ -3192,63 +3213,63 @@
   },
   "pins": {
     "anthropic": {
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "repository": "https://github.com/anthropics/skills"
     },
     "archify": {
-      "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+      "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
       "repository": "https://github.com/tt-a1i/archify"
     },
     "context7": {
-      "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+      "commit": "b7915d6cb5a7862d889c4b28b25bc2051ad3ea83",
       "repository": "https://github.com/upstash/context7"
     },
     "egm": {
-      "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+      "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
       "repository": "https://github.com/google/elephant-goldfish-model"
     },
     "gstack": {
-      "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+      "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
       "repository": "https://github.com/garrytan/gstack"
     },
     "guide": {
-      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+      "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
       "repository": "https://github.com/samartomar/aih-extensions"
     },
     "hyperframes": {
-      "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+      "commit": "ffe5b0575bdb924da8acb0cea7967397909d2119",
       "repository": "https://github.com/heygen-com/hyperframes",
       "subpath": "skills"
     },
     "i-have-adhd": {
-      "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+      "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
       "repository": "https://github.com/ayghri/i-have-adhd"
     },
     "impeccable": {
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
       "repository": "https://github.com/pbakaus/impeccable"
     },
     "modern-web-guidance": {
-      "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "repository": "https://github.com/GoogleChrome/modern-web-guidance"
     },
     "openspec": {
-      "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "repository": "https://github.com/Fission-AI/OpenSpec"
     },
     "pstack": {
-      "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+      "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
       "repository": "https://github.com/cursor/plugins"
     },
     "shadcn": {
-      "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "commit": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
       "repository": "https://github.com/shadcn-ui/ui"
     }
   },
   "recipes": {
     "anthropic-academy-guide": {
       "content": {
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
         "repository": "https://github.com/anthropics/skills"
       },
       "framework": "anthropic",
@@ -3262,7 +3283,7 @@
       ],
       "plugins": {
         "claude-code": {
-          "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "path": "/",
           "plugin": "academy-guide",
           "source": "anthropic"
@@ -3277,7 +3298,7 @@
     },
     "anthropic-base": {
       "content": {
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
         "repository": "https://github.com/anthropics/skills"
       },
       "framework": "anthropic",
@@ -3343,7 +3364,7 @@
       ],
       "plugins": {
         "claude-code": {
-          "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "path": "/",
           "plugin": "example-skills",
           "source": "anthropic"
@@ -3355,7 +3376,7 @@
     },
     "anthropic-claude-api": {
       "content": {
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
         "repository": "https://github.com/anthropics/skills"
       },
       "framework": "anthropic",
@@ -3364,7 +3385,7 @@
       "members": [],
       "plugins": {
         "claude-code": {
-          "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "path": "/",
           "plugin": "claude-api",
           "source": "anthropic"
@@ -3379,7 +3400,7 @@
     },
     "anthropic-discernment-nudge": {
       "content": {
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
         "repository": "https://github.com/anthropics/skills"
       },
       "framework": "anthropic",
@@ -3393,7 +3414,7 @@
       ],
       "plugins": {
         "claude-code": {
-          "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "path": "/",
           "plugin": "discernment-nudge",
           "source": "anthropic"
@@ -3408,7 +3429,7 @@
     },
     "anthropic-document-skills": {
       "content": {
-        "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
         "repository": "https://github.com/anthropics/skills"
       },
       "framework": "anthropic",
@@ -3434,7 +3455,7 @@
       ],
       "plugins": {
         "claude-code": {
-          "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+          "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
           "path": "/",
           "plugin": "document-skills",
           "source": "anthropic"
@@ -3449,7 +3470,7 @@
     },
     "egm-base": {
       "content": {
-        "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+        "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
         "repository": "https://github.com/google/elephant-goldfish-model"
       },
       "framework": "egm",
@@ -3497,6 +3518,10 @@
           "preTicked": true
         },
         {
+          "item": "egm.skill.egm",
+          "preTicked": true
+        },
+        {
           "item": "egm.skill.egm-bootstrap",
           "preTicked": true
         },
@@ -3531,20 +3556,20 @@
       ],
       "plugins": {
         "antigravity": {
-          "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+          "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
           "path": "/",
           "plugin": "egm",
           "source": "egm"
         },
         "claude-code": {
-          "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+          "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
           "marketplace": "egm",
           "path": "/",
           "plugin": "egm",
           "source": "egm"
         },
         "codex": {
-          "commit": "46933754e63c0424daa9c270d7e0734245d79560",
+          "commit": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
           "marketplace": "https://github.com/google/elephant-goldfish-model",
           "marketplaceName": "egm",
           "path": "/",
@@ -3560,7 +3585,7 @@
     },
     "gstack-base": {
       "content": {
-        "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+        "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
         "repository": "https://github.com/garrytan/gstack"
       },
       "framework": "gstack",
@@ -3600,7 +3625,15 @@
           "preTicked": true
         },
         {
+          "item": "gstack.skill.ci-audit",
+          "preTicked": true
+        },
+        {
           "item": "gstack.skill.codex",
+          "preTicked": true
+        },
+        {
+          "item": "gstack.skill.complexity-killer",
           "preTicked": true
         },
         {
@@ -3624,11 +3657,11 @@
           "preTicked": true
         },
         {
-          "item": "gstack.skill.design-review",
+          "item": "gstack.skill.design-shotgun",
           "preTicked": true
         },
         {
-          "item": "gstack.skill.design-shotgun",
+          "item": "gstack.skill.design-taste",
           "preTicked": true
         },
         {
@@ -3641,6 +3674,10 @@
         },
         {
           "item": "gstack.skill.diagram",
+          "preTicked": true
+        },
+        {
+          "item": "gstack.skill.digital-twin",
           "preTicked": true
         },
         {
@@ -3708,6 +3745,10 @@
           "preTicked": true
         },
         {
+          "item": "gstack.skill.merge-queue",
+          "preTicked": true
+        },
+        {
           "item": "gstack.skill.modernize",
           "preTicked": true
         },
@@ -3744,11 +3785,7 @@
           "preTicked": true
         },
         {
-          "item": "gstack.skill.qa",
-          "preTicked": true
-        },
-        {
-          "item": "gstack.skill.qa-only",
+          "item": "gstack.skill.port",
           "preTicked": true
         },
         {
@@ -3841,7 +3878,7 @@
             "--host",
             "agy"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3854,7 +3891,7 @@
             "--host",
             "claude"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".claude/skills/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3867,7 +3904,7 @@
             "--host",
             "codex"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3880,7 +3917,7 @@
             "--host",
             "copilot"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3893,7 +3930,7 @@
             "--host",
             "cursor"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3906,7 +3943,7 @@
             "--host",
             "kiro"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3919,7 +3956,7 @@
             "--host",
             "opencode"
           ],
-          "commit": "bbe63d1de3541162005afad40450860e791a0d61",
+          "commit": "dab24e0b279a8ba39e244fea28abd834abd31eb8",
           "into": ".aihq/setup/gstack",
           "needs": [
             "bun>=1.3.3"
@@ -3930,7 +3967,7 @@
     },
     "guide-base": {
       "content": {
-        "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+        "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
         "repository": "https://github.com/samartomar/aih-extensions"
       },
       "framework": "guide",
@@ -3958,7 +3995,7 @@
     },
     "modern-web-guidance-base": {
       "content": {
-        "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+        "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
         "repository": "https://github.com/GoogleChrome/modern-web-guidance"
       },
       "framework": "modern-web-guidance",
@@ -3985,7 +4022,7 @@
     },
     "pstack-base": {
       "content": {
-        "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+        "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
         "repository": "https://github.com/cursor/plugins"
       },
       "framework": "pstack",
@@ -4074,6 +4111,10 @@
         },
         {
           "item": "pstack.skill.no-comments",
+          "preTicked": true
+        },
+        {
+          "item": "pstack.skill.no-prose",
           "preTicked": true
         },
         {

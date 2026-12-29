@@ -37,9 +37,9 @@ const PINS = {
   superpowers: ["https://github.com/obra/superpowers", "22f0b463e7a5e579904dd6211a520321035526f7"],
   extensions: [
     "https://github.com/samartomar/aih-extensions",
-    "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
   ],
-  matt: ["https://github.com/mattpocock/skills", "bbadaa631c37af594e5a05c9cefacd9956136b18"],
+  matt: ["https://github.com/mattpocock/skills", "a4351dd7ce7ab86cc94a183efb05abaccbae2470"],
 } as const;
 
 function data(family: string): Content {
@@ -688,12 +688,12 @@ describe("the port report for these families", () => {
       if (entry.disposition === "mapped")
         expect(ids.has(entry.item as string), entry.baseline.id).toBe(true);
     expect(REPORT.counts).toMatchObject({
-      mapped: 684,
+      mapped: 682,
       edition: 43,
       steering: 22,
       notice: 3,
       bundle: 1,
-      dropped: 24,
+      dropped: 26,
     });
   });
 

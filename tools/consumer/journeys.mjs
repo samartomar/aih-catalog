@@ -456,7 +456,7 @@ const draft = (id) =>
     assert.deepEqual(step.needs, ["bun>=1.3.3"]);
     assert.equal(step.approval, "required");
     assert.equal(step.scanned, false);
-    assert.equal(step.commit, "bbe63d1de3541162005afad40450860e791a0d61");
+    assert.equal(step.commit, "dab24e0b279a8ba39e244fea28abd834abd31eb8");
   });
   await j.check("status is ok: approval does not make a plan incomplete", () => {
     assert.equal(plan.status, "ok");
@@ -990,7 +990,7 @@ const RESOLVER = "aih.agent.duplicate-resolver";
           .filter((path) => path.startsWith(root))
           .map((path) => path.slice(root.length)),
       );
-      const fixture = files("tests/fixtures/egm-46933754");
+      const fixture = files("tests/fixtures/egm-b3f67f34");
       const adapters = fixture.filter((file) => file.path.startsWith(".claude-plugin/agents/"));
       assert.ok(adapters.length > 0);
       let seen = 0;
@@ -1029,10 +1029,10 @@ const RESOLVER = "aih.agent.duplicate-resolver";
     },
   );
   await j.check(
-    "all eight skills are user-only, and the bundle-root rule is at each client's always-on place",
+    "all nine skills are user-only, and the bundle-root rule is at each client's always-on place",
     () => {
       const skills = egm.items.filter((item) => item.kind === "skill");
-      assert.equal(skills.length, 8);
+      assert.equal(skills.length, 9);
       assert.ok(skills.every((item) => item.userOnly === true));
       for (const item of skills)
         assert.ok(
@@ -1055,24 +1055,11 @@ const RESOLVER = "aih.agent.duplicate-resolver";
         assert.equal(step.scanned, false);
     },
   );
-  await j.check("copy clients report the optional project index reference", () => {
-    assert.deepEqual(plan.references, [
-      {
-        clis: ["antigravity", "codex"],
-        file: "skills/egm-brainstorm/SKILL.md",
-        item: "egm.skill.egm-brainstorm",
-        kind: "path",
-        path: "docs/designs/README.md",
-      },
-    ]);
-    assert.equal(plan.status, "incomplete");
+  await j.check("copy clients resolve the format reference in the packed runtime", () => {
+    assert.deepEqual(plan.references, []);
+    assert.equal(plan.status, "ok");
     ownership(plan);
   });
-  await j.open(
-    "copy plan completeness",
-    "The optional project index mentioned by EGM is absent from the upstream runtime allowlist.",
-    () => assert.equal(plan.status, "ok"),
-  );
   await j.check(
     "with dsh added: the same .agents layout, the rule in AGENTS.md, personas unavailable",
     () => {
@@ -1110,7 +1097,7 @@ const RESOLVER = "aih.agent.duplicate-resolver";
   await j.check(
     "the fixture-built EGM content equals the committed data, and without its bundle the plan is incomplete with the paths listed",
     async () => {
-      const fixture = files("tests/fixtures/egm-46933754");
+      const fixture = files("tests/fixtures/egm-b3f67f34");
       const rebuilt = await egmContent(fixture, true);
       const committed = readContent(readFileSync(join(inputs, "data/egm/content.json"))).content;
       // The fixture matches the runtime bytes; the full-folder key also binds the upstream tree.
@@ -1121,7 +1108,7 @@ const RESOLVER = "aih.agent.duplicate-resolver";
       assert.equal(utf8(canonical(trimmed(rebuilt.content))), utf8(canonical(trimmed(committed))));
       assert.equal(
         committed.plugins[0].folderScanKey,
-        "git-sha1:327b35f4fb73dfa293c5cff9159a254ed251ee8c",
+        "git-sha1:d4cdbf9ca62b2f9a4e9984db17151c1c68b81f99",
       );
       const bare = await egmContent(fixture, false);
       const without = planned(
@@ -1164,6 +1151,7 @@ async function egmContent(fixture, bundled) {
     "agents/*.md",
     "resources/*.md",
     "resources/document_standards/*.md",
+    "resources/formats/*.md",
     "docs/index.md",
     "docs/getting_started.md",
     "docs/harnesses.md",
@@ -1208,7 +1196,7 @@ async function egmContent(fixture, bundled) {
     {
       kind: "git",
       repository: "https://github.com/google/elephant-goldfish-model",
-      commit: "46933754e63c0424daa9c270d7e0734245d79560",
+      commit: "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
     },
     fixture,
     items,
@@ -2412,7 +2400,7 @@ const regression = (id, title, basis) => journey(id, title, basis);
       const step = writes(plan).find(
         (entry) => entry.render !== undefined && entry.from !== undefined,
       );
-      const egmFiles = files("tests/fixtures/egm-46933754").map((file) => ({
+      const egmFiles = files("tests/fixtures/egm-b3f67f34").map((file) => ({
         sourceId: "egm",
         sourcePath: file.path,
         bytes: file.bytes,

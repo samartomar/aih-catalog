@@ -7,15 +7,15 @@
   "items": [
     {
       "arguments": false,
-      "behaviourSha256": "126d93f24c4f63eddffc78537799d2f74f7e0c7b2b01e78ced6174ae7eca17d8",
-      "contentSha256": "f246dfde3f380dbeda9a926c56c97f4bd69bcb7ac591ca278034c2a605737290",
+      "behaviourSha256": "0a0f84626a9d380a0a7458dd146da133512793c5c57fbd1a9fa310a955759cce",
+      "contentSha256": "294b29762e28da4d8e5f2b50998f1d3ac98bba671af76a3ec20b0ec6bb33a716",
       "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
       "files": [
         {
-          "bytes": 6545,
+          "bytes": 6551,
           "executable": false,
           "role": "content",
-          "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
+          "sha256": "6212cf049e57de41371259805cd62620e0020ad5ae53946b245680ec6b6e8444",
           "sourceId": "hyperframes",
           "sourcePath": "figma/SKILL.md"
         },
@@ -47,34 +47,28 @@
       "id": "hyperframes.skill.figma",
       "kind": "skill",
       "name": "figma",
-      "pathReferences": [
-        {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "figma/SKILL.md"
-        }
-      ],
-      "scanKey": "git-sha1:65c549b13d446caaf1c71e97a2d9e54688d5f494",
+      "scanKey": "git-sha1:a3fc04ca5681a0e1d9eb80ce4f99851ff64b550f",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "27310106bc946ee5eeee94a4589141b8ff23424e756822dfe6e615c8febf16d9",
-      "contentSha256": "497db9291c393db6707a1c448cdd09ec087d75c26a7ba4b61e706a3b07118f09",
+      "behaviourSha256": "d194d31f7a47992c7505e36fc7b22e2e423981f3d851295aa838b3a4a8899580",
+      "contentSha256": "320302250966194fefd84541e7d922189fd7de49e1f57c2f5fefaa60ba66e776",
       "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
       "files": [
         {
-          "bytes": 7722,
+          "bytes": 8562,
           "executable": false,
           "role": "content",
-          "sha256": "6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e",
+          "sha256": "2c7f4ce0ca70e22d768f4108dacdbd50697b1f1779111dba4ac50934981b405a",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/SKILL.md"
         },
         {
-          "bytes": 17789,
+          "bytes": 18202,
           "executable": false,
           "role": "content",
-          "sha256": "76d22cced9c152b0edb520543cf34c4ce772a312caa7211c40d4315b53c053cf",
+          "sha256": "2ce8978501afdc830ea2197395f627988641b9625fb316a40fab630b295f73b3",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/assets/frame-presets/biennale-yellow/FRAME.md"
         },
@@ -455,26 +449,26 @@
           "sourcePath": "hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html"
         },
         {
-          "bytes": 5075,
+          "bytes": 5182,
           "executable": false,
           "role": "content",
-          "sha256": "112a08edd277c4f691685bc6f9d9616a15b560a9b57b166b8ce731a780189fd6",
+          "sha256": "69150030e4e2bc175befe098a9789347a75b7ebd2fad15a5aad52866d62384ca",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/captions.md"
         },
         {
-          "bytes": 7529,
+          "bytes": 7606,
           "executable": false,
           "role": "content",
-          "sha256": "3993a441d2fdff60bb8a50516c7ece78c7d3e0c21de03254967d1dedd2f677b9",
+          "sha256": "f0a0244cc7fd67ebcf33eb72a7fdcca2889a0e6ad899bdd5134e5a0737fb5488",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/film.md"
         },
         {
-          "bytes": 13729,
+          "bytes": 16187,
           "executable": false,
           "role": "content",
-          "sha256": "f61ac9f8dced54ccaf17e9e6f3b027bedd4d9ece2ec6dcba39823b06f53a332d",
+          "sha256": "c3cafcad49521066f5846af49528d98fdcdca2c01be39479f72a8ebdc94f75da",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/format.md"
         },
@@ -487,18 +481,18 @@
           "sourcePath": "hyperframes/references/look.md"
         },
         {
-          "bytes": 12496,
+          "bytes": 14823,
           "executable": false,
           "role": "content",
-          "sha256": "bd55ea56343346060cd612a30874996e82f48ac5051ecb2bd1ab01efe4e2fc71",
+          "sha256": "1f2d61a2796c5689ed73fbe64b44371261d7836a95e5d06a48b47c99bc177423",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/motion.md"
         },
         {
-          "bytes": 2613,
+          "bytes": 2670,
           "executable": false,
           "role": "content",
-          "sha256": "dc055a8f60d1ed61ef6760a7dea651f08b7f4e54e6ef80e65d09b170e3af1d72",
+          "sha256": "1688fb7d000748aaff7214a2cde2fa8ea437f7881d49972c5edb3193defd1ed9",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/overlays.md"
         },
@@ -511,42 +505,42 @@
           "sourcePath": "hyperframes/references/path-tracing.md"
         },
         {
-          "bytes": 5008,
+          "bytes": 5112,
           "executable": false,
           "role": "content",
-          "sha256": "d03d3c5a5adf9db71a08e57d5be57ae02a77a9b7587ae97ce351b84dc257fe84",
+          "sha256": "09700a124449e000b8699648f033d15c6793c828dea352f86c4e1096724aeb2a",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/plugin-installation.md"
         },
         {
-          "bytes": 5327,
+          "bytes": 6037,
           "executable": false,
           "role": "content",
-          "sha256": "90886b58db02aaa53e6b91c433748629eda061b18465804b56ebbbab92508e56",
+          "sha256": "e28f667594a33475a0fbf0ee5f04d162e7078de38dcd8e16854622c0fb7e46d1",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/review.md"
         },
         {
-          "bytes": 4188,
+          "bytes": 4965,
           "executable": false,
           "role": "content",
-          "sha256": "438b527d08c6aaef96f9750d4be68e8b558aebeb6ce96cf39c5338bd170032e5",
+          "sha256": "095a7295bc85eae70135d3a492a71fbc7d3a3de971aa3c7d9c4f0acaa3eea169",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/runtimes.md"
         },
         {
-          "bytes": 5304,
+          "bytes": 5387,
           "executable": false,
           "role": "content",
-          "sha256": "4477242d85ed01eaf7d989ce82d2d833e33fc5654f7164e5b8546597d98ee48c",
+          "sha256": "9a368222f36164b6ff265f5a2ab400b7347b803398609eed93885f249bc8d7bb",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/skill-lifecycle.md"
         },
         {
-          "bytes": 3651,
+          "bytes": 3996,
           "executable": false,
           "role": "content",
-          "sha256": "0e7cf882b5aef638ca66dc2989a1fba1b7ea61772d2307a3acb502090cb72e7c",
+          "sha256": "a11f8142784c160ca8f41539f823da95979aa1a59a5c3641dc9e8b6c82b6704a",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/sound.md"
         },
@@ -575,10 +569,10 @@
           "sourcePath": "hyperframes/references/storyboard-format.md"
         },
         {
-          "bytes": 4456,
+          "bytes": 4493,
           "executable": false,
           "role": "content",
-          "sha256": "b71197f1234c435e7c91ad22e6ce348542a9e4cddede41dba09c8986edc6598b",
+          "sha256": "5f26984a065417203c82636c1f179c2b7f154976ab636e26f0653552294262f0",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/references/storyboard.md"
         },
@@ -639,26 +633,26 @@
           "sourcePath": "hyperframes/references/types/vertical.md"
         },
         {
-          "bytes": 19727,
+          "bytes": 19753,
           "executable": false,
           "role": "content",
-          "sha256": "ebe64fafabbe153851f4bf121affff640972774ba68fd26c187326a9695785f1",
+          "sha256": "08450d807202edab9de2c3ebe0f47032ecc63e20d51f4b66b0147787145e22e4",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/bake-basemap.mjs"
         },
         {
-          "bytes": 7356,
+          "bytes": 11656,
           "executable": false,
           "role": "content",
-          "sha256": "2669b2978392a666d364aafb3eec9e11ecfe58d585ae9456e8450c732b01c22f",
+          "sha256": "f6b7058ece6cc5e72fcacfc77b2df5b15733bbfb8fd9862913579e4b886463fd",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/bake-basemap.test.mjs"
         },
         {
-          "bytes": 2938,
+          "bytes": 3286,
           "executable": false,
           "role": "content",
-          "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f",
+          "sha256": "c8942c7073360cebd30bb9da0d28238f0c7dc0e8537d48be5cf61791d89941da",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/lib/link-safe-write.mjs"
         },
@@ -695,10 +689,10 @@
           "sourcePath": "hyperframes/scripts/lib/main-module.test.mjs"
         },
         {
-          "bytes": 3937,
+          "bytes": 9044,
           "executable": false,
           "role": "content",
-          "sha256": "e9b373563ff773c6e9bd77bd655296f7a3ba34a0bb3ca1aa0451dddc6fb47a3b",
+          "sha256": "11e8595eae0a1b22a7a1b214f1d2bf3a9d78c49cc716f4b3f951e75c47dc066b",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/lib/trusted-package.mjs"
         },
@@ -711,10 +705,10 @@
           "sourcePath": "hyperframes/scripts/lib/windows-exe-search.mjs"
         },
         {
-          "bytes": 5699,
+          "bytes": 5744,
           "executable": false,
           "role": "content",
-          "sha256": "11b83c0772e2021fe775ed616ec15418dd155d9c2d377624d0dbc36d0a1db681",
+          "sha256": "44c45fa0b7f5e70b8a8d2678dcda2ea90a878189ffe8dbd8e3230b4524f08293",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/lib/windows-exe-search.test.mjs"
         },
@@ -743,18 +737,18 @@
           "sourcePath": "hyperframes/scripts/locate.test.mjs"
         },
         {
-          "bytes": 7230,
+          "bytes": 9467,
           "executable": false,
           "role": "content",
-          "sha256": "9aa1419255daf82317bb051259b3cfd2e6f2889aff26f1e51913bd82b0c9fb24",
+          "sha256": "66bb9a63f4d3e613db278a61e8b5410ed4654f692e16fc7fa13635786dc26919",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/plugin-cli.mjs"
         },
         {
-          "bytes": 16512,
+          "bytes": 26492,
           "executable": false,
           "role": "content",
-          "sha256": "bc8504a45fd16886a7227f2ceec6a4b2593dd5164be26d910a53f5c865d27ddd",
+          "sha256": "bcee4f4c604d009f319dc1457d1217d7a5c970cd430ae13513f9cf808a046bcd",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes/scripts/plugin-cli.test.mjs"
         }
@@ -768,20 +762,20 @@
           "sourcePath": "hyperframes/scripts/literal-media-paths.test.mjs"
         }
       ],
-      "scanKey": "git-sha1:e2e394af7a71b58fff625de8137c75ff45395bb8",
+      "scanKey": "git-sha1:2297565d930e1d9184e2a42571e37eae313d9f3d",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "48e8c2104ab84cde23f4f2144bbe3de9be1e694c362711e981b52d52fa985b5b",
-      "contentSha256": "214ea2f464958633aca0144818b127130dc42fcd2f0352a095c2e02a8b1e2c31",
+      "behaviourSha256": "a30b485820b8c0036d6c6aea6aa8c6a94a10117418052aa0be007c708cb2c121",
+      "contentSha256": "ea9af3dc83488266ae5254fa7410318b2f9ec6a5708a202f5fc0df6c4562aedd",
       "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
       "files": [
         {
-          "bytes": 8102,
+          "bytes": 8203,
           "executable": false,
           "role": "content",
-          "sha256": "f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a",
+          "sha256": "881e678d8678609365544211b71a34f9d8d79d530d1a21583b4200dd41f513b7",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/SKILL.md"
         },
@@ -794,10 +788,10 @@
           "sourcePath": "hyperframes-cli/references/beats.md"
         },
         {
-          "bytes": 13272,
+          "bytes": 13583,
           "executable": false,
           "role": "content",
-          "sha256": "31f23ab377e9dcfb137940ee69be0cb579c970a4a2a4401653ffe65a7ded513c",
+          "sha256": "a4f4ee11a587858e9eeffc46e5aadd61dcbb6784d60db302f6d3b32adb8bd71e",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/cloud.md"
         },
@@ -818,34 +812,34 @@
           "sourcePath": "hyperframes-cli/references/compare-and-batch.md"
         },
         {
-          "bytes": 2092,
+          "bytes": 2245,
           "executable": false,
           "role": "content",
-          "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
+          "sha256": "478c20ce2bc6eabaf737b31ae36f04928a7e21360cc916bf7403edfa67ec6971",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/conventions.md"
         },
         {
-          "bytes": 4411,
+          "bytes": 4510,
           "executable": false,
           "role": "content",
-          "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
+          "sha256": "b7fe93401b1230b3c5a44a7b9decfa9db3b89bf8a40ee443b301ae61539a8f61",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/doctor-browser.md"
         },
         {
-          "bytes": 2569,
+          "bytes": 2828,
           "executable": false,
           "role": "content",
-          "sha256": "d429363f8e7a88ecc2cc1001618b7358f22436537f2fc2c76c16b7a0813ecbf5",
+          "sha256": "961c383a59240e516466123e18e9f1c6e788ed3dbfb964e5ffae13a02f277979",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/feedback.md"
         },
         {
-          "bytes": 6792,
+          "bytes": 6901,
           "executable": false,
           "role": "content",
-          "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
+          "sha256": "048510d3db967334210aa49eac79b19bbc9c6d96ec7ef98ad20b06d7cedc51f8",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/init-and-scaffold.md"
         },
@@ -858,18 +852,18 @@
           "sourcePath": "hyperframes-cli/references/lambda.md"
         },
         {
-          "bytes": 20082,
+          "bytes": 21549,
           "executable": false,
           "role": "content",
-          "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
+          "sha256": "9ac316253c55fda7f237ec9544019246d3aeb118391362882e1bbc783e841e77",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/lint-validate-inspect.md"
         },
         {
-          "bytes": 36315,
+          "bytes": 37861,
           "executable": false,
           "role": "content",
-          "sha256": "228557a61948f3b039cef35032003f5fc9b0e6273e70d4efe0450bfb5247044a",
+          "sha256": "63e98241fe75efdc137fbee8c0c24a788d6e15debddcea6aa37b785a8b5dbbe8",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/preview-render.md"
         },
@@ -882,10 +876,10 @@
           "sourcePath": "hyperframes-cli/references/unattended.md"
         },
         {
-          "bytes": 11896,
+          "bytes": 12664,
           "executable": false,
           "role": "content",
-          "sha256": "68a5a0f52d20248cbee60cc3da14a0028e7bf6b6b13d6f2d06002552ef54b1c6",
+          "sha256": "e59b7ebe54e094f58b426246c5cf575fec4a93ccb1585395e4c2e27af2d7ac07",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-cli/references/upgrade-info-misc.md"
         }
@@ -900,10 +894,6 @@
         },
         {
           "path": "hyperframes/references/motion.md",
-          "sourcePath": "hyperframes-cli/SKILL.md"
-        },
-        {
-          "path": "hyperframes/references/plugin-installation.md",
           "sourcePath": "hyperframes-cli/SKILL.md"
         },
         {
@@ -927,36 +917,36 @@
           "sourcePath": "hyperframes-cli/references/unattended.md"
         }
       ],
-      "scanKey": "git-sha1:6100aad9f1fc9914e9a6099927b08a14ec32706b",
+      "scanKey": "git-sha1:101f9579e27fbbc2ab59e08b54538408c19b8263",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "2b53344d8617d33336a66ec7ac07f35f0f31261227fe501f961fdf48543b1636",
-      "contentSha256": "1646eb5b64cd239b92135af218fb8cc3e8ce006eb91e1492034b3594a7c87bae",
+      "behaviourSha256": "7439b0af1325ea4b53398510c20d1258daef687bb545bc72e1ffe8d65041dd0f",
+      "contentSha256": "f56613c25fe80b3e91cb5de9256722987573159af7a469ccb0c601d1c0950beb",
       "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
       "files": [
         {
-          "bytes": 4761,
+          "bytes": 4767,
           "executable": false,
           "role": "content",
-          "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
+          "sha256": "88a79201ff0d08bc6da0153023270de885adeb4e883b260cce2ad49ad3ea4e78",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-registry/SKILL.md"
         },
         {
-          "bytes": 1232,
+          "bytes": 1245,
           "executable": false,
           "role": "content",
-          "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
+          "sha256": "4e244daefc958fc24b86507867607ea0b33a8b21377bf476ecf87ea1067c9958",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-registry/examples/add-block.md"
         },
         {
-          "bytes": 1473,
+          "bytes": 1486,
           "executable": false,
           "role": "content",
-          "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
+          "sha256": "ec9262c06c3a3b2c392827a11d0e4c0b5e5ab02054c66856928f6ddf2fd60b26",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-registry/examples/add-component.md"
         },
@@ -969,10 +959,10 @@
           "sourcePath": "hyperframes-registry/references/component-quality-bar.md"
         },
         {
-          "bytes": 7337,
+          "bytes": 7464,
           "executable": false,
           "role": "content",
-          "sha256": "e48fd9cf6a3c53284d6ae95fd5137ce923493dab9bef8cbe9afeda91078b9e18",
+          "sha256": "8af0585345d69e97adcde2ed2dc1a9fb862a366428e23e1ddd0886b80180231e",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-registry/references/contributing.md"
         },
@@ -1020,7 +1010,7 @@
           "bytes": 11451,
           "executable": false,
           "role": "content",
-          "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
+          "sha256": "edd6db2379e0945fd6523b243c88c3238812608e6fa4f4413f2bc5c6f65f006b",
           "sourceId": "hyperframes",
           "sourcePath": "hyperframes-registry/references/templates.md"
         },
@@ -1044,19 +1034,13 @@
       "id": "hyperframes.skill.hyperframes-registry",
       "kind": "skill",
       "name": "hyperframes-registry",
-      "pathReferences": [
-        {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "hyperframes-registry/SKILL.md"
-        }
-      ],
-      "scanKey": "git-sha1:36c5ff182a62d97203b7af84ace031a5b9ea02d6",
+      "scanKey": "git-sha1:c01fe79b374506e4f65c20009332cf771989082c",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "f6741b81115ea2a825599660fc86cfc9fdd2f6f45ca19624856a5a5a4b87fc41",
-      "contentSha256": "18cb5b8120fd36e7d0b83ab46a7300c6b9a5ff870d39f1aa3854ed69e09ae43a",
+      "behaviourSha256": "e76416c76348beb2bcaa2d9ce934842bd40631b3340a3817866640db0d9c82aa",
+      "contentSha256": "f1882bb889349fd671dbda29b31f2a78ba77e44b06df6d5aab0bdb666520b9e6",
       "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
       "files": [
         {
@@ -1068,10 +1052,10 @@
           "sourcePath": "media-use/.gitignore"
         },
         {
-          "bytes": 5491,
+          "bytes": 5494,
           "executable": false,
           "role": "content",
-          "sha256": "4342c0a974e30faf53319ae66650b5aec0e2f4d69dbf9d79e8ee7cc13a60f11a",
+          "sha256": "da37a56a785cf3bcbea95406a78a2d0e6c0232463fa8febd45558c56db2568e2",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/SKILL.md"
         },
@@ -1244,10 +1228,10 @@
           "sourcePath": "media-use/audio/assets/sfx/whoosh.mp3"
         },
         {
-          "bytes": 8269,
+          "bytes": 8436,
           "executable": false,
           "role": "content",
-          "sha256": "e924a32f90406b3029bf171d9549a65534746a543c54f16f10d3fe589a9fbbe1",
+          "sha256": "698dd795e092b061d65317464892c9636726e0f6450bcaacbdff54b5058bd2f9",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/references/bgm.md"
         },
@@ -1276,26 +1260,26 @@
           "sourcePath": "media-use/audio/references/captions/transcript-handling.md"
         },
         {
-          "bytes": 8472,
+          "bytes": 8522,
           "executable": false,
           "role": "content",
-          "sha256": "fb6b38a25c6535c57a461bbe2ca681b38f18e5f09b1e904e4a0b5f6eca7a5b98",
+          "sha256": "1b3cb0d2c4c382bfc601a7237ddb7b205a0cecbce6cf707507a2e0c770d47c72",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/references/remove-background.md"
         },
         {
-          "bytes": 4799,
+          "bytes": 4836,
           "executable": false,
           "role": "content",
-          "sha256": "d0891f4a4c24cd47c4bcb57cad28418e496403a377c51eafed709bc094133eea",
+          "sha256": "0059756615715c3120716ea5346d1f49687b70e21727aa9da78cc5ed87f25b07",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/references/requirements.md"
         },
         {
-          "bytes": 4137,
+          "bytes": 4340,
           "executable": false,
           "role": "content",
-          "sha256": "b89b14e4d819594d07cf2899e3ca59ceafe743e77e7df46dafdbebe4effebe75",
+          "sha256": "aa0b676b453bd0faf3b2dd033cf31d931b132a09e02af7b43ee0981b721730a7",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/references/sfx.md"
         },
@@ -1316,42 +1300,42 @@
           "sourcePath": "media-use/audio/references/tts-to-captions.md"
         },
         {
-          "bytes": 14680,
+          "bytes": 14856,
           "executable": false,
           "role": "content",
-          "sha256": "800feffe0c047cb58078c7f9b614948e9c53e40c4e91b764a9142b5691a70e63",
+          "sha256": "5f98d50c756f60dd834509772fc0fc6de1223acf860a07bb1316f2c3e12eb277",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/references/tts.md"
         },
         {
-          "bytes": 15955,
+          "bytes": 20052,
           "executable": false,
           "role": "content",
-          "sha256": "d4814464fb37da642dbce89ed19cc2cab8e8c34ecf68234cc1f38371d1764557",
+          "sha256": "fa7451dc1eba42c8af8b6d9365ed8343bee8449df8456c6538133a5613762f14",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/audio.mjs"
         },
         {
-          "bytes": 12809,
+          "bytes": 21880,
           "executable": false,
           "role": "content",
-          "sha256": "913862cc06d4ba27256df459e1623713dfcc7851c4849338f4122fb82c028bd2",
+          "sha256": "3692677003f22e9159be5f244277dbf285000b1c4c6799e9c85a9ba12aa7537e",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/audio.test.mjs"
         },
         {
-          "bytes": 26790,
+          "bytes": 29974,
           "executable": false,
           "role": "content",
-          "sha256": "fe85ed38b0176f158c77b74f10aedee6c7c1229173bc5e0c9c9082bc9f82e81d",
+          "sha256": "43b0baafde19418bbf4a91dd1b69c3671de8cc25383c0c17d0c17dddbea5a5ad",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/carve.mjs"
         },
         {
-          "bytes": 29875,
+          "bytes": 32588,
           "executable": false,
           "role": "content",
-          "sha256": "bee16868cc730311b18fec0c04ca11d96a07c8f141e8827f1e5fb9865bbbdcfc",
+          "sha256": "dcf2d27d28bacbec5a4088499ae18049483ae31f2208b9489a58a7c7e6a2ce1e",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/carve.test.mjs"
         },
@@ -1380,18 +1364,18 @@
           "sourcePath": "media-use/audio/scripts/gemini-pipeline.test.mjs"
         },
         {
-          "bytes": 5943,
+          "bytes": 7262,
           "executable": true,
           "role": "content",
-          "sha256": "abc532219674732c257883b883ff31e687f423d391af73d7b7e21b5753a8f65a",
+          "sha256": "b1112e8eb563d242520defbb4b346e475cb45ad7ba5f364400f9bf20f654c281",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/heygen-tts.mjs"
         },
         {
-          "bytes": 9272,
+          "bytes": 11506,
           "executable": false,
           "role": "content",
-          "sha256": "8c91b044679a75639ff5cad55d5b390c352b3b7af37b1ceab4bac6e51c3ae675",
+          "sha256": "3a8892db4663c8bf9d2376006e36c41cd0600db250ea454c6d15e2446b83a61f",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/heygen-tts.test.mjs"
         },
@@ -1412,10 +1396,10 @@
           "sourcePath": "media-use/audio/scripts/heygen-voice.test.mjs"
         },
         {
-          "bytes": 20040,
+          "bytes": 20435,
           "executable": false,
           "role": "content",
-          "sha256": "ffcd2c2ddaeacbfbbfd40d532b087f7e0e9b4b1f736f5c6fae535989914ab7ac",
+          "sha256": "6ef78e6f23af31be0469328b3f4397ab1e24d7e444c8f453d016021b70cc37dd",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/audio-carve.mjs"
         },
@@ -1444,10 +1428,10 @@
           "sourcePath": "media-use/audio/scripts/lib/bgm-volume.mjs"
         },
         {
-          "bytes": 7741,
+          "bytes": 7803,
           "executable": false,
           "role": "content",
-          "sha256": "ef30a27bf51f81f72bfe982596525b0d08c500dadbf061aa267158338b6fe90c",
+          "sha256": "a8445f4631563c1728c8e94049bef86ef5ea3152b079d0cd151275b7042a5a60",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/bgm.launch.test.mjs"
         },
@@ -1460,10 +1444,10 @@
           "sourcePath": "media-use/audio/scripts/lib/bgm.mjs"
         },
         {
-          "bytes": 13422,
+          "bytes": 13494,
           "executable": false,
           "role": "content",
-          "sha256": "c54f28e576d24a77e964b1162b0654f2f3d484b4e9d363f90bef7d73d2d3ca09",
+          "sha256": "c1d226f0891ad066745c3f6e44b9e101c89f9d06bebe45512250cac5e7530155",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/bgm.test.mjs"
         },
@@ -1532,18 +1516,18 @@
           "sourcePath": "media-use/audio/scripts/lib/gemini-tts.test.mjs"
         },
         {
-          "bytes": 19306,
+          "bytes": 25835,
           "executable": false,
           "role": "content",
-          "sha256": "95bf08a065f5ede0bb947713d11886d6341c2f529e48f06f83a2bf2ae7e6b9ba",
+          "sha256": "11daa3c0531fbfb122457958a0d5cf439ba7037e1bad6ac9c1a11b4db8cc41a5",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/heygen.mjs"
         },
         {
-          "bytes": 35510,
+          "bytes": 52949,
           "executable": false,
           "role": "content",
-          "sha256": "66fb3bec5e426e226221099457e83fde879dfe817fd8ac1f5df2ed602d8b0163",
+          "sha256": "c0ee0d926b32329797c2d55d57bf040a0b683f5db92cca38a4e50c67444d511e",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/heygen.test.mjs"
         },
@@ -1588,18 +1572,18 @@
           "sourcePath": "media-use/audio/scripts/lib/openverse.mjs"
         },
         {
-          "bytes": 2285,
+          "bytes": 3936,
           "executable": false,
           "role": "content",
-          "sha256": "ce4962e06ee34c9588d4067ddabcfd640a9bea35bf155e1b25ee635cbb22f81a",
+          "sha256": "acdce1ebe4bc2d8c21eb69b7f3cea2d6f1b9c849021c51642bab5615b5a334fc",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/project-path.mjs"
         },
         {
-          "bytes": 3096,
+          "bytes": 6405,
           "executable": false,
           "role": "content",
-          "sha256": "61aeae52e51d95fe4a9caf646534b3670c54043bd3d8eb67a6b968ca1accc388",
+          "sha256": "d4462c6169182352c8827ef932371a9c59d39d8c0dc8275cdc440b36565e1396",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/project-path.test.mjs"
         },
@@ -1628,10 +1612,10 @@
           "sourcePath": "media-use/audio/scripts/lib/recording.mjs"
         },
         {
-          "bytes": 7372,
+          "bytes": 7373,
           "executable": false,
           "role": "content",
-          "sha256": "5c443cdf72bf14552f23a468e311b273e1448b49aeca385f2484995217f75d3f",
+          "sha256": "25779632d62d93f13d7cbd5d5469106dda0ad75f8df1f5a3cbb693b14870180b",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/sfx.mjs"
         },
@@ -1644,18 +1628,18 @@
           "sourcePath": "media-use/audio/scripts/lib/sfx.test.mjs"
         },
         {
-          "bytes": 8135,
+          "bytes": 9697,
           "executable": false,
           "role": "content",
-          "sha256": "84a55fa612e58a3ab3a0bd9159d9f1e67f6287c1738c407944f16a83a1db2726",
+          "sha256": "b15dc98e3c4e95738895c37d7b043ac958358c8ac2e327e629010ff3b30b7fdf",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/tts.cleanup.test.mjs"
         },
         {
-          "bytes": 19790,
+          "bytes": 19876,
           "executable": false,
           "role": "content",
-          "sha256": "cf98155691523f20674ff1948785a24531f910f005fab61b51015c6bf9c8cb5e",
+          "sha256": "e675ad3dce6c4892ca88a07d8702fb77fdf2fc579dbbb149c8be4cb8bbbb47c8",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lib/tts.mjs"
         },
@@ -1700,10 +1684,10 @@
           "sourcePath": "media-use/audio/scripts/lyria-recipe.py"
         },
         {
-          "bytes": 5021,
+          "bytes": 5077,
           "executable": false,
           "role": "content",
-          "sha256": "21f7aaef5d152e45c94428c4cc656af7042f5cd1ee37b0018ec6aed4f47ad2a8",
+          "sha256": "27594d5fb15781a98c2a98f4dab6fa5d5cbd5bb2ee8d1cad92b58797d1a973c0",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/lyria-recipe.test.mjs"
         },
@@ -1716,10 +1700,10 @@
           "sourcePath": "media-use/audio/scripts/media-input.test.mjs"
         },
         {
-          "bytes": 9455,
+          "bytes": 9625,
           "executable": false,
           "role": "content",
-          "sha256": "d26f7f8fc548ee07af6d8b4ee560c02ce78c02472064563e8f23d1d5180c6bdd",
+          "sha256": "754a1ca2507ccae30840c931468f905fd9da25de76743cc85fdfa6d53bf5c91d",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/recording.test.mjs"
         },
@@ -1740,18 +1724,18 @@
           "sourcePath": "media-use/audio/scripts/trusted_program.py"
         },
         {
-          "bytes": 6977,
+          "bytes": 8924,
           "executable": false,
           "role": "content",
-          "sha256": "1dca37d91746d979ad63ae3f10a17d5d19e28ee65f042418723a6835e44a4107",
+          "sha256": "be67cbb1c7a02f8a122858ba0c1e9b2be63f514dcd2b67a89c0a410943748865",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/wait-bgm.mjs"
         },
         {
-          "bytes": 15131,
+          "bytes": 19140,
           "executable": false,
           "role": "content",
-          "sha256": "edb8a5c5ca1954710be99cd375aab72dd45780feef2ac8792ea758d66721e811",
+          "sha256": "38000fdd8a2e26534d5330ed6cb8023b7153b6d3ed9d844c131a73e82fe523c9",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/audio/scripts/wait-bgm.test.mjs"
         },
@@ -1772,10 +1756,10 @@
           "sourcePath": "media-use/luts/index.json"
         },
         {
-          "bytes": 3554,
+          "bytes": 4300,
           "executable": false,
           "role": "content",
-          "sha256": "b41de88dfb543530c708911110af777cd579a1bec92584bb779d627ea5b86a12",
+          "sha256": "240073428d48b38ec74b5e3dc570f256d9c91f9430b3908138587a50d8ff0f1b",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/audio.md"
         },
@@ -1788,10 +1772,10 @@
           "sourcePath": "media-use/references/grading.md"
         },
         {
-          "bytes": 11553,
+          "bytes": 13525,
           "executable": false,
           "role": "content",
-          "sha256": "d20c9dee647c448285b524861c1c868b1e50e7273a2fefc7e1244aa5db6f9d0d",
+          "sha256": "df534822ba1f3b40df1320c1aba6a855e2b13f855ba7545c56b852f7176b6b19",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/heygen.md"
         },
@@ -1812,10 +1796,10 @@
           "sourcePath": "media-use/references/media-treatment-recipes.md"
         },
         {
-          "bytes": 14151,
+          "bytes": 15020,
           "executable": false,
           "role": "content",
-          "sha256": "32b9b3bb6fb3838829ff08dc5650b2eb065086b4bd5db9c431e9629a38e93385",
+          "sha256": "4737913cdfa6c66289ba55716939e6797ac84465174035aa8982f0730b8eeb27",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/media-treatments.md"
         },
@@ -1828,60 +1812,68 @@
           "sourcePath": "media-use/references/memory.md"
         },
         {
-          "bytes": 6545,
+          "bytes": 7295,
           "executable": false,
           "role": "content",
-          "sha256": "3651b66e86874b21e9636de65be5a4581f4f394f3c8fc02ddc9128f4dcfa107c",
+          "sha256": "df1ba2c7b930eac0ff0ab91e9fde7a02510eedbc0ae05f267029e815cb0f02f5",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/meta.md"
         },
         {
-          "bytes": 4707,
+          "bytes": 4819,
           "executable": false,
           "role": "content",
-          "sha256": "4c6b9387a4f936573de696da40c64700c3d591f56be73a18dff5ae2dbf1e4b92",
+          "sha256": "fc2a104b99fbb41e5c071e7a52e9265eacd265a7118feb120cee9077005e3dd4",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/mixing.md"
         },
         {
-          "bytes": 16153,
+          "bytes": 16724,
           "executable": false,
           "role": "content",
-          "sha256": "e5a52fe98376a1215680dec8c6393f6d5b55055ecdcfb7d07db356904c518603",
+          "sha256": "529caf244f76e8e018527871e39aa763ed338eb843e2d46d80329e1343e11a5c",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/operations.md"
         },
         {
-          "bytes": 10100,
+          "bytes": 11419,
           "executable": false,
           "role": "content",
-          "sha256": "676115ab007793b127ab535c7b26ea1bd3a0a10c21806ceaf595b92eb15b3c2c",
+          "sha256": "fe92df686b7a52a23c1928fbca3748c78cbdf11c6b90ce4de13e2c08fa451ae4",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/resolve.md"
         },
         {
-          "bytes": 9331,
+          "bytes": 11111,
           "executable": false,
           "role": "content",
-          "sha256": "5cc3c135398435afa6a06e3ba533da871c07d7c5aa2a4dd4d4d5520c119f284b",
+          "sha256": "c322f7f6ade7e5e5ef1f6d31c0e9a47781b6f82648fdc83e145bb9100a5c3273",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/setup-providers.md"
         },
         {
-          "bytes": 4200,
+          "bytes": 4239,
           "executable": false,
           "role": "content",
-          "sha256": "bdc30ad1ff84ebe7f5ca835acb9f47b33717e041ea79b41c6f0db489b86094a7",
+          "sha256": "937522bd63ed652251f097d3031c1320b2fa7d95499ff35139ab50026699ef99",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/references/telemetry-dashboard.md"
         },
         {
-          "bytes": 4189,
+          "bytes": 4231,
           "executable": false,
           "role": "content",
-          "sha256": "829ec336c53c25b2629ef551cb990264e478a3a131a43a90d50f474de47ed741",
+          "sha256": "fb0395e3f16742842a3d1a64c103383e6a53edaa219f5a0746890c7f4f3c652f",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/audio-duck.mjs"
+        },
+        {
+          "bytes": 1284,
+          "executable": false,
+          "role": "content",
+          "sha256": "d460b6c1a6f86333755590fdbea38a3e69c4233e1ef21cdbd9fca54c1377296f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/audio-duck.test.mjs"
         },
         {
           "bytes": 1610,
@@ -1892,18 +1884,18 @@
           "sourcePath": "media-use/scripts/compatibility.test.mjs"
         },
         {
-          "bytes": 10676,
+          "bytes": 11921,
           "executable": false,
           "role": "content",
-          "sha256": "5c8f8e70d5f94f1022a0da92265ebcb9cb8f3178a841dbeca6a30f263ac9fcb8",
+          "sha256": "631c6ec14ef5d7a9d0f212a8a6a529b6b1760a94c228348d2d6f2665737df422",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/dither.mjs"
         },
         {
-          "bytes": 6786,
+          "bytes": 10046,
           "executable": false,
           "role": "content",
-          "sha256": "9a1e3c6ce0d9544bcf191e7fbbd5457c21b3a663da35eb4d06aa859f78f24b2f",
+          "sha256": "cf64ba63d4a2017b8fc5909d557ba677c0f6a6672e96e1538206fbda729e8c5f",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/dither.test.mjs"
         },
@@ -1916,34 +1908,42 @@
           "sourcePath": "media-use/scripts/eval.mjs"
         },
         {
-          "bytes": 1520,
+          "bytes": 2344,
           "executable": false,
           "role": "content",
-          "sha256": "a9d1679e2039be38cd1756a1011f813ae4be0577c2ff77b9ed411b99b1c94275",
+          "sha256": "d61752f4920447a350d878293b59e9aa2b9bc59631b0f2ea8796ff2091b06292",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/config-lock.mjs"
         },
         {
-          "bytes": 2243,
+          "bytes": 2438,
           "executable": false,
           "role": "content",
-          "sha256": "a3631bb426d64b73ac37c17ad63d10a01237a2810510762db5151634a17c047e",
+          "sha256": "c180fa69b39b3263c1afe7cd343b78d2be4b7c65bc2c5c3c9e3de68c322c029f",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/consent-region.mjs"
+        },
+        {
+          "bytes": 2980,
+          "executable": false,
+          "role": "content",
+          "sha256": "4d5b63414a955bc8fb4094c9ec1d14b6593178f16402fa7f3d8fda77290e881c",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/credit-limit.mjs"
         },
         {
-          "bytes": 6381,
+          "bytes": 8361,
           "executable": false,
           "role": "content",
-          "sha256": "c395f49bdb602b29dfc1ea98b7f6d0d5d8781f00eca1c16d009d10e7ef0205be",
+          "sha256": "db3e8c4abd024699320304436b41a69072cc100933b1a7d1203148e4978662dd",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/cutlist.mjs"
         },
         {
-          "bytes": 3849,
+          "bytes": 4309,
           "executable": false,
           "role": "content",
-          "sha256": "0930aea672a8cb204d344902cb90442491a8979f9f554f9c7c61cd13666a6846",
+          "sha256": "8f9d3383cb9e21557dab4edd499b201132489529984afcad69dec3b864a44684",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/duck.mjs"
         },
@@ -1964,10 +1964,10 @@
           "sourcePath": "media-use/scripts/lib/index-gen.mjs"
         },
         {
-          "bytes": 2938,
+          "bytes": 3286,
           "executable": false,
           "role": "content",
-          "sha256": "a38b885bdbc38e3e52dadda408f8a50e07b4e6cae79db5f8a20c548ffaab1c3f",
+          "sha256": "c8942c7073360cebd30bb9da0d28238f0c7dc0e8537d48be5cf61791d89941da",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/link-safe-write.mjs"
         },
@@ -1980,10 +1980,10 @@
           "sourcePath": "media-use/scripts/lib/literal-media-input.mjs"
         },
         {
-          "bytes": 10847,
+          "bytes": 12614,
           "executable": false,
           "role": "content",
-          "sha256": "cfe3fce374b728ec1b409be0ea853f65c19fe5f5258a3bfaa9a75cb17892d87b",
+          "sha256": "e30d6a18251c20ca0b09365a87ac45acc8d54b533d15989750af727236a52da0",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/manifest.mjs"
         },
@@ -2028,18 +2028,18 @@
           "sourcePath": "media-use/scripts/lib/prefs-store.mjs"
         },
         {
-          "bytes": 19727,
+          "bytes": 20236,
           "executable": false,
           "role": "content",
-          "sha256": "dfa33ac7ae2f599ed9a8609bee783b898d9b2699d2f2a8ecd800b90aa5991df1",
+          "sha256": "61b473483b786136e471466e986ca81c54a3cfd15975c446297370d91ea355f0",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/received-env.mjs"
         },
         {
-          "bytes": 17310,
+          "bytes": 17870,
           "executable": false,
           "role": "content",
-          "sha256": "3edf99f5d57e55036f46d1904b2dee41866fa296de71b62c54033dfae25a3706",
+          "sha256": "e5789f0d1906913df9e87615852bffe9aa2b7f18024fe82d89176d32b0d4acb5",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/recipe-store.mjs"
         },
@@ -2052,10 +2052,10 @@
           "sourcePath": "media-use/scripts/lib/telemetry-opt-out.mjs"
         },
         {
-          "bytes": 9004,
+          "bytes": 9632,
           "executable": false,
           "role": "content",
-          "sha256": "a3fe425655981a23e345e1f6b94c1d0d4a74e783d6be47e8dc9570e9966a6b46",
+          "sha256": "0732c0ba73f66d426db7eaece81826176143b1996c042d3be54a5840046715ff",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/telemetry.mjs"
         },
@@ -2082,6 +2082,14 @@
           "sha256": "ee9c7ec28650cf0f6a0f1f21f1c6a1faa5e152337163cccc0cc9a109b3c99805",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/lib/transcriptCutFade.mjs"
+        },
+        {
+          "bytes": 385,
+          "executable": false,
+          "role": "content",
+          "sha256": "c1464fbb5cc6cacac9ed691556feed48e4a8bd6e6bb094d6e791786bcc0d2d75",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/lib/walk-budget.mjs"
         },
         {
           "bytes": 640,
@@ -2156,18 +2164,26 @@
           "sourcePath": "media-use/scripts/transcribe.test.mjs"
         },
         {
-          "bytes": 12643,
+          "bytes": 11586,
           "executable": false,
           "role": "content",
-          "sha256": "386672114ee6d845f1f9057ea58ca7e904983f80e8b3c463901e8673fae48cb4",
+          "sha256": "862be1e50642e999131854103e345af605acd8919d647944d55a3af5f0a099fc",
+          "sourceId": "hyperframes",
+          "sourcePath": "media-use/scripts/transcript-cut-formats.test.mjs"
+        },
+        {
+          "bytes": 16976,
+          "executable": false,
+          "role": "content",
+          "sha256": "1ac1fcbebcfe296e8ae284e5dad9ec9c2654f4728e7e2f2ed10fe61830540144",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/transcript-cut.mjs"
         },
         {
-          "bytes": 15075,
+          "bytes": 23836,
           "executable": false,
           "role": "content",
-          "sha256": "8deb7addc714e7612ba65aca0e89025c8e2f2482192c5a4afc4123c00615bcf9",
+          "sha256": "5dbd606a66f07f34d2c5f50ca2597875ba96a0c813954933d6e37df95cbc7b00",
           "sourceId": "hyperframes",
           "sourcePath": "media-use/scripts/transcript-cut.test.mjs"
         }
@@ -2177,28 +2193,24 @@
       "name": "media-use",
       "pathReferences": [
         {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "media-use/SKILL.md"
-        },
-        {
           "path": "hyperframes/references/captions.md",
           "sourcePath": "media-use/references/local.md"
         }
       ],
-      "scanKey": "git-sha1:7ae801ff44970fb2ca1d5f94f0f380120ffbeffb",
+      "scanKey": "git-sha1:9162600e586ed07ca2fa0a1ad2dfee0444219943",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "0f0502acc63b115534fb6d906b3f61221b72179ad49b3eaeccd91c6ae3e548db",
-      "contentSha256": "e6dfff03ba2b26fc0ed056496330be8b0e3bd65635837e210446fbe172525630",
+      "behaviourSha256": "d0e7a2ffd6416ed14853a5bc17157418cb6339e1badda0756263e54f46ac9248",
+      "contentSha256": "d91c7b4ec9e702476b2be0a42eee4683f87b5abaf8561f39258fca79bd33d81d",
       "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
       "files": [
         {
-          "bytes": 5368,
+          "bytes": 5374,
           "executable": false,
           "role": "content",
-          "sha256": "f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd",
+          "sha256": "c3be4f0dc18e12279cbe23e284b8723c7976d9e058dc726135dca0d6e5bf469e",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/SKILL.md"
         },
@@ -2219,10 +2231,10 @@
           "sourcePath": "remotion-to-hyperframes/assets/test-corpus/.gitignore"
         },
         {
-          "bytes": 8790,
+          "bytes": 8797,
           "executable": true,
           "role": "content",
-          "sha256": "b8811b07b51df1bb5c24afc2c7f6ad27f80ca3e2c90fd8f9970ce900ef0f809b",
+          "sha256": "4dccf33dbbe69383b679cd2064c1c92bb651be24ed2fb5830ea08fdfeef98c78",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/assets/test-corpus/run.sh"
         },
@@ -2667,10 +2679,10 @@
           "sourcePath": "remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh"
         },
         {
-          "bytes": 16476,
+          "bytes": 16521,
           "executable": false,
           "role": "content",
-          "sha256": "9f92de58615a32e45032e6d06edd1027bec3bc098a5f9f7cf67e76b24a4950f5",
+          "sha256": "4240f00b7d4bf3d16d048e4ad233767e112702af8be5008b3c1e697941e4fba4",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/references/api-map.md"
         },
@@ -2683,10 +2695,10 @@
           "sourcePath": "remotion-to-hyperframes/references/escape-hatch.md"
         },
         {
-          "bytes": 4832,
+          "bytes": 5150,
           "executable": false,
           "role": "content",
-          "sha256": "53791ea415844b513d360212663f6487e990afed2754b57637f03918690abeea",
+          "sha256": "9b0a406028bb4019fe1cf8872f91e2306e7f12fc8a721df3c12bf8f36cc350b9",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/references/eval.md"
         },
@@ -2707,18 +2719,18 @@
           "sourcePath": "remotion-to-hyperframes/references/limitations.md"
         },
         {
-          "bytes": 5044,
+          "bytes": 5988,
           "executable": false,
           "role": "content",
-          "sha256": "1f6b46fb926e07e2a2e629f902da0ec9385a4fdf956660013805f470f5bfafde",
+          "sha256": "4ecc2c472eb59f8245ddd43486c68f2d17bcb1c10b94d094aa47940367c75071",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/references/lottie.md"
         },
         {
-          "bytes": 4528,
+          "bytes": 4521,
           "executable": false,
           "role": "content",
-          "sha256": "0e9861f959298f7171ec709399a236b4575e9530d095a87224bca3365bfb0947",
+          "sha256": "cd71e8d287a7897cb9370cd6a3e499dc5734e8465258582e3bf70e811a9108f0",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/references/media.md"
         },
@@ -2779,10 +2791,10 @@
           "sourcePath": "remotion-to-hyperframes/scripts/tests/boxSizing.test.mjs"
         },
         {
-          "bytes": 2819,
+          "bytes": 3157,
           "executable": false,
           "role": "content",
-          "sha256": "cf6b8d09047a07ccf564e4881fefcc254db821b43ed6e09f77950ad654a31f38",
+          "sha256": "581bef1d4e8bda7925a5d523c68da5b707d91d8aa869262e65b35e95fb6e9514",
           "sourceId": "hyperframes",
           "sourcePath": "remotion-to-hyperframes/scripts/tests/corpusCli.test.mjs"
         },
@@ -2816,28 +2828,24 @@
       "name": "remotion-to-hyperframes",
       "pathReferences": [
         {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "remotion-to-hyperframes/SKILL.md"
-        },
-        {
           "path": "hyperframes/references/runtimes.md",
           "sourcePath": "remotion-to-hyperframes/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:46c2da706d8ffcb86f58d801319982988d0d2371",
+      "scanKey": "git-sha1:10737f8ddd37452b52e25ba24cfba130ade59aa8",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "3d8e2b5f37b92969634366574f7cb8f7590370ee99532e473e49ac4e3b3e2759",
-      "contentSha256": "0fd97e79a383ce443a3fb83cfb21cf16b5a58abe01518890a05953f7b03e3db4",
+      "behaviourSha256": "86becfbe4ecd0c3d21a3711b48141ca026de53ee34303d5f583e553d47851fa3",
+      "contentSha256": "a0695d74430bd89f1e932c712a9aeaa1f233ff21bb7234dcd89d1f85339af358",
       "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
       "files": [
         {
-          "bytes": 5469,
+          "bytes": 5475,
           "executable": false,
           "role": "content",
-          "sha256": "9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7",
+          "sha256": "3f9d4c20b762d3b710ebcaeab8748a6db17c4d25ce9d83a6e77896598960194a",
           "sourceId": "hyperframes",
           "sourcePath": "reverse-any-video/SKILL.md"
         },
@@ -2866,10 +2874,10 @@
           "sourcePath": "reverse-any-video/references/people.md"
         },
         {
-          "bytes": 7261,
+          "bytes": 7432,
           "executable": false,
           "role": "content",
-          "sha256": "02223a74f6e639914882bebff81c8186fb512cfc416bf37e73ab365bf7949a8d",
+          "sha256": "b48436c858edfa22e1301660507da4714b8fa8e58aec602c762b0794327bca8d",
           "sourceId": "hyperframes",
           "sourcePath": "reverse-any-video/references/start.md"
         }
@@ -2877,34 +2885,28 @@
       "id": "hyperframes.skill.reverse-any-video",
       "kind": "skill",
       "name": "reverse-any-video",
-      "pathReferences": [
-        {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "reverse-any-video/SKILL.md"
-        }
-      ],
-      "scanKey": "git-sha1:b422f0ff8cc86b5cc77e5aa86a885a84b65f1a36",
+      "scanKey": "git-sha1:9d98b08e15344707d7022ba51c35a32afa22f203",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "03156534b37d0f0d019925f4b295c4660760e78766d5ffad7382623016773a6a",
-      "contentSha256": "e2486ff9b8134d6d16b6d4747e7e886b522423778d96537b143a7122547c270b",
+      "behaviourSha256": "4ec7e6dec840a1156a1936b1e037b1467c15c871615b6ae08eae970611c23be4",
+      "contentSha256": "f0c1aaeac52ae0e5d43a878d0a819a5a92dc9d42950d944da62500aa7d6f11d2",
       "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
       "files": [
         {
-          "bytes": 5257,
+          "bytes": 5263,
           "executable": false,
           "role": "content",
-          "sha256": "d6f1cc17e75d86614ef55e9c06fa61df34080de92f77992c0a889edd54e89c27",
+          "sha256": "5a7cf5e68e3c14183a84830265569735d71c22d38d73f0abc2cd4fb4b83389e7",
           "sourceId": "hyperframes",
           "sourcePath": "slideshow/SKILL.md"
         },
         {
-          "bytes": 44277,
+          "bytes": 44271,
           "executable": false,
           "role": "content",
-          "sha256": "0f12d69a9c05a801291d923c7b1dbe666b29f3b68f6bb73d7c80681ae09df7e9",
+          "sha256": "6a1f1ac6c423ae7f03ba9e9428c5a9ed23e95f4417064e27fe4b3727cc5908a7",
           "sourceId": "hyperframes",
           "sourcePath": "slideshow/references/standalone-harness.md"
         }
@@ -2912,34 +2914,28 @@
       "id": "hyperframes.skill.slideshow",
       "kind": "skill",
       "name": "slideshow",
-      "pathReferences": [
-        {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "slideshow/SKILL.md"
-        }
-      ],
-      "scanKey": "git-sha1:ed9c0b1adc98f77732c649595c18b92456a91e84",
+      "scanKey": "git-sha1:b6eff9a7e087a4b6e259cdeebe204dbd6ba2d8fd",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "aef5e621abac2d9590af27ab8eb8fbac87f7807cfb8efd321da6f1abf6a1efa5",
-      "contentSha256": "a1e284f1c512a64de4d4bccf2be306ab34966e6c3b41abec9a282fb699ecb7b6",
+      "behaviourSha256": "3e73fa3a2ca1447c95d86136c385e690ae20ddfae62fa91e9e59280433c81231",
+      "contentSha256": "5becbd6126d0e6c682ca13b1544fd83c7f5fc4a59f9135dccc5cdeb691bd1d38",
       "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
       "files": [
         {
-          "bytes": 5452,
+          "bytes": 5427,
           "executable": false,
           "role": "content",
-          "sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1",
+          "sha256": "c3176cb65a138c5efd0c126024d6d357c88a90e0b598bf016bc5584261255e31",
           "sourceId": "hyperframes",
           "sourcePath": "style-sampling/SKILL.md"
         },
         {
-          "bytes": 11179,
+          "bytes": 11172,
           "executable": false,
           "role": "content",
-          "sha256": "22b1cb108fb689622295ccc9ef633ddd18dc56fd09905c34ab52a620bd8a716c",
+          "sha256": "31b51ea82c900f0a9b383fc11930cbd16f28d481d555b86d6dafd2222d866280",
           "sourceId": "hyperframes",
           "sourcePath": "style-sampling/references/remix.md"
         }
@@ -2953,18 +2949,18 @@
           "sourcePath": "style-sampling/SKILL.md"
         },
         {
-          "path": "hyperframes/references/plugin-installation.md",
-          "sourcePath": "style-sampling/SKILL.md"
+          "path": "hyperframes/references/storyboard.md",
+          "sourcePath": "style-sampling/references/remix.md"
         }
       ],
-      "scanKey": "git-sha1:b39844c8bb0852558573c17a8cf4ccb368b62a20",
+      "scanKey": "git-sha1:1a9209ede29127a8c6215de8aa8ed6596ebde570",
       "userOnly": false
     }
   ],
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+      "commit": "ffe5b0575bdb924da8acb0cea7967397909d2119",
       "id": "hyperframes",
       "kind": "git",
       "notices": [],

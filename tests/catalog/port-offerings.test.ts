@@ -16,7 +16,7 @@ describe("the inspected Catalog offerings", () => {
     const family = content("hyperframes");
     expect(family.sources[0]).toMatchObject({
       subpath: "skills",
-      commit: "a8332860c396e9224d42b7ea2a9cc8f42918c961",
+      commit: "ffe5b0575bdb924da8acb0cea7967397909d2119",
     });
     expect(family.items).toHaveLength(9);
     const planned = planInstall(
@@ -50,7 +50,7 @@ describe("the inspected Catalog offerings", () => {
     );
     const item = family.items[0];
     expect(item?.editions?.["claude-code"]?.scanKey).toBe(
-      "git-sha1:e36698e60a001ebf0b86d102912c7e1de5cdd658",
+      "git-sha1:8ebd029efc52cf59a165977728d538043d28d561",
     );
     expect(
       planInstall(["impeccable.skill.impeccable"], [family], [profile("claude-code")], {
@@ -76,8 +76,8 @@ describe("the inspected Catalog offerings", () => {
     const family = content("archify");
     expect(family.framework.category).toBe("domain-skills");
     expect(family.items.map(({ id, scanKey, files }) => [id, scanKey, files.length])).toEqual([
-      ["archify.skill.archify", "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5", 601],
-      ["archify.skill.archify-pr", "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef", 4],
+      ["archify.skill.archify", "git-sha1:773b39bc84f300ccfeed319abd138aac99f6ac64", 814],
+      ["archify.skill.archify-pr", "git-sha1:c61ed953709d7a2ee4334925cba581f20d243eb7", 4],
     ]);
     expect(
       planInstall(["archify.skill.archify-pr"], [family], [profile("codex")], {
@@ -121,14 +121,14 @@ describe("the inspected Catalog offerings", () => {
     expect(family.sources).toContainEqual(
       expect.objectContaining({
         repository: "https://github.com/ayghri/i-have-adhd",
-        commit: "08ef2113990e2578f5f3097763211f0d53dc0f87",
+        commit: "658a9d0ff51e087300d864d8fa3569426337f997",
         subpath: "skills/i-have-adhd",
       }),
     );
     expect(family.items).toMatchObject([
       {
         id: "i-have-adhd.skill.i-have-adhd",
-        scanKey: "git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914",
+        scanKey: "git-sha1:e7eccf21fb5f410ad08e5ae2c04838b21530f0ba",
         userOnly: true,
         files: expect.arrayContaining([
           expect.objectContaining({ sourcePath: "SKILL.md" }),

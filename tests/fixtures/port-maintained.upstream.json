@@ -101,7 +101,8 @@
     "repository": "https://github.com/affaan-m/ECC"
   },
   "extensions": {
-    "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
+    "repository": "https://github.com/samartomar/aih-extensions",
     "entries": [
       {
         "path": "LICENSE",
@@ -111,17 +112,17 @@
       {
         "path": "NOTICE.md",
         "mode": "100644",
-        "blob": "6844b79b0e5cb64c1e9faae2dd1d56b3b5640f30"
+        "blob": "17d48b6590fc815d198c081e2ad3ebd2755ca99e"
       },
       {
         "path": "agents/security-auditor.md",
         "mode": "100644",
-        "blob": "efb1e4e51d12229e5d6792780f997467d4ea3697"
+        "blob": "01dc21fe14890febf3163c9610e29ccc5d12cbab"
       },
       {
         "path": "commands/ship.md",
         "mode": "100644",
-        "blob": "8b6014e03a3daa2fcaec3e6afdc61fa200d94a7b"
+        "blob": "2fd447092974e91689916ae4e7ee34cc5edb37f0"
       },
       {
         "path": "hooks/hooks.json",
@@ -144,6 +145,11 @@
         "blob": "b9be59bb588e7f5a2979cd3872afb08b1a56078d"
       },
       {
+        "path": "references/agent-first-clis.md",
+        "mode": "100644",
+        "blob": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+      },
+      {
         "path": "references/definition-of-done.md",
         "mode": "100644",
         "blob": "2924fd492d6380bf24749c540f14a5ecab5c0ce2"
@@ -156,7 +162,7 @@
       {
         "path": "references/orchestration-patterns.md",
         "mode": "100644",
-        "blob": "c364c54140431567267d335564c1cc2ccd88f612"
+        "blob": "e8baf93c073313ae99afbf0541d860c7f2eed0e9"
       },
       {
         "path": "references/performance-checklist.md",
@@ -166,7 +172,7 @@
       {
         "path": "references/security-checklist.md",
         "mode": "100644",
-        "blob": "dbad3cc327ae035b64c762560ff779fae226ae48"
+        "blob": "a20660c3b4d99a50a7298e3860dee6456cf404ec"
       },
       {
         "path": "references/testing-patterns.md",
@@ -186,18 +192,18 @@
       {
         "path": "skills/security-and-hardening/references/hardening-patterns.md",
         "mode": "100644",
-        "blob": "9449688ca4887e76ac7d2e0bd076b0a01bc1dd26"
+        "blob": "98aaea50819d8f3a2dd76681e407cb0dbb653f9a"
       },
       {
         "path": "skills/security-and-hardening/references/shared/security-checklist.md",
         "mode": "100644",
-        "blob": "dbad3cc327ae035b64c762560ff779fae226ae48"
+        "blob": "a20660c3b4d99a50a7298e3860dee6456cf404ec"
       }
-    ],
-    "repository": "https://github.com/samartomar/aih-extensions"
+    ]
   },
   "matt": {
-    "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+    "repository": "https://github.com/mattpocock/skills",
     "entries": [
       {
         "path": "LICENSE",
@@ -207,7 +213,7 @@
       {
         "path": "skills/engineering/tdd/SKILL.md",
         "mode": "100644",
-        "blob": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985"
+        "blob": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd"
       },
       {
         "path": "skills/engineering/tdd/agents/openai.yaml",
@@ -224,8 +230,7 @@
         "mode": "100644",
         "blob": "7ab86479f925a1f9e8ba680af33cb3b12e015381"
       }
-    ],
-    "repository": "https://github.com/mattpocock/skills"
+    ]
   },
   "superpowers": {
     "commit": "22f0b463e7a5e579904dd6211a520321035526f7",

@@ -9,6 +9,12 @@
           "sourcePath": "references/accessibility-checklist.md"
         },
         {
+          "bytes": 4812,
+          "executable": false,
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "sourcePath": "references/agent-first-clis.md"
+        },
+        {
           "bytes": 3766,
           "executable": false,
           "sha256": "7897f5f84d92fce13c36ed6c08eb7ae3f0da6a0d01fe0cef461e2575024047f2",
@@ -21,9 +27,9 @@
           "sourcePath": "references/observability-checklist.md"
         },
         {
-          "bytes": 18171,
+          "bytes": 18027,
           "executable": false,
-          "sha256": "91067ff0407563f37e68455e9666337d5a1afeb15f4e5c42e53996dedbe07f90",
+          "sha256": "742b36e0564c55d32aae30378fa26cdd41a63287091be49c650190c159bb1a8b",
           "sourcePath": "references/orchestration-patterns.md"
         },
         {
@@ -33,9 +39,9 @@
           "sourcePath": "references/performance-checklist.md"
         },
         {
-          "bytes": 14993,
+          "bytes": 15224,
           "executable": false,
-          "sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
           "sourcePath": "references/security-checklist.md"
         },
         {
@@ -47,7 +53,7 @@
       ],
       "id": "extensions.references",
       "layout": "skills/<name>/",
-      "scanKey": "git-sha1:293f12b0fb992548d1c4fc450d8f2fee46cb844d",
+      "scanKey": "git-sha1:496cfbedc1c7d8f2338bd07be35e041b81a9eb02",
       "sourceId": "extensions"
     }
   ],
@@ -61,15 +67,15 @@
       "agent": {
         "prompt": "agents/code-reviewer.md"
       },
-      "behaviourSha256": "9f1f0d76b2cc25b6f9ba1e31d89f4aeb348bd3619a87877552f88ef5dbc39f0a",
-      "contentSha256": "3d0152c48a11492afc37e8f770ac50212c32f1c89c80046aa7046611366955c7",
+      "behaviourSha256": "1443f0edfbb2697daeced2a0283b4fd700227de31ecfc909831bc9ea8e4a5d86",
+      "contentSha256": "0b3ffeeebe9efbd0a2469e87a9b71ef35f73f387f2ec9c83d5c66d9d93ff0b5d",
       "description": "Senior code reviewer for the /ship pre-launch fan-out: evaluates a production-bound change across correctness, readability, architecture, security and performance. Everyday pre-merge review belongs to the code-review skill.",
       "files": [
         {
-          "bytes": 4071,
+          "bytes": 4030,
           "executable": false,
           "role": "content",
-          "sha256": "29db90467366a1c303cad0c4b8b9ff610638f4c0e8a67f19580912616d771c49",
+          "sha256": "bce6f2fd1688b49de39700959dc1314d54fdb5a66fc3fc742ee81a8c9b503140",
           "sourceId": "extensions",
           "sourcePath": "agents/code-reviewer.md"
         }
@@ -77,21 +83,21 @@
       "id": "extensions.agent.code-reviewer",
       "kind": "agent",
       "name": "code-reviewer",
-      "scanKey": "git-sha1:fab5e70d576cdbcc39e7f0e69c66e472f019dcde"
+      "scanKey": "git-sha1:61f44a74c9a4e172b4ae78b1780e004b0815af91"
     },
     {
       "agent": {
         "prompt": "agents/security-auditor.md"
       },
-      "behaviourSha256": "b17ed73f452f9c50603bc0055c3a10b68cb71bb197d0b395b8368c9e30a6ce63",
-      "contentSha256": "146c062355898c425437b5ea9358ce1690359ba9fc1966bb6bfb72c4f7c039a7",
+      "behaviourSha256": "8bc56033db14a465c1615450182093d9b64267d5417457022afea1d9b5d1e070",
+      "contentSha256": "f0cc9ea543fdaac1fbbb478a4132187e03fb19f55eca48eef002fae61114ea81",
       "description": "Security engineer focused on vulnerability detection, threat modeling, and secure coding practices. Use for security-focused code review, threat analysis, or hardening recommendations.",
       "files": [
         {
-          "bytes": 4992,
+          "bytes": 4951,
           "executable": false,
           "role": "content",
-          "sha256": "66a3f68f1c691b600ddb44e88afb138e239d0572df37be84e1f9a427c887dd0a",
+          "sha256": "856d1b12f3aef555137b7e5d5bc2bf7779a5082cec0dc657000bf8ff41539e4c",
           "sourceId": "extensions",
           "sourcePath": "agents/security-auditor.md"
         }
@@ -99,21 +105,21 @@
       "id": "extensions.agent.security-auditor",
       "kind": "agent",
       "name": "security-auditor",
-      "scanKey": "git-sha1:c87fa911910bc9679949fae20ff659bd942529fa"
+      "scanKey": "git-sha1:f305b2239163cc14f239e87c6f3851e3ed6d3204"
     },
     {
       "agent": {
         "prompt": "agents/test-engineer.md"
       },
-      "behaviourSha256": "f0a607223c8e43f6abe6b15e1df924e8ce83a0564bb44daab8197db0196fc99a",
-      "contentSha256": "c4bb25f4e51c99745ed15baf590d0ae19b5be671ac9bddeee65d8a223d59b7ee",
+      "behaviourSha256": "0460558fbe07fc902df046e9e31900f7f5614e64233ac3525875d7af52f2e1a7",
+      "contentSha256": "7fcf9688e78b5778a5c4e907b43ed03e5002045dd502f6f7e7431f9210b96bca",
       "description": "QA engineer specialized in test strategy, test writing, and coverage analysis. Use for designing test suites, writing tests for existing code, or evaluating test quality.",
       "files": [
         {
-          "bytes": 3343,
+          "bytes": 3302,
           "executable": false,
           "role": "content",
-          "sha256": "4830a292a53a7ae442d135337b85e8befe68a5153642c1e2644cbdc20402567c",
+          "sha256": "93d49a3de65b106a1f919f683becaa134607021ede2ce0f59b7f7b6620297437",
           "sourceId": "extensions",
           "sourcePath": "agents/test-engineer.md"
         }
@@ -121,21 +127,21 @@
       "id": "extensions.agent.test-engineer",
       "kind": "agent",
       "name": "test-engineer",
-      "scanKey": "git-sha1:98c3780ed26b55cc8f9a52a51787a614237d3858"
+      "scanKey": "git-sha1:5a83baa6b68744388100eaf213bcff83331dc691"
     },
     {
       "agent": {
         "prompt": "agents/web-performance-auditor.md"
       },
-      "behaviourSha256": "1ef03bce20717df5c7b915e8cf8a8f43163d496a22a2a908cdae7d8ae931506f",
-      "contentSha256": "b691c11c300f9b4e405d809f0be41725fcd6f078f62776f01a0eb5d5d4f6d960",
+      "behaviourSha256": "72011d710c05c3246e8959ed76357d7dc4e5fd569c68fadb47632f52019eda1b",
+      "contentSha256": "63949269e026caf8a418b0637c09be5ce8d54546dcd8f9301f81ca3c539a7225",
       "description": "Web performance engineer focused on Core Web Vitals, loading, rendering, and network optimization. Use for performance-focused audits, CWV analysis, and identifying structural performance anti-patterns in web applications.",
       "files": [
         {
-          "bytes": 12278,
+          "bytes": 11938,
           "executable": false,
           "role": "content",
-          "sha256": "0928b1cf8103262a364bce0c1fc689a918852e2275441f1b2e687adfa1e607e9",
+          "sha256": "3ba20f90d685bf1013f6c50c94538969df66acd979b522fbc1d48e61477e74a4",
           "sourceId": "extensions",
           "sourcePath": "agents/web-performance-auditor.md"
         }
@@ -153,7 +159,7 @@
           "sourcePath": "agents/web-performance-auditor.md"
         }
       ],
-      "scanKey": "git-sha1:1bfb38607bf842f2fc35db832378a538d02e5340"
+      "scanKey": "git-sha1:8128947f31048e40479752d65f0fea30fdd5af4a"
     },
     {
       "behaviourSha256": "5dfeef203067efe03677cc8cb0d54b54565bfa148f6bc5a2d1ce8ec16b1add85",
@@ -331,15 +337,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "d299e221d6e43a8999fca39bd2242ea96aae02f1f74f1d17039b5a574155a03b",
-      "contentSha256": "4ce92a806973a508a6c441dd9fbf75032b8ef0e79a187aef62e827002a4f14f4",
+      "behaviourSha256": "741fa00fbc82bd470cca6ec69d08ddcad2962b1a08c131dcffe5b145cca291d1",
+      "contentSha256": "7cd2531ac0cb2c17ae9b91fa2b4726c2453efb56e6b458197e13efaf08b494fe",
       "description": "Design stable REST, GraphQL and RPC contracts, compatibility and versioning. In-codebase module design belongs to codebase-design.",
       "files": [
         {
-          "bytes": 14850,
+          "bytes": 15155,
           "executable": false,
           "role": "content",
-          "sha256": "d901c673bdde2885f00402767f645dfe258bdbaa8c6ed981407971d806b9c269",
+          "sha256": "b66570e8d7595ecdb1300109dfccd4ffbc251d864ccbe9b046ae1e2ca169a19c",
           "sourceId": "extensions",
           "sourcePath": "skills/api-and-interface-design/SKILL.md"
         },
@@ -356,20 +362,20 @@
       "id": "extensions.skill.api-and-interface-design",
       "kind": "skill",
       "name": "api-and-interface-design",
-      "scanKey": "git-sha1:4e835261416b3f4bdfae4ba892afc5d4db72bb50",
+      "scanKey": "git-sha1:c7c755052d4aef719c8653666a4b3d73b3501a8e",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "4a638b63a86bec0553ddcbd181b61e3198a4ec2644a5f043319e633d47e2076a",
-      "contentSha256": "b8aab09b9656888b45dc20c30c33ef94c6543454eb11eef02689905df77b3f06",
+      "behaviourSha256": "5681f1db8fb6f7100e055a2a0c7ca90e4a12c32b733b93560db226b054b7c2a1",
+      "contentSha256": "1663c0d43306ec2d758f02a7507e603f4508d9c5d17e52bb9fd4487fec0f78dc",
       "description": "Find the aih-extensions skill for your task.",
       "files": [
         {
-          "bytes": 3639,
+          "bytes": 3574,
           "executable": false,
           "role": "content",
-          "sha256": "c43c96dbee3cfd8244bd75910cd8aad818f3706e256c4feb428c1cddccbc2122",
+          "sha256": "f1d38fa7c475473f0a20071cfd0741abcdc355342d05e38144ac7a07a543d917",
           "sourceId": "extensions",
           "sourcePath": "skills/ask-sam/SKILL.md"
         },
@@ -386,20 +392,20 @@
       "id": "extensions.skill.ask-sam",
       "kind": "skill",
       "name": "ask-sam",
-      "scanKey": "git-sha1:f906aa49a5f3f5d1b6e3cfcfbda0c7f49ddd14fe",
+      "scanKey": "git-sha1:6cfa4f940a745ce9dfe7f24af2f4ca477ea4217d",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "d7485100787566a94d2970cc22235fa773b522993ddf13dd8a5a118d8051dc3b",
-      "contentSha256": "290d72dc3bbcc7ac23c8103a7fc19bfabb0971bb553effa696ade39c3da3675d",
+      "behaviourSha256": "91c9399552524e458af815fd5d5ac5aa407293da1404f5c2754142894540773d",
+      "contentSha256": "ae07ea385ee1fd5ec510a40bd20330581f4f4c200d09f765f2760f26514f3882",
       "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance, or verify visual output with real runtime data. Requires the chrome-devtools MCP server to be configured.",
       "files": [
         {
-          "bytes": 14671,
+          "bytes": 14715,
           "executable": false,
           "role": "content",
-          "sha256": "c2d1aeefeca198364caf2ca72b0f93608db0177db504d027bd980a787001e150",
+          "sha256": "f6a2eacb765512c93d49176236e41ac1fe85dab7ae187a13307d5693e084379f",
           "sourceId": "extensions",
           "sourcePath": "skills/browser-testing-with-devtools/SKILL.md"
         },
@@ -416,20 +422,20 @@
       "id": "extensions.skill.browser-testing-with-devtools",
       "kind": "skill",
       "name": "browser-testing-with-devtools",
-      "scanKey": "git-sha1:2b5c415e088d6869d4d1b0a6aa44efab77de8ae3",
+      "scanKey": "git-sha1:b82ec8bf22e1f286b8b7831e7ed7fdafcea251ed",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "df34087e0a8c610269b1c3a383576a9b282831fe5a059ae7207e42faa509f68f",
-      "contentSha256": "66fa8749a960eb1778cb6ed04d7492ce733dde1e342af1427c15cc5631802b64",
+      "behaviourSha256": "816ad2fa96019f6b398eb330ce06969e72cd265548e560e68f71e9c3c95584f5",
+      "contentSha256": "2619adc235a0691d68401e15660130e6bad697aec1bb84cd740d7e967289f856",
       "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
       "files": [
         {
-          "bytes": 11695,
+          "bytes": 11925,
           "executable": false,
           "role": "content",
-          "sha256": "a64bd3b272f36cf163ec916ad3a9bdc2bfd0a30f5239427ce327d355ec71baa4",
+          "sha256": "2e1f32d406ecc9dc96cb5ff17144dbbcdf3b40298a54908d62e9976181bebe32",
           "sourceId": "extensions",
           "sourcePath": "skills/ci-cd-and-automation/SKILL.md"
         },
@@ -446,7 +452,7 @@
       "id": "extensions.skill.ci-cd-and-automation",
       "kind": "skill",
       "name": "ci-cd-and-automation",
-      "scanKey": "git-sha1:27caf0b9f1adad14446c95155c30256c7c9cfb81",
+      "scanKey": "git-sha1:02540cbe1f4c1cdc0a17479cdbc18a707794ae2b",
       "userOnly": true
     },
     {
@@ -481,15 +487,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "e67c6a74a1adf185f892d0d20d5ec59e8268f4a48770f4b076052c9fbfaac007",
-      "contentSha256": "67c52614ca587f8da639f908ea081f36b8f7481f056eee016a1ed983c4bf41fd",
+      "behaviourSha256": "ec954657a950febfaa6fac0bc33f80ac3e2b4063ca9a3e7dc186e0f544113425",
+      "contentSha256": "507e0fb0d27a54b66f08c08e92b80ca5887cda1993524e236e50e7745f121e84",
       "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when the user says \"set up constraints\" or \"define our standards\", when the user wants dimensions they care about — accessibility, web performance, coverage — set up as enforced constraints, when an agent keeps silencing checks or skipping tests to get to green, when you need a coverage or performance threshold and don't know what number to pick, or when an agent writes more code than anyone will read.",
       "files": [
         {
-          "bytes": 22320,
+          "bytes": 22506,
           "executable": false,
           "role": "content",
-          "sha256": "221145e8373509ebd3df8e30134901d64561791e809bdbbc5b78030b681d1e40",
+          "sha256": "5a2b7ea8aa7e44884b3ed8a5a821b204d61609e993fae84cb974893f4059c1bc",
           "sourceId": "extensions",
           "sourcePath": "skills/constraint-driven-development/SKILL.md"
         },
@@ -522,20 +528,20 @@
       "id": "extensions.skill.constraint-driven-development",
       "kind": "skill",
       "name": "constraint-driven-development",
-      "scanKey": "git-sha1:057f91b66dad4c01e1a417c219844a843bdd268c",
+      "scanKey": "git-sha1:271cb63546239e184cf880b3e76495194919f3da",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "c88ca838b9543742741b46847a1646d63d1bc3b9ea33fe8ad1f79aee7b9b91aa",
-      "contentSha256": "bc6a26870f5ec0495a34bcf3d8f470487c886e320a7b0568b8ce8eef572d1b28",
+      "behaviourSha256": "3b569aa281348d2cea84f3b3c4f9b50792df2d6ed426e4e4d5f28c792fc1ee10",
+      "contentSha256": "7ec19090abc22f287171739d4c7e8e2e5c7caa503351420e88c85ad06deb0a54",
       "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.",
       "files": [
         {
-          "bytes": 12884,
+          "bytes": 13275,
           "executable": false,
           "role": "content",
-          "sha256": "1e0582beeddf3f23b864de16b73a458be338c9c86e032d362fbf922d036d2629",
+          "sha256": "cf2df7cf5e9fe36d20a202309a7224a4113b3d2cff10e374692895abc240f016",
           "sourceId": "extensions",
           "sourcePath": "skills/deprecation-and-migration/SKILL.md"
         },
@@ -552,20 +558,20 @@
       "id": "extensions.skill.deprecation-and-migration",
       "kind": "skill",
       "name": "deprecation-and-migration",
-      "scanKey": "git-sha1:f13af0801a7c62de84284dc304c1469f22c4af90",
+      "scanKey": "git-sha1:dd6b128f184b9fb34adea96962accd31e4e21041",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "445a3082052e21767266ddac6213390fc69eed00a439460642513f9a598bed2f",
-      "contentSha256": "4c4e78b39fa346d07bf2c5a5e2f68be196d12cedf40329b23f71313d358e352f",
+      "behaviourSha256": "5e2888007d22825ebcf52225cbd339b84bb3abc73d577c935fecc18ad3ce2da8",
+      "contentSha256": "e48ad6d0560d00bd7d791bf1faf0b85d951554e3e1119a62c111d0c17a26b63d",
       "description": "Write READMEs, API references, OpenAPI docs, changelogs and explanatory comments, and check documentation for drift from code. ADRs belong to domain-modeling.",
       "files": [
         {
-          "bytes": 9485,
+          "bytes": 10230,
           "executable": false,
           "role": "content",
-          "sha256": "0e3d6896a368a3e551f48766ee8c315f3186c1ee9970da5ca55d9f1315e1d122",
+          "sha256": "2413957da43d28608964bf60a43dcd55a1a9b9a56b0df8a179b1c380ebd366eb",
           "sourceId": "extensions",
           "sourcePath": "skills/documentation-and-adrs/SKILL.md"
         },
@@ -582,20 +588,20 @@
       "id": "extensions.skill.documentation-and-adrs",
       "kind": "skill",
       "name": "documentation-and-adrs",
-      "scanKey": "git-sha1:c5ce77d37323e9a02f0530e6007fb64e576ec2ff",
+      "scanKey": "git-sha1:69ca61c26f3edeca37ea85cb6bb753d535a216de",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "4bab5d11b59dd1cd2003c110abf3b54c80757c5553d033cfcfdc13ce72bc853d",
-      "contentSha256": "c1a75e17f435e2df5ce5bbd8034a9f4cf5ddade7133c76fe1b1c698640c5fedf",
+      "behaviourSha256": "724e39ec069b513238a7ba35af0766d0e966ccfc8575d53e9deb58fafe2fff5c",
+      "contentSha256": "1a71d138940d6200b63fe05c20af2fd106ac9bba99709834b032d800ba4a7f99",
       "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.",
       "files": [
         {
-          "bytes": 16762,
+          "bytes": 16627,
           "executable": false,
           "role": "content",
-          "sha256": "58018f77afa906c264d8b008c942ee3c66f3641187baf1ee1f46416515894394",
+          "sha256": "55f95eed482783bab8bb544d1deb1986e038d5eaeed117ae1fe22451e777c763",
           "sourceId": "extensions",
           "sourcePath": "skills/doubt-driven-development/SKILL.md"
         },
@@ -609,10 +615,10 @@
           "sourcePath": "skills/doubt-driven-development/agents/openai.yaml"
         },
         {
-          "bytes": 18457,
+          "bytes": 18313,
           "executable": false,
           "role": "content",
-          "sha256": "8c26b0c4186a8eeb3303fd4f062979de328e4361a40926f4630b5af52bddcffd",
+          "sha256": "7ef268d61bbe04f36eaf9f8f0192fb9a2d9a7871f533cc757a080cd6c6e65bc5",
           "sourceId": "extensions",
           "sourcePath": "skills/doubt-driven-development/references/shared/orchestration-patterns.md"
         }
@@ -634,13 +640,13 @@
           "sourcePath": "skills/doubt-driven-development/references/shared/orchestration-patterns.md"
         }
       ],
-      "scanKey": "git-sha1:edc2e8c32cca8d7cacd2390235458b29a000f9cb",
+      "scanKey": "git-sha1:c4c9ef54c5ff1004515c023ac203da62be219c1d",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "5d644674776855d2d11a78ba3c2affcd51055e3a6a7cc612386ec698478570e0",
-      "contentSha256": "07a3ffeb3f72e24a7c52c731a142cb625a937334c3d9357e8edbc63c36d75b4d",
+      "behaviourSha256": "073530c028012f7bd1d60d6d9fca00381d4102cf9ee89105f5a49c3cbb45115b",
+      "contentSha256": "2c72d4af91a4656c92c9d78cf4bd4077954184efcc5315a260fdf007847ae02c",
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
       "files": [
         {
@@ -652,10 +658,10 @@
           "sourcePath": "skills/engineering/ask-matt/PHASE-BOUNDARIES.md"
         },
         {
-          "bytes": 12594,
+          "bytes": 12623,
           "executable": false,
           "role": "content",
-          "sha256": "1371f5ce005de0992a44b137748bfb960a56948aa9871b405fe9d90b24332e3c",
+          "sha256": "e2256c5fe1e7a0e674eb7eb3fb5e0c70462d09cfd6ceb3dbe0afcaecc1cdbfbe",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/ask-matt/SKILL.md"
         },
@@ -672,20 +678,20 @@
       "id": "extensions.skill.engineering.ask-matt",
       "kind": "skill",
       "name": "ask-matt",
-      "scanKey": "git-sha1:d6a0d9bf3cdc78cbfcbd6466ac5fd3deffb52877",
+      "scanKey": "git-sha1:5335e4c6f4d929dbc85083247dab246859da1f8b",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "c1bfc61cbb9f9822b0c73ed333a17d919fde844f0f6f810f2a2de30686842770",
-      "contentSha256": "7f8deac6dce4505c537d5972291d01f2960eab52f0e4c1f34654a64f13875d0a",
+      "behaviourSha256": "3cc64f59e37bcee69222395cc738bc72b41b83566a4795d550587b9d4d40f93e",
+      "contentSha256": "3fce64fa68943a39fbc789bb37232a548427ba0660e7a48d6e227ace1d73ebef",
       "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
       "files": [
         {
-          "bytes": 6721,
+          "bytes": 6672,
           "executable": false,
           "role": "content",
-          "sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+          "sha256": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/code-review/SKILL.md"
         },
@@ -702,7 +708,7 @@
       "id": "extensions.skill.engineering.code-review",
       "kind": "skill",
       "name": "code-review",
-      "scanKey": "git-sha1:a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "scanKey": "git-sha1:a9a6c457e738cf5761263878fb5a85c80b464b62",
       "userOnly": false
     },
     {
@@ -791,15 +797,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "a15b716ad0fcd9dd465a69dfbba2b7693def4b25b2746ee6b54d10f206a51035",
-      "contentSha256": "a9865c7b8454fe313f4485428eee4105a7e20dc326fcc61b008278aaedbd4652",
+      "behaviourSha256": "516917810aa415ea58ede9f96079f0f7be105ba809ccdff427ae0333742ea7be",
+      "contentSha256": "9a600b060f80d38076feb35d28c10f858f9fb938b69e4a0c11fa0374d53d7ad9",
       "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
       "files": [
         {
-          "bytes": 2733,
+          "bytes": 2981,
           "executable": false,
           "role": "content",
-          "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+          "sha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/domain-modeling/ADR-FORMAT.md"
         },
@@ -812,10 +818,10 @@
           "sourcePath": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md"
         },
         {
-          "bytes": 3346,
+          "bytes": 3694,
           "executable": false,
           "role": "content",
-          "sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+          "sha256": "52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/domain-modeling/SKILL.md"
         },
@@ -832,7 +838,7 @@
       "id": "extensions.skill.engineering.domain-modeling",
       "kind": "skill",
       "name": "domain-modeling",
-      "scanKey": "git-sha1:db8ef024fb9a7b2022d57289359ae96cff0d8483",
+      "scanKey": "git-sha1:90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1",
       "userOnly": false
     },
     {
@@ -867,15 +873,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "fba749438d765d5b257c65f802c972fe05d16d56c1ff99bdf37fa692575e9afa",
-      "contentSha256": "16f956c9990cd74732161f91999a0ce7865f9d0215b6215620e80ea66706f380",
+      "behaviourSha256": "cb9a5da59649f6984facdd70461abeaff5edb3449fd1c6bcc35c84d02ef9c2e7",
+      "contentSha256": "6fc4d76d05a81f4780de7de6f3dec1df65b363428f8b4bec12ff5d50fb989d78",
       "description": "Implement a piece of work based on a spec or set of tickets.",
       "files": [
         {
-          "bytes": 622,
+          "bytes": 692,
           "executable": false,
           "role": "content",
-          "sha256": "483bdc4ccf4ac31d86ac7beeaa0d0db80313e71e120bb8c59b3196ae5decd53d",
+          "sha256": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/implement/SKILL.md"
         },
@@ -892,20 +898,20 @@
       "id": "extensions.skill.engineering.implement",
       "kind": "skill",
       "name": "implement",
-      "scanKey": "git-sha1:4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "scanKey": "git-sha1:7e91e521b65ef16ac637c5010151da9bf1f3ff72",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "5fb57a84427f4212f8b7966e402869fb42f57649e54fdb7243e64e05bde8086a",
-      "contentSha256": "97ddafda746836e71d6c95569484bb0c1bb762567ac5a7f0d8d5592dc3aba0dd",
+      "behaviourSha256": "b96ff02313ea7f8472dc6c0d18f390ecce06a085df4fe2035cfc1f00e2dec1f8",
+      "contentSha256": "b249ad5ffc8dbaea947ae10e147ebeb708503257733111f84006703823d30c7a",
       "description": "Implement the result of /to-spec and /to-tickets in code.",
       "files": [
         {
-          "bytes": 2835,
+          "bytes": 2985,
           "executable": false,
           "role": "content",
-          "sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+          "sha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/implement-spec/SKILL.md"
         },
@@ -922,28 +928,28 @@
       "id": "extensions.skill.engineering.implement-spec",
       "kind": "skill",
       "name": "implement-spec",
-      "scanKey": "git-sha1:407c196f5c88af53c71efc8f31ee37c02dbb12e7",
+      "scanKey": "git-sha1:6f66ee87766755135eb224aa763bfdd1ab8d6474",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "05606b4ec9e458c4618860473e9f0958bb261736e2da2d9b24eea24322ca92c7",
-      "contentSha256": "72ce12feb2ca1691b6ed2dc8443a6abbbeac0e6920d91a7c75062b04cb888fe1",
+      "behaviourSha256": "18f38a3cf4c33dcd7fb2550daf0d78eae98a30e1e98ecd8d9783338c211b4b61",
+      "contentSha256": "0699c840cfad040252127d8f09c3aa4fd6eca7bfa2ece32af6921bcb907899d1",
       "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
       "files": [
         {
-          "bytes": 6641,
+          "bytes": 6614,
           "executable": false,
           "role": "content",
-          "sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
+          "sha256": "93f587c336652b10b7b9bcfebec5aa7b41f63230ef0f4ef38cc99e119a8e1a9c",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/improve-codebase-architecture/HTML-REPORT.md"
         },
         {
-          "bytes": 6028,
+          "bytes": 5974,
           "executable": false,
           "role": "content",
-          "sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
+          "sha256": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/improve-codebase-architecture/SKILL.md"
         },
@@ -960,7 +966,7 @@
       "id": "extensions.skill.engineering.improve-codebase-architecture",
       "kind": "skill",
       "name": "improve-codebase-architecture",
-      "scanKey": "git-sha1:587147dd230da299cc5e84971cb0a33f6676f8a6",
+      "scanKey": "git-sha1:6fd33fb3ca9ce1aaad77dcd78dad6de1dd22a92c",
       "userOnly": true
     },
     {
@@ -1003,8 +1009,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "e7fc77b8a3c4eb1296d1def60c5129ff91c302bd4b51c1153bf40c1fae6b944a",
-      "contentSha256": "65cfad11f8d47ae98800fc1d2edb8fdbfcd4b04a8f443552aaf6a9b21a8ccf2b",
+      "behaviourSha256": "243349932db08068772f1f236837187ff682c9e5a417f8718aa542cd3c1d2f05",
+      "contentSha256": "a40aa854814d6507ca4b79987fe10f9572a08a704ba09be87804a6d993db2b4b",
       "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
       "files": [
         {
@@ -1016,10 +1022,10 @@
           "sourcePath": "skills/engineering/prototype/LOGIC.md"
         },
         {
-          "bytes": 2931,
+          "bytes": 2603,
           "executable": false,
           "role": "content",
-          "sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+          "sha256": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/prototype/SKILL.md"
         },
@@ -1044,7 +1050,7 @@
       "id": "extensions.skill.engineering.prototype",
       "kind": "skill",
       "name": "prototype",
-      "scanKey": "git-sha1:e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "scanKey": "git-sha1:8772a89f74943327faafd692747b6cd778af7cca",
       "userOnly": false
     },
     {
@@ -1079,15 +1085,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "f5fb94d16326767f8707749b0f66a6e47ec337c95563a39d376169a579d6f908",
-      "contentSha256": "0f394ec215d96358b53158144a7eda2b88e320a9fad7165026f2aeb3c3360c29",
+      "behaviourSha256": "c19e2c8052fc44aa8b93b1f3746b4600c13cb30c7b7483e21e5d103a4f80ff75",
+      "contentSha256": "80b369c82ef24ce8eb2dbff000d85746ddf3717f4592c912f7b02019342945f2",
       "description": "Conduct a retrospective on a coding session.",
       "files": [
         {
-          "bytes": 4369,
+          "bytes": 4379,
           "executable": false,
           "role": "content",
-          "sha256": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+          "sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/retro/SKILL.md"
         },
@@ -1104,20 +1110,20 @@
       "id": "extensions.skill.engineering.retro",
       "kind": "skill",
       "name": "retro",
-      "scanKey": "git-sha1:335c1862a43da9d629abafdb79ca0c0de118be08",
+      "scanKey": "git-sha1:b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "9126878a56cfc37ff110bdf022f883b9b0cf4e24d42ffe12b90d29382603759a",
-      "contentSha256": "044180e4f436e913274878bace30504520b6ca8bc6230423ac1fb86054b3afe8",
+      "behaviourSha256": "81bc372748bb8a17413ca2ed3eaa234ac1318ee3f462c4b98394d35b25e5371a",
+      "contentSha256": "d29700f58ddb2d847a28fcb9e5291c44086a00195d526a953199a13bfedf357d",
       "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
       "files": [
         {
-          "bytes": 7526,
+          "bytes": 7535,
           "executable": false,
           "role": "content",
-          "sha256": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
+          "sha256": "f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/SKILL.md"
         },
@@ -1139,26 +1145,26 @@
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/domain.md"
         },
         {
-          "bytes": 5082,
+          "bytes": 5299,
           "executable": false,
           "role": "content",
-          "sha256": "6fdb3e9b00b7b0b115ecac3b1c00e3790f637f190abf598815368722c0a94692",
+          "sha256": "ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md"
         },
         {
-          "bytes": 3979,
+          "bytes": 3992,
           "executable": false,
           "role": "content",
-          "sha256": "947602d33a80f98f939fb990995b8f95a3459b114b919c4221d08bd75d7cffe0",
+          "sha256": "f18c649797b91d0d4e6848de74087c51c7cc332747ab1e4307ac4dcec26deedd",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md"
         },
         {
-          "bytes": 1810,
+          "bytes": 1817,
           "executable": false,
           "role": "content",
-          "sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+          "sha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md"
         },
@@ -1180,20 +1186,20 @@
           "sourcePath": "skills/engineering/setup-matt-pocock-skills/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:b644b684781fd5baae57f6be000a180a4d4448d7",
+      "scanKey": "git-sha1:6127a96e3b4cb8bdb3a5f088d3a549c20863c3e0",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "e74c38e0297e0b0ed3003b52385f25e0d44cbf5dfdcdb5769df357a06f93b3ba",
-      "contentSha256": "5373c92d10ca838740bf7dd4ee1ae488e2384fb1751acae9f07e24344cd6276a",
+      "behaviourSha256": "af4141e14e8064fdcc517cdaa10dc449973b8cc1706553168608e01a1143b856",
+      "contentSha256": "32347dbc036d144a1ae20038aaecd1e8834fdd632a0b604ae4b576262aac115e",
       "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
       "files": [
         {
-          "bytes": 3629,
+          "bytes": 3926,
           "executable": false,
           "role": "content",
-          "sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
+          "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/tdd/SKILL.md"
         },
@@ -1226,7 +1232,7 @@
       "id": "extensions.skill.engineering.tdd",
       "kind": "skill",
       "name": "tdd",
-      "scanKey": "git-sha1:667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "scanKey": "git-sha1:c1721392e602fd19c205036c1e79a375ffca7690",
       "userOnly": false
     },
     {
@@ -1261,15 +1267,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "fe61ebabb57628b1c066f47a39896017d5aaeccd98ae602b587075a069f9eda1",
-      "contentSha256": "c0111fc596b546113efa389597b373684406c8d20818dea5a104e348b460c8f2",
+      "behaviourSha256": "10225344770f4686e6d4063d15b27e5a0bd25b841967b6cd2764c1c2811add59",
+      "contentSha256": "de4f05e6d40d3ba82d22ee5def2a5edeb92e618fd460d3e0b86f42ebb3d2c72e",
       "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
       "files": [
         {
-          "bytes": 5764,
+          "bytes": 5775,
           "executable": false,
           "role": "content",
-          "sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
+          "sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/to-tickets/SKILL.md"
         },
@@ -1286,7 +1292,7 @@
       "id": "extensions.skill.engineering.to-tickets",
       "kind": "skill",
       "name": "to-tickets",
-      "scanKey": "git-sha1:f0d279fd436cfd2630f2b612cbb3068f3a745e20",
+      "scanKey": "git-sha1:bf9012dd0781987ec693a52e3820f0dffc954824",
       "userOnly": true
     },
     {
@@ -1337,15 +1343,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "bd7abd6c2e8a33dfe3666388f1f98c9d5a62df9dce3ecb913cfc37b13c86ed99",
-      "contentSha256": "8f5467b3d76d1158da289fd18fb0600ee2504150ebfb66f88bc44db71ed4fcb8",
+      "behaviourSha256": "5c2bfcf67e7bb795a3adbdf2c4d718b0d2902b9abd970291ee36974fbf806ac3",
+      "contentSha256": "7da022bd000879ee53b24a1213f3038a65a58f5a5317e6ca8a6108bd0ce983bd",
       "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
       "files": [
         {
-          "bytes": 12408,
+          "bytes": 12452,
           "executable": false,
           "role": "content",
-          "sha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+          "sha256": "b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/wayfinder/SKILL.md"
         },
@@ -1362,13 +1368,13 @@
       "id": "extensions.skill.engineering.wayfinder",
       "kind": "skill",
       "name": "wayfinder",
-      "scanKey": "git-sha1:25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
+      "scanKey": "git-sha1:d1a09107256c675ba10ad0947ca14f348e68accd",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "d375cb47dc91909d2c111bbca45eb3b8ca8939065b0ac706319c26f4bd47ae4c",
-      "contentSha256": "3e5e6a0b2ae432817bdd6a498f338b2edd8945e2d25f9e84230964b600c931d6",
+      "behaviourSha256": "82bc7dd9c1f6ee5dc0b8cecd5c7faf487f57e47c05a710b881ed8eda1da1ad5a",
+      "contentSha256": "14f4ae1d37116234e151c9e6292003544fa94c6cf210e51be6776f9b28409863",
       "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
       "files": [
         {
@@ -1389,10 +1395,10 @@
           "sourcePath": "skills/engineering/wizard/agents/openai.yaml"
         },
         {
-          "bytes": 9498,
+          "bytes": 10144,
           "executable": false,
           "role": "content",
-          "sha256": "6566f147299bc6f1d941e64591ed04385416d543e11f96f564c7228f5018d0ed",
+          "sha256": "50acbae873cab02ded55e61be817275b83fad4e7f562b2aea49719fe2920dd64",
           "sourceId": "matt",
           "sourcePath": "skills/engineering/wizard/template.sh"
         }
@@ -1400,20 +1406,20 @@
       "id": "extensions.skill.engineering.wizard",
       "kind": "skill",
       "name": "wizard",
-      "scanKey": "git-sha1:e396d3ba97c723a78ffd350fb14a3c409137b306",
+      "scanKey": "git-sha1:911dd23e736b0e9446790281d29c69e4413c7113",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "2df21d77a7ea97e0c18a0e6f9af2bbcc19dccaa865a3b11d401b9f101c032d0f",
-      "contentSha256": "9f7ef4b4690bf9ae4833f992bb180bedd1d715fa2ffef135dca83fc53008749a",
+      "behaviourSha256": "917b9aa7706d1027a4dbe03735d663c99fa45eda4b8bda9e1c2d79c4883c7d23",
+      "contentSha256": "df5ba930aa18f26ea5e4b8e743e585f372695e768488c74bb0749a7f9b779e5c",
       "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
       "files": [
         {
-          "bytes": 12604,
+          "bytes": 12837,
           "executable": false,
           "role": "content",
-          "sha256": "37bb5a56cbcd5cc67f25bfee8e2680c4e882ee5b85645505b6c575aedefcceaf",
+          "sha256": "ae425b051d9f2b03475e865468694f27d15ec1fbbed0eed8fbfcd8a2637b1b52",
           "sourceId": "extensions",
           "sourcePath": "skills/frontend-ui-engineering/SKILL.md"
         },
@@ -1438,20 +1444,20 @@
       "id": "extensions.skill.frontend-ui-engineering",
       "kind": "skill",
       "name": "frontend-ui-engineering",
-      "scanKey": "git-sha1:0975709943628688b080aa4faeb14ecb888bab4b",
+      "scanKey": "git-sha1:2f8951057b5809c30daeb67588639eab1384d162",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "467b3c2d9be9a3b440e5311d85bd4d063d61fc2e8d05924ab768a7877ebb5415",
-      "contentSha256": "d0f9fb695d4b600573905da09e2523dc3429b71c473c848bce23203f7e2a00b8",
+      "behaviourSha256": "d824bb841abfbfc6538eae8e129ae8822e4fe26cadd1eed61860fd1c8aab93ff",
+      "contentSha256": "1d11749dd03bcd6c735a665c880ded0699993c905f86630d64c44df93ad5b40c",
       "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog entry for a change, or to split a change into commits, even when the diff is pasted inline and the message seems easy to write from it.",
       "files": [
         {
-          "bytes": 14537,
+          "bytes": 14993,
           "executable": false,
           "role": "content",
-          "sha256": "5a75fbc27e5dae4164c77d836d680e7c61188cc8afe2c27750990714056e7c6d",
+          "sha256": "d3b464665b33fda5acc9f813bbe28c8c21a94548429cb575a16db25529bca04c",
           "sourceId": "extensions",
           "sourcePath": "skills/git-workflow-and-versioning/SKILL.md"
         },
@@ -1463,12 +1469,20 @@
           "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
           "sourceId": "extensions",
           "sourcePath": "skills/git-workflow-and-versioning/agents/openai.yaml"
+        },
+        {
+          "bytes": 4812,
+          "executable": false,
+          "role": "content",
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "sourceId": "extensions",
+          "sourcePath": "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md"
         }
       ],
       "id": "extensions.skill.git-workflow-and-versioning",
       "kind": "skill",
       "name": "git-workflow-and-versioning",
-      "scanKey": "git-sha1:f54b12d2cf825961b877d77248f828c358e32bf4",
+      "scanKey": "git-sha1:9407253c67a9720421b66cc3024e618789271de7",
       "userOnly": true
     },
     {
@@ -1535,36 +1549,6 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "f020bd7e8b08a1f2cf23abacc9e12cebab8ae4cf5444b00ae330714bd0ab0037",
-      "contentSha256": "b82be2e3cf9ccb582da7af737ad5500ff2c8e63c3730cea88ce62c9930a21747",
-      "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
-      "files": [
-        {
-          "bytes": 4470,
-          "executable": false,
-          "role": "content",
-          "sha256": "1f508d8ebbdbad8704bb24c5016094897a4ebbfe5804e370434b5e5fbeb59c4a",
-          "sourceId": "matt",
-          "sourcePath": "skills/in-progress/chief-of-staff/SKILL.md"
-        },
-        {
-          "bytes": 195,
-          "cli": "codex",
-          "executable": false,
-          "role": "content",
-          "sha256": "711e33a57dfcf5fe5ea611f360e0b59a6b3aad4ef8bc5c229d566490d7303ab5",
-          "sourceId": "matt",
-          "sourcePath": "skills/in-progress/chief-of-staff/agents/openai.yaml"
-        }
-      ],
-      "id": "extensions.skill.in-progress.chief-of-staff",
-      "kind": "skill",
-      "name": "chief-of-staff",
-      "scanKey": "git-sha1:8fc1744b18b8c241fc6ec6f633d9c701e9be58cf",
-      "userOnly": true
-    },
-    {
-      "arguments": false,
       "behaviourSha256": "af69889b6243296477d2943f6be3439b4b8c00019f95af9af7cfc1a9ba4bc39c",
       "contentSha256": "2a65b9df299c8c6cd7919adaac73ec28f3fcea02a8943b40a2109199e66b93da",
       "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
@@ -1591,6 +1575,36 @@
       "kind": "skill",
       "name": "claude-handoff",
       "scanKey": "git-sha1:57d198aca08eddccb113632d52c6c13f1f3066ac",
+      "userOnly": true
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "2954d2e938262605df5df8bacb3efb3d732be611a8a22a91a0a0374b31193ee2",
+      "contentSha256": "e01f0f0a391c59abbc4e0d042f395793ed211a3a8493838d9021499735c07f1a",
+      "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+      "files": [
+        {
+          "bytes": 4534,
+          "executable": false,
+          "role": "content",
+          "sha256": "ea85dd879e71c3f782b882d9819902e5c5480fa35c0b9dc36fe69953c6c6da33",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/ea/SKILL.md"
+        },
+        {
+          "bytes": 204,
+          "cli": "codex",
+          "executable": false,
+          "role": "content",
+          "sha256": "47f4cfe0a27c6f0429462e2062111e1fec95a220e658b1a559bec70afeaf1ad1",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/ea/agents/openai.yaml"
+        }
+      ],
+      "id": "extensions.skill.in-progress.ea",
+      "kind": "skill",
+      "name": "ea",
+      "scanKey": "git-sha1:6185e16a60cd53a02a95c4fc1e7b9347f812803d",
       "userOnly": true
     },
     {
@@ -1625,15 +1639,93 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "2692cc30f2e4952e178d640a7aeee2dab4fce645814e6bac15c144bcef821b04",
-      "contentSha256": "f2f4cf9c58e304c82992ba17364e39d0c2e07ce77f7167c33ac00989ce54457a",
+      "behaviourSha256": "81d67b8b92c6f2e234f1b0ada7f6b9d7e855b5055f04ac108dc0bb5be28a90d5",
+      "contentSha256": "eaf4730142b09856a9b8dec48a2a9d31c171686adc3a9c5f788ec2e8ce0ee0a1",
+      "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+      "files": [
+        {
+          "bytes": 4892,
+          "executable": false,
+          "role": "content",
+          "sha256": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/SKILL.md"
+        },
+        {
+          "bytes": 98,
+          "cli": "codex",
+          "executable": false,
+          "role": "content",
+          "sha256": "74ca8cbf9638d07d8b88be028fb5e9435695402f24f6322d58a6fb3e7cb46221",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/agents/openai.yaml"
+        },
+        {
+          "bytes": 1034,
+          "executable": false,
+          "role": "content",
+          "sha256": "97da1794bd3fec31850570c818d5500849f2597ca2ca1aa61d811176b09d2e68",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/examples.md"
+        },
+        {
+          "bytes": 952,
+          "executable": false,
+          "role": "content",
+          "sha256": "e54d633cd0ff3121b221390e6000cd77f1d80eb315756a9c090cb55189ccc58c",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/guides.md"
+        },
+        {
+          "bytes": 2505,
+          "executable": false,
+          "role": "content",
+          "sha256": "608a30158ee2fc69342f02939f277eec9cce53f6e4faf9e1dc72e06be76050c7",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/learn.md"
+        },
+        {
+          "bytes": 1289,
+          "executable": false,
+          "role": "content",
+          "sha256": "8832881e1bb4819351c9da37ba530c68a9b9f83649b5982cc1ac664a0bd6ea5f",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/links.md"
+        },
+        {
+          "bytes": 1442,
+          "executable": false,
+          "role": "content",
+          "sha256": "4b9521bc1ba3d82b004b6949eb1d95ce889c3044a50a8e8b74f93db2efae20ee",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/reference.md"
+        },
+        {
+          "bytes": 973,
+          "executable": false,
+          "role": "content",
+          "sha256": "097f7f6b31f9593465f97ee313f9e602846a2e76f35db790b981c4d117fae472",
+          "sourceId": "matt",
+          "sourcePath": "skills/in-progress/perfect-docs/style.md"
+        }
+      ],
+      "id": "extensions.skill.in-progress.perfect-docs",
+      "kind": "skill",
+      "name": "perfect-docs",
+      "scanKey": "git-sha1:e2bd81a0373198077502fe587598dbf60f1f0f6b",
+      "userOnly": false
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "51bc1cd3f1dd50a02c56577e6ab866f07525bff0866da56a979e5cd0b23752e5",
+      "contentSha256": "7a6ebca8b0bca46e0295d1bc341056ae629f81d947db555a9c389372d05c2c84",
       "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
       "files": [
         {
-          "bytes": 7546,
+          "bytes": 7699,
           "executable": false,
           "role": "content",
-          "sha256": "29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
+          "sha256": "c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
           "sourceId": "matt",
           "sourcePath": "skills/in-progress/setup-ts-deep-modules/SKILL.md"
         },
@@ -1647,10 +1739,10 @@
           "sourcePath": "skills/in-progress/setup-ts-deep-modules/agents/openai.yaml"
         },
         {
-          "bytes": 3712,
+          "bytes": 3792,
           "executable": false,
           "role": "content",
-          "sha256": "3c4973bec69f73b2117654abf9e666a7c28665b213be20e6d39869e29842428e",
+          "sha256": "25bed905b9261590226d572fd9630877f23c9a63d53be9c61ec74cf6103e9858",
           "sourceId": "matt",
           "sourcePath": "skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs"
         }
@@ -1658,7 +1750,7 @@
       "id": "extensions.skill.in-progress.setup-ts-deep-modules",
       "kind": "skill",
       "name": "setup-ts-deep-modules",
-      "scanKey": "git-sha1:b32508a8a7d62c07d32d7c5cff84d357719def7f",
+      "scanKey": "git-sha1:cf5989f7012ee8a0157a46f11062c79bd5b83f65",
       "userOnly": true
     },
     {
@@ -1814,15 +1906,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "077a7b655601fca74debdcbf2f1d4db98ab96636dcd68e4f096fd129df553e19",
-      "contentSha256": "9a9cc2065876cfe93ac4931624a801e7258b372987d705ab2e9521470817caf7",
+      "behaviourSha256": "d127f6ca20135513e06d96bf0379c99c943bfc527a6fbf0bdbd1d962a86313ef",
+      "contentSha256": "0f4fe60d86a90e02632a73e56ac8235a6750900fdf1f4f5d2651274eab6b5b44",
       "description": "Install a Git hook to check staged content for conflict markers, debug tags and quality-bar loosening.",
       "files": [
         {
-          "bytes": 2269,
+          "bytes": 2189,
           "executable": false,
           "role": "content",
-          "sha256": "99cb9b498358136e3d14d97d1b524ad7a7c783e7d928dc2e4b5146a5eb92cffa",
+          "sha256": "ec49f53e9f3403c2214f19a4273d76d37d29260e365dccaf7d7b2aeadf2a54cd",
           "sourceId": "extensions",
           "sourcePath": "skills/install-commit-gate/SKILL.md"
         },
@@ -1847,7 +1939,7 @@
       "id": "extensions.skill.install-commit-gate",
       "kind": "skill",
       "name": "install-commit-gate",
-      "scanKey": "git-sha1:a7399efe3bd875c2361b868a53a54f505e7da024",
+      "scanKey": "git-sha1:3c278b66c2916076687bbaa5792697d1a5862266",
       "userOnly": true
     },
     {
@@ -2017,15 +2109,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "2e11cf93e12f085a662710d216a94e9212952ccbd95e6ee407ac34e5fd024537",
-      "contentSha256": "54bee17dd5881d5b892291eb1d74cab764277a49c879992a49efdf37f009e1b2",
-      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+      "behaviourSha256": "67a6d4fee6abd6b80cde0b45b00079503e93f216d49bc9fae8867332056b4d8e",
+      "contentSha256": "a1d026cbe1c157d71180f53cb2f949baf725e091142d948b98b07fd9f33e44cd",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
       "files": [
         {
-          "bytes": 16816,
+          "bytes": 16935,
           "executable": false,
           "role": "content",
-          "sha256": "a7af202d1082727dd5d4e8c0ffd09a8827354bd799e8875a0e4cf9415732cdf0",
+          "sha256": "daa7c1e6f3aab509277d665a313519e8f420ce81a40eb002634ea73d480834f0",
           "sourceId": "extensions",
           "sourcePath": "skills/performance-optimization/SKILL.md"
         },
@@ -2039,10 +2131,10 @@
           "sourcePath": "skills/performance-optimization/agents/openai.yaml"
         },
         {
-          "bytes": 9694,
+          "bytes": 10240,
           "executable": false,
           "role": "content",
-          "sha256": "2960077018e29187de159ba026ce4e7e74fd18d52fdef7046f352fc184f78b80",
+          "sha256": "49574da9a3bdc55b15779a124cb4bfbc9e61116f5253329b676c88fdaa443550",
           "sourceId": "extensions",
           "sourcePath": "skills/performance-optimization/references/optimization-patterns.md"
         },
@@ -2058,7 +2150,7 @@
       "id": "extensions.skill.performance-optimization",
       "kind": "skill",
       "name": "performance-optimization",
-      "scanKey": "git-sha1:48db329b74d2cafb1a0354015770126fc1e9c870",
+      "scanKey": "git-sha1:74695f60c812d935ae72254864d2522295bb3adf",
       "userOnly": true
     },
     {
@@ -2093,15 +2185,15 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "9d54233d37dfaa89eb0f3b08ea00338076e3c3dd72c4e8198f051abccc41e55f",
-      "contentSha256": "066aed9be0c61f997d054ca13a53b975d3b9cfcd68081b075cbf892d0f65894c",
+      "behaviourSha256": "023e71174d723a6abacfa51b14bb2da9a0c0e9912b57253444ad844da2b5dd11",
+      "contentSha256": "0ff81ca274ea45683439cb83c95d0a746c82f0598cd54b6b43b9f8dffef4d2fc",
       "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
       "files": [
         {
-          "bytes": 2077,
+          "bytes": 1921,
           "executable": false,
           "role": "content",
-          "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+          "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
           "sourceId": "matt",
           "sourcePath": "skills/productivity/grilling/SKILL.md"
         },
@@ -2118,20 +2210,20 @@
       "id": "extensions.skill.productivity.grilling",
       "kind": "skill",
       "name": "grilling",
-      "scanKey": "git-sha1:f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "scanKey": "git-sha1:0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "bdc7d8704693b24fd6409b56eaa67d51868a6187f43803d1601b089a95a446fd",
-      "contentSha256": "1caaa20b22683d6de074c9225ad08f834f2b6c5795dbedc84e0fb106e1dc709b",
+      "behaviourSha256": "cdba6e57d1d80821a86486a17bf9dc671cdeb7d65155d8d7eb01ef3b4be999af",
+      "contentSha256": "a49cadae7af4ce689fd27c55fa050a3d1c3814a8d660a028b30c357675820d15",
       "description": "Compact the current conversation into a handoff document for another agent to pick up.",
       "files": [
         {
-          "bytes": 940,
+          "bytes": 1136,
           "executable": false,
           "role": "content",
-          "sha256": "4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
+          "sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
           "sourceId": "matt",
           "sourcePath": "skills/productivity/handoff/SKILL.md"
         },
@@ -2148,28 +2240,20 @@
       "id": "extensions.skill.productivity.handoff",
       "kind": "skill",
       "name": "handoff",
-      "scanKey": "git-sha1:ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "scanKey": "git-sha1:44fecd2acde867438e5373f50921487af6313a83",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "43452267f5098b25d423541627f313f7370d8f1cbff12a9e58769e4bdb320e60",
-      "contentSha256": "6a400ae71d42ba2b8c7ac2c29f0ddcaa1a276da92893c0405bb8775773f4394b",
+      "behaviourSha256": "7a9506f9d2b78091a90eb309b808481e0539ea13f068d5b9004aae9c87813d63",
+      "contentSha256": "0ea03faff1cbda8ac826e9e8b3babd5b45c7cc780beb996f2d3eb75ee1ae3a96",
       "description": "Teach the user a new skill or concept, within this workspace.",
       "files": [
         {
-          "bytes": 2122,
+          "bytes": 2653,
           "executable": false,
           "role": "content",
-          "sha256": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
-          "sourceId": "matt",
-          "sourcePath": "skills/productivity/teach/GLOSSARY-FORMAT.md"
-        },
-        {
-          "bytes": 2747,
-          "executable": false,
-          "role": "content",
-          "sha256": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+          "sha256": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
           "sourceId": "matt",
           "sourcePath": "skills/productivity/teach/LEARNING-RECORD-FORMAT.md"
         },
@@ -2190,10 +2274,10 @@
           "sourcePath": "skills/productivity/teach/RESOURCES-FORMAT.md"
         },
         {
-          "bytes": 9733,
+          "bytes": 9779,
           "executable": false,
           "role": "content",
-          "sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
+          "sha256": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add",
           "sourceId": "matt",
           "sourcePath": "skills/productivity/teach/SKILL.md"
         },
@@ -2210,7 +2294,7 @@
       "id": "extensions.skill.productivity.teach",
       "kind": "skill",
       "name": "teach",
-      "scanKey": "git-sha1:3fd617b610e59acbb99644de1ef37e394ff53cd1",
+      "scanKey": "git-sha1:7ae07617979cbb2ad1a90bc4668c2f4f60538e30",
       "userOnly": true
     },
     {
@@ -2313,8 +2397,8 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "5764164f7c89aac324c3b5646ab982bb843006975bc18660566100f76618ba4a",
-      "contentSha256": "4c72d150c24e4239831d2772c799b97750fa4570f4d600d81e162b2118c0af67",
+      "behaviourSha256": "e848af8a795f3dc3db1c8389dd48f9270cf4fdb6dc1677bc0ddbe984c37645a8",
+      "contentSha256": "d8bea46b680a576d126da0568382f585f1d98a181eb040fd9648194ba403448e",
       "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
       "files": [
         {
@@ -2335,18 +2419,18 @@
           "sourcePath": "skills/security-and-hardening/agents/openai.yaml"
         },
         {
-          "bytes": 14097,
+          "bytes": 15471,
           "executable": false,
           "role": "content",
-          "sha256": "873ee9a5a7471c09e828923975acb5f2acde3ccabbe53f6d68380e3f8c7508a5",
+          "sha256": "85cb48a714e73c6a27cf7f75c807cb9af95dc124bc8926e257f68175f529eaba",
           "sourceId": "extensions",
           "sourcePath": "skills/security-and-hardening/references/hardening-patterns.md"
         },
         {
-          "bytes": 14993,
+          "bytes": 15224,
           "executable": false,
           "role": "content",
-          "sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
           "sourceId": "extensions",
           "sourcePath": "skills/security-and-hardening/references/shared/security-checklist.md"
         }
@@ -2354,51 +2438,21 @@
       "id": "extensions.skill.security-and-hardening",
       "kind": "skill",
       "name": "security-and-hardening",
-      "scanKey": "git-sha1:51f06b2ec4ca7a12c6144a88fc7fa185b00a152d",
+      "scanKey": "git-sha1:a4e3b83e750deacd1fa6a15853e1f828cebcc6c1",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "85cfe867f5c9d6430b7c28c9af0a10c01f29cd2b54a26773575df396c08e5b25",
-      "contentSha256": "a104c0d46968ba85aab4fd24d42bf9eab0ed65fe72ed7a9d672ef9132029db74",
-      "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
-      "files": [
-        {
-          "bytes": 2289,
-          "executable": false,
-          "role": "content",
-          "sha256": "c51651bf0382267d5ff9a0095045907f16c309d0f0a2338e6e99f12ed0538a26",
-          "sourceId": "extensions",
-          "sourcePath": "skills/setup-pre-commit/SKILL.md"
-        },
-        {
-          "bytes": 43,
-          "cli": "codex",
-          "executable": false,
-          "role": "content",
-          "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
-          "sourceId": "extensions",
-          "sourcePath": "skills/setup-pre-commit/agents/openai.yaml"
-        }
-      ],
-      "id": "extensions.skill.setup-pre-commit",
-      "kind": "skill",
-      "name": "setup-pre-commit",
-      "scanKey": "git-sha1:bda12eed91c23f40a242b60f4dcb4f478a650c7e",
-      "userOnly": true
-    },
-    {
-      "arguments": false,
-      "behaviourSha256": "cc3c8de8f289ce121ccf5fc591e9527610b8888788bf565510cb800b84b2f229",
+      "behaviourSha256": "4fb52c1cb7c1e2360b2b07362f257c573e13b2679e7716aa96e69bdf023011d6",
       "bundle": "extensions.references",
-      "contentSha256": "5e8e0fa845dc3adbc511fffd123afe47b6992cb00f8943f44b6374c11ba97182",
+      "contentSha256": "13064d99b3eadd3c25b16034277fc50c092e7672b4dfb4757439632da8e10d09",
       "description": "Run the pre-launch checklist via parallel fan-out to specialist personas, then synthesize a go/no-go decision",
       "files": [
         {
-          "bytes": 4618,
+          "bytes": 5036,
           "executable": false,
           "role": "content",
-          "sha256": "5974cfe02792603cdd050e5603d9e52372c73c4bbf254ee5a0fcc89e4e606604",
+          "sha256": "64cde5230d98cd1273a9d4b4273108aa3c820cee118caef25e43a7cae032603e",
           "sourceId": "extensions",
           "sourcePath": "commands/ship.md"
         }
@@ -2412,20 +2466,20 @@
           "sourcePath": "commands/ship.md"
         }
       ],
-      "scanKey": "git-sha1:9733365410a9152a16d407de974fb8e82546b551",
+      "scanKey": "git-sha1:8ac9738387eb9e0ee880f6fdcf954d6f28c3c10d",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "ebdbb790d547f94778f5acf10edce280c48cae6c586091fd50e63c8847ac2d05",
-      "contentSha256": "6d34da503862a261b5eac677e3ea6b85162351ffba88b16b0a82f926566df655",
+      "behaviourSha256": "2902656f645348474096b79fe80c47c3f1c8c2afd4e129010e7a4d007247fac5",
+      "contentSha256": "4b59aa34670602a902a530a3c98597584cc8bf070a70602344a02bc754f665a2",
       "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
       "files": [
         {
-          "bytes": 11544,
+          "bytes": 11767,
           "executable": false,
           "role": "content",
-          "sha256": "1d16f1baf1a43401f65c8b97525770478d347fd66f4504e043b90d966eebfb1f",
+          "sha256": "4a2ac9c49ad3cf726c9d2536f6b82be56e77c1043434bc0a267192e04a2dd6ff",
           "sourceId": "extensions",
           "sourcePath": "skills/shipping-and-launch/SKILL.md"
         },
@@ -2454,10 +2508,10 @@
           "sourcePath": "skills/shipping-and-launch/references/shared/performance-checklist.md"
         },
         {
-          "bytes": 14993,
+          "bytes": 15224,
           "executable": false,
           "role": "content",
-          "sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+          "sha256": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
           "sourceId": "extensions",
           "sourcePath": "skills/shipping-and-launch/references/shared/security-checklist.md"
         }
@@ -2465,20 +2519,20 @@
       "id": "extensions.skill.shipping-and-launch",
       "kind": "skill",
       "name": "shipping-and-launch",
-      "scanKey": "git-sha1:42334dc997200fd8ef9dca687ed3aca3b2b6ad51",
+      "scanKey": "git-sha1:a7fcf63fc5bd51a10dd53aef470a3901b043c175",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "4b2f2806c7f2227d656cb34667e5deb2bf050c34e1f42eda6ba21178c29ec152",
-      "contentSha256": "69ee56bb3e716bf4697fc6ff7418fa53671ca522ddb88d2fe072a8a82fcfba51",
+      "behaviourSha256": "2c19552b01cc064b38c9ec101e04528c86282192a6c979a56c8b25c2b9ff4e67",
+      "contentSha256": "3d7d8ca893d71a184045852162fdb5f50b45f95947c878ba691947b95a1bfdb5",
       "description": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness matters.",
       "files": [
         {
-          "bytes": 10135,
+          "bytes": 10344,
           "executable": false,
           "role": "content",
-          "sha256": "cda11a321e5752aef49d058b6e83ef29c196219db18b3c7e55e02f6bedaa7d7f",
+          "sha256": "a5f26ab2762770d7715471f6df7e43cd6ecdb0c9fc87cdb31c2f0ee22c8117a7",
           "sourceId": "extensions",
           "sourcePath": "skills/source-driven-development/SKILL.md"
         },
@@ -2495,20 +2549,20 @@
       "id": "extensions.skill.source-driven-development",
       "kind": "skill",
       "name": "source-driven-development",
-      "scanKey": "git-sha1:99a03b47577a85461493f83f5cf95d3b300073ff",
+      "scanKey": "git-sha1:3e5b2f2097b4a4676177911851752471ffcca100",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "e87baf6b5673ba9a10f48c90059e4f4a63622b4fffcc34e9b4119947cfcca552",
-      "contentSha256": "2a2e91e1280bc7636e384d16e52443c9a2455eb2ed3b2c0d851310ca96d724f6",
+      "behaviourSha256": "10be14b30ac946d679b6be99afdeecbe5fd8804fa5f7aef64cf7dc9dc643544d",
+      "contentSha256": "5e7b37b6e79f80693d4ce4e4d84a8be7d977b7925f44d5537581e9c25f973f00",
       "description": "Run a web performance audit via the web-performance-auditor persona",
       "files": [
         {
-          "bytes": 2005,
+          "bytes": 1754,
           "executable": false,
           "role": "content",
-          "sha256": "59bcea23bc9e2956cb0d4b314064b7091e11fad48dfdc48cb4e56545fd6f24db",
+          "sha256": "a7523849c1cc744d5024e985e8a534a3dab2352cd5d3c6cf7fa904c0cbd85cee",
           "sourceId": "extensions",
           "sourcePath": "commands/webperf.md"
         }
@@ -2516,14 +2570,14 @@
       "id": "extensions.skill.webperf",
       "kind": "skill",
       "name": "webperf",
-      "scanKey": "git-sha1:d74132b937fdbc17699fd746fb371080b5df91ab",
+      "scanKey": "git-sha1:6034a837aa2b0249f7472c0169b974ec79b372ef",
       "userOnly": true
     }
   ],
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+      "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
       "id": "extensions",
       "kind": "git",
       "notices": [
@@ -2534,7 +2588,7 @@
         },
         {
           "covers": "/",
-          "sha256": "226f3976e82f05ecca650a0dc7e315ba46e5a370429631d93a3defcab697c571",
+          "sha256": "3e5cced0e77f43094a504c12272853cfc2aa21dc575584d44b9ff529f233f62d",
           "sourcePath": "NOTICE.md"
         },
         {
@@ -2551,7 +2605,7 @@
       "repository": "https://github.com/samartomar/aih-extensions"
     },
     {
-      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "id": "matt",
       "kind": "git",
       "notices": [
