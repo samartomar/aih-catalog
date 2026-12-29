@@ -1409,7 +1409,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 ## Sources and refresh
 
-- Catalog data revision [`cb3053adac93`](https://github.com/samartomar/aih-catalog/tree/cb3053adac93e6bd7a92e88cbeef9bd34ab05e56/data).
+- Catalog data revision [`f45bb87d2af6`](https://github.com/samartomar/aih-catalog/tree/f45bb87d2af644a3043ac19fd87963ede5e17661/data).
 - [Nov 4, 2026][release-1] (`scan-catalog-results-20261104-e935f39b9f3148a5`). Index SHA-256 `8f26f56299fdcb8ab449f5f045a81e8d445a5bc7cb4a1e5ac7fc1ee23192eb27`.
 - [Nov 25, 2026][release-2] (`scan-catalog-results-20261125-static-r2-4c41927d737cbb61`). Index SHA-256 `3dbccb92bfc9a8d66c4d5162cb612750cf784da5690cc49ff6b2dc2865b3787f`.
 - [Nov 26, 2026][release-3] (`scan-catalog-results-20261126-ai-r1-d49d470d4176a239`). Index SHA-256 `5bb4c3f2370101db3f825942ee6f1aa8c8bd78d83db64e783867fb8780c0bb93`.
@@ -1434,7 +1434,7 @@ node tools/catalog-scan-coverage.mjs --write
 To reproduce this snapshot, run the same generator with the exact revision and release tags. It prints the Markdown to standard output. Add `--csv` to print the lookup instead.
 
 ```sh
-node tools/catalog-scan-coverage.mjs --catalog cb3053adac93e6bd7a92e88cbeef9bd34ab05e56 \
+node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede5e17661 \
   --release scan-catalog-results-20261104-e935f39b9f3148a5 \
   --release scan-catalog-results-20261125-static-r2-4c41927d737cbb61 \
   --release scan-catalog-results-20261126-ai-r1-d49d470d4176a239 \
