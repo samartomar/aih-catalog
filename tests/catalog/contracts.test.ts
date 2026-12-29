@@ -53,7 +53,7 @@ it("carries Chrome guidance as two pinned skills with an opt-in items recipe", (
   const { sources, items } = json(path);
   expect(sources[0]).toMatchObject({
     repository: "https://github.com/GoogleChrome/modern-web-guidance",
-    commit: "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+    commit: "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
     notices: [{ sourcePath: "LICENSE" }],
   });
   const identities = {
@@ -63,8 +63,8 @@ it("carries Chrome guidance as two pinned skills with an opt-in items recipe", (
       reference: "references/extensions/permissions.md",
     },
     "modern-web-guidance": {
-      key: "git-sha1:94cd548883b7cd735ee0d2bdd723c68a212a0933",
-      files: 212,
+      key: "git-sha1:2b24eced9111ad682a74731e01e22ea9f4d939d7",
+      files: 218,
       reference: "guides/css/css-layout.md",
     },
   };

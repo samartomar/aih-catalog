@@ -40,21 +40,26 @@ const check = process.argv.includes("--check");
 
 /** The exact upstream pins. Extensions and Matt's skills are the pins aih-extensions declares. */
 const PINS = {
+  // Held at 4adeee67 on 2026-12-28: b5aa19e1 groups two handlers (gateguard-fact-force and
+  // block-destructive-ops) under PreToolUse[1], outside Catalog's one-handler hook contract.
   ecc: {
     repository: "https://github.com/affaan-m/ECC",
     commit: "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
   },
+  // Held at 22f0b463 on 2026-12-28: 522986da adds a blocking reference from
+  // writing-skills/references/discovery.md to unshipped tests/skill-size/test-skill-size.sh.
   superpowers: {
     repository: "https://github.com/obra/superpowers",
     commit: "22f0b463e7a5e579904dd6211a520321035526f7",
   },
   extensions: {
     repository: "https://github.com/samartomar/aih-extensions",
-    commit: "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    commit: "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
   },
+  // matt is the sha declared in aih-extensions' vendor.lock.json at PINS.extensions (checked 2026-12-28).
   matt: {
     repository: "https://github.com/mattpocock/skills",
-    commit: "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    commit: "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
   },
 };
 
@@ -525,13 +530,6 @@ async function extensions(work) {
     "licenses/",
   ]);
   const mattFound = discover(matt.files, "extensions", "matt", ["skills/", "LICENSE"]);
-  // aih-extensions vendors Matt's setup-pre-commit skill itself; its copy is the item.
-  const mattDropped = new Map([
-    [
-      "extensions.skill.misc.setup-pre-commit",
-      "aih-extensions vendors this skill; its copy is extensions.skill.setup-pre-commit",
-    ],
-  ]);
   const hooksFile = ownPaths.get("hooks/hooks.json");
   const hookCut = (pointer) =>
     discoveredFile("extensions", hooksFile, { cut: { pointer, as: "hook" } });
@@ -555,11 +553,7 @@ async function extensions(work) {
         : file,
     ),
   });
-  const proposed = [
-    ...found.items,
-    ...mattFound.items.filter((item) => !mattDropped.has(item.id)),
-    ...hookItems,
-  ].map(codexFile);
+  const proposed = [...found.items, ...mattFound.items, ...hookItems].map(codexFile);
   const sources = [{ id: "matt", source: { kind: "git", ...PINS.matt }, files: matt.files }];
   const options = {
     framework: { id: "extensions", name: "AIH Extensions", category: "workflow-framework" },
@@ -589,7 +583,6 @@ async function extensions(work) {
     built,
     found,
     mattFound,
-    mattDropped,
     files: own.files,
     extraFiles: matt.files.map((file) => ({ ...file, sourceId: "matt" })),
   };
@@ -663,12 +656,18 @@ function dispositions(results, items) {
       };
     else if (
       !ids.has(entry.id) &&
-      ["ecc.mcp.squish", "ecc.skill.claude-devfleet", "ecc.skill.motion-ui"].includes(entry.id)
+      [
+        "ecc.mcp.squish",
+        "ecc.skill.claude-devfleet",
+        "ecc.skill.motion-ui",
+        // aih-extensions removed skills/setup-pre-commit/ by verified head 33901a29 (2026-12-28).
+        "extensions.skill.setup-pre-commit",
+      ].includes(entry.id)
     )
       result = dropped(
         entry,
         "removed-upstream",
-        "the selected ECC revision no longer declares this item",
+        "the selected upstream revision no longer declares this item",
       );
     else if (entry.id === "ecc.rule.README")
       result = dropped(entry, "not-an-item", results.ecc.dropped.get(entry.id));
@@ -710,7 +709,15 @@ function dispositions(results, items) {
     } else if (family === "extensions" && kind === "matt") {
       const source = entry.paths.find((sourcePath) => sourcePath.endsWith("/SKILL.md"));
       const category = source?.split("/")[1];
-      result = mapped(entry, `extensions.skill.${category}.${path}`);
+      const target = `extensions.skill.${category}.${path}`;
+      // mattpocock/skills replaced chief-of-staff with the distinct skill ea by a4351dd7 (checked 2026-12-28).
+      result = ids.has(target)
+        ? mapped(entry, target)
+        : dropped(
+            entry,
+            "removed-upstream",
+            "the selected mattpocock/skills revision no longer declares this item",
+          );
     } else if (family === "project-basics") {
       const map = {
         "project-basics.router": "project-basics.document.rule-router",

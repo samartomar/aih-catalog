@@ -940,17 +940,69 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "b1e2087e982f31464eda6f03f406ad73338d20f3e1591528daf95c3a781754b2",
-      "contentSha256": "c429574281feea9857a6a28eb6b77cd6f5c953b830dc42ae546180679675910a",
+      "behaviourSha256": "cfb08a2e42ad57a5abff643ce45b2720a0dcca9d7ab877359383da1c682c2311",
+      "contentSha256": "ddeb49b851539005e1f78a44957a8f342a02e4200a67b8966c002b55e561a71a",
+      "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+      "editions": {
+        "claude-code": {
+          "files": [
+            {
+              "bytes": 4520,
+              "executable": false,
+              "role": "content",
+              "sha256": "f79c8f7f4ae592261bb6507b78ea424762765931c5eee9ac4d17cfb6b6d11658",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/no-prose/SKILL.md"
+            }
+          ],
+          "scanKey": "git-sha1:331a0fdb7952729803f2a276290b1a7bd8e1a7fa"
+        }
+      },
+      "files": [
+        {
+          "bytes": 4332,
+          "executable": false,
+          "role": "content",
+          "sha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+          "sourceId": "pstack",
+          "sourcePath": "skills/no-prose/SKILL.md"
+        }
+      ],
+      "id": "pstack.skill.no-prose",
+      "kind": "skill",
+      "name": "no-prose",
+      "pathReferences": [
+        {
+          "path": "skills/poteto-mode/playbooks/eval.md",
+          "sourcePath": "skills/no-prose/SKILL.md"
+        },
+        {
+          "cli": "claude-code",
+          "path": "docs/harness/claude-code.md",
+          "sourcePath": "skills/no-prose/SKILL.md"
+        },
+        {
+          "cli": "claude-code",
+          "path": "skills/poteto-mode/playbooks/eval.md",
+          "sourcePath": "skills/no-prose/SKILL.md"
+        }
+      ],
+      "scanKey": "git-sha1:221bc2aea0566c0fdea2d75e7c393d502c81f223",
+      "userOnly": true
+    },
+    {
+      "arguments": false,
+      "behaviourSha256": "29761b229ca855b80a35b8988ffa78feb8c1c3d720c79cb399de871c82787162",
+      "contentSha256": "88f14a07c700099aab18efbc277cf513ec39aec102dbc9d10e0127c1c2d6ee08",
       "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
       "editions": {
         "claude-code": {
           "files": [
             {
-              "bytes": 15836,
+              "bytes": 16148,
               "executable": false,
               "role": "content",
-              "sha256": "9e6f0aea2041c95dd354eec4ee9acbc8b8217504f8c43438ad46024dca0b625f",
+              "sha256": "91a5d20b0ef6574dac2d4c7217542be02489c960afdac217f0fa566d296986d8",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/poteto-help/SKILL.md"
             },
@@ -963,23 +1015,23 @@
               "sourcePath": "skills/poteto-help/references/prompting.md"
             },
             {
-              "bytes": 3661,
+              "bytes": 3860,
               "executable": false,
               "role": "content",
-              "sha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+              "sha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/poteto-help/references/recipes.md"
             }
           ],
-          "scanKey": "git-sha1:12de64791b2e18368982e7becfe350a1c2b09e23"
+          "scanKey": "git-sha1:17b3c11f1f1727a8abfd17a8adbafccdf5d2ee90"
         }
       },
       "files": [
         {
-          "bytes": 15648,
+          "bytes": 15960,
           "executable": false,
           "role": "content",
-          "sha256": "ea4b36ba83fa7027b9637ad7d926d9a62b4b630a4525304245ae66e1d44c8713",
+          "sha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
           "sourceId": "pstack",
           "sourcePath": "skills/poteto-help/SKILL.md"
         },
@@ -992,10 +1044,10 @@
           "sourcePath": "skills/poteto-help/references/prompting.md"
         },
         {
-          "bytes": 3661,
+          "bytes": 3860,
           "executable": false,
           "role": "content",
-          "sha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+          "sha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
           "sourceId": "pstack",
           "sourcePath": "skills/poteto-help/references/recipes.md"
         }
@@ -1117,6 +1169,10 @@
           "sourcePath": "skills/poteto-help/SKILL.md"
         },
         {
+          "path": "skills/no-prose/SKILL.md",
+          "sourcePath": "skills/poteto-help/SKILL.md"
+        },
+        {
           "path": "skills/poteto-mode/SKILL.md",
           "sourcePath": "skills/poteto-help/SKILL.md"
         },
@@ -1322,6 +1378,11 @@
         },
         {
           "cli": "claude-code",
+          "path": "skills/no-prose/SKILL.md",
+          "sourcePath": "skills/poteto-help/SKILL.md"
+        },
+        {
+          "cli": "claude-code",
           "path": "skills/poteto-mode/SKILL.md",
           "sourcePath": "skills/poteto-help/SKILL.md"
         },
@@ -1407,13 +1468,13 @@
           "sourcePath": "skills/poteto-help/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:0383e936c0fbd08d14c27f2cf5a1becd6f60df3f",
+      "scanKey": "git-sha1:6eff305c109287c22d9f39fb553961578391b003",
       "userOnly": true
     },
     {
       "arguments": false,
-      "behaviourSha256": "89f957b015c5a5d39c77fc5617793863776eeda1d8d12e44ccbd727442dc9108",
-      "contentSha256": "9012ce1d711ad6c217f921de1ee37004b5a6267ddc630c5972dc87c490142204",
+      "behaviourSha256": "e3a08978937e52bac2185c115f503ec8d34584967162b2315c3d9c086b4da7f1",
+      "contentSha256": "556c522b24b0e7756c68c4ff331a0dddf194a9d732bf6e323880b69b2652a759",
       "description": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.",
       "editions": {
         "claude-code": {
@@ -1475,10 +1536,10 @@
               "sourcePath": "skills/poteto-mode/playbooks/bug-fix.md"
             },
             {
-              "bytes": 2695,
+              "bytes": 4185,
               "executable": false,
               "role": "content",
-              "sha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
+              "sha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/poteto-mode/playbooks/eval.md"
             },
@@ -1747,7 +1808,7 @@
               "sourcePath": "skills/poteto-mode/worker.md"
             }
           ],
-          "scanKey": "git-sha1:0a9b15956452bc4c5c1a687a125bdc5b2a7fc23a"
+          "scanKey": "git-sha1:74f0b4f6b837f3724196ef0eb8e3342ee54f6112"
         }
       },
       "files": [
@@ -1808,10 +1869,10 @@
           "sourcePath": "skills/poteto-mode/playbooks/bug-fix.md"
         },
         {
-          "bytes": 2695,
+          "bytes": 4185,
           "executable": false,
           "role": "content",
-          "sha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
+          "sha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
           "sourceId": "pstack",
           "sourcePath": "skills/poteto-mode/playbooks/eval.md"
         },
@@ -2090,7 +2151,7 @@
           "sourcePath": "skills/poteto-mode/SKILL.md"
         }
       ],
-      "scanKey": "git-sha1:959f29ba207dac9e9f733499a9cd88a9aa4dbae1",
+      "scanKey": "git-sha1:810981124b3a2f296ec4de56e4cae1d3dc92116a",
       "userOnly": true
     },
     {
@@ -3253,25 +3314,25 @@
     },
     {
       "arguments": false,
-      "behaviourSha256": "0eb9cdc0b815381800a31d15461fa93335098fdae05824004ac798b686a89eed",
-      "contentSha256": "cfeabbd5cd17eee26cb768c45fbf9b99c13fde2c81c235369756445564a9ca4c",
-      "description": "Check a TLA+ model of a system that moves between states, such as a product flow, a protocol, or a service, and draw it as a Mermaid statechart. The report gives the shortest path to each state that breaks a rule. Use for /statechart, or to show a bug as a path through states.",
+      "behaviourSha256": "4f2b8f4edb4ce6abbba303f261a177138a147becd28287cce56db86276fea886",
+      "contentSha256": "a3fbc2a75b3ac80722f58299d8eab3d4e9eeba38c07cc36ad26a70433243c1b1",
+      "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
       "editions": {
         "claude-code": {
           "files": [
             {
-              "bytes": 9311,
+              "bytes": 13297,
               "executable": false,
               "role": "content",
-              "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+              "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/statechart/SKILL.md"
             },
             {
-              "bytes": 3716,
+              "bytes": 8525,
               "executable": false,
               "role": "content",
-              "sha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+              "sha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/statechart/references/render.md"
             },
@@ -3404,6 +3465,182 @@
               "sourcePath": "skills/statechart/scripts/kill.ts"
             },
             {
+              "bytes": 58389,
+              "executable": false,
+              "role": "content",
+              "sha256": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/Extract.lean"
+            },
+            {
+              "bytes": 9134,
+              "executable": false,
+              "role": "content",
+              "sha256": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/backends/lemma-chart.ts"
+            },
+            {
+              "bytes": 6277,
+              "executable": false,
+              "role": "content",
+              "sha256": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/backends/mermaid.ts"
+            },
+            {
+              "bytes": 17670,
+              "executable": false,
+              "role": "content",
+              "sha256": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/backends/proof-chart.ts"
+            },
+            {
+              "bytes": 8016,
+              "executable": false,
+              "role": "content",
+              "sha256": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/backends/report.ts"
+            },
+            {
+              "bytes": 8850,
+              "executable": false,
+              "role": "content",
+              "sha256": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/frontends/facts.ts"
+            },
+            {
+              "bytes": 7340,
+              "executable": false,
+              "role": "content",
+              "sha256": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/frontends/view.ts"
+            },
+            {
+              "bytes": 13983,
+              "executable": false,
+              "role": "content",
+              "sha256": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/ir.ts"
+            },
+            {
+              "bytes": 4921,
+              "executable": false,
+              "role": "content",
+              "sha256": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/attribute.ts"
+            },
+            {
+              "bytes": 853,
+              "executable": false,
+              "role": "content",
+              "sha256": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/blocks.ts"
+            },
+            {
+              "bytes": 5038,
+              "executable": false,
+              "role": "content",
+              "sha256": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/budget.ts"
+            },
+            {
+              "bytes": 2973,
+              "executable": false,
+              "role": "content",
+              "sha256": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/check.ts"
+            },
+            {
+              "bytes": 5008,
+              "executable": false,
+              "role": "content",
+              "sha256": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/contract.ts"
+            },
+            {
+              "bytes": 7403,
+              "executable": false,
+              "role": "content",
+              "sha256": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/fold.ts"
+            },
+            {
+              "bytes": 3268,
+              "executable": false,
+              "role": "content",
+              "sha256": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/inline.ts"
+            },
+            {
+              "bytes": 14159,
+              "executable": false,
+              "role": "content",
+              "sha256": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/mark.ts"
+            },
+            {
+              "bytes": 1994,
+              "executable": false,
+              "role": "content",
+              "sha256": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/reduce.ts"
+            },
+            {
+              "bytes": 3029,
+              "executable": false,
+              "role": "content",
+              "sha256": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/trust.ts"
+            },
+            {
+              "bytes": 4898,
+              "executable": false,
+              "role": "content",
+              "sha256": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/passes/view-lemmas.ts"
+            },
+            {
+              "bytes": 4949,
+              "executable": false,
+              "role": "content",
+              "sha256": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/pipeline.ts"
+            },
+            {
+              "bytes": 12867,
+              "executable": false,
+              "role": "content",
+              "sha256": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/run.ts"
+            },
+            {
+              "bytes": 2740,
+              "executable": false,
+              "role": "content",
+              "sha256": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/lean/toolchain.ts"
+            },
+            {
               "bytes": 233,
               "executable": false,
               "role": "content",
@@ -3500,10 +3737,10 @@
               "sourcePath": "skills/statechart/scripts/statechart"
             },
             {
-              "bytes": 6337,
+              "bytes": 8635,
               "executable": false,
               "role": "content",
-              "sha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+              "sha256": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/statechart/scripts/statechart.ts"
             },
@@ -6476,6 +6713,534 @@
               "sourcePath": "skills/statechart/scripts/test/labels.ts"
             },
             {
+              "bytes": 13552,
+              "executable": false,
+              "role": "content",
+              "sha256": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-attribute.test.ts"
+            },
+            {
+              "bytes": 14736,
+              "executable": false,
+              "role": "content",
+              "sha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-cli.test.ts"
+            },
+            {
+              "bytes": 232,
+              "executable": false,
+              "role": "content",
+              "sha256": "f75965305bf0eae6b2cf25bce77a2cf56a8b2f795a867f051bcdb189ccdb5703",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit"
+            },
+            {
+              "bytes": 9913,
+              "executable": false,
+              "role": "content",
+              "sha256": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json"
+            },
+            {
+              "bytes": 223,
+              "executable": false,
+              "role": "content",
+              "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd"
+            },
+            {
+              "bytes": 492,
+              "executable": false,
+              "role": "content",
+              "sha256": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd"
+            },
+            {
+              "bytes": 800,
+              "executable": false,
+              "role": "content",
+              "sha256": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md"
+            },
+            {
+              "bytes": 572,
+              "executable": false,
+              "role": "content",
+              "sha256": "53aae0d03209c54a3d221cb237061f10a0471db462c08714cad9b24039925086",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit"
+            },
+            {
+              "bytes": 18952,
+              "executable": false,
+              "role": "content",
+              "sha256": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json"
+            },
+            {
+              "bytes": 533,
+              "executable": false,
+              "role": "content",
+              "sha256": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd"
+            },
+            {
+              "bytes": 742,
+              "executable": false,
+              "role": "content",
+              "sha256": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd"
+            },
+            {
+              "bytes": 2180,
+              "executable": false,
+              "role": "content",
+              "sha256": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/report.md"
+            },
+            {
+              "bytes": 172,
+              "executable": false,
+              "role": "content",
+              "sha256": "dadaea4efce31360a86c6b286bbb93056699441441849549ff9d58c1aeb8858b",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit"
+            },
+            {
+              "bytes": 2553,
+              "executable": false,
+              "role": "content",
+              "sha256": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json"
+            },
+            {
+              "bytes": 686,
+              "executable": false,
+              "role": "content",
+              "sha256": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd"
+            },
+            {
+              "bytes": 454,
+              "executable": false,
+              "role": "content",
+              "sha256": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd"
+            },
+            {
+              "bytes": 665,
+              "executable": false,
+              "role": "content",
+              "sha256": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md"
+            },
+            {
+              "bytes": 144,
+              "executable": false,
+              "role": "content",
+              "sha256": "269f41e897aead427f85a963b51d745c660ac2a9820233d60fd2151f563a4919",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit"
+            },
+            {
+              "bytes": 9796,
+              "executable": false,
+              "role": "content",
+              "sha256": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json"
+            },
+            {
+              "bytes": 223,
+              "executable": false,
+              "role": "content",
+              "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd"
+            },
+            {
+              "bytes": 444,
+              "executable": false,
+              "role": "content",
+              "sha256": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd"
+            },
+            {
+              "bytes": 1050,
+              "executable": false,
+              "role": "content",
+              "sha256": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md"
+            },
+            {
+              "bytes": 142,
+              "executable": false,
+              "role": "content",
+              "sha256": "d61491532c67098e4034a3c617c6595d0866a61ddd3a6e358ac61eab2170393c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit"
+            },
+            {
+              "bytes": 4717,
+              "executable": false,
+              "role": "content",
+              "sha256": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json"
+            },
+            {
+              "bytes": 377,
+              "executable": false,
+              "role": "content",
+              "sha256": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd"
+            },
+            {
+              "bytes": 705,
+              "executable": false,
+              "role": "content",
+              "sha256": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd"
+            },
+            {
+              "bytes": 1110,
+              "executable": false,
+              "role": "content",
+              "sha256": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md"
+            },
+            {
+              "bytes": 143,
+              "executable": false,
+              "role": "content",
+              "sha256": "f6ea3ac328fc2878a9a9d5faf06ece1efde91cf4f80104d99df6974002e96c59",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit"
+            },
+            {
+              "bytes": 9901,
+              "executable": false,
+              "role": "content",
+              "sha256": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json"
+            },
+            {
+              "bytes": 223,
+              "executable": false,
+              "role": "content",
+              "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd"
+            },
+            {
+              "bytes": 318,
+              "executable": false,
+              "role": "content",
+              "sha256": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd"
+            },
+            {
+              "bytes": 1008,
+              "executable": false,
+              "role": "content",
+              "sha256": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md"
+            },
+            {
+              "bytes": 475,
+              "executable": false,
+              "role": "content",
+              "sha256": "1af31b0a53e7ac75b8cf363cf27ad18818c1ce4e870bd76a1ee2cfe71f01ee2e",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit"
+            },
+            {
+              "bytes": 11932,
+              "executable": false,
+              "role": "content",
+              "sha256": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json"
+            },
+            {
+              "bytes": 547,
+              "executable": false,
+              "role": "content",
+              "sha256": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd"
+            },
+            {
+              "bytes": 306,
+              "executable": false,
+              "role": "content",
+              "sha256": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd"
+            },
+            {
+              "bytes": 1793,
+              "executable": false,
+              "role": "content",
+              "sha256": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md"
+            },
+            {
+              "bytes": 89,
+              "executable": false,
+              "role": "content",
+              "sha256": "54f4b7144282b9a07cd2d789a07b2d3d73219460a03010c5bfbb4920a599665c",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit"
+            },
+            {
+              "bytes": 2752,
+              "executable": false,
+              "role": "content",
+              "sha256": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json"
+            },
+            {
+              "bytes": 560,
+              "executable": false,
+              "role": "content",
+              "sha256": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd"
+            },
+            {
+              "bytes": 444,
+              "executable": false,
+              "role": "content",
+              "sha256": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd"
+            },
+            {
+              "bytes": 715,
+              "executable": false,
+              "role": "content",
+              "sha256": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md"
+            },
+            {
+              "bytes": 167,
+              "executable": false,
+              "role": "content",
+              "sha256": "755cd2fba4d7c25fba68e83b75273cc84207c11302bb0016b8696adf20163164",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit"
+            },
+            {
+              "bytes": 1362,
+              "executable": false,
+              "role": "content",
+              "sha256": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json"
+            },
+            {
+              "bytes": 378,
+              "executable": false,
+              "role": "content",
+              "sha256": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd"
+            },
+            {
+              "bytes": 476,
+              "executable": false,
+              "role": "content",
+              "sha256": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md"
+            },
+            {
+              "bytes": 249,
+              "executable": false,
+              "role": "content",
+              "sha256": "badd9631cbeb1444946630c24f55b10427714e7c3068a3714001982d3b9ca499",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean"
+            },
+            {
+              "bytes": 2,
+              "executable": false,
+              "role": "content",
+              "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit"
+            },
+            {
+              "bytes": 5188,
+              "executable": false,
+              "role": "content",
+              "sha256": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json"
+            },
+            {
+              "bytes": 617,
+              "executable": false,
+              "role": "content",
+              "sha256": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd"
+            },
+            {
+              "bytes": 667,
+              "executable": false,
+              "role": "content",
+              "sha256": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd"
+            },
+            {
+              "bytes": 975,
+              "executable": false,
+              "role": "content",
+              "sha256": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md"
+            },
+            {
+              "bytes": 10778,
+              "executable": false,
+              "role": "content",
+              "sha256": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-deps.test.ts"
+            },
+            {
+              "bytes": 37000,
+              "executable": false,
+              "role": "content",
+              "sha256": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-live.test.ts"
+            },
+            {
+              "bytes": 6857,
+              "executable": false,
+              "role": "content",
+              "sha256": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-render.test.ts"
+            },
+            {
+              "bytes": 21453,
+              "executable": false,
+              "role": "content",
+              "sha256": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-steps.test.ts"
+            },
+            {
+              "bytes": 16521,
+              "executable": false,
+              "role": "content",
+              "sha256": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443",
+              "sourceId": "pstack-claude",
+              "sourcePath": "skills/statechart/scripts/test/lean-view.test.ts"
+            },
+            {
               "bytes": 8468,
               "executable": false,
               "role": "content",
@@ -6484,10 +7249,10 @@
               "sourcePath": "skills/statechart/scripts/test/messages.test.ts"
             },
             {
-              "bytes": 9720,
+              "bytes": 11733,
               "executable": false,
               "role": "content",
-              "sha256": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
+              "sha256": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/statechart/scripts/test/pipeline.test.ts"
             },
@@ -6532,31 +7297,31 @@
               "sourcePath": "skills/statechart/scripts/tsconfig.json"
             },
             {
-              "bytes": 1095,
+              "bytes": 2061,
               "executable": false,
               "role": "content",
-              "sha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
+              "sha256": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
               "sourceId": "pstack-claude",
               "sourcePath": "skills/statechart/scripts/worker.ts"
             }
           ],
-          "scanKey": "git-sha1:d3d60f78916e8c17a598c39738e45ab419603f06"
+          "scanKey": "git-sha1:19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4"
         }
       },
       "files": [
         {
-          "bytes": 9311,
+          "bytes": 13297,
           "executable": false,
           "role": "content",
-          "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
+          "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
           "sourceId": "pstack",
           "sourcePath": "skills/statechart/SKILL.md"
         },
         {
-          "bytes": 3716,
+          "bytes": 8525,
           "executable": false,
           "role": "content",
-          "sha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+          "sha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
           "sourceId": "pstack",
           "sourcePath": "skills/statechart/references/render.md"
         },
@@ -6689,6 +7454,182 @@
           "sourcePath": "skills/statechart/scripts/kill.ts"
         },
         {
+          "bytes": 58389,
+          "executable": false,
+          "role": "content",
+          "sha256": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/Extract.lean"
+        },
+        {
+          "bytes": 9134,
+          "executable": false,
+          "role": "content",
+          "sha256": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/backends/lemma-chart.ts"
+        },
+        {
+          "bytes": 6277,
+          "executable": false,
+          "role": "content",
+          "sha256": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/backends/mermaid.ts"
+        },
+        {
+          "bytes": 17670,
+          "executable": false,
+          "role": "content",
+          "sha256": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/backends/proof-chart.ts"
+        },
+        {
+          "bytes": 8016,
+          "executable": false,
+          "role": "content",
+          "sha256": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/backends/report.ts"
+        },
+        {
+          "bytes": 8850,
+          "executable": false,
+          "role": "content",
+          "sha256": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/frontends/facts.ts"
+        },
+        {
+          "bytes": 7340,
+          "executable": false,
+          "role": "content",
+          "sha256": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/frontends/view.ts"
+        },
+        {
+          "bytes": 13983,
+          "executable": false,
+          "role": "content",
+          "sha256": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/ir.ts"
+        },
+        {
+          "bytes": 4921,
+          "executable": false,
+          "role": "content",
+          "sha256": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/attribute.ts"
+        },
+        {
+          "bytes": 853,
+          "executable": false,
+          "role": "content",
+          "sha256": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/blocks.ts"
+        },
+        {
+          "bytes": 5038,
+          "executable": false,
+          "role": "content",
+          "sha256": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/budget.ts"
+        },
+        {
+          "bytes": 2973,
+          "executable": false,
+          "role": "content",
+          "sha256": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/check.ts"
+        },
+        {
+          "bytes": 5008,
+          "executable": false,
+          "role": "content",
+          "sha256": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/contract.ts"
+        },
+        {
+          "bytes": 7403,
+          "executable": false,
+          "role": "content",
+          "sha256": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/fold.ts"
+        },
+        {
+          "bytes": 3268,
+          "executable": false,
+          "role": "content",
+          "sha256": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/inline.ts"
+        },
+        {
+          "bytes": 14159,
+          "executable": false,
+          "role": "content",
+          "sha256": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/mark.ts"
+        },
+        {
+          "bytes": 1994,
+          "executable": false,
+          "role": "content",
+          "sha256": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/reduce.ts"
+        },
+        {
+          "bytes": 3029,
+          "executable": false,
+          "role": "content",
+          "sha256": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/trust.ts"
+        },
+        {
+          "bytes": 4898,
+          "executable": false,
+          "role": "content",
+          "sha256": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/passes/view-lemmas.ts"
+        },
+        {
+          "bytes": 4949,
+          "executable": false,
+          "role": "content",
+          "sha256": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/pipeline.ts"
+        },
+        {
+          "bytes": 12867,
+          "executable": false,
+          "role": "content",
+          "sha256": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/run.ts"
+        },
+        {
+          "bytes": 2740,
+          "executable": false,
+          "role": "content",
+          "sha256": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/lean/toolchain.ts"
+        },
+        {
           "bytes": 233,
           "executable": false,
           "role": "content",
@@ -6785,10 +7726,10 @@
           "sourcePath": "skills/statechart/scripts/statechart"
         },
         {
-          "bytes": 6337,
+          "bytes": 8635,
           "executable": false,
           "role": "content",
-          "sha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+          "sha256": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
           "sourceId": "pstack",
           "sourcePath": "skills/statechart/scripts/statechart.ts"
         },
@@ -9761,6 +10702,534 @@
           "sourcePath": "skills/statechart/scripts/test/labels.ts"
         },
         {
+          "bytes": 13552,
+          "executable": false,
+          "role": "content",
+          "sha256": "1d47b3c4e09f66a98548466b91dfda90540b278d65ed2563943e6fef0969b74c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-attribute.test.ts"
+        },
+        {
+          "bytes": 14736,
+          "executable": false,
+          "role": "content",
+          "sha256": "e5b12c3cbb50cf60f8dc2cc90060d3623922ee39b0599062d63443228391b067",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-cli.test.ts"
+        },
+        {
+          "bytes": 232,
+          "executable": false,
+          "role": "content",
+          "sha256": "f75965305bf0eae6b2cf25bce77a2cf56a8b2f795a867f051bcdb189ccdb5703",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit"
+        },
+        {
+          "bytes": 9913,
+          "executable": false,
+          "role": "content",
+          "sha256": "a82340e6f704788191288fd3427e64d72f80ad4402ececfed8c9587fcefb1a52",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json"
+        },
+        {
+          "bytes": 223,
+          "executable": false,
+          "role": "content",
+          "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd"
+        },
+        {
+          "bytes": 492,
+          "executable": false,
+          "role": "content",
+          "sha256": "66bc702eb4116daf4333edcf721c8a22d20a552c112edaad0f23a95d55d8b643",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd"
+        },
+        {
+          "bytes": 800,
+          "executable": false,
+          "role": "content",
+          "sha256": "b7b3813baaa966bffe900382ca8a0c19a61166eae798f7a0b0862d152dbc4caa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md"
+        },
+        {
+          "bytes": 572,
+          "executable": false,
+          "role": "content",
+          "sha256": "53aae0d03209c54a3d221cb237061f10a0471db462c08714cad9b24039925086",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit"
+        },
+        {
+          "bytes": 18952,
+          "executable": false,
+          "role": "content",
+          "sha256": "6dc559d07add0d4703001a00825c58301d104ca5e4ea22ff8f33956fde3fa518",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json"
+        },
+        {
+          "bytes": 533,
+          "executable": false,
+          "role": "content",
+          "sha256": "0d62d7ad9d629502ba7754986389338cd33628a6d1600cece882ec7ab3cd6ad1",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd"
+        },
+        {
+          "bytes": 742,
+          "executable": false,
+          "role": "content",
+          "sha256": "0452d60b29b8392e2b38cf6afbd10654289db3ebb787b8079c1465fa5645c6c8",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd"
+        },
+        {
+          "bytes": 2180,
+          "executable": false,
+          "role": "content",
+          "sha256": "549810aa2bbdfd4ac72ff3b8f549e485e6466fb658a71336e52bd093f5502103",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Clean/report.md"
+        },
+        {
+          "bytes": 172,
+          "executable": false,
+          "role": "content",
+          "sha256": "dadaea4efce31360a86c6b286bbb93056699441441849549ff9d58c1aeb8858b",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit"
+        },
+        {
+          "bytes": 2553,
+          "executable": false,
+          "role": "content",
+          "sha256": "a4406ac1604aec18728995821d7e5bea5f6604f819bb8a31d3531a9f2178e709",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json"
+        },
+        {
+          "bytes": 686,
+          "executable": false,
+          "role": "content",
+          "sha256": "21b4f82bd00ccfff8ed7732d4ad34b3dc952d105085fc193c43592197e375a90",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd"
+        },
+        {
+          "bytes": 454,
+          "executable": false,
+          "role": "content",
+          "sha256": "64c2568b90949e5a503a228cf747a1684bb2b1b0e00008280b472eefd4ef8c01",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd"
+        },
+        {
+          "bytes": 665,
+          "executable": false,
+          "role": "content",
+          "sha256": "250e861134f2c08c1bf69c1c0e3bb69002ac71c90a1c771d46fed38da0db63f3",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md"
+        },
+        {
+          "bytes": 144,
+          "executable": false,
+          "role": "content",
+          "sha256": "269f41e897aead427f85a963b51d745c660ac2a9820233d60fd2151f563a4919",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit"
+        },
+        {
+          "bytes": 9796,
+          "executable": false,
+          "role": "content",
+          "sha256": "94b51a4730c819a22ec856b43cc2dbd8dac06c7165b23ead0a1d38b2305a6de7",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json"
+        },
+        {
+          "bytes": 223,
+          "executable": false,
+          "role": "content",
+          "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd"
+        },
+        {
+          "bytes": 444,
+          "executable": false,
+          "role": "content",
+          "sha256": "24606913213762943b3f1389da34d84f86a032aeaf452ec0797bcca9aa971d04",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd"
+        },
+        {
+          "bytes": 1050,
+          "executable": false,
+          "role": "content",
+          "sha256": "efdf8f59e2de22c6a099f82deeca86e8a5c553011361115b343c2d81e672301d",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md"
+        },
+        {
+          "bytes": 142,
+          "executable": false,
+          "role": "content",
+          "sha256": "d61491532c67098e4034a3c617c6595d0866a61ddd3a6e358ac61eab2170393c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit"
+        },
+        {
+          "bytes": 4717,
+          "executable": false,
+          "role": "content",
+          "sha256": "eea7b072dce25abb07d9123ddf50baed523da2e8c7a1b2f6fb691d6447dd070c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json"
+        },
+        {
+          "bytes": 377,
+          "executable": false,
+          "role": "content",
+          "sha256": "5f0374849709cb115bbf10d3a07f168eefb8a01536c37e2d1c614c281e193e05",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd"
+        },
+        {
+          "bytes": 705,
+          "executable": false,
+          "role": "content",
+          "sha256": "11f365ed65a15db04fe476df46f2916bd4706714e3c58b26382f6a95e4ee9d5c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd"
+        },
+        {
+          "bytes": 1110,
+          "executable": false,
+          "role": "content",
+          "sha256": "7158dfb17ecf56712e4413f950f79911b0cf931fdaa89830de15db54b42d2b91",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md"
+        },
+        {
+          "bytes": 143,
+          "executable": false,
+          "role": "content",
+          "sha256": "f6ea3ac328fc2878a9a9d5faf06ece1efde91cf4f80104d99df6974002e96c59",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit"
+        },
+        {
+          "bytes": 9901,
+          "executable": false,
+          "role": "content",
+          "sha256": "468fed97e7a0c5227a5f4a0eaf9193d42130033e5bca1b34423354708a6c1ab6",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json"
+        },
+        {
+          "bytes": 223,
+          "executable": false,
+          "role": "content",
+          "sha256": "23a26d6f947480d8408932343c091af24158f3ed80f9321ff1483fcb148a0edb",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd"
+        },
+        {
+          "bytes": 318,
+          "executable": false,
+          "role": "content",
+          "sha256": "edbb3aeffbf4ac61006a0185cdd1d957b4e57afdc1174f8cc7d642f6f52fa967",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd"
+        },
+        {
+          "bytes": 1008,
+          "executable": false,
+          "role": "content",
+          "sha256": "9af8f3004d42413eecbda96e2637a3eef3ad415c5327d666c3edad8e31f08afd",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md"
+        },
+        {
+          "bytes": 475,
+          "executable": false,
+          "role": "content",
+          "sha256": "1af31b0a53e7ac75b8cf363cf27ad18818c1ce4e870bd76a1ee2cfe71f01ee2e",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit"
+        },
+        {
+          "bytes": 11932,
+          "executable": false,
+          "role": "content",
+          "sha256": "344a485cf2c17282c61fed675db0b4b417ba90682755919583ce9be942913a6e",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json"
+        },
+        {
+          "bytes": 547,
+          "executable": false,
+          "role": "content",
+          "sha256": "2f4f33fe078c581a11d0665a5d97c92b324e99356aabdedc2ea0c6c1439af6bf",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd"
+        },
+        {
+          "bytes": 306,
+          "executable": false,
+          "role": "content",
+          "sha256": "2bf12895f873e729a699b32e31da8352e2575842c7716c4d8f53514976cf461a",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd"
+        },
+        {
+          "bytes": 1793,
+          "executable": false,
+          "role": "content",
+          "sha256": "b67d7a57f4809add4d8e33c1e89d76959af42922afcc77a8d3039d33c0c21d09",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md"
+        },
+        {
+          "bytes": 89,
+          "executable": false,
+          "role": "content",
+          "sha256": "54f4b7144282b9a07cd2d789a07b2d3d73219460a03010c5bfbb4920a599665c",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit"
+        },
+        {
+          "bytes": 2752,
+          "executable": false,
+          "role": "content",
+          "sha256": "3a78309d07368054e08ee9f975cf9f97e089f85cfe8c963d89232f94ec7ea916",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json"
+        },
+        {
+          "bytes": 560,
+          "executable": false,
+          "role": "content",
+          "sha256": "8db6b8334ec1b07b0be9f4c71e0e88cb341a8241f7e7af6538ef1ccd595a8370",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd"
+        },
+        {
+          "bytes": 444,
+          "executable": false,
+          "role": "content",
+          "sha256": "29a5b6c8065a45016cd31746b3ef78b4f07be0e09c2ec7e53b77786664194c98",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd"
+        },
+        {
+          "bytes": 715,
+          "executable": false,
+          "role": "content",
+          "sha256": "a6a5ca2ebb11dd2be54cb411b73eb8c3b355c930a4fc1736e788c54b96d89939",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md"
+        },
+        {
+          "bytes": 167,
+          "executable": false,
+          "role": "content",
+          "sha256": "755cd2fba4d7c25fba68e83b75273cc84207c11302bb0016b8696adf20163164",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit"
+        },
+        {
+          "bytes": 1362,
+          "executable": false,
+          "role": "content",
+          "sha256": "1dcdf0d00cb9da6cd2a0e01e4e43a2b1548c83f9d89acf1ed94ed7ab1269b8ff",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json"
+        },
+        {
+          "bytes": 378,
+          "executable": false,
+          "role": "content",
+          "sha256": "8d1d4942fe8908637c9baa8974b1f7b69be1adb20660738f9394f7584639b747",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd"
+        },
+        {
+          "bytes": 476,
+          "executable": false,
+          "role": "content",
+          "sha256": "87b39fc5472c2b9dffca1ab99d63291bf2d89bfe1d18d86d3146d2c977ae4143",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md"
+        },
+        {
+          "bytes": 249,
+          "executable": false,
+          "role": "content",
+          "sha256": "badd9631cbeb1444946630c24f55b10427714e7c3068a3714001982d3b9ca499",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean"
+        },
+        {
+          "bytes": 2,
+          "executable": false,
+          "role": "content",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit"
+        },
+        {
+          "bytes": 5188,
+          "executable": false,
+          "role": "content",
+          "sha256": "60eab0c02c3ef3b40bfa5c9150bdd3b884319f1cf40078ba237e8c83586d1690",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json"
+        },
+        {
+          "bytes": 617,
+          "executable": false,
+          "role": "content",
+          "sha256": "d3bc8088575f93962e55d28c66e0936f4048566e1d855267b635270965a13fd4",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd"
+        },
+        {
+          "bytes": 667,
+          "executable": false,
+          "role": "content",
+          "sha256": "d80609eefe9918bbbdbcde8f2d184c6b599c1ff45d4734e190a1a6d93a1a4fd8",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd"
+        },
+        {
+          "bytes": 975,
+          "executable": false,
+          "role": "content",
+          "sha256": "fcc0e88539c33834c4db59c54851fd92e930f6cf54fe48c3ed4fc62341e4adfe",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md"
+        },
+        {
+          "bytes": 10778,
+          "executable": false,
+          "role": "content",
+          "sha256": "9cd77c18d07ef598642835e45542ade78988b206ecdad5520ffda0bc8e78527f",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-deps.test.ts"
+        },
+        {
+          "bytes": 37000,
+          "executable": false,
+          "role": "content",
+          "sha256": "22dbeea6bbfb9c1c14e077d6c41af0e978ac61526157725472fb037c304b0121",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-live.test.ts"
+        },
+        {
+          "bytes": 6857,
+          "executable": false,
+          "role": "content",
+          "sha256": "7dc81448fcf93cd6d73b65158813f7e964cd0ddb54faa684572ffd6dfe0a8576",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-render.test.ts"
+        },
+        {
+          "bytes": 21453,
+          "executable": false,
+          "role": "content",
+          "sha256": "0b69522214bef8a7fc7c40f3db13d8e3764498d0aef2ce85ae11056f29766497",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-steps.test.ts"
+        },
+        {
+          "bytes": 16521,
+          "executable": false,
+          "role": "content",
+          "sha256": "a61ac178d51a68ba70cd1d81e7a8c09416f539c04767df6759037b2d72594443",
+          "sourceId": "pstack",
+          "sourcePath": "skills/statechart/scripts/test/lean-view.test.ts"
+        },
+        {
           "bytes": 8468,
           "executable": false,
           "role": "content",
@@ -9769,10 +11238,10 @@
           "sourcePath": "skills/statechart/scripts/test/messages.test.ts"
         },
         {
-          "bytes": 9720,
+          "bytes": 11733,
           "executable": false,
           "role": "content",
-          "sha256": "0f091c3e6e104fd545e113ad437df8d4856618a775073a37d41050ebf663e479",
+          "sha256": "e2f6bc9809abad6036bf9993ab423150e04a4f6e57d0c9d02bddc6099a316803",
           "sourceId": "pstack",
           "sourcePath": "skills/statechart/scripts/test/pipeline.test.ts"
         },
@@ -9817,10 +11286,10 @@
           "sourcePath": "skills/statechart/scripts/tsconfig.json"
         },
         {
-          "bytes": 1095,
+          "bytes": 2061,
           "executable": false,
           "role": "content",
-          "sha256": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b",
+          "sha256": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58",
           "sourceId": "pstack",
           "sourcePath": "skills/statechart/scripts/worker.ts"
         }
@@ -9828,7 +11297,7 @@
       "id": "pstack.skill.statechart",
       "kind": "skill",
       "name": "statechart",
-      "scanKey": "git-sha1:d3d60f78916e8c17a598c39738e45ab419603f06",
+      "scanKey": "git-sha1:19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4",
       "userOnly": true
     },
     {
@@ -10124,7 +11593,7 @@
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+      "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
       "id": "pstack",
       "kind": "git",
       "notices": [
@@ -10138,7 +11607,7 @@
       "subpath": "pstack"
     },
     {
-      "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+      "commit": "572c11662fb2a377c3704d21a73bd0ab1034459f",
       "id": "pstack-claude",
       "kind": "git",
       "notices": [],

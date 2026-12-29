@@ -79,7 +79,7 @@
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+      "commit": "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
       "id": "guide",
       "kind": "git",
       "notices": [

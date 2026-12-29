@@ -103,7 +103,7 @@
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "e8d84b8ebcc82866703f7ea86a61c7261dbc07d4",
+      "commit": "b7915d6cb5a7862d889c4b28b25bc2051ad3ea83",
       "id": "context7",
       "kind": "git",
       "notices": [

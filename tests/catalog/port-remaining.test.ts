@@ -15,13 +15,13 @@ import {
   readRecipe,
 } from "../../src/catalog/reader.js";
 import type { SourceFile } from "../../src/catalog/source.js";
-import { type EGM_UPSTREAM, egmContent } from "./egm.js";
+import { type EGM_UPSTREAM, egmContent, PACK_SHARED } from "./egm.js";
 import { fetches, placements, profile, sha, sortKeys } from "./helpers.js";
 
 const repositoryRoot = resolve(import.meta.dirname, "../..");
 const FAMILIES = ["anthropic", "egm", "gstack", "guide", "pstack", "web-artifacts"] as const;
 const FIXTURE = join(repositoryRoot, "tests/fixtures/port-remaining");
-const ACTIVE_EGM_ROOT = join(repositoryRoot, "tests/fixtures/egm-46933754");
+const ACTIVE_EGM_ROOT = join(repositoryRoot, "tests/fixtures/egm-b3f67f34");
 const ACTIVE_EGM = JSON.parse(
   readFileSync(`${ACTIVE_EGM_ROOT}.upstream.json`, "utf8"),
 ) as typeof EGM_UPSTREAM;
@@ -45,21 +45,21 @@ const MAINTAINED = JSON.parse(
 
 /** The exact pins the port records; written out here, independently of the port tool. */
 const PINS = {
-  anthropic: ["https://github.com/anthropics/skills", "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"],
-  "shadcn-notice": ["https://github.com/shadcn-ui/ui", "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"],
+  anthropic: ["https://github.com/anthropics/skills", "719bc4d770751e89b8937629f83a2f87bcdef070"],
+  "shadcn-notice": ["https://github.com/shadcn-ui/ui", "00d00f6a6c64c5854dcfa5be1351d9f00c57383c"],
   guide: [
     "https://github.com/samartomar/aih-extensions",
-    "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
   ],
-  pstack: ["https://github.com/cursor/plugins", "b1fbf4b60ac6813b4583ccc356850dafcf492665"],
+  pstack: ["https://github.com/cursor/plugins", "572c11662fb2a377c3704d21a73bd0ab1034459f"],
   "pstack-claude": [
     "https://github.com/cursor/plugins",
-    "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+    "572c11662fb2a377c3704d21a73bd0ab1034459f",
   ],
-  gstack: ["https://github.com/garrytan/gstack", "bbe63d1de3541162005afad40450860e791a0d61"],
+  gstack: ["https://github.com/garrytan/gstack", "dab24e0b279a8ba39e244fea28abd834abd31eb8"],
   egm: [
     "https://github.com/google/elephant-goldfish-model",
-    "46933754e63c0424daa9c270d7e0734245d79560",
+    "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
   ],
 } as const;
 
@@ -250,9 +250,17 @@ describe("the ported candidate data", () => {
 
   it("records EGM exactly as its pinned runtime fixture builds it", async () => {
     expect(ACTIVE_EGM).toMatchObject({ repository: PINS.egm[0], commit: PINS.egm[1] });
+    // Current pack_plugin.py SHARED adds resources/formats/*.md relative to egm.ts's historical default.
+    const currentPackShared = [
+      ...PACK_SHARED.slice(0, 12),
+      "resources/formats/*.md",
+      ...PACK_SHARED.slice(12),
+    ];
+    expect(currentPackShared[11]).toBe("resources/document_standards/*.md");
     const { content } = await egmContent({
       root: ACTIVE_EGM_ROOT,
       source: { kind: "git", repository: PINS.egm[0], commit: PINS.egm[1] },
+      packShared: currentPackShared,
     });
     const recorded = data("egm");
     // The real declaration additionally binds the full upstream Git tree, which the fixture
@@ -281,7 +289,7 @@ describe("the ported candidate data", () => {
       "example-skills",
     ]);
     const pstack = data("pstack");
-    expect(pstack.items).toHaveLength(61);
+    expect(pstack.items).toHaveLength(62);
     for (const item of pstack.items)
       expect(
         item.editions?.["claude-code"]?.files.every((file) => file.sourceId === "pstack-claude"),
@@ -290,7 +298,7 @@ describe("the ported candidate data", () => {
     expect(pstack.items.find((item) => item.id === "pstack.skill.poteto-help")?.references).toEqual(
       [{ name: "pstack:poteto-mode", sourcePath: "skills/poteto-help/SKILL.md" }],
     );
-    expect(data("gstack").items).toHaveLength(61);
+    expect(data("gstack").items).toHaveLength(64);
   });
 });
 
@@ -427,27 +435,20 @@ describe("representative plans of the remaining families", () => {
     ).toEqual([expect.objectContaining({ item: "pstack.agent.poteto-agent", clis: ["codex"] })]);
   });
 
-  it("places EGM's packed runtime and reports the optional project index as unresolved for copies", () => {
+  it("places EGM's packed runtime with its format references resolved for copies", () => {
     const result = plan("egm-base", ["claude-code", "codex", "antigravity"]);
     expect(result).toMatchObject({
-      status: "incomplete",
+      status: "ok",
       missing: [],
       unavailable: [],
       clashes: [],
-      references: [
-        {
-          clis: ["antigravity", "codex"],
-          file: "skills/egm-brainstorm/SKILL.md",
-          item: "egm.skill.egm-brainstorm",
-          kind: "path",
-          path: "docs/designs/README.md",
-        },
-      ],
+      references: [],
     });
     const writes = pathsOf(result.plan, "write");
     expect(writes).toContain(".aihq/plugins/egm/.claude-plugin/marketplace.json");
     expect(writes).toContain(".agents/skills/egm-review/SKILL.md");
     expect(writes).toContain(".agents/resources/execution_instructions.md");
+    expect(writes).toContain(".agents/resources/formats/resolver.md");
   });
 
   it("plans the AIH Guide agent from its client editions, the manual optional with no document place", () => {
@@ -509,7 +510,7 @@ describe("the remaining-port report", () => {
       notice: 3,
       dropped: 22,
       upstreamOnly: 1,
-      contentItems: 191,
+      contentItems: 196,
     });
     const byId = new Map(
       REPORT.dispositions.map((entry: { earlier: { id: string } }) => [entry.earlier.id, entry]),

@@ -11,9 +11,9 @@
     },
     "dispositions": {
       "bundle": 1,
-      "dropped": 24,
+      "dropped": 26,
       "edition": 65,
-      "mapped": 684,
+      "mapped": 682,
       "notice": 3
     },
     "families": [
@@ -112,12 +112,12 @@
   },
   "frameworks": {
     "anthropic": {
-      "contentSha256": "721563b598bdf47b98f8deedc5919dfaaccde8e1eb0b58f8bdf4a0c764eb9fbb",
+      "contentSha256": "f8427078ab113389dc4f2231aa2e0ac06dfacf0c77c9c7af13a1c93ef6540717",
       "items": 18,
       "section": "remaining"
     },
     "archify": {
-      "contentSha256": "51dee07032cddf969770f8aae650fc506052ab4bb587e51784426bdffdc23339",
+      "contentSha256": "e87a506e3630b20d516f7054128f84b8109a4cbef1592358306647acd8a7bf9f",
       "items": 2,
       "section": "remaining"
     },
@@ -127,7 +127,7 @@
       "section": "aiSetup"
     },
     "context7": {
-      "contentSha256": "8398f03bfb31ca4a54521252be947156a6553164de00706b7eda5eb09302fb18",
+      "contentSha256": "7650ca914083781304d60f69a84c89477e14520f4b921ea7bcb66c870abee267",
       "items": 2,
       "section": "remaining"
     },
@@ -142,47 +142,47 @@
       "section": "maintained"
     },
     "egm": {
-      "contentSha256": "6f14978071adda1e0db2d0364d32a27c0127b53010943be463c08dfb8c453346",
-      "items": 18,
+      "contentSha256": "9b3f4406513ce4b85e87c57a34d5c9ddd634764d6fb70ef6d67b060d91c08e16",
+      "items": 19,
       "section": "remaining"
     },
     "extensions": {
-      "contentSha256": "805cc85a13feef43ea36035c0028d1a9e5421936530dd849b9ab25d8d7532f2e",
+      "contentSha256": "dd9b6080398604a42894167e20368689a100927c8d1b769f4c33e87efd7d370c",
       "items": 67,
       "section": "maintained"
     },
     "gstack": {
-      "contentSha256": "1f0733b3e0c394eac3816bf6401517ec46fdcaa2a08b416321237fc1942e1c53",
-      "items": 61,
+      "contentSha256": "99e8d15b958e682c6421945fd751c86797bc5aa94496512017eab11fe6361c81",
+      "items": 64,
       "section": "remaining"
     },
     "guide": {
-      "contentSha256": "1ce161f7451069be68d7cdb36ce04507428e9664b1570e91d0c1e66a405dc64e",
+      "contentSha256": "8783659012115393ea98abdd228bdbf48f1ff31cfac5b977040e3152e0e24c2b",
       "items": 2,
       "section": "remaining"
     },
     "hyperframes": {
-      "contentSha256": "23ed7ac0d03950a7b112797c8fc154f72ac47a8b67982b3d85e26cd41e7598a3",
+      "contentSha256": "9a7b228842a790fc052bacdbf1a8b4b1c6f6eec99190f7d0a267b8ea28ae78fc",
       "items": 9,
       "section": "remaining"
     },
     "i-have-adhd": {
-      "contentSha256": "1baa438f26152f6d11366dd62420dee31aaedb9f40489e1321db253c8bc87c2f",
+      "contentSha256": "aa7eb31f63c4e4c675fc17454148b718e50b4e6ffa6ec1028b18f310ee02747b",
       "items": 1,
       "section": "remaining"
     },
     "impeccable": {
-      "contentSha256": "ded3fc78d88de70cf07aa7bd62ee56cafe5f22f10a4134a6c751312229915272",
+      "contentSha256": "7ed5af8170cb3860584ef24e57687de65f0b552c8a3310a684556fc23795cc30",
       "items": 1,
       "section": "remaining"
     },
     "modern-web-guidance": {
-      "contentSha256": "f8b62cb9967ba72b23d3f0dbc182486bb3be73a279f9c1676e35f580e5c8fd6b",
+      "contentSha256": "16d16f718dd734d2416b99021d5b284c76226502455c28615c13a01b061403c2",
       "items": 2,
       "section": "remaining"
     },
     "openspec": {
-      "contentSha256": "913c25278524f4f8564b886e2c9db5739736b5791754637547845e771cdec2dc",
+      "contentSha256": "cd5a7f3c6448065cf4900ed48488991914fc1061bca2be3be6224abcc6bf0363",
       "items": 13,
       "section": "remaining"
     },
@@ -192,8 +192,8 @@
       "section": "maintained"
     },
     "pstack": {
-      "contentSha256": "47357c05dff4e5ba64bced1ac6d05bb3ed9b87cfb6f97d79850ea689a6df4978",
-      "items": 61,
+      "contentSha256": "ae9cd7b20a9f6a2d2f2517920fc81cbb0b108b8be11246ab30f4991bd3e2d1dc",
+      "items": 62,
       "section": "remaining"
     },
     "serena": {
@@ -217,11 +217,11 @@
       "The port report does not verify production scan admission; the data-commit gate requires separate matching trusted-evidence verification.",
       "Recipes are drafts in the section reports; each is published once it names the admitted data commit.",
       "Extensions declares no per-client routes yet, so it has no base recipe and is planned through items only.",
-      "egm: 3 items name 4 files no placed bundle provides",
-      "gstack: 53 items name 276 files no placed bundle provides",
-      "hyperframes: 9 items name 19 files no placed bundle provides",
-      "pstack: 26 items name 119 files no placed bundle provides",
-      "24 baseline items are dropped with their reasons; 1 upstream item cannot be represented (anthropic.skill.claude-api).",
+      "egm: 2 items name 3 files no placed bundle provides",
+      "gstack: 38 items name 135 files no placed bundle provides",
+      "hyperframes: 5 items name 12 files no placed bundle provides",
+      "pstack: 27 items name 124 files no placed bundle provides",
+      "26 baseline items are dropped with their reasons; 1 upstream item cannot be represented (anthropic.skill.claude-api).",
       "9 items are fetched from their pinned upstream at install time instead of shipped (licence), and are not scanned.",
       "Path references are reported strictly: an item that names a source file outside its own files is `incomplete` unless a placed bundle or the project-scope sibling layout provides it."
     ],
@@ -310,18 +310,18 @@
   "refresh": {
     "added": [
       {
-        "behaviourSha256": "d41089212bbbdaa1acc54dcd0e223833e8ccf859bc9410d12b656d68ba8cba17",
-        "contentSha256": "1fbbb57d64454ed2825cc45fad010f594cf850133bfde455c276d82968e4756b",
+        "behaviourSha256": "80d601d520c74e0c40bd459f3ba93f9ae947c3f7791bde10f65f6207c79f6de9",
+        "contentSha256": "b4044a60299d220b69ee47e963bc33279af83b0309dffe34f48dc68bfb448224",
         "kind": "skill",
         "reference": "archify.skill.archify",
-        "scanKey": "git-sha1:e91df37318f9adec8b39150a2738beb4cd22bad5"
+        "scanKey": "git-sha1:773b39bc84f300ccfeed319abd138aac99f6ac64"
       },
       {
-        "behaviourSha256": "414ab8ecce6b834e2262d156cd5ef7e2a7094eea53ea04baa2cc1a2ac27850d6",
-        "contentSha256": "7cb0fb3cefc447dde2132d46caea9377d9b68cca62e3987d0790f3cea4456eb7",
+        "behaviourSha256": "a4e14216aaf1786d3d7e97ca571c4e17c55b7c0ef08ebf61f19376b48673847b",
+        "contentSha256": "16a337fb37896b7139d1c337e10f2e78172853a8fcc2af86521145299283002e",
         "kind": "skill",
         "reference": "archify.skill.archify-pr",
-        "scanKey": "git-sha1:1a83767ac96daab1c284ad37c7e6e4e233f864ef"
+        "scanKey": "git-sha1:c61ed953709d7a2ee4334925cba581f20d243eb7"
       },
       {
         "behaviourSha256": "46d730b24ddbba39e8f0664b8b5d430687aac1a45d420593d51813f72a70a980",
@@ -345,6 +345,27 @@
         "scanKey": "git-sha1:e278d6bfad4d7534c22197d26d834414b8927747"
       },
       {
+        "behaviourSha256": "08ed8d32d15321f39c50a58d01c9930c99ed9c8a1f658452eeaf709ea930ef56",
+        "contentSha256": "92ea76827c39d1095caff4074621d4e39848d7749e93d35bb926343997913b8a",
+        "kind": "skill",
+        "reference": "egm.skill.egm",
+        "scanKey": "git-sha1:4b0dbe56849be05defdad4dd590269b64d57724c"
+      },
+      {
+        "behaviourSha256": "2954d2e938262605df5df8bacb3efb3d732be611a8a22a91a0a0374b31193ee2",
+        "contentSha256": "e01f0f0a391c59abbc4e0d042f395793ed211a3a8493838d9021499735c07f1a",
+        "kind": "skill",
+        "reference": "extensions.skill.in-progress.ea",
+        "scanKey": "git-sha1:6185e16a60cd53a02a95c4fc1e7b9347f812803d"
+      },
+      {
+        "behaviourSha256": "81d67b8b92c6f2e234f1b0ada7f6b9d7e855b5055f04ac108dc0bb5be28a90d5",
+        "contentSha256": "eaf4730142b09856a9b8dec48a2a9d31c171686adc3a9c5f788ec2e8ce0ee0a1",
+        "kind": "skill",
+        "reference": "extensions.skill.in-progress.perfect-docs",
+        "scanKey": "git-sha1:e2bd81a0373198077502fe587598dbf60f1f0f6b"
+      },
+      {
         "behaviourSha256": "cacb41f0554c43c3792ad63d788863d4ff1cac8df514a0102c57eea9adf87471",
         "contentSha256": "9611feb3b0052421df862c95b2f81a3583d8322462c72511e9d6e0a7bc8fd204",
         "kind": "skill",
@@ -352,207 +373,261 @@
         "scanKey": "git-sha1:b53a925f94a4fae513ae73705a3461f0f833220d"
       },
       {
-        "behaviourSha256": "126d93f24c4f63eddffc78537799d2f74f7e0c7b2b01e78ced6174ae7eca17d8",
-        "contentSha256": "f246dfde3f380dbeda9a926c56c97f4bd69bcb7ac591ca278034c2a605737290",
+        "behaviourSha256": "5b072e598ed3fce701d8c9aa712bbb77b96abf1894fe3f3d0668fe4d07c6d675",
+        "contentSha256": "630e5d625829892ed6f2fd8aba05197c9d3ea85b27b133de47ac148d8213f1b5",
+        "kind": "skill",
+        "reference": "gstack.skill.ci-audit",
+        "scanKey": "git-sha1:1bac3f02965e25fc78c503812eb410111cdc2caa"
+      },
+      {
+        "behaviourSha256": "6260f7e760d4cb7079919ca90ccc517eb8e7c868011bd7318521d93431cbb9bb",
+        "contentSha256": "7e028e0535863f27b5f69c01c020797822520fdb63f4fdd1b83ca117776d8d4e",
+        "kind": "skill",
+        "reference": "gstack.skill.complexity-killer",
+        "scanKey": "git-sha1:c46b16d01b92253329364db78a6f5a168cf2a72a"
+      },
+      {
+        "behaviourSha256": "ef0c14e4d271982475b79053590bb2966eb0b6d190c557076c7fa00878f25301",
+        "contentSha256": "b5a76872aec73674aeeca9b4ead97789d27799b69aa46e7df340971839050152",
+        "kind": "skill",
+        "reference": "gstack.skill.design-taste",
+        "scanKey": "git-sha1:ceb37be7a900b7bd18a5493c13ff8d118df43514"
+      },
+      {
+        "behaviourSha256": "9f1b50698ef304563cb2e04975195090f915bf6a9a294c7afd2e14cf1e5f14d4",
+        "contentSha256": "4f4b3fd5de39fde21434bd746a60ae5936ab08629cb8fb3946864c888d8595fe",
+        "kind": "skill",
+        "reference": "gstack.skill.digital-twin",
+        "scanKey": "git-sha1:5d5866640f60b2b75053622208e0b5e4b19c1177"
+      },
+      {
+        "behaviourSha256": "1d037221e826b6ce3996c3e82ac28cc415c522214b202ef8722fdeea94a855a3",
+        "contentSha256": "d6ca084e0430ab9e1d76cdde0fec2dc550689c7931f1bd050ecb6c588978220c",
+        "kind": "skill",
+        "reference": "gstack.skill.merge-queue",
+        "scanKey": "git-sha1:b9af35921d927eeafe4871dea12d5f46d8a059df"
+      },
+      {
+        "behaviourSha256": "828a439086f9c0d16926ea36ee948eeb822301adeac72652951430881285fb54",
+        "contentSha256": "1d9c9e51139f6eeb36133d8c3494b0a0fef018ab332a7218a25fb93ec4dc9923",
+        "kind": "skill",
+        "reference": "gstack.skill.port",
+        "scanKey": "git-sha1:c520a058bf4ba5c9b342cca751d927c0df0bba9d"
+      },
+      {
+        "behaviourSha256": "0a0f84626a9d380a0a7458dd146da133512793c5c57fbd1a9fa310a955759cce",
+        "contentSha256": "294b29762e28da4d8e5f2b50998f1d3ac98bba671af76a3ec20b0ec6bb33a716",
         "kind": "skill",
         "reference": "hyperframes.skill.figma",
-        "scanKey": "git-sha1:65c549b13d446caaf1c71e97a2d9e54688d5f494"
+        "scanKey": "git-sha1:a3fc04ca5681a0e1d9eb80ce4f99851ff64b550f"
       },
       {
-        "behaviourSha256": "27310106bc946ee5eeee94a4589141b8ff23424e756822dfe6e615c8febf16d9",
-        "contentSha256": "497db9291c393db6707a1c448cdd09ec087d75c26a7ba4b61e706a3b07118f09",
+        "behaviourSha256": "d194d31f7a47992c7505e36fc7b22e2e423981f3d851295aa838b3a4a8899580",
+        "contentSha256": "320302250966194fefd84541e7d922189fd7de49e1f57c2f5fefaa60ba66e776",
         "kind": "skill",
         "reference": "hyperframes.skill.hyperframes",
-        "scanKey": "git-sha1:e2e394af7a71b58fff625de8137c75ff45395bb8"
+        "scanKey": "git-sha1:2297565d930e1d9184e2a42571e37eae313d9f3d"
       },
       {
-        "behaviourSha256": "48e8c2104ab84cde23f4f2144bbe3de9be1e694c362711e981b52d52fa985b5b",
-        "contentSha256": "214ea2f464958633aca0144818b127130dc42fcd2f0352a095c2e02a8b1e2c31",
+        "behaviourSha256": "a30b485820b8c0036d6c6aea6aa8c6a94a10117418052aa0be007c708cb2c121",
+        "contentSha256": "ea9af3dc83488266ae5254fa7410318b2f9ec6a5708a202f5fc0df6c4562aedd",
         "kind": "skill",
         "reference": "hyperframes.skill.hyperframes-cli",
-        "scanKey": "git-sha1:6100aad9f1fc9914e9a6099927b08a14ec32706b"
+        "scanKey": "git-sha1:101f9579e27fbbc2ab59e08b54538408c19b8263"
       },
       {
-        "behaviourSha256": "2b53344d8617d33336a66ec7ac07f35f0f31261227fe501f961fdf48543b1636",
-        "contentSha256": "1646eb5b64cd239b92135af218fb8cc3e8ce006eb91e1492034b3594a7c87bae",
+        "behaviourSha256": "7439b0af1325ea4b53398510c20d1258daef687bb545bc72e1ffe8d65041dd0f",
+        "contentSha256": "f56613c25fe80b3e91cb5de9256722987573159af7a469ccb0c601d1c0950beb",
         "kind": "skill",
         "reference": "hyperframes.skill.hyperframes-registry",
-        "scanKey": "git-sha1:36c5ff182a62d97203b7af84ace031a5b9ea02d6"
+        "scanKey": "git-sha1:c01fe79b374506e4f65c20009332cf771989082c"
       },
       {
-        "behaviourSha256": "f6741b81115ea2a825599660fc86cfc9fdd2f6f45ca19624856a5a5a4b87fc41",
-        "contentSha256": "18cb5b8120fd36e7d0b83ab46a7300c6b9a5ff870d39f1aa3854ed69e09ae43a",
+        "behaviourSha256": "e76416c76348beb2bcaa2d9ce934842bd40631b3340a3817866640db0d9c82aa",
+        "contentSha256": "f1882bb889349fd671dbda29b31f2a78ba77e44b06df6d5aab0bdb666520b9e6",
         "kind": "skill",
         "reference": "hyperframes.skill.media-use",
-        "scanKey": "git-sha1:7ae801ff44970fb2ca1d5f94f0f380120ffbeffb"
+        "scanKey": "git-sha1:9162600e586ed07ca2fa0a1ad2dfee0444219943"
       },
       {
-        "behaviourSha256": "0f0502acc63b115534fb6d906b3f61221b72179ad49b3eaeccd91c6ae3e548db",
-        "contentSha256": "e6dfff03ba2b26fc0ed056496330be8b0e3bd65635837e210446fbe172525630",
+        "behaviourSha256": "d0e7a2ffd6416ed14853a5bc17157418cb6339e1badda0756263e54f46ac9248",
+        "contentSha256": "d91c7b4ec9e702476b2be0a42eee4683f87b5abaf8561f39258fca79bd33d81d",
         "kind": "skill",
         "reference": "hyperframes.skill.remotion-to-hyperframes",
-        "scanKey": "git-sha1:46c2da706d8ffcb86f58d801319982988d0d2371"
+        "scanKey": "git-sha1:10737f8ddd37452b52e25ba24cfba130ade59aa8"
       },
       {
-        "behaviourSha256": "3d8e2b5f37b92969634366574f7cb8f7590370ee99532e473e49ac4e3b3e2759",
-        "contentSha256": "0fd97e79a383ce443a3fb83cfb21cf16b5a58abe01518890a05953f7b03e3db4",
+        "behaviourSha256": "86becfbe4ecd0c3d21a3711b48141ca026de53ee34303d5f583e553d47851fa3",
+        "contentSha256": "a0695d74430bd89f1e932c712a9aeaa1f233ff21bb7234dcd89d1f85339af358",
         "kind": "skill",
         "reference": "hyperframes.skill.reverse-any-video",
-        "scanKey": "git-sha1:b422f0ff8cc86b5cc77e5aa86a885a84b65f1a36"
+        "scanKey": "git-sha1:9d98b08e15344707d7022ba51c35a32afa22f203"
       },
       {
-        "behaviourSha256": "03156534b37d0f0d019925f4b295c4660760e78766d5ffad7382623016773a6a",
-        "contentSha256": "e2486ff9b8134d6d16b6d4747e7e886b522423778d96537b143a7122547c270b",
+        "behaviourSha256": "4ec7e6dec840a1156a1936b1e037b1467c15c871615b6ae08eae970611c23be4",
+        "contentSha256": "f0c1aaeac52ae0e5d43a878d0a819a5a92dc9d42950d944da62500aa7d6f11d2",
         "kind": "skill",
         "reference": "hyperframes.skill.slideshow",
-        "scanKey": "git-sha1:ed9c0b1adc98f77732c649595c18b92456a91e84"
+        "scanKey": "git-sha1:b6eff9a7e087a4b6e259cdeebe204dbd6ba2d8fd"
       },
       {
-        "behaviourSha256": "aef5e621abac2d9590af27ab8eb8fbac87f7807cfb8efd321da6f1abf6a1efa5",
-        "contentSha256": "a1e284f1c512a64de4d4bccf2be306ab34966e6c3b41abec9a282fb699ecb7b6",
+        "behaviourSha256": "3e73fa3a2ca1447c95d86136c385e690ae20ddfae62fa91e9e59280433c81231",
+        "contentSha256": "5becbd6126d0e6c682ca13b1544fd83c7f5fc4a59f9135dccc5cdeb691bd1d38",
         "kind": "skill",
         "reference": "hyperframes.skill.style-sampling",
-        "scanKey": "git-sha1:b39844c8bb0852558573c17a8cf4ccb368b62a20"
+        "scanKey": "git-sha1:1a9209ede29127a8c6215de8aa8ed6596ebde570"
       },
       {
-        "behaviourSha256": "9724a1f37ea7e41e0e17920796137019d50907732ee3435ae2099dbd75708900",
-        "contentSha256": "dfd3d3d3354d67e8685f4d1e95488d1fae5d294b2b019f1e37ad1592884a101c",
+        "behaviourSha256": "96b452320e81d691c1f837f2f0433d620dd8564ee25cfe368c157b21ab361725",
+        "contentSha256": "054016bd2a70c11fdc992af4c515a21f4015d9f95fd5c4f806a02f9351ecbc77",
         "kind": "skill",
         "reference": "i-have-adhd.skill.i-have-adhd",
-        "scanKey": "git-sha1:759f1e56d0d2fdd3819d2a53b81e72767c08d914"
+        "scanKey": "git-sha1:e7eccf21fb5f410ad08e5ae2c04838b21530f0ba"
       },
       {
-        "behaviourSha256": "299b657c1e5f50621ea372cc38ca05d38ccadb507f159d1a877f9622c32889c2",
-        "contentSha256": "a985da3c3ab10e8cce710d9ce7f061c740a380c2f2115bdc2da6b908aa0ff00e",
+        "behaviourSha256": "ef739b62080a1faed3bd8fd34b7c18dab4ccd8f4c841679812fb74343b1901af",
+        "contentSha256": "af430a9cf359503e4f44a9006da27d13b44a119ce0dff2b05df1ff71d53867a8",
         "kind": "skill",
         "reference": "impeccable.skill.impeccable",
-        "scanKey": "git-sha1:235e068f9d3fc2402691a14e3e0f4b8ca4b070cb"
+        "scanKey": "git-sha1:fe1b22891578774781b095d8efe097dd0562662f"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@antigravity",
-        "scanKey": "git-sha1:a8caf0eef6f268a1a8ed977270275b836a1ef467"
+        "scanKey": "git-sha1:a0d7875231dfc9f3f65c42b5027468518d859ffa"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@claude-code",
-        "scanKey": "git-sha1:e36698e60a001ebf0b86d102912c7e1de5cdd658"
+        "scanKey": "git-sha1:8ebd029efc52cf59a165977728d538043d28d561"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@copilot",
-        "scanKey": "git-sha1:d775a64969680b0432d1a5907aa86ee13d0c3c72"
+        "scanKey": "git-sha1:bf04f592a1ca7059dad36294febfb24da762a784"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@cursor",
-        "scanKey": "git-sha1:1e7aad7881054580fdfd880059a762becab64621"
+        "scanKey": "git-sha1:8835c0731e20f63942eaf6fc4f3f426367acb979"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@dsh",
-        "scanKey": "git-sha1:b61083f6c374ccf3d55435d9a99d7e9b9cdf2e05"
+        "scanKey": "git-sha1:44fff40697d134cb30971caac03f96607452b09c"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@kiro",
-        "scanKey": "git-sha1:cbc3ce2a10f92ec431fceb3f8753893b76f869e8"
+        "scanKey": "git-sha1:883549a0726baf59e5bc2b1a8af2b46236f1fe75"
       },
       {
         "kind": "edition",
         "reference": "impeccable.skill.impeccable@opencode",
-        "scanKey": "git-sha1:5be661b197b6c7034e5c07e3ce369a25f3ae3810"
+        "scanKey": "git-sha1:7002f5f41db7b5c3d577d25bdd5ef75a49e891d0"
       },
       {
-        "behaviourSha256": "ced819a84d29e9dd293fa0b8f0ca6ec2b26dd25292cef3cefa3388d29cf500a6",
-        "contentSha256": "2e10d40cfb7bf89d45bd768f3515c1059ac0e0b41114d5cb17a1051d049edb86",
+        "behaviourSha256": "c03099ae1ceb15370f958a5d311baafc933568574acb732ae6009ca15cadc9da",
+        "contentSha256": "5d1db37f741fbd2603e0cd063f5d8e53cc7e5ea7781b46b90b0ba84d4bceff21",
         "kind": "skill",
         "reference": "openspec.skill.openspec",
-        "scanKey": "git-sha1:688e23219ca96164b64b8222e9ca06368497531a"
+        "scanKey": "git-sha1:e26caba2ff68d750aba21dfdc33076518d51255d"
       },
       {
-        "behaviourSha256": "cb08ba8808b410c94b1044a92e9494ebf12f742c1278e9af0286174b6bc53e1e",
-        "contentSha256": "48b0259dac4ca0724157dcdc84f13c03bafeb42f6cdc6b40e31a78f4a3ecaf06",
+        "behaviourSha256": "fc85b329d3b93bcbf97c1add85f16f574529d7b012a55f56ffe1058e9d4be57c",
+        "contentSha256": "347c9a55687f34af5de87448ee990c243ea92393a350a5dd583be69e785024e5",
         "kind": "skill",
         "reference": "openspec.skill.openspec-apply-change",
-        "scanKey": "git-sha1:3196701cbb71493f497e966b1bb451d2b3a907a3"
+        "scanKey": "git-sha1:6f9d8f6d3aeccdc649f685447b10cb6459798465"
       },
       {
-        "behaviourSha256": "a7d0f3101397d630dfd9869c45bda64776b44a44bf9343560c5c09e199a7962b",
-        "contentSha256": "8c6ea40a5988799c46c1d1dcd4683bfab50872d5adb23724d62e1033461e2f14",
+        "behaviourSha256": "8eec5da347223ffc976a363f0554e899f6567b3d425c26ef2d661225e40593f9",
+        "contentSha256": "b0331550a5a7631ec55797ff8780fecfe2a52575312c451d23e11aabf4e3558a",
         "kind": "skill",
         "reference": "openspec.skill.openspec-archive-change",
-        "scanKey": "git-sha1:7f0306e0ff60cabc8ee90ab6942723a8ba8e7279"
+        "scanKey": "git-sha1:a8a2cc2aabd05a833a989e8334efe1128cbb60fa"
       },
       {
-        "behaviourSha256": "c68257e070a7881a534503ff1c19e3abb05d6735ebd2cb9b7a4c1d7ee8ef0bac",
-        "contentSha256": "c911352f02f5ac18128c0f2f50ad421b1ebe5474e52756d2ced6da5bbd526522",
+        "behaviourSha256": "0e000218e666f2ba3831adf565a98d32c7b1bfc23a356241af19e2efaccb01bd",
+        "contentSha256": "feea3bbc3b600e226e72e81b6275058fca8b7c6e8c53c97656cf860981fff5ee",
         "kind": "skill",
         "reference": "openspec.skill.openspec-bulk-archive-change",
-        "scanKey": "git-sha1:7d45887d9ea28d348d9b226ff77db110d39ecede"
+        "scanKey": "git-sha1:8003fa57b3a9cb710d2c1023e5531cc16e0e149e"
       },
       {
-        "behaviourSha256": "19be893392e2ad34e6afa3476081003ee4f6fba6fe305afc8c070d06b3cf6e15",
-        "contentSha256": "8ec6c7fdff30270734d7d251cb3d4d95e12cc26c5c7b2bfc9a47b4eec71f10b6",
+        "behaviourSha256": "c9ffb9af04000d1e295a7ff81ad345334535b36970fee5187021019c4fe8f1a6",
+        "contentSha256": "56138d39f7835eda13febb950da23fa85dbd62c3a1339e52f1b00b0dee563925",
         "kind": "skill",
         "reference": "openspec.skill.openspec-continue-change",
-        "scanKey": "git-sha1:a2bda30e14b7a19ed8996c25a9f521090480d8ed"
+        "scanKey": "git-sha1:95ed59fb56947ac92bbd6bd9d5f9f9a82441a1c7"
       },
       {
-        "behaviourSha256": "b54fc966c0286318c5def36ace8a43eedac6501138a256e2235651d13586e19e",
-        "contentSha256": "e77030d06db36b598e44d0ce6a988fa903d691789d32c194d862a51dbc09c4c5",
+        "behaviourSha256": "56c625bbd908501833ca53944098e8cd3fd439684495323437879c1def2a6c6e",
+        "contentSha256": "f33ccdb24301052f2ef081c5bf76b13a23e6563c6763943da36043e13a89dfc7",
         "kind": "skill",
         "reference": "openspec.skill.openspec-explore",
-        "scanKey": "git-sha1:b9a516df15d0d2b133ab29e6a46dc7cae40adc10"
+        "scanKey": "git-sha1:b68b733cd49ab8e188dfded2e6ad6a286ddaea19"
       },
       {
-        "behaviourSha256": "ec6e6b2dd3a1297b666ecd3c2cdae77bfa8221ff0db7c0db09afc99fb4ad7fdb",
-        "contentSha256": "42987ab0896df1d16b838e31119eefc88492eb740d3b9eb021c802f1b4a927d0",
+        "behaviourSha256": "69e2b9407f82247b25eae75ffc71b83ecb4ace47035e641abd26d86ceb56f483",
+        "contentSha256": "1cd2e94a09deb1d003ae0026fb738b21ae07abb1fe6986e4531a5da1f274be27",
         "kind": "skill",
         "reference": "openspec.skill.openspec-ff-change",
-        "scanKey": "git-sha1:912a5e5de639408d2d04edabef4c15f8233443b6"
+        "scanKey": "git-sha1:2968d97d5b677b632a095543a2319f3b0c707d70"
       },
       {
-        "behaviourSha256": "e63c4c8a13f853765b150540c23e9840dff6b17998ad7713f4a361a473fc41cc",
-        "contentSha256": "970d16caaa52a16c7a695a3c88bbee980c79e1a0b8bd6175217d41d3f75d9739",
+        "behaviourSha256": "4fd2fcd1cd119f0983b0ba9200e5283c06d5b6efb2f35f1b155a570860e7fb16",
+        "contentSha256": "2a7d1b0d939695f9085d9f7ad587964568caef13bb8a77c32893c0f7fff76207",
         "kind": "skill",
         "reference": "openspec.skill.openspec-new-change",
-        "scanKey": "git-sha1:ee2f2fb2aa7eeb80e8cd8607631e84ac290c774f"
+        "scanKey": "git-sha1:625605f77db34602f631dbb80feb4d06cf53df40"
       },
       {
-        "behaviourSha256": "9bb732367716b7d3ec0ac3152cc9636fcad025ed3421021480d05681a05eda35",
-        "contentSha256": "71fdfbddff919f1166def5f06d827b83188b9e831107961d9fda5ad1ac3954cc",
+        "behaviourSha256": "6d9e2529548951b08bdc3b2684877171e1e9295c262c43d7827d9421d2aadd44",
+        "contentSha256": "244ca992413b6c36a12e23da0313062d23e563f16115319380839f8a44aeb292",
         "kind": "skill",
         "reference": "openspec.skill.openspec-onboard",
-        "scanKey": "git-sha1:46665837c358180abd1e5d5e6f5f360b7b730342"
+        "scanKey": "git-sha1:dd356e9054f21e6b694591822172b92d2928b401"
       },
       {
-        "behaviourSha256": "bf8f57cbe2734ae0d2869e8590a478a87f24c0654ed548f362cd427e884971a0",
-        "contentSha256": "df801f3b026887cd2d7e3d69863bfd16b7c4a00727f6780bb0b81158d42eafb2",
+        "behaviourSha256": "7e2b42e60d423b017ac7e3d8f36ebd0915527b80a1e89110e0f2c44c6779fa77",
+        "contentSha256": "0ef498355f79e5f5a6124a2c4a7eac237cfb4da14e722214cc5c22519cc5bb5c",
         "kind": "skill",
         "reference": "openspec.skill.openspec-propose",
-        "scanKey": "git-sha1:834173f30eeee1ed560645a090bab273067c24c8"
+        "scanKey": "git-sha1:8253b53b225412a795360398949cf80c3c234877"
       },
       {
-        "behaviourSha256": "0cca9553a3c7924d92303f9cd43c416cfaa3876fbed3442bad58fa72888277b3",
-        "contentSha256": "5efc56e80e28ac695460cf3b3cf0320f28ebf7c70a91d0b8e140898d0aa4ab47",
+        "behaviourSha256": "0faf2920029231e8207eb678df9450b8c3c58b11a5e9e8131427995ed4707889",
+        "contentSha256": "3d91fadc307d0026d61b47ef7fdaace691b7df99db293a44f4d62f0038451ed3",
         "kind": "skill",
         "reference": "openspec.skill.openspec-sync-specs",
-        "scanKey": "git-sha1:ab06cff36070bf203933e3096c355f53231401b6"
+        "scanKey": "git-sha1:8663e9c554cddf42550d0cb05cc85ddd2d18962a"
       },
       {
-        "behaviourSha256": "2ab6f55f91e75c679e46d09a7c8d6800d9458c05c60596ec61dddc6e5475f575",
-        "contentSha256": "6dceae3ee71fa99b4f649f34401a280207bcdbab7c5ae37f9a9ef96c727e34f8",
+        "behaviourSha256": "e311b2e05f0b959687679d3ed39d2bc0bcc99f969e49d909b956c9ce33b07174",
+        "contentSha256": "866fcfb891395c796a5d4d275b273f22891f53e4e9c68089f5737a6ef2995e32",
         "kind": "skill",
         "reference": "openspec.skill.openspec-update-change",
-        "scanKey": "git-sha1:995f1e3da58ecf7c3f0417f43ed6601523508081"
+        "scanKey": "git-sha1:cf5c9d5d43e023f1c3209ebb19a42cb8654fbb29"
       },
       {
-        "behaviourSha256": "a572698a3df32adca5ada0f75c522a9a0ba5c95b226535f32cda0ec557ad3657",
-        "contentSha256": "d3d0683a843cac2655de29fa4888d1eab6c7eb0727d40644db5285b9c9f52ac3",
+        "behaviourSha256": "21b445bb7686ee7844216e353012c04bcd24d3b6061f5e37ec47ed934c5f4013",
+        "contentSha256": "128ef14abab77116eb314ce18eef9f303be9e34001ff5dc6eeec1ee425a46fbb",
         "kind": "skill",
         "reference": "openspec.skill.openspec-verify-change",
-        "scanKey": "git-sha1:1c22642f175b516eef4c4e3bec61210964e65818"
+        "scanKey": "git-sha1:bd1af4a4ae69d5d1c48a6e387521f4b8feba5004"
+      },
+      {
+        "behaviourSha256": "cfb08a2e42ad57a5abff643ce45b2720a0dcca9d7ab877359383da1c682c2311",
+        "contentSha256": "ddeb49b851539005e1f78a44957a8f342a02e4200a67b8966c002b55e561a71a",
+        "kind": "skill",
+        "reference": "pstack.skill.no-prose",
+        "scanKey": "git-sha1:221bc2aea0566c0fdea2d75e7c393d502c81f223"
+      },
+      {
+        "kind": "edition",
+        "reference": "pstack.skill.no-prose@claude-code",
+        "scanKey": "git-sha1:331a0fdb7952729803f2a276290b1a7bd8e1a7fa"
       }
     ],
     "authored": [
@@ -561,6 +636,78 @@
     ],
     "baseline": "d5612b783dd75fa9bdceb2f6276bec2a451fe3b6",
     "changed": [
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.academy-guide:full-folder",
+          "scanKey": "git-sha1:3725fb8cbf0bb8e44f654c63ce81410db648e915"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.academy-guide:full-folder",
+          "scanKey": "git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925"
+        }
+      },
+      {
+        "current": {
+          "kind": "plugin",
+          "reference": "anthropic.plugin.claude-api",
+          "scanKey": "git-sha1:f58d9dbe7f6ca47f479bc9d9f467a3cd6c2ac3f3"
+        },
+        "previous": {
+          "kind": "plugin",
+          "reference": "anthropic.plugin.claude-api",
+          "scanKey": "git-sha1:d166c5cbe5309b00f7242c92817b29fb557e41e3"
+        }
+      },
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.claude-api:full-folder",
+          "scanKey": "git-sha1:3725fb8cbf0bb8e44f654c63ce81410db648e915"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.claude-api:full-folder",
+          "scanKey": "git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925"
+        }
+      },
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.discernment-nudge:full-folder",
+          "scanKey": "git-sha1:3725fb8cbf0bb8e44f654c63ce81410db648e915"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.discernment-nudge:full-folder",
+          "scanKey": "git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925"
+        }
+      },
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.document-skills:full-folder",
+          "scanKey": "git-sha1:3725fb8cbf0bb8e44f654c63ce81410db648e915"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.document-skills:full-folder",
+          "scanKey": "git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925"
+        }
+      },
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.example-skills:full-folder",
+          "scanKey": "git-sha1:3725fb8cbf0bb8e44f654c63ce81410db648e915"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "anthropic.plugin.example-skills:full-folder",
+          "scanKey": "git-sha1:d495c40fdd16cfe817a71aa05ecc1969ba98e925"
+        }
+      },
       {
         "current": {
           "behaviourSha256": "9e7f7a531579febac3bc0593e0778066b71adfa52e51710b97cf4f69016a9b20",
@@ -691,11 +838,415 @@
       },
       {
         "current": {
-          "behaviourSha256": "4a638b63a86bec0553ddcbd181b61e3198a4ec2644a5f043319e633d47e2076a",
-          "contentSha256": "b8aab09b9656888b45dc20c30c33ef94c6543454eb11eef02689905df77b3f06",
+          "behaviourSha256": "de4a78915eed784279ecde18d669a49083c8881e2b4ed7473a1f010369569c91",
+          "contentSha256": "d9ebdd6bf3af51c8f890ed795a27a8a2b0a5845423112cfe9f108a303b05b013",
+          "kind": "agent",
+          "reference": "egm.agent.bootstrap_orchestrator",
+          "scanKey": "git-sha1:2f57ba13a4ac6d93ece5143fb9874f98f499fb33"
+        },
+        "previous": {
+          "behaviourSha256": "188087a7051c39bc8d0528d82f4f71adde757e01b27627602af4f1ee4b4b56f1",
+          "contentSha256": "2aa143f42b8508539058b370f1ae0733f2ae67b34df827401cbd97f1af48e434",
+          "kind": "agent",
+          "reference": "egm.agent.bootstrap_orchestrator",
+          "scanKey": "git-sha1:826c3309369c05e95a912b040f49fe25c11d813b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "ac713c9e8009dace25bd4da81771c908d14a78181af167dc5f196484852cb916",
+          "contentSha256": "4a8e40992510d176c852fb1ee3c84e243a1c699da8e49a0e273186472e2440cb",
+          "kind": "agent",
+          "reference": "egm.agent.codebase_details",
+          "scanKey": "git-sha1:5c888594a5ca1f0ac9245a65362c6804f3292624"
+        },
+        "previous": {
+          "behaviourSha256": "0894eee09bfe1e9fbe95cd3d8eade80f9d258b79d813da1e1fba395fb6a29b7f",
+          "contentSha256": "f911a3a9b19197a552170440aadaa28330f62f6d3db5ece26e4d9a7e52e076c9",
+          "kind": "agent",
+          "reference": "egm.agent.codebase_details",
+          "scanKey": "git-sha1:8f70df1662ab41b9d9b1ec4d9193d0f32b67ab75"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "223e059fe342623d324793b8660f7467f232820a038c72a39c55f20f420dece1",
+          "contentSha256": "e49caace01cd3f8ab4be6af51ddd4f684ae17303162cd809ca70aad6c60009e3",
+          "kind": "agent",
+          "reference": "egm.agent.comprehension",
+          "scanKey": "git-sha1:c5e8fb2f29e859842f866b67215cdf1abd976725"
+        },
+        "previous": {
+          "behaviourSha256": "377e8430d3b5366ba73cdba2cfee19ffd08c40a57cf79adf7cd400518d22b9b7",
+          "contentSha256": "0fbf19006b4d2e98c7c947d1036c5236484a7f26e1d8563dbe074aba1f109d4a",
+          "kind": "agent",
+          "reference": "egm.agent.comprehension",
+          "scanKey": "git-sha1:17c18ce0ec15090aa9a1b1e558328bb7ca18189b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "71fa56d34c1ce572402b6548c8eb6286a68570e6ecb341b2e9ff358c19f878c3",
+          "contentSha256": "6d782c843a1d836a417cfa2f8374dbfd637990b9bba230b43f79f644cd8e68fd",
+          "kind": "agent",
+          "reference": "egm.agent.design_critic",
+          "scanKey": "git-sha1:c661fdc2dd5995091aca74e5c13fd7bc1be207c0"
+        },
+        "previous": {
+          "behaviourSha256": "31401b7069b6abdafbc4fc6c797ba0baf21c78b9bf52cb4cdf5fbcf396ffd76e",
+          "contentSha256": "2960c870be919b583328a640250c23b513899526153799f29599fc1ffc3ac5b3",
+          "kind": "agent",
+          "reference": "egm.agent.design_critic",
+          "scanKey": "git-sha1:595150172ef31fc8018fc1e0a36440bb156a121c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "c48fa7aa7ed11c706a1f206cc2f9d7d647ed3d56829a0bbf42a5c49fea81b64a",
+          "contentSha256": "4849d4c0ea541b8de122f06ae99c4c049b4d9a4f04a56e548042f0e068f77065",
+          "kind": "agent",
+          "reference": "egm.agent.implementation_readiness",
+          "scanKey": "git-sha1:2199d979d024b69fd17e0f97fb85d6001a39872e"
+        },
+        "previous": {
+          "behaviourSha256": "05d7c8ab33e104dc803505e3f2918061cfc536f22b12d4e2af98ff6a583ad6e5",
+          "contentSha256": "3b1b5b0a6f9469ad57f1cc3797b864cdb770e38b45c23ec27f3b68dfb3b00e45",
+          "kind": "agent",
+          "reference": "egm.agent.implementation_readiness",
+          "scanKey": "git-sha1:3495e497e5cc0e4dd35f51223a31922a6d067b5c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "fddf195c85aae7e10b32f345d7b0e8c392bf081584a7fc1fddc15ccf2ff3a9f9",
+          "contentSha256": "fb5e349d6433f764fe3f4b83693f709a7711dd437781be3283214706b2f004c5",
+          "kind": "agent",
+          "reference": "egm.agent.inventive_catalyst",
+          "scanKey": "git-sha1:de4b53099b0c14767ef6061ae8b6a8e72ab386b2"
+        },
+        "previous": {
+          "behaviourSha256": "f7e4ec7a22d5c787c8c1d2eb5a9c6eaf8a789b6363757dff1634634602a2c656",
+          "contentSha256": "9ff89b9122249f1dce19943285e81420fa749487cd15f5bed60f14237ac06e39",
+          "kind": "agent",
+          "reference": "egm.agent.inventive_catalyst",
+          "scanKey": "git-sha1:9f340167e48b686025e539ff2cff73302198e247"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "1c8b6ce4c65eccf59089006b5a714f018875db703bcc0de83309a0693fcf09e1",
+          "contentSha256": "5b142d5c64417203e7216d37989bfce8f2642a9ee5f1fed6a71bdfe393a21f5b",
+          "kind": "agent",
+          "reference": "egm.agent.structural",
+          "scanKey": "git-sha1:4b300028a18edc5e833dfed3979c1cd8e99be141"
+        },
+        "previous": {
+          "behaviourSha256": "8a4e243b4ab935f29791d1b27b3c982cf7baa2471d7882793632cedcc3b5551c",
+          "contentSha256": "88ab3f0957a21890df2138cbf590ed806b47082ff73a0583336072e3c0c82474",
+          "kind": "agent",
+          "reference": "egm.agent.structural",
+          "scanKey": "git-sha1:1942b9a74a78b3d27210f11a9ba39ffcd7bebc5b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "b0dc7e114fb15b21ab5d1efbe4ee858855641d7d964068e524227a9266482eaa",
+          "contentSha256": "63bd815bfb6c2ecca58ec83ed5a459d9e52427b2d69f6938253929e6192fd1e3",
+          "kind": "agent",
+          "reference": "egm.agent.style",
+          "scanKey": "git-sha1:b9c97dc0fe320e083f02ba3af69f400bb7747f78"
+        },
+        "previous": {
+          "behaviourSha256": "af98028d3201ab3121f4066552e489862111a7dc05e4cf1c0127b5ac7f23efc2",
+          "contentSha256": "dc4a54a85340d0d0385c3b8073bf837f8012ab1184bad2e2c82922b8fc073456",
+          "kind": "agent",
+          "reference": "egm.agent.style",
+          "scanKey": "git-sha1:a20868f93a70d26de134c1315e2b900f594affc0"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "e8c196bf3597225c4788704e10e2cefc584fc8584f393f6df1eebf9f4f1d38bf",
+          "contentSha256": "ec101037cb0efcddc9175bb1cf6ee1d32099b069f4898e00bbec9b2ef9a0328f",
+          "kind": "agent",
+          "reference": "egm.agent.synthesizer",
+          "scanKey": "git-sha1:1c8523b3d67628a83a5aac42aef6834c8b00cb3b"
+        },
+        "previous": {
+          "behaviourSha256": "bb92621f95d3c2e6310292da5a9a8df93e3542a20c29a7c5bb80e19bab505d88",
+          "contentSha256": "b2a97946ae62747667bb650d34291843e64e5b2430cba5e4971d1aec789be256",
+          "kind": "agent",
+          "reference": "egm.agent.synthesizer",
+          "scanKey": "git-sha1:93d0c43e9d8ebeb4b17d35a5979a1753b89d0ce7"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "86d50fd4f7a6e91f66acc648555a8d294428d861d3aee6f8a5468a159e3b456c",
+          "contentSha256": "d100fe58fccdd96b8170d581f69408e361d9ea5e3774926c82e7536c9aa76307",
+          "kind": "agent",
+          "reference": "egm.agent.zoom_out",
+          "scanKey": "git-sha1:255e6af42fdd4e106d605e9b82923232b5ff17fb"
+        },
+        "previous": {
+          "behaviourSha256": "6e516a018c44e11aca0bd637bd92706823ab13017630c984b1404935cd06d2f7",
+          "contentSha256": "b7b047243154eb8efa40f501aa5199efda55f6945d3c5fc42dbbeb332e931757",
+          "kind": "agent",
+          "reference": "egm.agent.zoom_out",
+          "scanKey": "git-sha1:1928b9e5addd231ddf51f8fb95ed75877df5fcc3"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "05bca3b30a30a7a3e3c9777257fb8aa1f6a52360f59b883cd026dd35b6dedf40",
+          "contentSha256": "e03bb8e566762e4d13709fcab4e9e0dcec993e6d1fc367a7e16a1ef42682eb6a",
+          "kind": "skill",
+          "reference": "egm.skill.egm-bootstrap",
+          "scanKey": "git-sha1:07e415f1c6ea5af9c655d7a34634f0c8600477ee"
+        },
+        "previous": {
+          "behaviourSha256": "d997c9d0d6b6d3b86ea7b6cc5fd8fd21e21329ee8816af47c183649df26fe9da",
+          "contentSha256": "52938fb0ef0b089f3addf8afd46e07f72d9b5ca8026d4a45d7603458267b8b38",
+          "kind": "skill",
+          "reference": "egm.skill.egm-bootstrap",
+          "scanKey": "git-sha1:c41ca36bcacc1f2073e8215fcd27c7096ede4bca"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "9691fb1069bab3a657017bcf9e8ffb1e2015bcda1f62e09900c56881093e0020",
+          "contentSha256": "7c054da06ae92585ce507c5dcbe9f820aee25a2bd369a3fba6b090148130f6e9",
+          "kind": "skill",
+          "reference": "egm.skill.egm-brainstorm",
+          "scanKey": "git-sha1:416809e1749d98dafa494eac66bd3a3328200fcc"
+        },
+        "previous": {
+          "behaviourSha256": "5bd28e67f0736c9ad678d23b3c7b15a3dbcf4ebe50c4c1bc4848765a6b137b0a",
+          "contentSha256": "bc52db9984e9b232a7dea7f3e6238945ffd701cd6a9f5b8beb2a883159f82089",
+          "kind": "skill",
+          "reference": "egm.skill.egm-brainstorm",
+          "scanKey": "git-sha1:b63d7e40a5cf63d8fd2d9e6491f741c1f7931810"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "03c05932d1b48ef5ad4fa16a40e27f45c419db813fc97afa9591aa36c7a0277b",
+          "contentSha256": "433b1d26e8460597f052991c7dd2970f9c2649794ccc3af83e375f2db212c51d",
+          "kind": "skill",
+          "reference": "egm.skill.egm-draft",
+          "scanKey": "git-sha1:fd996c28def57ceb5cec74448f4fb4c48ad7a095"
+        },
+        "previous": {
+          "behaviourSha256": "b8a6a04b6ab2fcbcae936d5386667eaf6b07a935b512ebfcfe0fcf031f75c95e",
+          "contentSha256": "b23830a6db1a5e2d8454ae99128d6910783b20eaa9a2591f6ffec7ccfc72052c",
+          "kind": "skill",
+          "reference": "egm.skill.egm-draft",
+          "scanKey": "git-sha1:738b61a0ebb2bc0f36431f0ab9bc5f2237cf0727"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "3424b3d11974e9a2143ff9070edfe90a3a5a3405ba85d284481258d60f71f4d1",
+          "contentSha256": "dc621591dddd5357e771d59d2c4c0d4896701b961c9157fba0e806c1b7eb6ee3",
+          "kind": "skill",
+          "reference": "egm.skill.egm-drift-report",
+          "scanKey": "git-sha1:e19614decea5638c4588d33314abfa4bc2992a0f"
+        },
+        "previous": {
+          "behaviourSha256": "9ffcca39ccf6655ffac7e9240a1cc5ab44a2355a4022edb65394fe17473443d6",
+          "contentSha256": "98ce5ec405ed6166aa09fd15a996ce249d862d7c6edff6ff07fc8511c8f7e361",
+          "kind": "skill",
+          "reference": "egm.skill.egm-drift-report",
+          "scanKey": "git-sha1:ad6637cce6888a85b8f7f489495e7ac3f81774b1"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "455f82e98ab351232b4978352053c80729f585240d10703ec0b3cc0dc2b82f1e",
+          "contentSha256": "b1ee9a737d4b2c0c85a7f50c258c6bdf57b38ada01ff3f47197450ced9eb2651",
+          "kind": "skill",
+          "reference": "egm.skill.egm-lite",
+          "scanKey": "git-sha1:bf7617cca366d7ca075d3fb60bd260dcd624913f"
+        },
+        "previous": {
+          "behaviourSha256": "661dd970e4100607e8ac2cd69f9b66792b886166b4e93ad6abf6d51974fd038b",
+          "contentSha256": "9ffeb6a50a8cbbdfa4edb7a5a1207ba5db03ff0516a461ac9a8a3f3c5a566202",
+          "kind": "skill",
+          "reference": "egm.skill.egm-lite",
+          "scanKey": "git-sha1:9457ad9d9c8a52c0b004541866db587bf4316b6b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "87559afc9f3a5729d148c0741a6c190e0942eeae974be3298616a3377392dec0",
+          "contentSha256": "c39893b8357478ed058bf234e18ff5f81d5148a800ef6f492f852a6c47980a93",
+          "kind": "skill",
+          "reference": "egm.skill.egm-resolve",
+          "scanKey": "git-sha1:f5bc2f916364838ca326a06af483208d030bb425"
+        },
+        "previous": {
+          "behaviourSha256": "d13b6879d97772b09f3509ab48ffbc41e4aa5036f311805b8389a0eb8138d775",
+          "contentSha256": "f8634932a20692bfdbba5518d6d9ef17e898b3e1fcfdf489c55ae8faf9aba9ea",
+          "kind": "skill",
+          "reference": "egm.skill.egm-resolve",
+          "scanKey": "git-sha1:74c82d2a52a4b183d1f046127b0312d454d6c43e"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "98b5639c6f9dce03d4ffbdb1b297aeb6b440d08df4f9209c787f5f3d64d4a2e6",
+          "contentSha256": "012d8abb31693a1fe71ac6769552f7668514399dcbb1eb74a6c6f1c955746da0",
+          "kind": "skill",
+          "reference": "egm.skill.egm-review",
+          "scanKey": "git-sha1:0e066e7f8aab2bf3477031688a775bf93b6f57fe"
+        },
+        "previous": {
+          "behaviourSha256": "97e9e0d60b2ad3adfef61dcade08151aacd10f9193b121617dad55ae10a8fde6",
+          "contentSha256": "7a027b8ae82474bb57198b10f23987411c08f9968bdd4a0af3eaba73083857dc",
+          "kind": "skill",
+          "reference": "egm.skill.egm-review",
+          "scanKey": "git-sha1:3c148d5d74ffa0421c6fe54e1fd0ec8e2412c715"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "88af57b85186ceb8a95184f1c2081d7257a0df12a1ef0d43d210cad4081b59db",
+          "contentSha256": "bc657c8d8162cc39146ad68d28160116ba31d63c4edd3d8169a9e40cb5251eb7",
+          "kind": "skill",
+          "reference": "egm.skill.egm-review-loop",
+          "scanKey": "git-sha1:229e71c631d38b97cfcec5eedadeab892dd7c3e8"
+        },
+        "previous": {
+          "behaviourSha256": "fc829312fa15dd4dad8477b5056f1b9316234f4bc88891b78874d1a417830a86",
+          "contentSha256": "acb1b7fe56e04e2242feceb6eadf102fbca41557002053cf5eb0b171ea4ecb78",
+          "kind": "skill",
+          "reference": "egm.skill.egm-review-loop",
+          "scanKey": "git-sha1:dec215a584f2f9d00a2b62edd5bc210ec218dee1"
+        }
+      },
+      {
+        "current": {
+          "kind": "bundle",
+          "reference": "egm.runtime",
+          "scanKey": "git-sha1:b09535081d2d349af9581a43e5c1ae18e3a1405c"
+        },
+        "previous": {
+          "kind": "bundle",
+          "reference": "egm.runtime",
+          "scanKey": "git-sha1:c23c36c74e5bac71422bfabc4c2d09d6793421de"
+        }
+      },
+      {
+        "current": {
+          "kind": "plugin",
+          "reference": "egm.plugin./",
+          "scanKey": "git-sha1:c11abaa7ff52a7b32f19e82a479aec7f5d416fb9"
+        },
+        "previous": {
+          "kind": "plugin",
+          "reference": "egm.plugin./",
+          "scanKey": "git-sha1:236997cf020f877ebdd7344b9a6bd7694d642d2b"
+        }
+      },
+      {
+        "current": {
+          "kind": "full-plugin-folder",
+          "reference": "egm.plugin./:full-folder",
+          "scanKey": "git-sha1:d4cdbf9ca62b2f9a4e9984db17151c1c68b81f99"
+        },
+        "previous": {
+          "kind": "full-plugin-folder",
+          "reference": "egm.plugin./:full-folder",
+          "scanKey": "git-sha1:327b35f4fb73dfa293c5cff9159a254ed251ee8c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "1443f0edfbb2697daeced2a0283b4fd700227de31ecfc909831bc9ea8e4a5d86",
+          "contentSha256": "0b3ffeeebe9efbd0a2469e87a9b71ef35f73f387f2ec9c83d5c66d9d93ff0b5d",
+          "kind": "agent",
+          "reference": "extensions.agent.code-reviewer",
+          "scanKey": "git-sha1:61f44a74c9a4e172b4ae78b1780e004b0815af91"
+        },
+        "previous": {
+          "behaviourSha256": "9f1f0d76b2cc25b6f9ba1e31d89f4aeb348bd3619a87877552f88ef5dbc39f0a",
+          "contentSha256": "3d0152c48a11492afc37e8f770ac50212c32f1c89c80046aa7046611366955c7",
+          "kind": "agent",
+          "reference": "extensions.agent.code-reviewer",
+          "scanKey": "git-sha1:fab5e70d576cdbcc39e7f0e69c66e472f019dcde"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "8bc56033db14a465c1615450182093d9b64267d5417457022afea1d9b5d1e070",
+          "contentSha256": "f0cc9ea543fdaac1fbbb478a4132187e03fb19f55eca48eef002fae61114ea81",
+          "kind": "agent",
+          "reference": "extensions.agent.security-auditor",
+          "scanKey": "git-sha1:f305b2239163cc14f239e87c6f3851e3ed6d3204"
+        },
+        "previous": {
+          "behaviourSha256": "b17ed73f452f9c50603bc0055c3a10b68cb71bb197d0b395b8368c9e30a6ce63",
+          "contentSha256": "146c062355898c425437b5ea9358ce1690359ba9fc1966bb6bfb72c4f7c039a7",
+          "kind": "agent",
+          "reference": "extensions.agent.security-auditor",
+          "scanKey": "git-sha1:c87fa911910bc9679949fae20ff659bd942529fa"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "0460558fbe07fc902df046e9e31900f7f5614e64233ac3525875d7af52f2e1a7",
+          "contentSha256": "7fcf9688e78b5778a5c4e907b43ed03e5002045dd502f6f7e7431f9210b96bca",
+          "kind": "agent",
+          "reference": "extensions.agent.test-engineer",
+          "scanKey": "git-sha1:5a83baa6b68744388100eaf213bcff83331dc691"
+        },
+        "previous": {
+          "behaviourSha256": "f0a607223c8e43f6abe6b15e1df924e8ce83a0564bb44daab8197db0196fc99a",
+          "contentSha256": "c4bb25f4e51c99745ed15baf590d0ae19b5be671ac9bddeee65d8a223d59b7ee",
+          "kind": "agent",
+          "reference": "extensions.agent.test-engineer",
+          "scanKey": "git-sha1:98c3780ed26b55cc8f9a52a51787a614237d3858"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "72011d710c05c3246e8959ed76357d7dc4e5fd569c68fadb47632f52019eda1b",
+          "contentSha256": "63949269e026caf8a418b0637c09be5ce8d54546dcd8f9301f81ca3c539a7225",
+          "kind": "agent",
+          "reference": "extensions.agent.web-performance-auditor",
+          "scanKey": "git-sha1:8128947f31048e40479752d65f0fea30fdd5af4a"
+        },
+        "previous": {
+          "behaviourSha256": "1ef03bce20717df5c7b915e8cf8a8f43163d496a22a2a908cdae7d8ae931506f",
+          "contentSha256": "b691c11c300f9b4e405d809f0be41725fcd6f078f62776f01a0eb5d5d4f6d960",
+          "kind": "agent",
+          "reference": "extensions.agent.web-performance-auditor",
+          "scanKey": "git-sha1:1bfb38607bf842f2fc35db832378a538d02e5340"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "741fa00fbc82bd470cca6ec69d08ddcad2962b1a08c131dcffe5b145cca291d1",
+          "contentSha256": "7cd2531ac0cb2c17ae9b91fa2b4726c2453efb56e6b458197e13efaf08b494fe",
+          "kind": "skill",
+          "reference": "extensions.skill.api-and-interface-design",
+          "scanKey": "git-sha1:c7c755052d4aef719c8653666a4b3d73b3501a8e"
+        },
+        "previous": {
+          "behaviourSha256": "d299e221d6e43a8999fca39bd2242ea96aae02f1f74f1d17039b5a574155a03b",
+          "contentSha256": "4ce92a806973a508a6c441dd9fbf75032b8ef0e79a187aef62e827002a4f14f4",
+          "kind": "skill",
+          "reference": "extensions.skill.api-and-interface-design",
+          "scanKey": "git-sha1:4e835261416b3f4bdfae4ba892afc5d4db72bb50"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "5681f1db8fb6f7100e055a2a0c7ca90e4a12c32b733b93560db226b054b7c2a1",
+          "contentSha256": "1663c0d43306ec2d758f02a7507e603f4508d9c5d17e52bb9fd4487fec0f78dc",
           "kind": "skill",
           "reference": "extensions.skill.ask-sam",
-          "scanKey": "git-sha1:f906aa49a5f3f5d1b6e3cfcfbda0c7f49ddd14fe"
+          "scanKey": "git-sha1:6cfa4f940a745ce9dfe7f24af2f4ca477ea4217d"
         },
         "previous": {
           "behaviourSha256": "7719804c3fce1db4ef735f8f452d0a2579d4e6fa6d9f425b127278d0e0593261",
@@ -707,11 +1258,267 @@
       },
       {
         "current": {
-          "behaviourSha256": "fe61ebabb57628b1c066f47a39896017d5aaeccd98ae602b587075a069f9eda1",
-          "contentSha256": "c0111fc596b546113efa389597b373684406c8d20818dea5a104e348b460c8f2",
+          "behaviourSha256": "91c9399552524e458af815fd5d5ac5aa407293da1404f5c2754142894540773d",
+          "contentSha256": "ae07ea385ee1fd5ec510a40bd20330581f4f4c200d09f765f2760f26514f3882",
+          "kind": "skill",
+          "reference": "extensions.skill.browser-testing-with-devtools",
+          "scanKey": "git-sha1:b82ec8bf22e1f286b8b7831e7ed7fdafcea251ed"
+        },
+        "previous": {
+          "behaviourSha256": "d7485100787566a94d2970cc22235fa773b522993ddf13dd8a5a118d8051dc3b",
+          "contentSha256": "290d72dc3bbcc7ac23c8103a7fc19bfabb0971bb553effa696ade39c3da3675d",
+          "kind": "skill",
+          "reference": "extensions.skill.browser-testing-with-devtools",
+          "scanKey": "git-sha1:2b5c415e088d6869d4d1b0a6aa44efab77de8ae3"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "816ad2fa96019f6b398eb330ce06969e72cd265548e560e68f71e9c3c95584f5",
+          "contentSha256": "2619adc235a0691d68401e15660130e6bad697aec1bb84cd740d7e967289f856",
+          "kind": "skill",
+          "reference": "extensions.skill.ci-cd-and-automation",
+          "scanKey": "git-sha1:02540cbe1f4c1cdc0a17479cdbc18a707794ae2b"
+        },
+        "previous": {
+          "behaviourSha256": "df34087e0a8c610269b1c3a383576a9b282831fe5a059ae7207e42faa509f68f",
+          "contentSha256": "66fa8749a960eb1778cb6ed04d7492ce733dde1e342af1427c15cc5631802b64",
+          "kind": "skill",
+          "reference": "extensions.skill.ci-cd-and-automation",
+          "scanKey": "git-sha1:27caf0b9f1adad14446c95155c30256c7c9cfb81"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "ec954657a950febfaa6fac0bc33f80ac3e2b4063ca9a3e7dc186e0f544113425",
+          "contentSha256": "507e0fb0d27a54b66f08c08e92b80ca5887cda1993524e236e50e7745f121e84",
+          "kind": "skill",
+          "reference": "extensions.skill.constraint-driven-development",
+          "scanKey": "git-sha1:271cb63546239e184cf880b3e76495194919f3da"
+        },
+        "previous": {
+          "behaviourSha256": "e67c6a74a1adf185f892d0d20d5ec59e8268f4a48770f4b076052c9fbfaac007",
+          "contentSha256": "67c52614ca587f8da639f908ea081f36b8f7481f056eee016a1ed983c4bf41fd",
+          "kind": "skill",
+          "reference": "extensions.skill.constraint-driven-development",
+          "scanKey": "git-sha1:057f91b66dad4c01e1a417c219844a843bdd268c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "3b569aa281348d2cea84f3b3c4f9b50792df2d6ed426e4e4d5f28c792fc1ee10",
+          "contentSha256": "7ec19090abc22f287171739d4c7e8e2e5c7caa503351420e88c85ad06deb0a54",
+          "kind": "skill",
+          "reference": "extensions.skill.deprecation-and-migration",
+          "scanKey": "git-sha1:dd6b128f184b9fb34adea96962accd31e4e21041"
+        },
+        "previous": {
+          "behaviourSha256": "c88ca838b9543742741b46847a1646d63d1bc3b9ea33fe8ad1f79aee7b9b91aa",
+          "contentSha256": "bc6a26870f5ec0495a34bcf3d8f470487c886e320a7b0568b8ce8eef572d1b28",
+          "kind": "skill",
+          "reference": "extensions.skill.deprecation-and-migration",
+          "scanKey": "git-sha1:f13af0801a7c62de84284dc304c1469f22c4af90"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "5e2888007d22825ebcf52225cbd339b84bb3abc73d577c935fecc18ad3ce2da8",
+          "contentSha256": "e48ad6d0560d00bd7d791bf1faf0b85d951554e3e1119a62c111d0c17a26b63d",
+          "kind": "skill",
+          "reference": "extensions.skill.documentation-and-adrs",
+          "scanKey": "git-sha1:69ca61c26f3edeca37ea85cb6bb753d535a216de"
+        },
+        "previous": {
+          "behaviourSha256": "445a3082052e21767266ddac6213390fc69eed00a439460642513f9a598bed2f",
+          "contentSha256": "4c4e78b39fa346d07bf2c5a5e2f68be196d12cedf40329b23f71313d358e352f",
+          "kind": "skill",
+          "reference": "extensions.skill.documentation-and-adrs",
+          "scanKey": "git-sha1:c5ce77d37323e9a02f0530e6007fb64e576ec2ff"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "724e39ec069b513238a7ba35af0766d0e966ccfc8575d53e9deb58fafe2fff5c",
+          "contentSha256": "1a71d138940d6200b63fe05c20af2fd106ac9bba99709834b032d800ba4a7f99",
+          "kind": "skill",
+          "reference": "extensions.skill.doubt-driven-development",
+          "scanKey": "git-sha1:c4c9ef54c5ff1004515c023ac203da62be219c1d"
+        },
+        "previous": {
+          "behaviourSha256": "4bab5d11b59dd1cd2003c110abf3b54c80757c5553d033cfcfdc13ce72bc853d",
+          "contentSha256": "c1a75e17f435e2df5ce5bbd8034a9f4cf5ddade7133c76fe1b1c698640c5fedf",
+          "kind": "skill",
+          "reference": "extensions.skill.doubt-driven-development",
+          "scanKey": "git-sha1:edc2e8c32cca8d7cacd2390235458b29a000f9cb"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "073530c028012f7bd1d60d6d9fca00381d4102cf9ee89105f5a49c3cbb45115b",
+          "contentSha256": "2c72d4af91a4656c92c9d78cf4bd4077954184efcc5315a260fdf007847ae02c",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.ask-matt",
+          "scanKey": "git-sha1:5335e4c6f4d929dbc85083247dab246859da1f8b"
+        },
+        "previous": {
+          "behaviourSha256": "5d644674776855d2d11a78ba3c2affcd51055e3a6a7cc612386ec698478570e0",
+          "contentSha256": "07a3ffeb3f72e24a7c52c731a142cb625a937334c3d9357e8edbc63c36d75b4d",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.ask-matt",
+          "scanKey": "git-sha1:d6a0d9bf3cdc78cbfcbd6466ac5fd3deffb52877"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "3cc64f59e37bcee69222395cc738bc72b41b83566a4795d550587b9d4d40f93e",
+          "contentSha256": "3fce64fa68943a39fbc789bb37232a548427ba0660e7a48d6e227ace1d73ebef",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.code-review",
+          "scanKey": "git-sha1:a9a6c457e738cf5761263878fb5a85c80b464b62"
+        },
+        "previous": {
+          "behaviourSha256": "c1bfc61cbb9f9822b0c73ed333a17d919fde844f0f6f810f2a2de30686842770",
+          "contentSha256": "7f8deac6dce4505c537d5972291d01f2960eab52f0e4c1f34654a64f13875d0a",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.code-review",
+          "scanKey": "git-sha1:a8ef561571acbb611de8ff19ba6da75b197c63a8"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "516917810aa415ea58ede9f96079f0f7be105ba809ccdff427ae0333742ea7be",
+          "contentSha256": "9a600b060f80d38076feb35d28c10f858f9fb938b69e4a0c11fa0374d53d7ad9",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.domain-modeling",
+          "scanKey": "git-sha1:90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1"
+        },
+        "previous": {
+          "behaviourSha256": "a15b716ad0fcd9dd465a69dfbba2b7693def4b25b2746ee6b54d10f206a51035",
+          "contentSha256": "a9865c7b8454fe313f4485428eee4105a7e20dc326fcc61b008278aaedbd4652",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.domain-modeling",
+          "scanKey": "git-sha1:db8ef024fb9a7b2022d57289359ae96cff0d8483"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "cb9a5da59649f6984facdd70461abeaff5edb3449fd1c6bcc35c84d02ef9c2e7",
+          "contentSha256": "6fc4d76d05a81f4780de7de6f3dec1df65b363428f8b4bec12ff5d50fb989d78",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.implement",
+          "scanKey": "git-sha1:7e91e521b65ef16ac637c5010151da9bf1f3ff72"
+        },
+        "previous": {
+          "behaviourSha256": "fba749438d765d5b257c65f802c972fe05d16d56c1ff99bdf37fa692575e9afa",
+          "contentSha256": "16f956c9990cd74732161f91999a0ce7865f9d0215b6215620e80ea66706f380",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.implement",
+          "scanKey": "git-sha1:4804b466ab26c9b9d8d42917547db133d1f20a9f"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "b96ff02313ea7f8472dc6c0d18f390ecce06a085df4fe2035cfc1f00e2dec1f8",
+          "contentSha256": "b249ad5ffc8dbaea947ae10e147ebeb708503257733111f84006703823d30c7a",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.implement-spec",
+          "scanKey": "git-sha1:6f66ee87766755135eb224aa763bfdd1ab8d6474"
+        },
+        "previous": {
+          "behaviourSha256": "5fb57a84427f4212f8b7966e402869fb42f57649e54fdb7243e64e05bde8086a",
+          "contentSha256": "97ddafda746836e71d6c95569484bb0c1bb762567ac5a7f0d8d5592dc3aba0dd",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.implement-spec",
+          "scanKey": "git-sha1:407c196f5c88af53c71efc8f31ee37c02dbb12e7"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "18f38a3cf4c33dcd7fb2550daf0d78eae98a30e1e98ecd8d9783338c211b4b61",
+          "contentSha256": "0699c840cfad040252127d8f09c3aa4fd6eca7bfa2ece32af6921bcb907899d1",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.improve-codebase-architecture",
+          "scanKey": "git-sha1:6fd33fb3ca9ce1aaad77dcd78dad6de1dd22a92c"
+        },
+        "previous": {
+          "behaviourSha256": "05606b4ec9e458c4618860473e9f0958bb261736e2da2d9b24eea24322ca92c7",
+          "contentSha256": "72ce12feb2ca1691b6ed2dc8443a6abbbeac0e6920d91a7c75062b04cb888fe1",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.improve-codebase-architecture",
+          "scanKey": "git-sha1:587147dd230da299cc5e84971cb0a33f6676f8a6"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "243349932db08068772f1f236837187ff682c9e5a417f8718aa542cd3c1d2f05",
+          "contentSha256": "a40aa854814d6507ca4b79987fe10f9572a08a704ba09be87804a6d993db2b4b",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.prototype",
+          "scanKey": "git-sha1:8772a89f74943327faafd692747b6cd778af7cca"
+        },
+        "previous": {
+          "behaviourSha256": "e7fc77b8a3c4eb1296d1def60c5129ff91c302bd4b51c1153bf40c1fae6b944a",
+          "contentSha256": "65cfad11f8d47ae98800fc1d2edb8fdbfcd4b04a8f443552aaf6a9b21a8ccf2b",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.prototype",
+          "scanKey": "git-sha1:e41d92e171f074a2b6887d8f6faca4a15c83d1ca"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "c19e2c8052fc44aa8b93b1f3746b4600c13cb30c7b7483e21e5d103a4f80ff75",
+          "contentSha256": "80b369c82ef24ce8eb2dbff000d85746ddf3717f4592c912f7b02019342945f2",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.retro",
+          "scanKey": "git-sha1:b7bdff12ff1cf78179978ea0d316cff643b0cbc7"
+        },
+        "previous": {
+          "behaviourSha256": "f5fb94d16326767f8707749b0f66a6e47ec337c95563a39d376169a579d6f908",
+          "contentSha256": "0f394ec215d96358b53158144a7eda2b88e320a9fad7165026f2aeb3c3360c29",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.retro",
+          "scanKey": "git-sha1:335c1862a43da9d629abafdb79ca0c0de118be08"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "81bc372748bb8a17413ca2ed3eaa234ac1318ee3f462c4b98394d35b25e5371a",
+          "contentSha256": "d29700f58ddb2d847a28fcb9e5291c44086a00195d526a953199a13bfedf357d",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.setup-matt-pocock-skills",
+          "scanKey": "git-sha1:6127a96e3b4cb8bdb3a5f088d3a549c20863c3e0"
+        },
+        "previous": {
+          "behaviourSha256": "9126878a56cfc37ff110bdf022f883b9b0cf4e24d42ffe12b90d29382603759a",
+          "contentSha256": "044180e4f436e913274878bace30504520b6ca8bc6230423ac1fb86054b3afe8",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.setup-matt-pocock-skills",
+          "scanKey": "git-sha1:b644b684781fd5baae57f6be000a180a4d4448d7"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "af4141e14e8064fdcc517cdaa10dc449973b8cc1706553168608e01a1143b856",
+          "contentSha256": "32347dbc036d144a1ae20038aaecd1e8834fdd632a0b604ae4b576262aac115e",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.tdd",
+          "scanKey": "git-sha1:c1721392e602fd19c205036c1e79a375ffca7690"
+        },
+        "previous": {
+          "behaviourSha256": "e74c38e0297e0b0ed3003b52385f25e0d44cbf5dfdcdb5769df357a06f93b3ba",
+          "contentSha256": "5373c92d10ca838740bf7dd4ee1ae488e2384fb1751acae9f07e24344cd6276a",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.tdd",
+          "scanKey": "git-sha1:667dbdd00c09d0e2189e082986e6a4d61a67c2a6"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "10225344770f4686e6d4063d15b27e5a0bd25b841967b6cd2764c1c2811add59",
+          "contentSha256": "de4f05e6d40d3ba82d22ee5def2a5edeb92e618fd460d3e0b86f42ebb3d2c72e",
           "kind": "skill",
           "reference": "extensions.skill.engineering.to-tickets",
-          "scanKey": "git-sha1:f0d279fd436cfd2630f2b612cbb3068f3a745e20"
+          "scanKey": "git-sha1:bf9012dd0781987ec693a52e3820f0dffc954824"
         },
         "previous": {
           "behaviourSha256": "131269dfcfda2a0c0cbeec80b30eae8d198684a75aeb7016254926467aa0a819",
@@ -723,11 +1530,391 @@
       },
       {
         "current": {
-          "behaviourSha256": "7fa257cee32c501aef73999d3a27d98a9485b5c6ea66639454e428a44ec2f719",
-          "contentSha256": "776b76342023a23980e23714d2a0fd92f2e99d4da082780ea3bc68ce07d053a9",
+          "behaviourSha256": "5c2bfcf67e7bb795a3adbdf2c4d718b0d2902b9abd970291ee36974fbf806ac3",
+          "contentSha256": "7da022bd000879ee53b24a1213f3038a65a58f5a5317e6ca8a6108bd0ce983bd",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.wayfinder",
+          "scanKey": "git-sha1:d1a09107256c675ba10ad0947ca14f348e68accd"
+        },
+        "previous": {
+          "behaviourSha256": "bd7abd6c2e8a33dfe3666388f1f98c9d5a62df9dce3ecb913cfc37b13c86ed99",
+          "contentSha256": "8f5467b3d76d1158da289fd18fb0600ee2504150ebfb66f88bc44db71ed4fcb8",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.wayfinder",
+          "scanKey": "git-sha1:25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "82bc7dd9c1f6ee5dc0b8cecd5c7faf487f57e47c05a710b881ed8eda1da1ad5a",
+          "contentSha256": "14f4ae1d37116234e151c9e6292003544fa94c6cf210e51be6776f9b28409863",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.wizard",
+          "scanKey": "git-sha1:911dd23e736b0e9446790281d29c69e4413c7113"
+        },
+        "previous": {
+          "behaviourSha256": "d375cb47dc91909d2c111bbca45eb3b8ca8939065b0ac706319c26f4bd47ae4c",
+          "contentSha256": "3e5e6a0b2ae432817bdd6a498f338b2edd8945e2d25f9e84230964b600c931d6",
+          "kind": "skill",
+          "reference": "extensions.skill.engineering.wizard",
+          "scanKey": "git-sha1:e396d3ba97c723a78ffd350fb14a3c409137b306"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "917b9aa7706d1027a4dbe03735d663c99fa45eda4b8bda9e1c2d79c4883c7d23",
+          "contentSha256": "df5ba930aa18f26ea5e4b8e743e585f372695e768488c74bb0749a7f9b779e5c",
+          "kind": "skill",
+          "reference": "extensions.skill.frontend-ui-engineering",
+          "scanKey": "git-sha1:2f8951057b5809c30daeb67588639eab1384d162"
+        },
+        "previous": {
+          "behaviourSha256": "2df21d77a7ea97e0c18a0e6f9af2bbcc19dccaa865a3b11d401b9f101c032d0f",
+          "contentSha256": "9f7ef4b4690bf9ae4833f992bb180bedd1d715fa2ffef135dca83fc53008749a",
+          "kind": "skill",
+          "reference": "extensions.skill.frontend-ui-engineering",
+          "scanKey": "git-sha1:0975709943628688b080aa4faeb14ecb888bab4b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "d824bb841abfbfc6538eae8e129ae8822e4fe26cadd1eed61860fd1c8aab93ff",
+          "contentSha256": "1d11749dd03bcd6c735a665c880ded0699993c905f86630d64c44df93ad5b40c",
+          "kind": "skill",
+          "reference": "extensions.skill.git-workflow-and-versioning",
+          "scanKey": "git-sha1:9407253c67a9720421b66cc3024e618789271de7"
+        },
+        "previous": {
+          "behaviourSha256": "467b3c2d9be9a3b440e5311d85bd4d063d61fc2e8d05924ab768a7877ebb5415",
+          "contentSha256": "d0f9fb695d4b600573905da09e2523dc3429b71c473c848bce23203f7e2a00b8",
+          "kind": "skill",
+          "reference": "extensions.skill.git-workflow-and-versioning",
+          "scanKey": "git-sha1:f54b12d2cf825961b877d77248f828c358e32bf4"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "51bc1cd3f1dd50a02c56577e6ab866f07525bff0866da56a979e5cd0b23752e5",
+          "contentSha256": "7a6ebca8b0bca46e0295d1bc341056ae629f81d947db555a9c389372d05c2c84",
+          "kind": "skill",
+          "reference": "extensions.skill.in-progress.setup-ts-deep-modules",
+          "scanKey": "git-sha1:cf5989f7012ee8a0157a46f11062c79bd5b83f65"
+        },
+        "previous": {
+          "behaviourSha256": "2692cc30f2e4952e178d640a7aeee2dab4fce645814e6bac15c144bcef821b04",
+          "contentSha256": "f2f4cf9c58e304c82992ba17364e39d0c2e07ce77f7167c33ac00989ce54457a",
+          "kind": "skill",
+          "reference": "extensions.skill.in-progress.setup-ts-deep-modules",
+          "scanKey": "git-sha1:b32508a8a7d62c07d32d7c5cff84d357719def7f"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "d127f6ca20135513e06d96bf0379c99c943bfc527a6fbf0bdbd1d962a86313ef",
+          "contentSha256": "0f4fe60d86a90e02632a73e56ac8235a6750900fdf1f4f5d2651274eab6b5b44",
+          "kind": "skill",
+          "reference": "extensions.skill.install-commit-gate",
+          "scanKey": "git-sha1:3c278b66c2916076687bbaa5792697d1a5862266"
+        },
+        "previous": {
+          "behaviourSha256": "077a7b655601fca74debdcbf2f1d4db98ab96636dcd68e4f096fd129df553e19",
+          "contentSha256": "9a9cc2065876cfe93ac4931624a801e7258b372987d705ab2e9521470817caf7",
+          "kind": "skill",
+          "reference": "extensions.skill.install-commit-gate",
+          "scanKey": "git-sha1:a7399efe3bd875c2361b868a53a54f505e7da024"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "67a6d4fee6abd6b80cde0b45b00079503e93f216d49bc9fae8867332056b4d8e",
+          "contentSha256": "a1d026cbe1c157d71180f53cb2f949baf725e091142d948b98b07fd9f33e44cd",
+          "kind": "skill",
+          "reference": "extensions.skill.performance-optimization",
+          "scanKey": "git-sha1:74695f60c812d935ae72254864d2522295bb3adf"
+        },
+        "previous": {
+          "behaviourSha256": "2e11cf93e12f085a662710d216a94e9212952ccbd95e6ee407ac34e5fd024537",
+          "contentSha256": "54bee17dd5881d5b892291eb1d74cab764277a49c879992a49efdf37f009e1b2",
+          "kind": "skill",
+          "reference": "extensions.skill.performance-optimization",
+          "scanKey": "git-sha1:48db329b74d2cafb1a0354015770126fc1e9c870"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "023e71174d723a6abacfa51b14bb2da9a0c0e9912b57253444ad844da2b5dd11",
+          "contentSha256": "0ff81ca274ea45683439cb83c95d0a746c82f0598cd54b6b43b9f8dffef4d2fc",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.grilling",
+          "scanKey": "git-sha1:0c1baffd5df8c711b6cb2c68948d671fbfa745fb"
+        },
+        "previous": {
+          "behaviourSha256": "9d54233d37dfaa89eb0f3b08ea00338076e3c3dd72c4e8198f051abccc41e55f",
+          "contentSha256": "066aed9be0c61f997d054ca13a53b975d3b9cfcd68081b075cbf892d0f65894c",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.grilling",
+          "scanKey": "git-sha1:f551b6e0d219fdda0b6abf277f8f915b3127d1e9"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "cdba6e57d1d80821a86486a17bf9dc671cdeb7d65155d8d7eb01ef3b4be999af",
+          "contentSha256": "a49cadae7af4ce689fd27c55fa050a3d1c3814a8d660a028b30c357675820d15",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.handoff",
+          "scanKey": "git-sha1:44fecd2acde867438e5373f50921487af6313a83"
+        },
+        "previous": {
+          "behaviourSha256": "bdc7d8704693b24fd6409b56eaa67d51868a6187f43803d1601b089a95a446fd",
+          "contentSha256": "1caaa20b22683d6de074c9225ad08f834f2b6c5795dbedc84e0fb106e1dc709b",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.handoff",
+          "scanKey": "git-sha1:ce24892bd2d4b9e7fd5ac9b95c03175e18bef388"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "7a9506f9d2b78091a90eb309b808481e0539ea13f068d5b9004aae9c87813d63",
+          "contentSha256": "0ea03faff1cbda8ac826e9e8b3babd5b45c7cc780beb996f2d3eb75ee1ae3a96",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.teach",
+          "scanKey": "git-sha1:7ae07617979cbb2ad1a90bc4668c2f4f60538e30"
+        },
+        "previous": {
+          "behaviourSha256": "43452267f5098b25d423541627f313f7370d8f1cbff12a9e58769e4bdb320e60",
+          "contentSha256": "6a400ae71d42ba2b8c7ac2c29f0ddcaa1a276da92893c0405bb8775773f4394b",
+          "kind": "skill",
+          "reference": "extensions.skill.productivity.teach",
+          "scanKey": "git-sha1:3fd617b610e59acbb99644de1ef37e394ff53cd1"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "e848af8a795f3dc3db1c8389dd48f9270cf4fdb6dc1677bc0ddbe984c37645a8",
+          "contentSha256": "d8bea46b680a576d126da0568382f585f1d98a181eb040fd9648194ba403448e",
+          "kind": "skill",
+          "reference": "extensions.skill.security-and-hardening",
+          "scanKey": "git-sha1:a4e3b83e750deacd1fa6a15853e1f828cebcc6c1"
+        },
+        "previous": {
+          "behaviourSha256": "5764164f7c89aac324c3b5646ab982bb843006975bc18660566100f76618ba4a",
+          "contentSha256": "4c72d150c24e4239831d2772c799b97750fa4570f4d600d81e162b2118c0af67",
+          "kind": "skill",
+          "reference": "extensions.skill.security-and-hardening",
+          "scanKey": "git-sha1:51f06b2ec4ca7a12c6144a88fc7fa185b00a152d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "4fb52c1cb7c1e2360b2b07362f257c573e13b2679e7716aa96e69bdf023011d6",
+          "contentSha256": "13064d99b3eadd3c25b16034277fc50c092e7672b4dfb4757439632da8e10d09",
+          "kind": "skill",
+          "reference": "extensions.skill.ship",
+          "scanKey": "git-sha1:8ac9738387eb9e0ee880f6fdcf954d6f28c3c10d"
+        },
+        "previous": {
+          "behaviourSha256": "cc3c8de8f289ce121ccf5fc591e9527610b8888788bf565510cb800b84b2f229",
+          "contentSha256": "5e8e0fa845dc3adbc511fffd123afe47b6992cb00f8943f44b6374c11ba97182",
+          "kind": "skill",
+          "reference": "extensions.skill.ship",
+          "scanKey": "git-sha1:9733365410a9152a16d407de974fb8e82546b551"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "2902656f645348474096b79fe80c47c3f1c8c2afd4e129010e7a4d007247fac5",
+          "contentSha256": "4b59aa34670602a902a530a3c98597584cc8bf070a70602344a02bc754f665a2",
+          "kind": "skill",
+          "reference": "extensions.skill.shipping-and-launch",
+          "scanKey": "git-sha1:a7fcf63fc5bd51a10dd53aef470a3901b043c175"
+        },
+        "previous": {
+          "behaviourSha256": "ebdbb790d547f94778f5acf10edce280c48cae6c586091fd50e63c8847ac2d05",
+          "contentSha256": "6d34da503862a261b5eac677e3ea6b85162351ffba88b16b0a82f926566df655",
+          "kind": "skill",
+          "reference": "extensions.skill.shipping-and-launch",
+          "scanKey": "git-sha1:42334dc997200fd8ef9dca687ed3aca3b2b6ad51"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "2c19552b01cc064b38c9ec101e04528c86282192a6c979a56c8b25c2b9ff4e67",
+          "contentSha256": "3d7d8ca893d71a184045852162fdb5f50b45f95947c878ba691947b95a1bfdb5",
+          "kind": "skill",
+          "reference": "extensions.skill.source-driven-development",
+          "scanKey": "git-sha1:3e5b2f2097b4a4676177911851752471ffcca100"
+        },
+        "previous": {
+          "behaviourSha256": "4b2f2806c7f2227d656cb34667e5deb2bf050c34e1f42eda6ba21178c29ec152",
+          "contentSha256": "69ee56bb3e716bf4697fc6ff7418fa53671ca522ddb88d2fe072a8a82fcfba51",
+          "kind": "skill",
+          "reference": "extensions.skill.source-driven-development",
+          "scanKey": "git-sha1:99a03b47577a85461493f83f5cf95d3b300073ff"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "10be14b30ac946d679b6be99afdeecbe5fd8804fa5f7aef64cf7dc9dc643544d",
+          "contentSha256": "5e7b37b6e79f80693d4ce4e4d84a8be7d977b7925f44d5537581e9c25f973f00",
+          "kind": "skill",
+          "reference": "extensions.skill.webperf",
+          "scanKey": "git-sha1:6034a837aa2b0249f7472c0169b974ec79b372ef"
+        },
+        "previous": {
+          "behaviourSha256": "e87baf6b5673ba9a10f48c90059e4f4a63622b4fffcc34e9b4119947cfcca552",
+          "contentSha256": "2a2e91e1280bc7636e384d16e52443c9a2455eb2ed3b2c0d851310ca96d724f6",
+          "kind": "skill",
+          "reference": "extensions.skill.webperf",
+          "scanKey": "git-sha1:d74132b937fdbc17699fd746fb371080b5df91ab"
+        }
+      },
+      {
+        "current": {
+          "kind": "bundle",
+          "reference": "extensions.references",
+          "scanKey": "git-sha1:496cfbedc1c7d8f2338bd07be35e041b81a9eb02"
+        },
+        "previous": {
+          "kind": "bundle",
+          "reference": "extensions.references",
+          "scanKey": "git-sha1:293f12b0fb992548d1c4fc450d8f2fee46cb844d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "1e51156282b88dd87134e7d1e30933d60738339b757396c3406a27235b16d0ec",
+          "contentSha256": "a7ee9b24573bde5545a4c473ef73d26f1b7e74c7880d4be92f0893762ffddff6",
+          "kind": "skill",
+          "reference": "gstack.skill.autoplan",
+          "scanKey": "git-sha1:648dceaf5b017d90655fca5842e3a6c8335209c8"
+        },
+        "previous": {
+          "behaviourSha256": "b6e3e9837b01e68b76279a6400731ec59ff251722c00b750f8e855b83f0d0256",
+          "contentSha256": "bfb29cfff4ae14c78aa65c615bbe3385fb3f6d3ae29173210fdb3b52e1b3225d",
+          "kind": "skill",
+          "reference": "gstack.skill.autoplan",
+          "scanKey": "git-sha1:164a96eeb55af74a5b03307f76abaafb6285c99d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "1f73a07cea5fe102c08204a61fe81fa1e5eefb20a2d1af75993ee17691f22661",
+          "contentSha256": "163533c4bc033a7fa8ef5b8ebdb83141f5a5c3ba5cefbef23de5d18f78ef750e",
+          "kind": "skill",
+          "reference": "gstack.skill.benchmark",
+          "scanKey": "git-sha1:fa886ea7b2619b053f42f82ff64f5cc9a5ac06d4"
+        },
+        "previous": {
+          "behaviourSha256": "84f70d6f451879f73afb65b84f1a75e6bdf9c546400cb0e71716633adc74b195",
+          "contentSha256": "80f6650c4e7cee693e725c32c6575386be660dee1e3bc951d2b73cac7483c8d4",
+          "kind": "skill",
+          "reference": "gstack.skill.benchmark",
+          "scanKey": "git-sha1:04588d5a56e0135b0ed68ae7468b849c4230fbd5"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "cc92cf7fc9713ea8bdcbd98be443afff8bc91174538e50209b1993d50c73eda3",
+          "contentSha256": "3533f3932d82204805bbcb892249150aff9fb79377fded78cab5f70e89a73617",
+          "kind": "skill",
+          "reference": "gstack.skill.benchmark-models",
+          "scanKey": "git-sha1:cd81f53d026b8b5cb576d60dcf98433d2ab708c7"
+        },
+        "previous": {
+          "behaviourSha256": "09c578d9de8b12f3e0f1e6118300303e70585dabf29a925267a501765021d6c2",
+          "contentSha256": "ce004019cbe84a4a7c5803443d89849978dcf08d5683aa11d4231576a2d3e687",
+          "kind": "skill",
+          "reference": "gstack.skill.benchmark-models",
+          "scanKey": "git-sha1:386dcc333d5b81ba7d752b70b84504b57b07a782"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "401f7d539cf161c5f6f612701b22ad2831e89270cdb7aa1a2c45b953155878b5",
+          "contentSha256": "c3b3db52652d3d89267f5ffb26c1094a92bcbb328e5cdbb676cb79fce14254ae",
+          "kind": "skill",
+          "reference": "gstack.skill.browse",
+          "scanKey": "git-sha1:912aeaff56ad0ffb7a57fd5c97c938afadf2178a"
+        },
+        "previous": {
+          "behaviourSha256": "9eb8b41c9a0f4af10988dad5d78d2284d94b54cc510cbcf1594b7318320713a6",
+          "contentSha256": "23e311e4d0c06ab06a3fc68cb2724e5bd13dcff735f4e2eb67baa14a2001459c",
+          "kind": "skill",
+          "reference": "gstack.skill.browse",
+          "scanKey": "git-sha1:8820904f225a771ed5f1f8b2f316c2a1b6188739"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "c8d74277327dde56504b4c69cea368c910815cfdc8fde8e7826e7fc84608ca6b",
+          "contentSha256": "dc22e20fcd22cff06fc92c525926a4e80c94e17aec8063460ac03bd45e0b7a9e",
+          "kind": "skill",
+          "reference": "gstack.skill.build-check",
+          "scanKey": "git-sha1:c64cebffa64da7dbd4f8c6f893a5af561814fff7"
+        },
+        "previous": {
+          "behaviourSha256": "269f20700e454aefa4effe6f6152b732418821b2d8c2d2d2434efb4528822a21",
+          "contentSha256": "18a05a415e696b67be6f102a4be0cd13a1237118727d32202dea87fba05acf84",
+          "kind": "skill",
+          "reference": "gstack.skill.build-check",
+          "scanKey": "git-sha1:d830eacbc7018a994efd5970a68dd16293978317"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "65682cf2c39cf5aad595ae0841479ecde4e944f49693dc996fca83a52858c758",
+          "contentSha256": "0979dce43e5bf80d16f0d8ca56fa4a76f7da47bc5480afa4566f51692882cb2c",
+          "kind": "skill",
+          "reference": "gstack.skill.canary",
+          "scanKey": "git-sha1:b42ea4753bff443134b623390a4782986a71e850"
+        },
+        "previous": {
+          "behaviourSha256": "34245deb3e2da828641d8866d150a03a4f3ab672fa09a18d1fcc7793ede10519",
+          "contentSha256": "38aad944237a10be9c6e2b53e51c9e136e6812baafe527f7d81e577133f5a955",
+          "kind": "skill",
+          "reference": "gstack.skill.canary",
+          "scanKey": "git-sha1:4cd2e2e98142e9a399c8038bc5ebba767ad501be"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "5d35afca3e2a78837f3e366eeffc1f442d567b523d535c0f379f033b740a5f02",
+          "contentSha256": "2695b370b86b0cc701a96263da049564feebf20c2fcb0153710253697a44f1de",
+          "kind": "skill",
+          "reference": "gstack.skill.captain",
+          "scanKey": "git-sha1:227daf68b5726c22cc000a5f7e4e346e9c1dc2d4"
+        },
+        "previous": {
+          "behaviourSha256": "42fa59a3a547bfd380a94c68e72c10cbd399e975368d072cd5a003c22ab1cbdb",
+          "contentSha256": "ac24e8ce8b7f506a0223a7764e48e088f93ebc8b907842306fe698e51bafc90e",
+          "kind": "skill",
+          "reference": "gstack.skill.captain",
+          "scanKey": "git-sha1:41858e11680e682e26d7373d7d964363fec9465a"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "a46ab6016d196874fa23bdd6d1f54dee4449b983dd37117b45a74b7e1fd52609",
+          "contentSha256": "ebb5c3ca4c1e5645f0f95cff020637e985144b2459ea4c33756175926df0da43",
+          "kind": "skill",
+          "reference": "gstack.skill.careful",
+          "scanKey": "git-sha1:15194ea7fec4d469b25ad903d6a47c9e16e6a487"
+        },
+        "previous": {
+          "behaviourSha256": "ee7388c98aaa83b56cd5db5d7bb546701b9ee1a5f00ebc42b0edda3c21fe1095",
+          "contentSha256": "31a6797b7588408b2036d83d1a1637d268067ce09a788612a06ff4b7ed4cc78b",
+          "kind": "skill",
+          "reference": "gstack.skill.careful",
+          "scanKey": "git-sha1:31fed616a82c0820144d0d15c96498b94c934a27"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "301a3612e0cdff893714a22f4e4be8cec558bb4a153e3d6c0fa0fe56f0bb22c8",
+          "contentSha256": "1bdc0964f25fcad77629e5c21eb07f5e6caed258cfef05d173833d769deeed68",
           "kind": "skill",
           "reference": "gstack.skill.codex",
-          "scanKey": "git-sha1:436cd870dd8684f128859e341b8357864acf0384"
+          "scanKey": "git-sha1:9db9e23d34baf7732f72dabbe118a14e191816a3"
         },
         "previous": {
           "behaviourSha256": "97bddd59931ccabda3ab01bcbbaa18678c55aaf8fba005daaa0b1e16da5b4d34",
@@ -739,11 +1926,59 @@
       },
       {
         "current": {
-          "behaviourSha256": "3da602e997783bf2bb6f0c1905953268bd4b7f94e647a46c37c989682f497660",
-          "contentSha256": "5a0a537737bc115fd96e32bed89ac44f2b4389e7669647bffa63b8f11b24cb0b",
+          "behaviourSha256": "9a41385b659229d5ed715c75cbbea4f622b3216331349ce3c5ed04a7172123f7",
+          "contentSha256": "57c739b2fb6c0fadc287d8bfe13a07a648f1728065e6550d02ff94a8dead5e76",
+          "kind": "skill",
+          "reference": "gstack.skill.context-restore",
+          "scanKey": "git-sha1:ad0acdf664abaf8cae11f5d16f8be4acb7afd0d4"
+        },
+        "previous": {
+          "behaviourSha256": "da9364265e386222a4b30159a2a754ee2d4ce447aa8f2e5bab0767da3f72f0fd",
+          "contentSha256": "ac7f6cb0bc161f5cff17e1eaad8ba972c77890e9ed787fab9b6db6cd5b1a310f",
+          "kind": "skill",
+          "reference": "gstack.skill.context-restore",
+          "scanKey": "git-sha1:e81bab8df6f246074a6b913464964603c91a21d1"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "5c8c62506412767402765a7db7c38d483b54b69db45c2a10c76050ac0c70e865",
+          "contentSha256": "ff85e4366aec4097cc7df6bf89d98dee6184e56e1cdd0d71ea70c039bd1b85c8",
+          "kind": "skill",
+          "reference": "gstack.skill.context-save",
+          "scanKey": "git-sha1:c5df228a5d8b272dca8bf216d2e5eecf56340f54"
+        },
+        "previous": {
+          "behaviourSha256": "097df93d25c27ea3b06a73bd7fd5f63bb32ab25027f9cb6b8f94efbdc1c13761",
+          "contentSha256": "f62fbd690aa7c7823b8e601720a3fb9a2a644f403df3e7c42b178936a91beaa8",
+          "kind": "skill",
+          "reference": "gstack.skill.context-save",
+          "scanKey": "git-sha1:9c699f40f1ca78695a95e3da4110569b16ef6090"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "4ec5bd5569fc2e6700b81717b453648f14c4de297975716e328ca1bcd7a59ed1",
+          "contentSha256": "7038c33328890cfdbd53fa584db5698265b30c911777d3d5a1b66f0de8cdfb72",
+          "kind": "skill",
+          "reference": "gstack.skill.design-consultation",
+          "scanKey": "git-sha1:909609d5c327cf3faee77e8fc2cd3e58da7945db"
+        },
+        "previous": {
+          "behaviourSha256": "d5899ac46c1750ea023a0327347a6dc9afc472a52f16e18c50512ab9050341e0",
+          "contentSha256": "e4ec037873829cb9e08950f7d93c30b50f57285deca2857fb4297bffa7af2bd8",
+          "kind": "skill",
+          "reference": "gstack.skill.design-consultation",
+          "scanKey": "git-sha1:f2557d71ab2318d471af5f7bd6b328b6e2276175"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "dd761ccb75129460111c221c111a15443c258be14832db5629d66f041e7db420",
+          "contentSha256": "a29e9c7c73c1fa78f90554dfd08f6d7f80bc449d7d249f22a2a9a2fb77547df2",
           "kind": "skill",
           "reference": "gstack.skill.design-html",
-          "scanKey": "git-sha1:16b1242eab01194d13db16b4eccdffebf7064075"
+          "scanKey": "git-sha1:2c6f5fe4930ea52f03c6311041f52f665f0e2ece"
         },
         "previous": {
           "behaviourSha256": "6bfd644bae5c1bd306b46147f3adc26530bc439b01585880565f1705119b53f2",
@@ -755,11 +1990,331 @@
       },
       {
         "current": {
-          "behaviourSha256": "b77f5f64cd4cd231dc62a04eef71aaec550893554e460a961ea812deb3e6b82b",
-          "contentSha256": "a391c400f7524710ea4912c2a103cd23f668c01abec27ce27246c80b8866a494",
+          "behaviourSha256": "0e97766882701dbb478035687147d37d532ac7f9016c1b20b52e5ce885e5c00b",
+          "contentSha256": "2c48e53c529d9afd68160e1bd921d077a4983a69a9f4398257827c5097e56e1f",
+          "kind": "skill",
+          "reference": "gstack.skill.design-motion",
+          "scanKey": "git-sha1:b8d56a63a5d516383948dd4be594662abf0d17cb"
+        },
+        "previous": {
+          "behaviourSha256": "d5d0ddd011c63ab49b1b7f47a9d6cc7802c296bed7eefc341cd5676b0e0cfc17",
+          "contentSha256": "1ef193e21569972ace9d5d1c41110df79736b61ccc6290c69d63d5d475911e62",
+          "kind": "skill",
+          "reference": "gstack.skill.design-motion",
+          "scanKey": "git-sha1:dc6af3d7d7d616621ecd87fecc14de1a83e7fc44"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "7b3aa75e0f266695e1622de638ae651085a9acb525d9825ad292633c71ccbb92",
+          "contentSha256": "a082cffd140b34e0bbdee674265f4c14ae1d1ceadcf94e708d9a9c2046f95e44",
+          "kind": "skill",
+          "reference": "gstack.skill.design-shotgun",
+          "scanKey": "git-sha1:76d0b512563759c8b8660ceb7439ec1c71e9051a"
+        },
+        "previous": {
+          "behaviourSha256": "8bc8ceceab873a4c27162a0828ed9751cd429fdd3f15b0f305ac6bf79095f2ee",
+          "contentSha256": "794ca16db1ad06a2d7297b28ed44f8106dfb33e736247ebf97eaa7319fce0fd1",
+          "kind": "skill",
+          "reference": "gstack.skill.design-shotgun",
+          "scanKey": "git-sha1:3bdc637156940b1963bd192c9b1b11512d2ad04d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "efe498d0ec35f68d6bf183c1d41ef51c23a553cb56c7b7aff5bf233a33c8c111",
+          "contentSha256": "2de935f7e19ba2be2b25334987e13002c349b28419805c0ecb38250d5f916b35",
+          "kind": "skill",
+          "reference": "gstack.skill.deslop-shared-libs",
+          "scanKey": "git-sha1:bf835d6d75822b5c7bb9638fa5af418b8c0c858c"
+        },
+        "previous": {
+          "behaviourSha256": "cd789ce01c8036747988b04c7892266c93e406d396c1f78d36d73f32ee841249",
+          "contentSha256": "0b18a058bb738e2fbcb592f45b67dcb9f223b14d363a0259a6608cc012ca52cf",
+          "kind": "skill",
+          "reference": "gstack.skill.deslop-shared-libs",
+          "scanKey": "git-sha1:cef5a3e87f0d8e62448e1e4193534c56fc46374c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "704e371268687bde1003abfd4b7562d97a154d9c0a79dc28fb96c493ed821310",
+          "contentSha256": "3feb30d16c43b71c9b25b9f6a244489028116e25a951efeb1a27fdbb73bdec15",
+          "kind": "skill",
+          "reference": "gstack.skill.devex-review",
+          "scanKey": "git-sha1:c6c7070cb292055abe7ad0ae649adb3d2b799b22"
+        },
+        "previous": {
+          "behaviourSha256": "ed3ea1afb4ba36fbaf18215dd7aeba51d55ce2ec388da09ceee31e5886ebc7c6",
+          "contentSha256": "66a362e25b7ff8fa4d84fce1c2d4f3f204c8344bcc76dbf3dd7077cdbc85e300",
+          "kind": "skill",
+          "reference": "gstack.skill.devex-review",
+          "scanKey": "git-sha1:ffcbdf072a07456985e585d49229798823481878"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "478a3a9f8e0bd61e3117f3631414d86c600f708ae458cc4b762eb6b97b857046",
+          "contentSha256": "933554b4930006ab2abd8e111806b9786412b17b5da1448d7ebc5926223022b8",
+          "kind": "skill",
+          "reference": "gstack.skill.diagram",
+          "scanKey": "git-sha1:63cd39297ba072fb41e0b60f01c1934a22eb917d"
+        },
+        "previous": {
+          "behaviourSha256": "fa67b7b17d34559eea3787df62de4b1ddb1b536c1d0642fe460a5ac756fd7f3b",
+          "contentSha256": "4e49c0a32fff5701845833bb193ba461a6dff02c46c9d20fce1cb27899a165fd",
+          "kind": "skill",
+          "reference": "gstack.skill.diagram",
+          "scanKey": "git-sha1:68679ec211ddb5bc76ee9d307c2a9b6f78080dd4"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "0a88c699a6afcc3be261640a0d4d39385e488808f851c49c795d5d331afe5edf",
+          "contentSha256": "bbfb444d7563e9a1ddbef9627922dc825ff9b990bbcedcd44eed4abc02261af5",
+          "kind": "skill",
+          "reference": "gstack.skill.document-generate",
+          "scanKey": "git-sha1:f98c050ce2ae88f76be7d57820d543caedb44716"
+        },
+        "previous": {
+          "behaviourSha256": "d01db18366d6062fc90403fb84eb9983bdf3d8434ee71c4a76ab63b1ea5dc888",
+          "contentSha256": "db29647b25863d7f9cd5c65ec9685195b0c3860f1f1d3aaed6d5c6c0995a69a1",
+          "kind": "skill",
+          "reference": "gstack.skill.document-generate",
+          "scanKey": "git-sha1:0c57753bf75383d167ce1531c9f138d3af98f6d8"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "23ae86911c832cb7085cf4f9a5acd9f2660250970a5d8a8a3b950b16d688aa0d",
+          "contentSha256": "410c71075ecb755eb42ce6a23f668e85cc5f39bcc547174275c585355f1f878c",
+          "kind": "skill",
+          "reference": "gstack.skill.document-release",
+          "scanKey": "git-sha1:900b2d4034bba3e3172ca2ca3952e326be35fa36"
+        },
+        "previous": {
+          "behaviourSha256": "f7af9798774251972a89e6ae86541283025adc5877af106dad6c19ac30e8a421",
+          "contentSha256": "686b535424bbf1bf93d49278783b7fdbdadb4335f1459f5097f022f717c1ffd6",
+          "kind": "skill",
+          "reference": "gstack.skill.document-release",
+          "scanKey": "git-sha1:b639c91c314b95f1a4a68fd3f477c8f3804f416d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "ee215c44eea4d35c3744610d2340770999ec9b87f6289a71ff13d3636bf30f65",
+          "contentSha256": "639a06b028e6d91486e70401149022a9a31c460622d72a98d649ef7e844586e5",
+          "kind": "skill",
+          "reference": "gstack.skill.eval-plan",
+          "scanKey": "git-sha1:62b3d6d5a76f30cfaf59011e30cc12f5ee8999a7"
+        },
+        "previous": {
+          "behaviourSha256": "e170959137c2af6077414023bc554b97ad676943e8ed2894b7b6d0536e9b32e2",
+          "contentSha256": "4d070e248b915e66c3e784e73506fabd9c09bcf31fd9eb7062674330a2df4fb0",
+          "kind": "skill",
+          "reference": "gstack.skill.eval-plan",
+          "scanKey": "git-sha1:809412054cf1aa440e87877a1392a85f4300ac9a"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "65262f6d6c502a3f7cfe4e4848ea8d2f3c37d56946e82d677ead454323ce3c0a",
+          "contentSha256": "78b8812ff2ad3c05df520f675f4f32a8e57508e9dd10ea571b396e1f2ab7e4b5",
+          "kind": "skill",
+          "reference": "gstack.skill.freeze",
+          "scanKey": "git-sha1:316a8708374b062d2c99a2e1a1a72141a813e68c"
+        },
+        "previous": {
+          "behaviourSha256": "ee35cfe7af3c400c12473531c57b253299df4d7d155bcfd05d97b7fdae3584f2",
+          "contentSha256": "818e34d805567d75c727d3029b3105f497dd7401d567d23fb8bfc723687c4a60",
+          "kind": "skill",
+          "reference": "gstack.skill.freeze",
+          "scanKey": "git-sha1:728c000fd142059725fe36fb2d8bd4411ec50042"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "453331c7881780bafb0bee0dba05135be0dd509d9ff742142819409f7d0910fd",
+          "contentSha256": "c966bb88828472f4f2dc0b3f3aba33e9c5548b8a2d513a1cf857d8e7184f0737",
+          "kind": "skill",
+          "reference": "gstack.skill.gstack-upgrade",
+          "scanKey": "git-sha1:4cd316a35e590055e365dd3b571b56090153bbb5"
+        },
+        "previous": {
+          "behaviourSha256": "0cd0a1c7809b1c5bd52341e1e2f04342d44fd4a273f11797e1409320bac02f53",
+          "contentSha256": "d84ed8dfbf09c016417b550fd195df91f8f162347e1b41d93f5aa0345cf32b73",
+          "kind": "skill",
+          "reference": "gstack.skill.gstack-upgrade",
+          "scanKey": "git-sha1:fa27832747823b3098f7887fdb9a702b80c3329a"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "eed9b0c5bd9d5ef9daea3d08f6a01e844e68deab0225bf65a41d8039baa463e9",
+          "contentSha256": "acd19f3c281045b05d17ba1fd26275cacd9d2852fcc81105186b4f48f103535f",
+          "kind": "skill",
+          "reference": "gstack.skill.guard",
+          "scanKey": "git-sha1:b5ae599047db86a0d87d91023ddf46f9d00cefc7"
+        },
+        "previous": {
+          "behaviourSha256": "4227aad5f399bf126880b1d9fdb29adcc227d477cb79a7cc3632b14f9d4ccf51",
+          "contentSha256": "b7877cd9ff3c2107f1ef00689b0bd61b0b466f0526dac3d72d219df074b280cb",
+          "kind": "skill",
+          "reference": "gstack.skill.guard",
+          "scanKey": "git-sha1:915ea8086651d8beafa7c288054878d42fe9312b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "70fa36ed2ff30c54021c60106267033a12732e2961f80849676825c09c685f1f",
+          "contentSha256": "e68b2d93d485cd8d4650cce79ef34d6f9934bbe223b3259c95eb7901f9957c47",
+          "kind": "skill",
+          "reference": "gstack.skill.health",
+          "scanKey": "git-sha1:0937142a1435e3e38e922876d354d5e076e1c822"
+        },
+        "previous": {
+          "behaviourSha256": "7517acf7541461bc910972270a4dc9c42b92069190e11a9c942ce54a21695c2e",
+          "contentSha256": "cbd43d1bd2d38b9b5d87274674bdf111a629c8fa2d995b7d4901316f39800685",
+          "kind": "skill",
+          "reference": "gstack.skill.health",
+          "scanKey": "git-sha1:d71beca23aca4808852f357ad98b8dfbec6e4ba7"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "6ab6deedb09c0c8157538f18919b91eb18714a746a29004ce9d8d124ac90b026",
+          "contentSha256": "74b46115248f6a717988a623cf3dbdca2295696d7135f92822299edcbe87719b",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-clean",
+          "scanKey": "git-sha1:897ce0e0b1ce1373a84b19a75b8080e61c1b650a"
+        },
+        "previous": {
+          "behaviourSha256": "0f4ff9bc878086f0ff6870b01957007acbe0b047ad63477eb2c4c75ba15bde69",
+          "contentSha256": "d06a1a64934b0a38a5927894bad7bf93669097c0d512992ae828dc6f946424b7",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-clean",
+          "scanKey": "git-sha1:6eef50c0cc9c0b6cc9d0d0b27dd1bd8ac0b32058"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "4a0d1b57de4e9a910d9781d845ebbe0d15e3f6d6071c52469a887549dab7a2f1",
+          "contentSha256": "d7b1a00ab991331a1c4d3956902e714b11d54e833a80e21de74ab1a185bad8c2",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-design-review",
+          "scanKey": "git-sha1:f5c981afbde51c1ba850c6efc3d22c22168ccc6b"
+        },
+        "previous": {
+          "behaviourSha256": "4771ce5f565a1958b6667e670f7d4d26a3e8b181ede1fa0464c5dea5da018ce2",
+          "contentSha256": "844a42d10bd8655dfd93b64b440f5aea287ce65de4e1f5e3cfd5bf430c84db04",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-design-review",
+          "scanKey": "git-sha1:f52a078979ee72de4fa31bc7636885b203a8d950"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "6c7dc5ca66bead64f27ff3c8345cd3915551d392cdc7ddb5642bb12fccf9152e",
+          "contentSha256": "011e7b394786b129d7cb94bd482e49ad6ce259a3192bd8349f96c82b4860778e",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-fix",
+          "scanKey": "git-sha1:7b1632c27867f73e47a0350d333c1788583db484"
+        },
+        "previous": {
+          "behaviourSha256": "883d5b5f9fed796cd27cdb1b5707f5f0dd79bf1c6adadae4695ad3514840af37",
+          "contentSha256": "87138af60789a3ed39a1e36623fb9784c0b8cc76e8417bdb6b707b1a6fed14cf",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-fix",
+          "scanKey": "git-sha1:95d43f575ed35bbc3fba5f5122cfecb0ef5b2bce"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "971d9ab0e84e1e48628b0e75b4cbba4311d5c6cc97296fe9390e51e68e7bc253",
+          "contentSha256": "a041a2990a3181ce2b9222d81c1cd3f74f2ee69ceb58b7a63748a656c9a79b06",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-qa",
+          "scanKey": "git-sha1:859af57ea059a7684f6ba84e962a216fe5ec6b03"
+        },
+        "previous": {
+          "behaviourSha256": "40aaaf232aa740062b84d56ecbea2a675e67c73a3d8b4eb72d213cbdcb3ceb9f",
+          "contentSha256": "4cded2475a1cb56847d8cce8f3593ff378a9f83e977cf1d31be685feb966d009",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-qa",
+          "scanKey": "git-sha1:3bc1e498c68b5c52fec55fefaa7386c83cce82d3"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "793d3a6c5b600c39858f5c8375188e64987380b6078c2b20daa1f284c06e3193",
+          "contentSha256": "6b1054776e0ecbc41205b9b8f046f6d69d6b62a8cd6634aa8a78e8764513e0d4",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-sync",
+          "scanKey": "git-sha1:6ffefeadbc7c7fcf8685928cf311bf1bd51f4e6f"
+        },
+        "previous": {
+          "behaviourSha256": "9223df8b9e1991647c6763d7fe95dd700e75874ed8e8c437add9036b24407ac3",
+          "contentSha256": "0cd0cf57f3aa25133e51cc8eae21df263de14c58fab84b388e1d2ccb67a48c6d",
+          "kind": "skill",
+          "reference": "gstack.skill.ios-sync",
+          "scanKey": "git-sha1:df93433f70b99e0bd9ea5f7c0f747c45559e036d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "192eb9787c94c683fefb11603bc7167b0db4eb3b61ec069290eff6f7f75da87c",
+          "contentSha256": "6e58469d9624d28a475af417d38b75577cd0662371d79d3386554302749d5c4a",
+          "kind": "skill",
+          "reference": "gstack.skill.land-and-deploy",
+          "scanKey": "git-sha1:38791b4f146a2fa4bc2c6046d7a34dbf32fbc7d0"
+        },
+        "previous": {
+          "behaviourSha256": "31ad30c73bd07d075fd453f404b26d76c593c710a02ada42acb4fe086aa80981",
+          "contentSha256": "91e624eec234685acff9a34586dcde43a35c9688866a83ab3d8c85d2eb77936e",
+          "kind": "skill",
+          "reference": "gstack.skill.land-and-deploy",
+          "scanKey": "git-sha1:9424e3ed56edff4bcafaa3e2d4ecbbcf548eb135"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "be3ee349dc80cc0b2c3ce4460703164e7f110a0416e5393d24adcec4f915a6c7",
+          "contentSha256": "427631016afbfbb628d5dfd6a964c20c806e56d35804f8a96999e82979c02f19",
+          "kind": "skill",
+          "reference": "gstack.skill.landing-report",
+          "scanKey": "git-sha1:041434224dc4c393abd62899242747a74dc1ec80"
+        },
+        "previous": {
+          "behaviourSha256": "63c5738ca206c40d33e3bf2ce1ff4bf422171bf229df767861d5acbb2d2a35b7",
+          "contentSha256": "3101cc699becb8369d1d973e826f12545dd35ff1db79d37e7b7cd53d3fa45054",
+          "kind": "skill",
+          "reference": "gstack.skill.landing-report",
+          "scanKey": "git-sha1:8ff2dec5beb0e80a6516d77debf06a5b9ebd2463"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "f027208408cacea8c4fae2ed1ca7ffe9e620f2106eea11a99f46173f32a32b0e",
+          "contentSha256": "bd9039a174d31a1200f15e3a282c701e95d458f44eb096c2d326b0b35cc9e147",
+          "kind": "skill",
+          "reference": "gstack.skill.learn",
+          "scanKey": "git-sha1:09b0495e1b4e8af3f3f3229d870a0cd4f85d6794"
+        },
+        "previous": {
+          "behaviourSha256": "edd2a1d7b6644e59daf64a3bf35180966768e11e7020b90cbf5981e446de56ef",
+          "contentSha256": "8faa27db1907e4b32a51d4382a3e3136872a932754bfb836f3fd41fe41dc3dd3",
+          "kind": "skill",
+          "reference": "gstack.skill.learn",
+          "scanKey": "git-sha1:fec47e5e284a86dac156e9de6cf39029aee4213e"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "684d2a425ef26d7f2956e6ba936779e1300756d41c53daecdb18f5b3d7242997",
+          "contentSha256": "28a0f815962a496b795e9d997fae77b99f18096ef762d7cca4eb90326c938921",
           "kind": "skill",
           "reference": "gstack.skill.make-pdf",
-          "scanKey": "git-sha1:d56b348cbc1669320acc522e9c4c68c687b26421"
+          "scanKey": "git-sha1:db6f3493d5689af235734a88bf404b8270846389"
         },
         "previous": {
           "behaviourSha256": "112575efacde914b2976f41d87d443a941ff73b60f9c798c6dac93c788d3abf4",
@@ -771,11 +2326,75 @@
       },
       {
         "current": {
-          "behaviourSha256": "7de57acac13d13f7aba43fbedae7303983682fa9942a7c422e1c685a1a990187",
-          "contentSha256": "35e7d52cb25206ce0f119c3bd42cc40f8e2a795a09ecc05f3d17c807625c17c5",
+          "behaviourSha256": "719c6df638f489fc441c05c4c495e2ce4d5ea42ca741f9794774cee56d4ef0ed",
+          "contentSha256": "c2d801b3e7908d81de6092ef6739b54d04f483b9daaecafe02a671ae7d0d2f84",
+          "kind": "skill",
+          "reference": "gstack.skill.modernize",
+          "scanKey": "git-sha1:6e9edc1f68cccc8fa4aa23d2d93f068d772c33b6"
+        },
+        "previous": {
+          "behaviourSha256": "81551011ff12e9e8a93b1788f5b916a80126acae20daca8b7c68118c6558e13d",
+          "contentSha256": "7ad8506732cd6f9a9b91494392ee5cd3bc330607a684b7a4d07257140a3ec4f9",
+          "kind": "skill",
+          "reference": "gstack.skill.modernize",
+          "scanKey": "git-sha1:1b4c9a421c0a2fb566e95f33bc6b23a40df7b287"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "a5f1de5ed5d6ee0751759f5e4ab5f137a6587e3343a3275c6b73cdb80f782b8a",
+          "contentSha256": "f93198f00d60f67f5cff95193f69c44af7dc47e600b074b9d2a58de5c84ff810",
+          "kind": "skill",
+          "reference": "gstack.skill.office-hours",
+          "scanKey": "git-sha1:87e861f2c6a8d4c55b9ddeb298c29ab6c281a86f"
+        },
+        "previous": {
+          "behaviourSha256": "00f28aacec9a03181d6687244ba7d4c643c1c61e6974f8d5ac297401be5d5b43",
+          "contentSha256": "c676f7d417b2daa6789e8f165b01c526dd95a7e6388bd7299084d4dab9c4afdb",
+          "kind": "skill",
+          "reference": "gstack.skill.office-hours",
+          "scanKey": "git-sha1:bcccb1e76f64ae4e0e80e1a8ac3fc39fd6ff7a02"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "eef0c3a3b2aa0beb6ab05aadd4798eaa9e3b4083e45a2bce7cc4bfd669c6b608",
+          "contentSha256": "0e950c1dbcde691068ce7991f5f1c1640c905c2a8a90dce2c68833d4aafcb07b",
+          "kind": "skill",
+          "reference": "gstack.skill.open-gstack-browser",
+          "scanKey": "git-sha1:e7fb3787967574bc58ae890ed09b73056d4a5d57"
+        },
+        "previous": {
+          "behaviourSha256": "e09aef142504114d5e8612a5c261a0c672ac9e83e847fa5fa97e22cba4f8e28a",
+          "contentSha256": "741df280638c9fb9761a3b4473d23127ad07509420c4078f3dc23eedd7ea97aa",
+          "kind": "skill",
+          "reference": "gstack.skill.open-gstack-browser",
+          "scanKey": "git-sha1:11c5c8ffd8126e2be9cc60ac422f5572576b08a3"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "398f763d01533f1a8d7b17727d4b067996bbb793bc2e5b0af22ca3200fec0536",
+          "contentSha256": "cca672e7400888aa7a72e2df2d61cd7c86f1ce2407ccfc1e5b865c23a54387f5",
+          "kind": "skill",
+          "reference": "gstack.skill.pair-agent",
+          "scanKey": "git-sha1:f3113b1b0ccb93adb6808e3dde76a75ed46572e3"
+        },
+        "previous": {
+          "behaviourSha256": "a83c4511af11e4d6c99bd71bd05f1723ba70c5cb67f97cb89827ab1acb310ad2",
+          "contentSha256": "df9120891870eca91b8f5cfec1a105dd6e34062be4fc4f76d58740346941a459",
+          "kind": "skill",
+          "reference": "gstack.skill.pair-agent",
+          "scanKey": "git-sha1:5630110fce0e847a90e88c89e2ab8aaf3baf78bc"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "8bdd3759bffba529c9600eaaade6432e6005e2da8129923acf29ee024ca8590d",
+          "contentSha256": "260e0c847f8be1d5b6d4611ac9c79228f89557e74a270b74fa79f51794569899",
           "kind": "skill",
           "reference": "gstack.skill.plan-ceo-review",
-          "scanKey": "git-sha1:153672ea16387cac399268f99563b336bba9a89f"
+          "scanKey": "git-sha1:d9e3a89f78ab4a76d0c543dbe32757bd8a7ff32f"
         },
         "previous": {
           "behaviourSha256": "76c9df0e368ef006597910fbee0c5482b44bdc1245fe8c67de9c0421cacdb35e",
@@ -787,11 +2406,43 @@
       },
       {
         "current": {
-          "behaviourSha256": "75f6d549d041248086b5ee2a4156c0c3d95b18664c9f8aa4b873830dfb78653f",
-          "contentSha256": "9d8b943c07f605c01a107a8b43d4c92c5482e0f74bafa911a9c9fcf7b67ae4c2",
+          "behaviourSha256": "ee2207ca87c639e4c45c8dda609f0a2cc42c179a1418f191a8679ac632131b1d",
+          "contentSha256": "d7b2963db5555f53e75935736182cab4b4822018488b9b83e7c9bd414fd70f7a",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-design-review",
+          "scanKey": "git-sha1:f77f97007863f1bc6a3f60de90049aabace59b6e"
+        },
+        "previous": {
+          "behaviourSha256": "06b4c7f48d5ff2e11263c360ff0f2b6d89d1bf37976082c266cf751d99b714c2",
+          "contentSha256": "5570f4308da2a2e3d8436ed77176ca007cccd62ee5a32e7e08a8ca83b4a5929b",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-design-review",
+          "scanKey": "git-sha1:0df245f44480026e5f7d4fe971a496bedb9f0d2e"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "a8bf23a0562184a96e46eb8f46ea1710b626063f9a711bd0d12d56a4847926d0",
+          "contentSha256": "d9de4e98d1158df367df452300d5d11c9e08c70011bf57cad01dfc7790f69d52",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-devex-review",
+          "scanKey": "git-sha1:0a03f61485f486c8a240473f8de7449ebd464812"
+        },
+        "previous": {
+          "behaviourSha256": "0d0b8b838e8ab53af9b4b9cf0ee998bdf39e7268992eb6479131017e8241f233",
+          "contentSha256": "7bfe626af96cc62853e7038e70efc1413d12d7fe66282cbc97f4e86d0cfd0dc3",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-devex-review",
+          "scanKey": "git-sha1:5c14cbad72cdea90c7462159edb13792344ac6df"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "e70594586fb6d1c67b0b277d3b55b8473e2622cb886408b0f0df9eead6088da3",
+          "contentSha256": "ebabfe187f4f2d2b68a5ec4d54ce61534b45cfb4fc36cd6b62c7577766c5782a",
           "kind": "skill",
           "reference": "gstack.skill.plan-eng-review",
-          "scanKey": "git-sha1:d642587f0658afe7f831606309cb519b57fb4ab9"
+          "scanKey": "git-sha1:6c310a3422952f3dcf882dd0a70f1c92df7e6c2e"
         },
         "previous": {
           "behaviourSha256": "e4095968359e50fc2ca6d91a34da7612ace7999cd2210790051bdc2db36ea8a5",
@@ -803,11 +2454,139 @@
       },
       {
         "current": {
-          "behaviourSha256": "3674c151f64ea3eb60b40fb96d3f7942984685ffa7d40bd8a69d2cf6067d9c79",
-          "contentSha256": "25039c3b607608269e9c47ff43ff3eb4b6f1dd25e0bf5d36acc6d0e640cd3f8e",
+          "behaviourSha256": "81ac584742649a2b006f1a29d02c15e962e743c50dbaa66a327a7fca2d645bdb",
+          "contentSha256": "5ff2bebf1dab7f523fe5b17bb10057f7bccb300db296900c7ca6fa3ea026c761",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-tune",
+          "scanKey": "git-sha1:edbd8f523be1b805a24c9a5d9a0131f0e582d6fa"
+        },
+        "previous": {
+          "behaviourSha256": "f5ea92888a2ef08218e862ba82e6523a41b1efa071219ba395a2a1462290883d",
+          "contentSha256": "29caf585c34a488ba7b432d0e986aaee9dc1c62bb5a0f9d502164b2a1137d3d6",
+          "kind": "skill",
+          "reference": "gstack.skill.plan-tune",
+          "scanKey": "git-sha1:d8f658278a109920fab584ca0710e383582437ad"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "24f43a0ba80e1ed08348e0f88ed0d5f67447255174e40c7f61c2eec4964a000b",
+          "contentSha256": "41faa6adfa2177ec58e48e5aa947919a82ac5de6671f2ac13bd058219d70fe37",
+          "kind": "skill",
+          "reference": "gstack.skill.retro",
+          "scanKey": "git-sha1:e33fcad905d84c6adc5292b079612590f4e643a8"
+        },
+        "previous": {
+          "behaviourSha256": "86385267b9fd3d2f570040f86baf6eb1c2f3b6f7ff6bc285eea20ee4db4af019",
+          "contentSha256": "66df4573339b295c84c047288598d45e09df8b62c764d2c1c48dc42817759f8c",
+          "kind": "skill",
+          "reference": "gstack.skill.retro",
+          "scanKey": "git-sha1:81f360e8c970f5cc820c41928b9c6274da48d51d"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "18f64cd8f08798510db16b4fc01d7578dc9ba3d828e4ef408649116aec662ece",
+          "contentSha256": "9fd6c27a11a0835218d4ae7b8e2835b3e681111378bb26acfa6a414e47290292",
+          "kind": "skill",
+          "reference": "gstack.skill.review",
+          "scanKey": "git-sha1:17bc882b2b75bc053702df2c952a3ba1a673639f"
+        },
+        "previous": {
+          "behaviourSha256": "dc540a17942d20b7d29d291a3567d61cefec6f77e8d6c117a0acc65fc2d94793",
+          "contentSha256": "f71d39b81defbe277f169969423b8d38002e1694b9e52e724461f40a9291d753",
+          "kind": "skill",
+          "reference": "gstack.skill.review",
+          "scanKey": "git-sha1:fd99cd9fe232c2c0daa584967cc5f9ae44ec1cb6"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "c458587b769f68e4bfbfbca01200137ead757738c7cd477d5d7a1b73693c3c42",
+          "contentSha256": "3d1d12f24998c7abe3614df67bfe02f32d6eaedea4ba7dddd79bde7b1a10f37a",
+          "kind": "skill",
+          "reference": "gstack.skill.runaway-stopper",
+          "scanKey": "git-sha1:e8cb8c0cf9ac7b6bf27c59c905c1f78b9ce1e62a"
+        },
+        "previous": {
+          "behaviourSha256": "f413d8fbcbf40e8ae06832efaba317121287f8716c54646e71b708d06d0b8b2b",
+          "contentSha256": "33118e1e31e6727e77c812f7b2be2a2cad3c228688bdbb4af1b3f1985cf6add8",
+          "kind": "skill",
+          "reference": "gstack.skill.runaway-stopper",
+          "scanKey": "git-sha1:6dc3bad3acec4efed3d25928d3914b54f297dab2"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "9a820b0b9131b314d48635f263fde089b7d8f4579b3722b4efdd751d4509bd70",
+          "contentSha256": "ea02739319e17e14b34192a25f2d35c0584dd0abffb789de696587ed46f6a652",
+          "kind": "skill",
+          "reference": "gstack.skill.scrape",
+          "scanKey": "git-sha1:615d5befb4c6d60a8d549c0fc931ab073ef8a188"
+        },
+        "previous": {
+          "behaviourSha256": "25dc8e8148ba5d260201cc74b5ddaacd66f16a0bae1b31cfb16e63dae04b47ba",
+          "contentSha256": "f4404f7dc1becff238b67c669600f83cf87f8a77acbcb7ead8504534f73f34de",
+          "kind": "skill",
+          "reference": "gstack.skill.scrape",
+          "scanKey": "git-sha1:78a639a6464d008d528d1f5b8eb74df9981e5fc6"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "2410901d65178db5aa19ef7210224e799c538957411025ff17a44b60e2479c82",
+          "contentSha256": "8a5cffd87482f99677cb1d7e17832f828f3396a6386d22dab28cbd13a9c4ba33",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-browser-cookies",
+          "scanKey": "git-sha1:8244192b66707e5e51f9d8537d71265da8ae4397"
+        },
+        "previous": {
+          "behaviourSha256": "10034e92a9f5451822b92cbcc4118369530f45865568defa7ec7ecdffb941581",
+          "contentSha256": "545991f6a19c71b57285acb7a68f6c3c2b34098113a13dd05bf5f88ede33e29b",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-browser-cookies",
+          "scanKey": "git-sha1:bf4cffa1fee5aa14750f367adb8111fe86458710"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "d4571903a1c4da7296c6bbdcf73f6fd97d9695bd19c6a96912cbef728af406dd",
+          "contentSha256": "ba2b415bc7ae79d98b675a8f3ff6d6abd2e1f3635601361a178654f5bd794af9",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-deploy",
+          "scanKey": "git-sha1:e107ee4369240baad397ecd38f5c8241289c0c3d"
+        },
+        "previous": {
+          "behaviourSha256": "9e649c90ef5817105a68d15f949f7fd93408ec78ff621a1c95f1689b3d77e514",
+          "contentSha256": "6f2a12af85c23ba11e2fafa099e1c928f29e72a0e1d2a974b6bc80ce4861fa93",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-deploy",
+          "scanKey": "git-sha1:4ff349b4c5439f7b62a40e7464612b8cab2a897e"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "3e83642a8e228c298302d8bda5f514cc3c1303d28c7f71103326192416ea9329",
+          "contentSha256": "bf73ff1f569aaaa8fc5fc1d7b0abf4a0777d24bc650c38af47dcb360e8491431",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-gbrain",
+          "scanKey": "git-sha1:6f2ae601d922c31179f50ca284a2639575d45a09"
+        },
+        "previous": {
+          "behaviourSha256": "fdd336723dda429f1d64cab1046cfad6f7ac54be821321ee284094da17b6e7a5",
+          "contentSha256": "02a0a01ab7bffa57392fb9eb06ea09be65ede258cfee8b1ea9e7c296efb0cf4a",
+          "kind": "skill",
+          "reference": "gstack.skill.setup-gbrain",
+          "scanKey": "git-sha1:030eb3ffa9957e407f8e5c3149de282e6986bc5e"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "20bfe6770da8f614fedfd522c6c2c3099adda0bbbf439c3834133b2bece8f521",
+          "contentSha256": "7f0ee5a1a7c44ddc6b757ff80b264ded4be94e53aace5087c7128e952fb4a916",
           "kind": "skill",
           "reference": "gstack.skill.ship",
-          "scanKey": "git-sha1:2dc2b80b524512b41df38b4147e5a8ff067c0496"
+          "scanKey": "git-sha1:b1824303ead0ae9ff55eaa676e24e698d7072645"
         },
         "previous": {
           "behaviourSha256": "dad44ae8df028769ee37f102288c46118916d740c6ba3c4de277a555e7908fed",
@@ -816,27 +2595,275 @@
           "reference": "gstack.skill.ship",
           "scanKey": "git-sha1:4a3cef94fcf73cf525a8f231e3662777054fbfee"
         }
+      },
+      {
+        "current": {
+          "behaviourSha256": "f7d1576ff2b7b7408177c4dac2f171efcbb3f9875a0c8baaff3f2ca2b27cad85",
+          "contentSha256": "e1127694aeb0e2c2e4d092af1373a671f19c802934a6d13fcfeff3a1827ebb71",
+          "kind": "skill",
+          "reference": "gstack.skill.skillify",
+          "scanKey": "git-sha1:70fe47a09e9495c6bfde15d53f1a57caafcfce5e"
+        },
+        "previous": {
+          "behaviourSha256": "f03ac369f2a2d75b51d841c8ffcbbff41e81fc20711e4dfcebcd578a7a121082",
+          "contentSha256": "3c8c57dc426522e34ffd40fc87688dd5ee610fe26b8aec03aaab959c29d97dee",
+          "kind": "skill",
+          "reference": "gstack.skill.skillify",
+          "scanKey": "git-sha1:ab649289149ae831cbfec358788b66b39fa2c4a0"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "489b74311eb8635d1a8830a355d9b66470db7694b82cf4d79c3f3eda8900d890",
+          "contentSha256": "2b03daed81783e4dfa2f5e5451df6e5da651856e9f8522272084d6b7fa1378af",
+          "kind": "skill",
+          "reference": "gstack.skill.spec",
+          "scanKey": "git-sha1:c014ece2b52b0ed9862daba213c4d571d05a424d"
+        },
+        "previous": {
+          "behaviourSha256": "844d006c412eb3fcaa0c5a79190415f66309a7eb323b0f0f1f89feffb5c6e9c7",
+          "contentSha256": "2325b0b25ed2be4a482539f32d1caf2c3f1b504a5705deb8b20e9aa02ccebe81",
+          "kind": "skill",
+          "reference": "gstack.skill.spec",
+          "scanKey": "git-sha1:aeee2733ab64798a22b488ed25c8c601b730443a"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "b54e77a6fa6589b1a4ea1617b0678a98f98764e3fb130fd99cb38b6f942ba255",
+          "contentSha256": "ae92e27c76c286cebe82b390dc5a729e32d25ddd39586e51b1487376b771c89d",
+          "kind": "skill",
+          "reference": "gstack.skill.sync-gbrain",
+          "scanKey": "git-sha1:cfec332737e02465ae880a31e5e58e82126d6195"
+        },
+        "previous": {
+          "behaviourSha256": "a5f086b1ca7dee53f8294359c530dccb33bc774bd0f0c592dfdf730d6e8dc361",
+          "contentSha256": "2377253903acb53b42b20b567afa4ed860e8e3f09f08d1e262381dd212dc9a0d",
+          "kind": "skill",
+          "reference": "gstack.skill.sync-gbrain",
+          "scanKey": "git-sha1:8b2804f1df4e5eb09082a10b24ec8bdb291710f9"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "3ea01b71cb4e1bcd7670357d88d5bb58bc20ea816a3d1a9e4d22f21cf34cf319",
+          "contentSha256": "764308bb846bdea1831fff65fb6ebe9d291b5964c8a4b440a50bbc520fda2bf0",
+          "kind": "skill",
+          "reference": "gstack.skill.test-audit",
+          "scanKey": "git-sha1:6f14cef9c1f9e598c2a7f92887407311ca8904e1"
+        },
+        "previous": {
+          "behaviourSha256": "c2b448662f1512a72ce9c9de9b04285251b51d21ce6f182bc8f22bb562db1988",
+          "contentSha256": "6bfadfed2ad0b00a2d5fe690433d29bbc11e383e6a07974276fe66435ef6b84e",
+          "kind": "skill",
+          "reference": "gstack.skill.test-audit",
+          "scanKey": "git-sha1:9d697ea662542f8cbed02b256e1c7c6d4c60e8ae"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "258665d6eafb4da037135b2f8de7924b89d34657d48b9a28d885f3011afa82e1",
+          "contentSha256": "b2a6ed9f647a3402f2b5c80e56529306a69b1d72c4579c906febca9086b8bb5d",
+          "kind": "skill",
+          "reference": "gstack.skill.ubicloud",
+          "scanKey": "git-sha1:932c10264611589a3891bd0f61b5f2d4620447da"
+        },
+        "previous": {
+          "behaviourSha256": "b40b216a8d7e012a165e045047bd0bc4983808fe79b1acecf2c77aed7146ccd4",
+          "contentSha256": "7acae3da3adc2ecaad1c89c5ed071537204e51dde58f2c649dbb241612e17b43",
+          "kind": "skill",
+          "reference": "gstack.skill.ubicloud",
+          "scanKey": "git-sha1:54cd91637a8c3626718d1f450a0d428e131c9145"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "203508f1c0cc9e534052f2568e8119db4632f2008ffb3dfcebe7bca0e61b6b81",
+          "contentSha256": "37558378cdc11fc8879df6f82ca2816562f287c4d14e0cae6e97ded1773a5982",
+          "kind": "skill",
+          "reference": "gstack.skill.unfreeze",
+          "scanKey": "git-sha1:7447aaedb4d81cad81624d85a4d055795a979ac2"
+        },
+        "previous": {
+          "behaviourSha256": "395fa93a2597d91710f3e202ad3b6fbdaa0dca0a319dfa766142f4b0b4469099",
+          "contentSha256": "51ded3cdafccffbd9482c70949f941631eaee9b3eb3ddb18ad167941f1a5f52e",
+          "kind": "skill",
+          "reference": "gstack.skill.unfreeze",
+          "scanKey": "git-sha1:abdf4541ab2cc0ad97517519bb2c17318a15f08c"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "582b0f1370237d19c8ce0d815dc4ea87cf36650820eec0d3047a61a12194dcff",
+          "contentSha256": "77769095de25777f3591184ec857996b041f03b30d4424a88f5655d72f633485",
+          "kind": "skill",
+          "reference": "gstack.skill.write-skill",
+          "scanKey": "git-sha1:c5ff0d02ccfbfc74de651ff2bc8d0cd581e173ae"
+        },
+        "previous": {
+          "behaviourSha256": "ee097a26341c2a5ddbc93618d919be015573e57462c1cf5910b8113f6be30858",
+          "contentSha256": "708a43bc56ccfa0657f23f7ccaaf6e89d6089b89a3b22e8877e57cb9451c2556",
+          "kind": "skill",
+          "reference": "gstack.skill.write-skill",
+          "scanKey": "git-sha1:00bf50d4b02f127550d9cb31fc384d2c7bae9f5b"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "41e00857645373f31e0eefd56f35e17b0b0970a361e6754c66190ab8a373e9d1",
+          "contentSha256": "efb428bb0cff2ffc6ddc6bf15c370c6efa2b0539328e91ff43eb8980ef0d30d8",
+          "kind": "skill",
+          "reference": "modern-web-guidance.skill.modern-web-guidance",
+          "scanKey": "git-sha1:2b24eced9111ad682a74731e01e22ea9f4d939d7"
+        },
+        "previous": {
+          "behaviourSha256": "6eeb74773a86b9cff8143358bfad8144f700f4f4fc07f342e2cb135675a9c701",
+          "contentSha256": "867ba13710bd5cfd94b2253409d0bec246e6473a9f19f287d75335017cd62f13",
+          "kind": "skill",
+          "reference": "modern-web-guidance.skill.modern-web-guidance",
+          "scanKey": "git-sha1:94cd548883b7cd735ee0d2bdd723c68a212a0933"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "29761b229ca855b80a35b8988ffa78feb8c1c3d720c79cb399de871c82787162",
+          "contentSha256": "88f14a07c700099aab18efbc277cf513ec39aec102dbc9d10e0127c1c2d6ee08",
+          "kind": "skill",
+          "reference": "pstack.skill.poteto-help",
+          "scanKey": "git-sha1:6eff305c109287c22d9f39fb553961578391b003"
+        },
+        "previous": {
+          "behaviourSha256": "b1e2087e982f31464eda6f03f406ad73338d20f3e1591528daf95c3a781754b2",
+          "contentSha256": "c429574281feea9857a6a28eb6b77cd6f5c953b830dc42ae546180679675910a",
+          "kind": "skill",
+          "reference": "pstack.skill.poteto-help",
+          "scanKey": "git-sha1:0383e936c0fbd08d14c27f2cf5a1becd6f60df3f"
+        }
+      },
+      {
+        "current": {
+          "kind": "edition",
+          "reference": "pstack.skill.poteto-help@claude-code",
+          "scanKey": "git-sha1:17b3c11f1f1727a8abfd17a8adbafccdf5d2ee90"
+        },
+        "previous": {
+          "kind": "edition",
+          "reference": "pstack.skill.poteto-help@claude-code",
+          "scanKey": "git-sha1:12de64791b2e18368982e7becfe350a1c2b09e23"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "e3a08978937e52bac2185c115f503ec8d34584967162b2315c3d9c086b4da7f1",
+          "contentSha256": "556c522b24b0e7756c68c4ff331a0dddf194a9d732bf6e323880b69b2652a759",
+          "kind": "skill",
+          "reference": "pstack.skill.poteto-mode",
+          "scanKey": "git-sha1:810981124b3a2f296ec4de56e4cae1d3dc92116a"
+        },
+        "previous": {
+          "behaviourSha256": "89f957b015c5a5d39c77fc5617793863776eeda1d8d12e44ccbd727442dc9108",
+          "contentSha256": "9012ce1d711ad6c217f921de1ee37004b5a6267ddc630c5972dc87c490142204",
+          "kind": "skill",
+          "reference": "pstack.skill.poteto-mode",
+          "scanKey": "git-sha1:959f29ba207dac9e9f733499a9cd88a9aa4dbae1"
+        }
+      },
+      {
+        "current": {
+          "kind": "edition",
+          "reference": "pstack.skill.poteto-mode@claude-code",
+          "scanKey": "git-sha1:74f0b4f6b837f3724196ef0eb8e3342ee54f6112"
+        },
+        "previous": {
+          "kind": "edition",
+          "reference": "pstack.skill.poteto-mode@claude-code",
+          "scanKey": "git-sha1:0a9b15956452bc4c5c1a687a125bdc5b2a7fc23a"
+        }
+      },
+      {
+        "current": {
+          "behaviourSha256": "4f2b8f4edb4ce6abbba303f261a177138a147becd28287cce56db86276fea886",
+          "contentSha256": "a3fbc2a75b3ac80722f58299d8eab3d4e9eeba38c07cc36ad26a70433243c1b1",
+          "kind": "skill",
+          "reference": "pstack.skill.statechart",
+          "scanKey": "git-sha1:19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4"
+        },
+        "previous": {
+          "behaviourSha256": "0eb9cdc0b815381800a31d15461fa93335098fdae05824004ac798b686a89eed",
+          "contentSha256": "cfeabbd5cd17eee26cb768c45fbf9b99c13fde2c81c235369756445564a9ca4c",
+          "kind": "skill",
+          "reference": "pstack.skill.statechart",
+          "scanKey": "git-sha1:d3d60f78916e8c17a598c39738e45ab419603f06"
+        }
+      },
+      {
+        "current": {
+          "kind": "edition",
+          "reference": "pstack.skill.statechart@claude-code",
+          "scanKey": "git-sha1:19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4"
+        },
+        "previous": {
+          "kind": "edition",
+          "reference": "pstack.skill.statechart@claude-code",
+          "scanKey": "git-sha1:d3d60f78916e8c17a598c39738e45ab419603f06"
+        }
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "behaviourSha256": "f020bd7e8b08a1f2cf23abacc9e12cebab8ae4cf5444b00ae330714bd0ab0037",
+        "contentSha256": "b82be2e3cf9ccb582da7af737ad5500ff2c8e63c3730cea88ce62c9930a21747",
+        "kind": "skill",
+        "reference": "extensions.skill.in-progress.chief-of-staff",
+        "scanKey": "git-sha1:8fc1744b18b8c241fc6ec6f633d9c701e9be58cf"
+      },
+      {
+        "behaviourSha256": "85cfe867f5c9d6430b7c28c9af0a10c01f29cd2b54a26773575df396c08e5b25",
+        "contentSha256": "a104c0d46968ba85aab4fd24d42bf9eab0ed65fe72ed7a9d672ef9132029db74",
+        "kind": "skill",
+        "reference": "extensions.skill.setup-pre-commit",
+        "scanKey": "git-sha1:bda12eed91c23f40a242b60f4dcb4f478a650c7e"
+      },
+      {
+        "behaviourSha256": "f31694d3602e3fd0e8dd44edbad68a1bad6ab5fc3008d91562cba3c4834e1780",
+        "contentSha256": "65e0cd27aa40bd257a1c985e7dd8a220d1ecbc096dd6e136f0095fea9258ac85",
+        "kind": "skill",
+        "reference": "gstack.skill.design-review",
+        "scanKey": "git-sha1:e02302154cb596616b22abbd64b486adc62c9eab"
+      },
+      {
+        "behaviourSha256": "3d29b7432a882012310678a70505df864b2139fbfd1311452fd8a25cd5af37e9",
+        "contentSha256": "2e1ed3cdc8e3174d8ff62acca5808baec854a6d7f2815e7ca891797e96d2da82",
+        "kind": "skill",
+        "reference": "gstack.skill.qa",
+        "scanKey": "git-sha1:5019f048766733cd491fe27aed76569d3887be06"
+      },
+      {
+        "behaviourSha256": "0c7a3df399ee3523fec79dd9a62631cb789011d15de0979adcf6634fe6f178c0",
+        "contentSha256": "10c589f83a4dac7ac4b1fcf0b800dfb16060d005e902aa95ddaecabfd8061b1f",
+        "kind": "skill",
+        "reference": "gstack.skill.qa-only",
+        "scanKey": "git-sha1:62a1235c736f3f96eff0bec6774362bfece98f5f"
+      }
+    ],
     "reused": {
-      "anthropic": 28,
+      "anthropic": 22,
       "archify": 0,
       "cbm": 1,
       "context7": 0,
       "crg": 2,
       "ecc": 838,
-      "egm": 21,
-      "extensions": 68,
-      "gstack": 55,
+      "egm": 0,
+      "extensions": 29,
+      "gstack": 0,
       "guide": 4,
       "hyperframes": 0,
       "i-have-adhd": 0,
       "impeccable": 0,
-      "modern-web-guidance": 2,
+      "modern-web-guidance": 1,
       "openspec": 0,
       "project-basics": 3,
-      "pstack": 122,
+      "pstack": 116,
       "serena": 2,
       "superpowers": 19,
       "web-artifacts": 1
@@ -850,11 +2877,8 @@
       }
     },
     "unchanged": [
-      "anthropic",
       "ecc",
-      "egm",
-      "modern-web-guidance",
-      "superpowers"
+      "guide"
     ],
     "unchangedNoticeOnly": [
       "shadcn-notice"
@@ -867,17 +2891,17 @@
     },
     "maintained": {
       "path": "port-report/maintained.json",
-      "sha256": "02c969e555bf14f0b9bab27d3b9026f1660bfa83d5023f96463c1bc440152846"
+      "sha256": "cf6fbb1cf8cdc9dbd4168bfaf525da9488647de048141a645086902db567988c"
     },
     "remaining": {
       "path": "port-report/remaining.json",
-      "sha256": "18fcca2449e65761933137689268537e6bfac221d7f356f97035891fc5fe1c23"
+      "sha256": "833f7a10d0d9fb108ee62e690203ad1a1bf591a5c2878e277d242f697bb97703"
     }
   },
   "totals": {
     "draftRecipes": 11,
     "frameworks": 20,
-    "items": 990,
+    "items": 995,
     "qualifications": 13
   }
 }

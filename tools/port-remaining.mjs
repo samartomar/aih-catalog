@@ -43,31 +43,31 @@ const check = process.argv.includes("--check");
 const PINS = {
   anthropic: {
     repository: "https://github.com/anthropics/skills",
-    commit: "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    commit: "719bc4d770751e89b8937629f83a2f87bcdef070",
   },
   shadcn: {
     repository: "https://github.com/shadcn-ui/ui",
-    commit: "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+    commit: "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
   },
   guide: {
     repository: "https://github.com/samartomar/aih-extensions",
-    commit: "40132d32fac6b34ce8808afdcab8dc8de134c7e6",
+    commit: "33901a29ca8813e5d65553fc27f4c4389a4e8e32",
   },
   "modern-web-guidance": {
     repository: "https://github.com/GoogleChrome/modern-web-guidance",
-    commit: "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+    commit: "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
   },
   pstack: {
     repository: "https://github.com/cursor/plugins",
-    commit: "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+    commit: "572c11662fb2a377c3704d21a73bd0ab1034459f",
   },
   gstack: {
     repository: "https://github.com/garrytan/gstack",
-    commit: "bbe63d1de3541162005afad40450860e791a0d61",
+    commit: "dab24e0b279a8ba39e244fea28abd834abd31eb8",
   },
   egm: {
     repository: "https://github.com/google/elephant-goldfish-model",
-    commit: "46933754e63c0424daa9c270d7e0734245d79560",
+    commit: "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496",
   },
   ...offeringPins,
 };
@@ -385,6 +385,7 @@ const PACK_SHARED = [
   "agents/*.md",
   "resources/*.md",
   "resources/document_standards/*.md",
+  "resources/formats/*.md",
   "docs/index.md",
   "docs/getting_started.md",
   "docs/harnesses.md",
@@ -426,7 +427,15 @@ async function egm(work) {
   const discoverable = files.filter((file) => !file.path.startsWith("distributions/"));
   const script =
     files.find((file) => file.path === "scripts/pack_plugin.py") ?? fail("no pack_plugin.py");
-  for (const pattern of [...PACK_SHARED, ...PACK_HOSTS])
+  const sharedMatch =
+    /^SHARED = \(\n([\s\S]*?)^\)/mu.exec(textOf(script)) ??
+    fail("no SHARED tuple in pack_plugin.py");
+  const upstreamShared = [...sharedMatch[1].matchAll(/"([^"]+)"/gu)].map((entry) => entry[1]);
+  if (JSON.stringify([...upstreamShared].sort()) !== JSON.stringify([...PACK_SHARED].sort()))
+    fail(
+      "pack_plugin.py SHARED differs from mirrored PACK_SHARED; review the allowlist before porting",
+    );
+  for (const pattern of PACK_HOSTS)
     if (!textOf(script).includes(`"${pattern}"`)) fail(`pack_plugin.py no longer lists ${pattern}`);
   const found = discover(discoverable, "egm", "egm", ["skills/", "agents/", "LICENSE"]);
   const items = found.items.map((item) => ({

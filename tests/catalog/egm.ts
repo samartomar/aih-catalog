@@ -127,9 +127,13 @@ export async function egmContent(
     readonly bundle?: boolean;
     readonly root?: string;
     readonly source?: typeof EGM_SOURCE;
+    /** Override when a caller pins a newer upstream `SHARED` list than `EGM_ROOT`'s. */
+    readonly packShared?: readonly string[];
   } = {},
 ) {
   const bundled = options.bundle !== false;
+  const shared = options.packShared ?? PACK_SHARED;
+  const bundleInclude = shared.filter((pattern) => /^(?:agents|resources|docs)\//.test(pattern));
   const read = readEgm(options.root);
   const found = findItems(read.files, { framework: "egm" });
   if (found.status !== "ok") throw new Error(JSON.stringify(found));
@@ -138,16 +142,16 @@ export async function egmContent(
     .map((item) => ({
       ...item,
       files: item.files.filter((file) =>
-        PACK_SHARED.some((pattern) => matches(pattern, file.sourcePath)),
+        shared.some((pattern) => matches(pattern, file.sourcePath)),
       ),
       ...(bundled ? { bundle: "egm.runtime" } : {}),
     }));
   const built = await buildContent(options.source ?? EGM_SOURCE, read.files, items, {
     framework: { id: "egm", name: "Elephant-Goldfish Model", category: "workflow-framework" },
     ...(bundled
-      ? { bundles: [{ id: "egm.runtime", layout: "skills/<name>/", include: BUNDLE_INCLUDE }] }
+      ? { bundles: [{ id: "egm.runtime", layout: "skills/<name>/", include: bundleInclude }] }
       : {}),
-    plugins: [{ path: "/", include: PLUGIN_INCLUDE }],
+    plugins: [{ path: "/", include: [...shared, ...PACK_HOSTS, ...MARKETPLACES] }],
   });
   if (built.status !== "ok") throw new Error(JSON.stringify(built));
   return { read, found, content: built.content, bytes: built.bytes };

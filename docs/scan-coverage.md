@@ -1,8 +1,8 @@
 # Catalog Scan coverage
 
-**1,008 of 1,106 Catalog versions with complete inspection · 98 with partial inspection only · 0 awaiting a published scan**
+**899 of 1,112 Catalog versions with complete inspection · 43 with partial inspection only · 170 awaiting a published scan**
 
-This snapshot covers 990 items across 20 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
+This snapshot covers 995 items across 20 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
 
 - **Published scans** show the scan's risk rating and whether inspection was complete or partial for its selected tools. Static scans use file-based checks. AI scans also use a model. The installation decision stays with you or your organization.
 - **No published scan yet** means this snapshot found no public report for that version.
@@ -16,24 +16,24 @@ Items and editions that share the same files, paths and modes count as one versi
 
 | Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All families** | — | 990 | 1,106 | 1,008 | 98 | 0 | 3 |
-| [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 7 | 0 | 0 |
-| [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 2 | 0 | 0 |
+| **All families** | — | 995 | 1,112 | 899 | 43 | 170 | 3 |
+| [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 5 | 2 | 0 |
+| [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 0 | 2 | 0 |
 | [codebase-memory-mcp](#family-cbm) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
 | [Context7](#family-context7) | AI setup | 2 | 2 | 2 | 0 | 0 | 0 |
 | [code-review-graph](#family-crg) | AI setup | 10 | 9 | 9 | 0 | 0 | 1 |
 | [ECC](#family-ecc) | Workflow framework | 698 | 775 | 746 | 29 | 0 | 0 |
-| [Elephant-Goldfish Model](#family-egm) | Workflow framework | 18 | 21 | 18 | 3 | 0 | 0 |
-| [AIH Extensions](#family-extensions) | Workflow framework | 67 | 68 | 61 | 7 | 0 | 0 |
-| [gstack](#family-gstack) | Workflow framework | 61 | 61 | 38 | 23 | 0 | 0 |
+| [Elephant-Goldfish Model](#family-egm) | Workflow framework | 19 | 22 | 0 | 0 | 22 | 0 |
+| [AIH Extensions](#family-extensions) | Workflow framework | 67 | 68 | 25 | 2 | 41 | 0 |
+| [gstack](#family-gstack) | Workflow framework | 64 | 64 | 0 | 0 | 64 | 0 |
 | [AIH Guide](#family-guide) | Guidance | 2 | 4 | 4 | 0 | 0 | 0 |
-| [HyperFrames](#family-hyperframes) | Domain skills | 9 | 9 | 3 | 6 | 0 | 0 |
-| [I Have ADHD](#family-i-have-adhd) | Domain skills | 1 | 1 | 1 | 0 | 0 | 0 |
-| [Impeccable](#family-impeccable) | Domain skills | 1 | 8 | 0 | 8 | 0 | 0 |
-| [Google Chrome Modern Web Guidance](#family-modern-web-guidance) | Guidance | 2 | 2 | 0 | 2 | 0 | 0 |
-| [OpenSpec](#family-openspec) | Workflow framework | 13 | 13 | 11 | 2 | 0 | 0 |
+| [HyperFrames](#family-hyperframes) | Domain skills | 9 | 9 | 0 | 0 | 9 | 0 |
+| [I Have ADHD](#family-i-have-adhd) | Domain skills | 1 | 1 | 0 | 0 | 1 | 0 |
+| [Impeccable](#family-impeccable) | Domain skills | 1 | 8 | 0 | 0 | 8 | 0 |
+| [Google Chrome Modern Web Guidance](#family-modern-web-guidance) | Guidance | 2 | 2 | 0 | 1 | 1 | 0 |
+| [OpenSpec](#family-openspec) | Workflow framework | 13 | 13 | 0 | 0 | 13 | 0 |
 | [Project basics](#family-project-basics) | Guidance | 3 | 3 | 3 | 0 | 0 | 0 |
-| [pstack](#family-pstack) | Workflow framework | 61 | 83 | 80 | 3 | 0 | 0 |
+| [pstack](#family-pstack) | Workflow framework | 62 | 85 | 78 | 0 | 7 | 0 |
 | [Serena](#family-serena) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
 | [Superpowers](#family-superpowers) | Workflow framework | 17 | 18 | 12 | 6 | 0 | 0 |
 | [Web artifacts](#family-web-artifacts) | Domain skills | 1 | 1 | 1 | 0 | 0 | 0 |
@@ -67,15 +67,15 @@ Choose a family and search for the item's name. Each date links to the release f
 | webapp-testing | Domain skills | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
 | xlsx | Domain skills | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
 | academy-guide | Domain skills | Plugin | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| academy-guide | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| claude-api | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| claude-api | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| academy-guide | Domain skills | Full plugin folder | No published scan yet |
+| claude-api | Domain skills | Plugin | No published scan yet |
+| claude-api | Domain skills | Full plugin folder | No published scan yet |
 | discernment-nudge | Domain skills | Plugin | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| discernment-nudge | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| discernment-nudge | Domain skills | Full plugin folder | No published scan yet |
 | document-skills | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| document-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| document-skills | Domain skills | Full plugin folder | No published scan yet |
 | example-skills | Domain skills | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| example-skills | Domain skills | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| example-skills | Domain skills | Full plugin folder | No published scan yet |
 
 <a name="family-archify"></a>
 
@@ -83,8 +83,8 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| archify | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 29, 2026][release-9]) |
-| archify-pr | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 29, 2026][release-9]) |
+| archify | Domain skills | Skill | No published scan yet |
+| archify-pr | Domain skills | Skill | No published scan yet |
 
 <a name="family-cbm"></a>
 
@@ -972,27 +972,28 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| egm-bootstrap-orchestrator | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-codebase-details | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-comprehension | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-design | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-implementation-readiness | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-inventive-catalyst | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-structural | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-style | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-synthesizer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-zoom-out | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-bootstrap | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| egm-brainstorm | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-draft | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| egm-drift-report | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| egm-lite | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-resolve | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| egm-review-loop | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| egm.runtime | Workflow framework | Runtime bundle | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| / | Workflow framework | Plugin | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| / | Workflow framework | Full plugin folder | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| egm-bootstrap-orchestrator | Workflow framework | Agent | No published scan yet |
+| egm-codebase-details | Workflow framework | Agent | No published scan yet |
+| egm-comprehension | Workflow framework | Agent | No published scan yet |
+| egm-design | Workflow framework | Agent | No published scan yet |
+| egm-implementation-readiness | Workflow framework | Agent | No published scan yet |
+| egm-inventive-catalyst | Workflow framework | Agent | No published scan yet |
+| egm-structural | Workflow framework | Agent | No published scan yet |
+| egm-style | Workflow framework | Agent | No published scan yet |
+| egm-synthesizer | Workflow framework | Agent | No published scan yet |
+| egm-zoom-out | Workflow framework | Agent | No published scan yet |
+| egm | Workflow framework | Skill | No published scan yet |
+| egm-bootstrap | Workflow framework | Skill | No published scan yet |
+| egm-brainstorm | Workflow framework | Skill | No published scan yet |
+| egm-draft | Workflow framework | Skill | No published scan yet |
+| egm-drift-report | Workflow framework | Skill | No published scan yet |
+| egm-lite | Workflow framework | Skill | No published scan yet |
+| egm-resolve | Workflow framework | Skill | No published scan yet |
+| egm-review | Workflow framework | Skill | No published scan yet |
+| egm-review-loop | Workflow framework | Skill | No published scan yet |
+| egm.runtime | Workflow framework | Runtime bundle | No published scan yet |
+| / | Workflow framework | Plugin | No published scan yet |
+| / | Workflow framework | Full plugin folder | No published scan yet |
 
 <a name="family-extensions"></a>
 
@@ -1000,77 +1001,77 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| code-reviewer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-auditor | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| test-engineer | Workflow framework | Agent | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| web-performance-auditor | Workflow framework | Agent | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
+| code-reviewer | Workflow framework | Agent | No published scan yet |
+| security-auditor | Workflow framework | Agent | No published scan yet |
+| test-engineer | Workflow framework | Agent | No published scan yet |
+| web-performance-auditor | Workflow framework | Agent | No published scan yet |
 | git-guard | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | git-guard | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | lanes-card | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | lanes-card | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | skill-guard | Workflow framework | Hook | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | skill-guard | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| api-and-interface-design | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| ask-sam | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| browser-testing-with-devtools | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ci-cd-and-automation | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| api-and-interface-design | Workflow framework | Skill | No published scan yet |
+| ask-sam | Workflow framework | Skill | No published scan yet |
+| browser-testing-with-devtools | Workflow framework | Skill | No published scan yet |
+| ci-cd-and-automation | Workflow framework | Skill | No published scan yet |
 | code-simplification | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| constraint-driven-development | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| deprecation-and-migration | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| documentation-and-adrs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| doubt-driven-development | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| ask-matt | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| code-review | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| constraint-driven-development | Workflow framework | Skill | No published scan yet |
+| deprecation-and-migration | Workflow framework | Skill | No published scan yet |
+| documentation-and-adrs | Workflow framework | Skill | No published scan yet |
+| doubt-driven-development | Workflow framework | Skill | No published scan yet |
+| ask-matt | Workflow framework | Skill | No published scan yet |
+| code-review | Workflow framework | Skill | No published scan yet |
 | codebase-design | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | diagnosing-bugs | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| domain-modeling | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| domain-modeling | Workflow framework | Skill | No published scan yet |
 | grill-with-docs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| implement | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| implement-spec | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| improve-codebase-architecture | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| implement | Workflow framework | Skill | No published scan yet |
+| implement-spec | Workflow framework | Skill | No published scan yet |
+| improve-codebase-architecture | Workflow framework | Skill | No published scan yet |
 | pr | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| prototype | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| prototype | Workflow framework | Skill | No published scan yet |
 | research | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| retro | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| setup-matt-pocock-skills | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| retro | Workflow framework | Skill | No published scan yet |
+| setup-matt-pocock-skills | Workflow framework | Skill | No published scan yet |
+| tdd | Workflow framework | Skill | No published scan yet |
 | to-spec | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| to-tickets | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
+| to-tickets | Workflow framework | Skill | No published scan yet |
 | triage | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| wayfinder | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| wizard | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · CAUTION · Complete ([Nov 25, 2026][release-2]) |
-| frontend-ui-engineering | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| git-workflow-and-versioning | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
+| wayfinder | Workflow framework | Skill | No published scan yet |
+| wizard | Workflow framework | Skill | No published scan yet |
+| frontend-ui-engineering | Workflow framework | Skill | No published scan yet |
+| git-workflow-and-versioning | Workflow framework | Skill | No published scan yet |
 | idea-refine | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| chief-of-staff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | claude-handoff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| ea | Workflow framework | Skill | No published scan yet |
 | loop-me | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| setup-ts-deep-modules | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| perfect-docs | Workflow framework | Skill | No published scan yet |
+| setup-ts-deep-modules | Workflow framework | Skill | No published scan yet |
 | software-factory | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
 | writing-beats | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | writing-fragments | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | writing-shape | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| install-commit-gate | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| install-commit-gate | Workflow framework | Skill | No published scan yet |
 | line-edit | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
 | git-guardrails-claude-code | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
 | migrate-to-shoehorn | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | scaffold-exercises | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | observability-and-instrumentation | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| performance-optimization | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
+| performance-optimization | Workflow framework | Skill | No published scan yet |
 | grill-me | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| grilling | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| handoff | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| teach | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
+| grilling | Workflow framework | Skill | No published scan yet |
+| handoff | Workflow framework | Skill | No published scan yet |
+| teach | Workflow framework | Skill | No published scan yet |
 | to-questionnaire | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | wait-what | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
 | writing-for-agents | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| security-and-hardening | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| setup-pre-commit | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
-| ship | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| shipping-and-launch | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
-| source-driven-development | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| webperf | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| extensions.references | Workflow framework | Runtime bundle | Static · CAUTION · Complete ([Nov 27, 2026][release-4]) |
+| security-and-hardening | Workflow framework | Skill | No published scan yet |
+| ship | Workflow framework | Skill | No published scan yet |
+| shipping-and-launch | Workflow framework | Skill | No published scan yet |
+| source-driven-development | Workflow framework | Skill | No published scan yet |
+| webperf | Workflow framework | Skill | No published scan yet |
+| extensions.references | Workflow framework | Runtime bundle | No published scan yet |
 
 <a name="family-gstack"></a>
 
@@ -1078,67 +1079,70 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| autoplan | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| benchmark | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| benchmark-models | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| browse | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| build-check | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| canary | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| captain | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| careful | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| codex | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| context-restore | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| context-save | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| design-consultation | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| design-html | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| design-motion | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| design-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| design-shotgun | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| deslop-shared-libs | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| devex-review | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| diagram | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| document-generate | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| document-release | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| eval-plan | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| freeze | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| gstack-upgrade | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| guard | Workflow framework | Skill | Static · SAFE · Complete ([Nov 27, 2026][release-6]) |
-| health | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ios-clean | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| ios-design-review | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ios-fix | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ios-qa | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| ios-sync | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| land-and-deploy | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| landing-report | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| learn | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| make-pdf | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| modernize | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| office-hours | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| open-gstack-browser | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| pair-agent | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| plan-ceo-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| plan-design-review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| plan-devex-review | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| plan-eng-review | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 28, 2026][release-8]) |
-| plan-tune | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| qa | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| qa-only | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| retro | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| review | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| runaway-stopper | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| scrape | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| setup-browser-cookies | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| setup-deploy | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| setup-gbrain | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| gstack-ship | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| skillify | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 27, 2026][release-6]) |
-| spec | Workflow framework | Skill | AI · DO NOT INSTALL · Complete ([Nov 26, 2026][release-3]) |
-| sync-gbrain | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| test-audit | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| ubicloud | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
-| unfreeze | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| write-skill | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Nov 27, 2026][release-6]) |
+| autoplan | Workflow framework | Skill | No published scan yet |
+| benchmark | Workflow framework | Skill | No published scan yet |
+| benchmark-models | Workflow framework | Skill | No published scan yet |
+| browse | Workflow framework | Skill | No published scan yet |
+| build-check | Workflow framework | Skill | No published scan yet |
+| canary | Workflow framework | Skill | No published scan yet |
+| captain | Workflow framework | Skill | No published scan yet |
+| careful | Workflow framework | Skill | No published scan yet |
+| ci-audit | Workflow framework | Skill | No published scan yet |
+| codex | Workflow framework | Skill | No published scan yet |
+| complexity-killer | Workflow framework | Skill | No published scan yet |
+| context-restore | Workflow framework | Skill | No published scan yet |
+| context-save | Workflow framework | Skill | No published scan yet |
+| design-consultation | Workflow framework | Skill | No published scan yet |
+| design-html | Workflow framework | Skill | No published scan yet |
+| design-motion | Workflow framework | Skill | No published scan yet |
+| design-shotgun | Workflow framework | Skill | No published scan yet |
+| design-taste | Workflow framework | Skill | No published scan yet |
+| deslop-shared-libs | Workflow framework | Skill | No published scan yet |
+| devex-review | Workflow framework | Skill | No published scan yet |
+| diagram | Workflow framework | Skill | No published scan yet |
+| digital-twin | Workflow framework | Skill | No published scan yet |
+| document-generate | Workflow framework | Skill | No published scan yet |
+| document-release | Workflow framework | Skill | No published scan yet |
+| eval-plan | Workflow framework | Skill | No published scan yet |
+| freeze | Workflow framework | Skill | No published scan yet |
+| gstack-upgrade | Workflow framework | Skill | No published scan yet |
+| guard | Workflow framework | Skill | No published scan yet |
+| health | Workflow framework | Skill | No published scan yet |
+| ios-clean | Workflow framework | Skill | No published scan yet |
+| ios-design-review | Workflow framework | Skill | No published scan yet |
+| ios-fix | Workflow framework | Skill | No published scan yet |
+| ios-qa | Workflow framework | Skill | No published scan yet |
+| ios-sync | Workflow framework | Skill | No published scan yet |
+| land-and-deploy | Workflow framework | Skill | No published scan yet |
+| landing-report | Workflow framework | Skill | No published scan yet |
+| learn | Workflow framework | Skill | No published scan yet |
+| make-pdf | Workflow framework | Skill | No published scan yet |
+| merge-queue | Workflow framework | Skill | No published scan yet |
+| modernize | Workflow framework | Skill | No published scan yet |
+| office-hours | Workflow framework | Skill | No published scan yet |
+| open-gstack-browser | Workflow framework | Skill | No published scan yet |
+| pair-agent | Workflow framework | Skill | No published scan yet |
+| plan-ceo-review | Workflow framework | Skill | No published scan yet |
+| plan-design-review | Workflow framework | Skill | No published scan yet |
+| plan-devex-review | Workflow framework | Skill | No published scan yet |
+| plan-eng-review | Workflow framework | Skill | No published scan yet |
+| plan-tune | Workflow framework | Skill | No published scan yet |
+| port | Workflow framework | Skill | No published scan yet |
+| retro | Workflow framework | Skill | No published scan yet |
+| review | Workflow framework | Skill | No published scan yet |
+| runaway-stopper | Workflow framework | Skill | No published scan yet |
+| scrape | Workflow framework | Skill | No published scan yet |
+| setup-browser-cookies | Workflow framework | Skill | No published scan yet |
+| setup-deploy | Workflow framework | Skill | No published scan yet |
+| setup-gbrain | Workflow framework | Skill | No published scan yet |
+| gstack-ship | Workflow framework | Skill | No published scan yet |
+| skillify | Workflow framework | Skill | No published scan yet |
+| spec | Workflow framework | Skill | No published scan yet |
+| sync-gbrain | Workflow framework | Skill | No published scan yet |
+| test-audit | Workflow framework | Skill | No published scan yet |
+| ubicloud | Workflow framework | Skill | No published scan yet |
+| unfreeze | Workflow framework | Skill | No published scan yet |
+| write-skill | Workflow framework | Skill | No published scan yet |
 
 <a name="family-guide"></a>
 
@@ -1157,15 +1161,15 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| figma | Domain skills | Skill | Static · CAUTION · Partial ([Nov 28, 2026][release-8]) |
-| hyperframes | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| hyperframes-cli | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| hyperframes-registry | Domain skills | Skill | Static · CAUTION · Complete ([Nov 28, 2026][release-8]) |
-| media-use | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| remotion-to-hyperframes | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| reverse-any-video | Domain skills | Skill | Static · CAUTION · Complete ([Nov 28, 2026][release-8]) |
-| slideshow | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| style-sampling | Domain skills | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
+| figma | Domain skills | Skill | No published scan yet |
+| hyperframes | Domain skills | Skill | No published scan yet |
+| hyperframes-cli | Domain skills | Skill | No published scan yet |
+| hyperframes-registry | Domain skills | Skill | No published scan yet |
+| media-use | Domain skills | Skill | No published scan yet |
+| remotion-to-hyperframes | Domain skills | Skill | No published scan yet |
+| reverse-any-video | Domain skills | Skill | No published scan yet |
+| slideshow | Domain skills | Skill | No published scan yet |
+| style-sampling | Domain skills | Skill | No published scan yet |
 
 <a name="family-i-have-adhd"></a>
 
@@ -1173,7 +1177,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| i-have-adhd | Domain skills | Skill | Static · CAUTION · Complete ([Dec 4, 2026][release-10]) |
+| i-have-adhd | Domain skills | Skill | No published scan yet |
 
 <a name="family-impeccable"></a>
 
@@ -1181,14 +1185,14 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| impeccable | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | Antigravity edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | Claude Code edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | GitHub Copilot edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | Cursor edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | dsh edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | Kiro edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| impeccable | Domain skills | OpenCode edition | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
+| impeccable | Domain skills | Skill | No published scan yet |
+| impeccable | Domain skills | Antigravity edition | No published scan yet |
+| impeccable | Domain skills | Claude Code edition | No published scan yet |
+| impeccable | Domain skills | GitHub Copilot edition | No published scan yet |
+| impeccable | Domain skills | Cursor edition | No published scan yet |
+| impeccable | Domain skills | dsh edition | No published scan yet |
+| impeccable | Domain skills | Kiro edition | No published scan yet |
+| impeccable | Domain skills | OpenCode edition | No published scan yet |
 
 <a name="family-modern-web-guidance"></a>
 
@@ -1197,7 +1201,7 @@ Choose a family and search for the item's name. Each date links to the release f
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
 | chrome-extensions | Guidance | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| modern-web-guidance | Guidance | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| modern-web-guidance | Guidance | Skill | No published scan yet |
 
 <a name="family-openspec"></a>
 
@@ -1205,19 +1209,19 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| openspec | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-apply-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-archive-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-bulk-archive-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-continue-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-explore | Workflow framework | Skill | Static · CAUTION · Complete ([Nov 28, 2026][release-8]) |
-| openspec-ff-change | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 28, 2026][release-8]) |
-| openspec-new-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-onboard | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-propose | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 28, 2026][release-8]) |
-| openspec-sync-specs | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-update-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
-| openspec-verify-change | Workflow framework | Skill | Static · SAFE · Complete ([Nov 28, 2026][release-8]) |
+| openspec | Workflow framework | Skill | No published scan yet |
+| openspec-apply-change | Workflow framework | Skill | No published scan yet |
+| openspec-archive-change | Workflow framework | Skill | No published scan yet |
+| openspec-bulk-archive-change | Workflow framework | Skill | No published scan yet |
+| openspec-continue-change | Workflow framework | Skill | No published scan yet |
+| openspec-explore | Workflow framework | Skill | No published scan yet |
+| openspec-ff-change | Workflow framework | Skill | No published scan yet |
+| openspec-new-change | Workflow framework | Skill | No published scan yet |
+| openspec-onboard | Workflow framework | Skill | No published scan yet |
+| openspec-propose | Workflow framework | Skill | No published scan yet |
+| openspec-sync-specs | Workflow framework | Skill | No published scan yet |
+| openspec-update-change | Workflow framework | Skill | No published scan yet |
+| openspec-verify-change | Workflow framework | Skill | No published scan yet |
 
 <a name="family-project-basics"></a>
 
@@ -1277,10 +1281,12 @@ Choose a family and search for the item's name. Each date links to the release f
 | make-bot-ui | Workflow framework | Claude Code edition | AI · DO NOT INSTALL · Complete ([Nov 4, 2026][release-1])<br>Static · DO NOT INSTALL · Complete ([Nov 25, 2026][release-2]) |
 | no-comments | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | no-comments | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-help | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-help | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
-| poteto-mode | Workflow framework | Skill | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
-| poteto-mode | Workflow framework | Claude Code edition | Static · CAUTION · Partial ([Nov 27, 2026][release-7]) |
+| no-prose | Workflow framework | Skill | No published scan yet |
+| no-prose | Workflow framework | Claude Code edition | No published scan yet |
+| poteto-help | Workflow framework | Skill | No published scan yet |
+| poteto-help | Workflow framework | Claude Code edition | No published scan yet |
+| poteto-mode | Workflow framework | Skill | No published scan yet |
+| poteto-mode | Workflow framework | Claude Code edition | No published scan yet |
 | principle-attack-the-premise | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | principle-attack-the-premise | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | principle-boundary-discipline | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
@@ -1341,8 +1347,8 @@ Choose a family and search for the item's name. Each date links to the release f
 | sharpen | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | show-me-your-work | Workflow framework | Skill | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
 | show-me-your-work | Workflow framework | Claude Code edition | AI · CAUTION · Complete ([Nov 26, 2026][release-3]) |
-| statechart | Workflow framework | Skill | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
-| statechart | Workflow framework | Claude Code edition | Static · DO NOT INSTALL · Partial ([Nov 27, 2026][release-7]) |
+| statechart | Workflow framework | Skill | No published scan yet |
+| statechart | Workflow framework | Claude Code edition | No published scan yet |
 | swarm | Workflow framework | Skill | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | swarm | Workflow framework | Claude Code edition | AI · SAFE · Complete ([Nov 26, 2026][release-3]) |
 | tdd | Workflow framework | Skill | AI · SAFE · Complete ([Nov 4, 2026][release-1])<br>Static · SAFE · Complete ([Nov 25, 2026][release-2]) |
@@ -1403,7 +1409,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 ## Sources and refresh
 
-- Catalog data revision [`4716bffcca6f`](https://github.com/samartomar/aih-catalog/tree/4716bffcca6f053260e7eead2cabcb11a8a6d9cf/data).
+- Catalog data revision [`cb3053adac93`](https://github.com/samartomar/aih-catalog/tree/cb3053adac93e6bd7a92e88cbeef9bd34ab05e56/data).
 - [Nov 4, 2026][release-1] (`scan-catalog-results-20261104-e935f39b9f3148a5`). Index SHA-256 `8f26f56299fdcb8ab449f5f045a81e8d445a5bc7cb4a1e5ac7fc1ee23192eb27`.
 - [Nov 25, 2026][release-2] (`scan-catalog-results-20261125-static-r2-4c41927d737cbb61`). Index SHA-256 `3dbccb92bfc9a8d66c4d5162cb612750cf784da5690cc49ff6b2dc2865b3787f`.
 - [Nov 26, 2026][release-3] (`scan-catalog-results-20261126-ai-r1-d49d470d4176a239`). Index SHA-256 `5bb4c3f2370101db3f825942ee6f1aa8c8bd78d83db64e783867fb8780c0bb93`.
@@ -1428,7 +1434,7 @@ node tools/catalog-scan-coverage.mjs --write
 To reproduce this snapshot, run the same generator with the exact revision and release tags. It prints the Markdown to standard output. Add `--csv` to print the lookup instead.
 
 ```sh
-node tools/catalog-scan-coverage.mjs --catalog 4716bffcca6f053260e7eead2cabcb11a8a6d9cf \
+node tools/catalog-scan-coverage.mjs --catalog cb3053adac93e6bd7a92e88cbeef9bd34ab05e56 \
   --release scan-catalog-results-20261104-e935f39b9f3148a5 \
   --release scan-catalog-results-20261125-static-r2-4c41927d737cbb61 \
   --release scan-catalog-results-20261126-ai-r1-d49d470d4176a239 \

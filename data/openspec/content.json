@@ -7,25 +7,33 @@
   "items": [
     {
       "arguments": false,
-      "behaviourSha256": "ced819a84d29e9dd293fa0b8f0ca6ec2b26dd25292cef3cefa3388d29cf500a6",
-      "contentSha256": "2e10d40cfb7bf89d45bd768f3515c1059ac0e0b41114d5cb17a1051d049edb86",
-      "description": "The starting point for anything OpenSpec. Use when the user asks for OpenSpec work without naming a skill, is unsure how to do something in OpenSpec, asks where a change stands or what to do next, or asks for several OpenSpec steps at once. Also use when the user says \"openspec\" and no more specific OpenSpec skill fits.",
+      "behaviourSha256": "c03099ae1ceb15370f958a5d311baafc933568574acb732ae6009ca15cadc9da",
+      "contentSha256": "5d1db37f741fbd2603e0cd063f5d8e53cc7e5ea7781b46b90b0ba84d4bceff21",
+      "description": "The starting point for anything OpenSpec. Use for any edit to openspec/config.yaml, even a single rule. Use when the user asks for OpenSpec work without naming a skill, is unsure how to do something in OpenSpec, asks where a change stands or what to do next, or asks for several OpenSpec steps at once. Also use when the user says \"openspec\" and no more specific OpenSpec skill fits.",
       "files": [
         {
-          "bytes": 3558,
+          "bytes": 5374,
           "executable": false,
           "role": "content",
-          "sha256": "d1a7bc41fef98ad98c3b69fa926901908f7b3e95be38b9ade39287056cb3b0b3",
+          "sha256": "3efb997a866ba916c340a5e2f24ed7b9d0576460e13658849c8cb05d51ca6885",
           "sourceId": "openspec",
           "sourcePath": "openspec/SKILL.md"
         },
         {
-          "bytes": 1960,
+          "bytes": 2661,
           "executable": false,
           "role": "content",
-          "sha256": "ffa8c242ba1a5cea9e0f16c9ca2641ddecc0a7de0a7c4d2dca7aab2b321cb806",
+          "sha256": "859b359660cfad7f8fe3a365ee382428f4ee11e64ad4f65aa3ea891f91962de2",
           "sourceId": "openspec",
           "sourcePath": "openspec/references/answers.md"
+        },
+        {
+          "bytes": 1057,
+          "executable": false,
+          "role": "content",
+          "sha256": "e34469441c3b325a5d62378502a15970ff702e09c013427032a152fa8a76e3e9",
+          "sourceId": "openspec",
+          "sourcePath": "openspec/references/project-config.md"
         },
         {
           "bytes": 653,
@@ -34,96 +42,144 @@
           "sha256": "7abd5d2b62a3818a7a8e920d2207e609150564b7fd9c26043e922463380f8371",
           "sourceId": "openspec",
           "sourcePath": "openspec/references/where-things-stand.md"
-        },
-        {
-          "bytes": 2692,
-          "executable": false,
-          "role": "content",
-          "sha256": "43bb917fb50249b066efb711a4dc1c8bf2ea982ca490d9a475e6a88cacf9ed1d",
-          "sourceId": "openspec",
-          "sourcePath": "openspec/references/without-skills.md"
         }
       ],
       "id": "openspec.skill.openspec",
       "kind": "skill",
       "name": "openspec",
-      "scanKey": "git-sha1:688e23219ca96164b64b8222e9ca06368497531a",
+      "scanKey": "git-sha1:e26caba2ff68d750aba21dfdc33076518d51255d",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "cb08ba8808b410c94b1044a92e9494ebf12f742c1278e9af0286174b6bc53e1e",
-      "contentSha256": "48b0259dac4ca0724157dcdc84f13c03bafeb42f6cdc6b40e31a78f4a3ecaf06",
+      "behaviourSha256": "fc85b329d3b93bcbf97c1add85f16f574529d7b012a55f56ffe1058e9d4be57c",
+      "contentSha256": "347c9a55687f34af5de87448ee990c243ea92393a350a5dd583be69e785024e5",
       "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\".",
       "files": [
         {
-          "bytes": 11263,
+          "bytes": 5706,
           "executable": false,
           "role": "content",
-          "sha256": "8845ad65e356fa3a1a1b3bded3500b9c3abe907ce9cb9ce2c46c98571b185997",
+          "sha256": "101f59b7b10b2947106e2872933182cc7e6f16562aec820034704b236ef8d9e5",
           "sourceId": "openspec",
           "sourcePath": "openspec-apply-change/SKILL.md"
+        },
+        {
+          "bytes": 1122,
+          "executable": false,
+          "role": "content",
+          "sha256": "016c90fae937ad00f51ccb16f8e3baa2c6cd98b854f2ce6fe9526e24858bf948",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-apply-change/references/context-and-guidance.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-apply-change/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-apply-change",
       "kind": "skill",
       "name": "openspec-apply-change",
-      "scanKey": "git-sha1:3196701cbb71493f497e966b1bb451d2b3a907a3",
+      "scanKey": "git-sha1:6f9d8f6d3aeccdc649f685447b10cb6459798465",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "a7d0f3101397d630dfd9869c45bda64776b44a44bf9343560c5c09e199a7962b",
-      "contentSha256": "8c6ea40a5988799c46c1d1dcd4683bfab50872d5adb23724d62e1033461e2f14",
-      "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\".",
+      "behaviourSha256": "8eec5da347223ffc976a363f0554e899f6567b3d425c26ef2d661225e40593f9",
+      "contentSha256": "b0331550a5a7631ec55797ff8780fecfe2a52575312c451d23e11aabf4e3558a",
+      "description": "Archive a completed OpenSpec change. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\".",
       "files": [
         {
-          "bytes": 18010,
+          "bytes": 10335,
           "executable": false,
           "role": "content",
-          "sha256": "38df971147d3ed8b04e8c30600bde9d2aa6e70c39b88f2488a2e7003a9af62b3",
+          "sha256": "feca167fb3eaefae5b5f4ac47cf1009c95b26b5fd77fd579de45ca0ca6a427d9",
           "sourceId": "openspec",
           "sourcePath": "openspec-archive-change/SKILL.md"
+        },
+        {
+          "bytes": 1023,
+          "executable": false,
+          "role": "content",
+          "sha256": "f18b18042145562f7dc18a1ca25753c213db87bc625fb6d198c54d6acd4d51ef",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-archive-change/references/context-and-guidance.md"
+        },
+        {
+          "bytes": 960,
+          "executable": false,
+          "role": "content",
+          "sha256": "78a5b8ed9c584f6b5b002cee5d910ab3ac265a65e7493c42bbb8d697134fe5f1",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-archive-change/references/missing-main-spec.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-archive-change/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-archive-change",
       "kind": "skill",
       "name": "openspec-archive-change",
-      "scanKey": "git-sha1:7f0306e0ff60cabc8ee90ab6942723a8ba8e7279",
+      "scanKey": "git-sha1:a8a2cc2aabd05a833a989e8334efe1128cbb60fa",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "c68257e070a7881a534503ff1c19e3abb05d6735ebd2cb9b7a4c1d7ee8ef0bac",
-      "contentSha256": "c911352f02f5ac18128c0f2f50ad421b1ebe5474e52756d2ced6da5bbd526522",
+      "behaviourSha256": "0e000218e666f2ba3831adf565a98d32c7b1bfc23a356241af19e2efaccb01bd",
+      "contentSha256": "feea3bbc3b600e226e72e81b6275058fca8b7c6e8c53c97656cf860981fff5ee",
       "description": "Archive multiple completed OpenSpec changes at once. Use when archiving several parallel changes. Also use for a plural archive request - \"openspec bulk-archive\", \"opsx bulk-archive\", \"openspec archive all\", or \"openspec archive these changes\".",
       "files": [
         {
-          "bytes": 23038,
+          "bytes": 14204,
           "executable": false,
           "role": "content",
-          "sha256": "a677b5f5a7531a4e41930c8b898e3feabe8ddd64c63fd9004898de297d3b03be",
+          "sha256": "d346d40b2539e1a12f62d249415c0ea87da85f607ac59d159bf203b31b41206e",
           "sourceId": "openspec",
           "sourcePath": "openspec-bulk-archive-change/SKILL.md"
+        },
+        {
+          "bytes": 993,
+          "executable": false,
+          "role": "content",
+          "sha256": "4b1dd67bf95a658327af46a07dc9b2b1aad2be74a5c4c54337fff630bd70e37e",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-bulk-archive-change/references/context-and-guidance.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-bulk-archive-change/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-bulk-archive-change",
       "kind": "skill",
       "name": "openspec-bulk-archive-change",
-      "scanKey": "git-sha1:7d45887d9ea28d348d9b226ff77db110d39ecede",
+      "scanKey": "git-sha1:8003fa57b3a9cb710d2c1023e5531cc16e0e149e",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "19be893392e2ad34e6afa3476081003ee4f6fba6fe305afc8c070d06b3cf6e15",
-      "contentSha256": "8ec6c7fdff30270734d7d251cb3d4d95e12cc26c5c7b2bfc9a47b4eec71f10b6",
+      "behaviourSha256": "c9ffb9af04000d1e295a7ff81ad345334535b36970fee5187021019c4fe8f1a6",
+      "contentSha256": "56138d39f7835eda13febb950da23fa85dbd62c3a1339e52f1b00b0dee563925",
       "description": "Continue working on an OpenSpec change by creating the next artifact. Use when the user wants to progress their change, create the next artifact, or continue their workflow. Also use when the user says \"openspec continue\" or \"opsx continue\".",
       "files": [
         {
-          "bytes": 10690,
+          "bytes": 10688,
           "executable": false,
           "role": "content",
-          "sha256": "37c2931820d58a4ba31bde72418dea16d20520e04b0f03f28ac1d1dcb7e4ed4a",
+          "sha256": "fefdb1d0bf284b22dc7dac270a110b083a905d49d0a9b4e998620c65ced98710",
           "sourceId": "openspec",
           "sourcePath": "openspec-continue-change/SKILL.md"
         }
@@ -131,41 +187,57 @@
       "id": "openspec.skill.openspec-continue-change",
       "kind": "skill",
       "name": "openspec-continue-change",
-      "scanKey": "git-sha1:a2bda30e14b7a19ed8996c25a9f521090480d8ed",
+      "scanKey": "git-sha1:95ed59fb56947ac92bbd6bd9d5f9f9a82441a1c7",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "b54fc966c0286318c5def36ace8a43eedac6501138a256e2235651d13586e19e",
-      "contentSha256": "e77030d06db36b598e44d0ce6a988fa903d691789d32c194d862a51dbc09c4c5",
+      "behaviourSha256": "56c625bbd908501833ca53944098e8cd3fd439684495323437879c1def2a6c6e",
+      "contentSha256": "f33ccdb24301052f2ef081c5bf76b13a23e6563c6763943da36043e13a89dfc7",
       "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\".",
       "files": [
         {
-          "bytes": 23429,
+          "bytes": 6832,
           "executable": false,
           "role": "content",
-          "sha256": "ad0db992e9958946848ab820586644510c98a8d56f98e7b9680449f2ac2b0b1f",
+          "sha256": "6a0a3c069f4b5e1b84ec260933a1d00e2998bb7562ad62fb9a77f13450b24440",
           "sourceId": "openspec",
           "sourcePath": "openspec-explore/SKILL.md"
+        },
+        {
+          "bytes": 1481,
+          "executable": false,
+          "role": "content",
+          "sha256": "d98c74f6977ca213ed0fa13c992377744dab1d69a654cde29e9946dca1d6baa5",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-explore/references/create-change.md"
+        },
+        {
+          "bytes": 1428,
+          "executable": false,
+          "role": "content",
+          "sha256": "72dbd6da8398e7bea1166e148b983c2ca851ab8acebb025bf0f998a92f9f8552",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-explore/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-explore",
       "kind": "skill",
       "name": "openspec-explore",
-      "scanKey": "git-sha1:b9a516df15d0d2b133ab29e6a46dc7cae40adc10",
+      "scanKey": "git-sha1:b68b733cd49ab8e188dfded2e6ad6a286ddaea19",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "ec6e6b2dd3a1297b666ecd3c2cdae77bfa8221ff0db7c0db09afc99fb4ad7fdb",
-      "contentSha256": "42987ab0896df1d16b838e31119eefc88492eb740d3b9eb021c802f1b4a927d0",
+      "behaviourSha256": "69e2b9407f82247b25eae75ffc71b83ecb4ace47035e641abd26d86ceb56f483",
+      "contentSha256": "1cd2e94a09deb1d003ae0026fb738b21ae07abb1fe6986e4531a5da1f274be27",
       "description": "Fast-forward through OpenSpec artifact creation. Use when the user wants to quickly create all artifacts needed for implementation without stepping through each one individually. Also use when the user says \"openspec ff\" or \"opsx ff\".",
       "files": [
         {
-          "bytes": 11627,
+          "bytes": 12438,
           "executable": false,
           "role": "content",
-          "sha256": "041e0dfc5a21ec1dad72c051a5530d8785df40c66efa71ee8c46b82d7e7340f7",
+          "sha256": "529ca0f084e7081d63f37d1f7f350267e459c0fd2f0aeddba552f153d918268d",
           "sourceId": "openspec",
           "sourcePath": "openspec-ff-change/SKILL.md"
         }
@@ -173,20 +245,20 @@
       "id": "openspec.skill.openspec-ff-change",
       "kind": "skill",
       "name": "openspec-ff-change",
-      "scanKey": "git-sha1:912a5e5de639408d2d04edabef4c15f8233443b6",
+      "scanKey": "git-sha1:2968d97d5b677b632a095543a2319f3b0c707d70",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "e63c4c8a13f853765b150540c23e9840dff6b17998ad7713f4a361a473fc41cc",
-      "contentSha256": "970d16caaa52a16c7a695a3c88bbee980c79e1a0b8bd6175217d41d3f75d9739",
+      "behaviourSha256": "4fd2fcd1cd119f0983b0ba9200e5283c06d5b6efb2f35f1b155a570860e7fb16",
+      "contentSha256": "2a7d1b0d939695f9085d9f7ad587964568caef13bb8a77c32893c0f7fff76207",
       "description": "Start a new OpenSpec change using the experimental artifact workflow. Use when the user wants to create a new feature, fix, or modification with a structured step-by-step approach. Also use when the user says \"openspec new change\" or \"opsx new\".",
       "files": [
         {
-          "bytes": 5898,
+          "bytes": 6984,
           "executable": false,
           "role": "content",
-          "sha256": "046bfb3d814362ddeceaf5dd65ed399b31980515270df186e8f9bc1157ab04c9",
+          "sha256": "914c8202a299e391b8b29f8e9a9c025e0e8cc9b50f152b8a25a53576ec26202e",
           "sourceId": "openspec",
           "sourcePath": "openspec-new-change/SKILL.md"
         }
@@ -194,20 +266,20 @@
       "id": "openspec.skill.openspec-new-change",
       "kind": "skill",
       "name": "openspec-new-change",
-      "scanKey": "git-sha1:ee2f2fb2aa7eeb80e8cd8607631e84ac290c774f",
+      "scanKey": "git-sha1:625605f77db34602f631dbb80feb4d06cf53df40",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "9bb732367716b7d3ec0ac3152cc9636fcad025ed3421021480d05681a05eda35",
-      "contentSha256": "71fdfbddff919f1166def5f06d827b83188b9e831107961d9fda5ad1ac3954cc",
+      "behaviourSha256": "6d9e2529548951b08bdc3b2684877171e1e9295c262c43d7827d9421d2aadd44",
+      "contentSha256": "244ca992413b6c36a12e23da0313062d23e563f16115319380839f8a44aeb292",
       "description": "Guided onboarding for OpenSpec - walk through a complete workflow cycle with narration and real codebase work. Also use when the user says \"openspec onboard\" or \"opsx onboard\".",
       "files": [
         {
-          "bytes": 16830,
+          "bytes": 17457,
           "executable": false,
           "role": "content",
-          "sha256": "f4daee75bce446fcbd4561a56cdc8a044dfad52ff684642a5f3182fc92cea4dc",
+          "sha256": "f72abc4d4b5ea2ed4f278e2e11389318798843eee59ad4c1471ace008a286f38",
           "sourceId": "openspec",
           "sourcePath": "openspec-onboard/SKILL.md"
         }
@@ -215,98 +287,194 @@
       "id": "openspec.skill.openspec-onboard",
       "kind": "skill",
       "name": "openspec-onboard",
-      "scanKey": "git-sha1:46665837c358180abd1e5d5e6f5f360b7b730342",
+      "scanKey": "git-sha1:dd356e9054f21e6b694591822172b92d2928b401",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "bf8f57cbe2734ae0d2869e8590a478a87f24c0654ed548f362cd427e884971a0",
-      "contentSha256": "df801f3b026887cd2d7e3d69863bfd16b7c4a00727f6780bb0b81158d42eafb2",
+      "behaviourSha256": "7e2b42e60d423b017ac7e3d8f36ebd0915527b80a1e89110e0f2c44c6779fa77",
+      "contentSha256": "0ef498355f79e5f5a6124a2c4a7eac237cfb4da14e722214cc5c22519cc5bb5c",
       "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\".",
       "files": [
         {
-          "bytes": 16658,
+          "bytes": 8495,
           "executable": false,
           "role": "content",
-          "sha256": "dcaffb06bb9ea0195a3baa7fdccd5fc4ba49210d1cfd68155bc015a4a5dc0dde",
+          "sha256": "3708252d65bf65f6d97006bea1857718924422159e34578baae321cd2cbb2429",
           "sourceId": "openspec",
           "sourcePath": "openspec-propose/SKILL.md"
+        },
+        {
+          "bytes": 791,
+          "executable": false,
+          "role": "content",
+          "sha256": "e6a54d71aaa6c4bd1be43bbe2c745dd965bbf40a18d853655aa60e4cfbca4374",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-propose/references/lifecycle-actions.md"
+        },
+        {
+          "bytes": 705,
+          "executable": false,
+          "role": "content",
+          "sha256": "05e40563a74902cc64f1779d63786a58e65e4bb1c3aaaf96be04e6e43b7ab988",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-propose/references/list-workflows.md"
+        },
+        {
+          "bytes": 335,
+          "executable": false,
+          "role": "content",
+          "sha256": "c70aa0a7fd9ee58cb12acc6969ce7cedce6e5a643366c9ea643bae403d3a3234",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-propose/references/older-cli.md"
+        },
+        {
+          "bytes": 2154,
+          "executable": false,
+          "role": "content",
+          "sha256": "6061ffc07d917b4541f79e3370dd8035539b957d07a027fa5a03fba615d2c2ac",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-propose/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-propose",
       "kind": "skill",
       "name": "openspec-propose",
-      "scanKey": "git-sha1:834173f30eeee1ed560645a090bab273067c24c8",
+      "scanKey": "git-sha1:8253b53b225412a795360398949cf80c3c234877",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "0cca9553a3c7924d92303f9cd43c416cfaa3876fbed3442bad58fa72888277b3",
-      "contentSha256": "5efc56e80e28ac695460cf3b3cf0320f28ebf7c70a91d0b8e140898d0aa4ab47",
+      "behaviourSha256": "0faf2920029231e8207eb678df9450b8c3c58b11a5e9e8131427995ed4707889",
+      "contentSha256": "3d91fadc307d0026d61b47ef7fdaace691b7df99db293a44f4d62f0038451ed3",
       "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\".",
       "files": [
         {
-          "bytes": 15782,
+          "bytes": 8768,
           "executable": false,
           "role": "content",
-          "sha256": "e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224",
+          "sha256": "d61823f26cbdbdb5520e23f3d4860f737bf9b9efadbd803b22eb23d393d2aff0",
           "sourceId": "openspec",
           "sourcePath": "openspec-sync-specs/SKILL.md"
+        },
+        {
+          "bytes": 855,
+          "executable": false,
+          "role": "content",
+          "sha256": "3af71b5d61cf93ead63ac1e38a04e57f5447b570f7cfca0e586050a0d03a06ee",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-sync-specs/references/named-delta-paths.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-sync-specs/references/project-recovery.md"
+        },
+        {
+          "bytes": 1483,
+          "executable": false,
+          "role": "content",
+          "sha256": "02fe1a0c46ff00f3ca737e81bc10c75ee42977681510dbd8a5b54adb1b14213a",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-sync-specs/references/retire-capability.md"
         }
       ],
       "id": "openspec.skill.openspec-sync-specs",
       "kind": "skill",
       "name": "openspec-sync-specs",
-      "scanKey": "git-sha1:ab06cff36070bf203933e3096c355f53231401b6",
+      "scanKey": "git-sha1:8663e9c554cddf42550d0cb05cc85ddd2d18962a",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "2ab6f55f91e75c679e46d09a7c8d6800d9458c05c60596ec61dddc6e5475f575",
-      "contentSha256": "6dceae3ee71fa99b4f649f34401a280207bcdbab7c5ae37f9a9ef96c727e34f8",
+      "behaviourSha256": "e311b2e05f0b959687679d3ed39d2bc0bcc99f969e49d909b956c9ce33b07174",
+      "contentSha256": "866fcfb891395c796a5d4d275b273f22891f53e4e9c68089f5737a6ef2995e32",
       "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code.",
       "files": [
         {
-          "bytes": 11270,
+          "bytes": 5025,
           "executable": false,
           "role": "content",
-          "sha256": "b97f6e2606845ae58304c75954aec3408e844ebf4588329d012b31b37dd06448",
+          "sha256": "0daadc3ff03bd8ee4e40d8160e1ca0e080053e4bb0ef636ecb030a1e1a793bc2",
           "sourceId": "openspec",
           "sourcePath": "openspec-update-change/SKILL.md"
+        },
+        {
+          "bytes": 1641,
+          "executable": false,
+          "role": "content",
+          "sha256": "773bd45a93de046cec363f4efc8c5ea01212af83667a3274ef1f5516d627f818",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-update-change/references/new-glob-file.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-update-change/references/project-recovery.md"
         }
       ],
       "id": "openspec.skill.openspec-update-change",
       "kind": "skill",
       "name": "openspec-update-change",
-      "scanKey": "git-sha1:995f1e3da58ecf7c3f0417f43ed6601523508081",
+      "scanKey": "git-sha1:cf5c9d5d43e023f1c3209ebb19a42cb8654fbb29",
       "userOnly": false
     },
     {
       "arguments": false,
-      "behaviourSha256": "a572698a3df32adca5ada0f75c522a9a0ba5c95b226535f32cda0ec557ad3657",
-      "contentSha256": "d3d0683a843cac2655de29fa4888d1eab6c7eb0727d40644db5285b9c9f52ac3",
+      "behaviourSha256": "21b445bb7686ee7844216e353012c04bcd24d3b6061f5e37ec47ed934c5f4013",
+      "contentSha256": "128ef14abab77116eb314ce18eef9f303be9e34001ff5dc6eeec1ee425a46fbb",
       "description": "Verify implementation matches OpenSpec change artifacts. Use when the user wants to validate that implementation is complete, correct, and coherent before archiving. Also use when the user says \"openspec verify\" or \"opsx verify\".",
       "files": [
         {
-          "bytes": 20483,
+          "bytes": 11462,
           "executable": false,
           "role": "content",
-          "sha256": "b409e39efd79bb4097baf94556ac4878649ec8269fb57c304349e8d94293d60a",
+          "sha256": "84a55fb5865f2edebaea7a2764c1bb50dc740e71bee985a0bdb26d7526cc9f62",
           "sourceId": "openspec",
           "sourcePath": "openspec-verify-change/SKILL.md"
+        },
+        {
+          "bytes": 1740,
+          "executable": false,
+          "role": "content",
+          "sha256": "22cc8af2e94c3c6770ec2303f2ff929b91abdbed38a03594f72082d9bc313bc6",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-verify-change/references/project-recovery.md"
+        },
+        {
+          "bytes": 2765,
+          "executable": false,
+          "role": "content",
+          "sha256": "639b0dfc66883153d3cc29de954714db5b064a9cd69fd41ec19362c442a3d717",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-verify-change/references/removed-requirements.md"
+        },
+        {
+          "bytes": 1260,
+          "executable": false,
+          "role": "content",
+          "sha256": "add3fe9b1b4e638ea3e54cd575e4d8a0b1eed23eb96c2fa0a2291d4b220ec6d2",
+          "sourceId": "openspec",
+          "sourcePath": "openspec-verify-change/references/renamed-requirements.md"
         }
       ],
       "id": "openspec.skill.openspec-verify-change",
       "kind": "skill",
       "name": "openspec-verify-change",
-      "scanKey": "git-sha1:1c22642f175b516eef4c4e3bec61210964e65818",
+      "scanKey": "git-sha1:bd1af4a4ae69d5d1c48a6e387521f4b8feba5004",
       "userOnly": false
     }
   ],
   "schema": "urn:aihq:catalog:content:0.2.0",
   "sources": [
     {
-      "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "id": "openspec",
       "kind": "git",
       "notices": [],
@@ -314,7 +482,7 @@
       "subpath": "skills"
     },
     {
-      "commit": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "id": "openspec-notices",
       "kind": "git",
       "notices": [

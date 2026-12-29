@@ -74,7 +74,7 @@ export function refreshInventory(current) {
         "harness/pstack/claude-code": "7f8353b7412793e2dd572244f52355c52ffc2b79",
       },
     },
-    unchanged: ["anthropic", "ecc", "egm", "modern-web-guidance", "superpowers"],
+    unchanged: ["ecc", "guide"],
     authored: ["project-basics", "web-artifacts"],
     unchangedNoticeOnly: ["shadcn-notice"],
   };
