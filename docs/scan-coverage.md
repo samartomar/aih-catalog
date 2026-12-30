@@ -1,6 +1,6 @@
 # Catalog Scan coverage
 
-**982 of 1,112 Catalog versions with complete inspection · 129 with partial inspection only · 1 awaiting a published scan**
+**982 of 1,112 Catalog versions with complete inspection · 130 with partial inspection only · 0 awaiting a published scan**
 
 This snapshot covers 995 items across 20 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
 
@@ -16,9 +16,9 @@ Items and editions that share the same files, paths and modes count as one versi
 
 | Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All families** | — | 995 | 1,112 | 982 | 129 | 1 | 3 |
+| **All families** | — | 995 | 1,112 | 982 | 130 | 0 | 3 |
 | [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 7 | 0 | 0 |
-| [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 1 | 1 | 0 |
+| [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 2 | 0 | 0 |
 | [codebase-memory-mcp](#family-cbm) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
 | [Context7](#family-context7) | AI setup | 2 | 2 | 2 | 0 | 0 | 0 |
 | [code-review-graph](#family-crg) | AI setup | 10 | 9 | 9 | 0 | 0 | 1 |
@@ -83,7 +83,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 | Name | Category | Type | Published scans |
 | --- | --- | --- | --- |
-| archify | Domain skills | Skill | No published scan yet |
+| archify | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Dec 30, 2026][release-13]) |
 | archify-pr | Domain skills | Skill | Static · DO NOT INSTALL · Partial ([Dec 29, 2026][release-11]) |
 
 <a name="family-cbm"></a>
@@ -1422,6 +1422,7 @@ Choose a family and search for the item's name. Each date links to the release f
 - [Dec 4, 2026][release-10] (`scan-catalog-results-20261204-i-have-adhd-static-r1-794138acbe02a358`). Index SHA-256 `49ff8b7091a0f75d2154106719a15e854837286bcf5de08d5e0b0f54c846a8da`.
 - [Dec 29, 2026][release-11] (`scan-catalog-results-20261229-december-full-r2-6e2861690753c0da`). Index SHA-256 `39a683e9a84e2e3b764cfe2a216ab8968492330262a5f15bd67f40587c417aad`.
 - [Dec 29, 2026][release-12] (`scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378`). Index SHA-256 `1bce658180f5bce759c936f7480acb2037b922dece5f4152e2ca3b4f02d89a17`.
+- [Dec 30, 2026][release-13] (`scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18`). Index SHA-256 `4fce9ce0ec25b7a38e8375f88e74d12b145227a537f218699c51973dfd5e84d2`.
 
 The generator checks SHA-256 for each downloaded index, archive and summary. It matches summaries by exact Scan key and shows the newest revision for each scan type. For signature verification and more on what a rating or completeness means, see [Scan's instructions](https://github.com/samartomar/aih-scan#signing-and-verification).
 
@@ -1448,7 +1449,8 @@ node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede
   --release scan-catalog-results-20261129-archify-static-r1-e090f055981aad18 \
   --release scan-catalog-results-20261204-i-have-adhd-static-r1-794138acbe02a358 \
   --release scan-catalog-results-20261229-december-full-r2-6e2861690753c0da \
-  --release scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378
+  --release scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378 \
+  --release scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18
 ```
 
 [release-1]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261104-e935f39b9f3148a5
@@ -1463,3 +1465,4 @@ node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede
 [release-10]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261204-i-have-adhd-static-r1-794138acbe02a358
 [release-11]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261229-december-full-r2-6e2861690753c0da
 [release-12]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378
+[release-13]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18
