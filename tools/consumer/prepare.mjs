@@ -220,26 +220,31 @@ try {
     cpSync(join(inputs, "data", "qualifications"), join(repo, "data", "qualifications"), {
       recursive: true,
     });
-    git("add", "--all");
-    git("commit", "--quiet", "-m", "data at the packed commit");
-    const before = git("rev-parse", "HEAD");
     const folder = join(repo, "data", "qualifications");
-    const unknown = readdirSync(folder)
-      .map((name) => JSON.parse(readFileSync(join(folder, name), "utf8")))
-      .find(
-        (record) =>
-          record.subject.aiSetup === "cbm.ai-setup.codebase-memory-mcp" &&
-          record.subject.cell === "darwin-arm64",
+    const unknown = readdirSync(folder).find((name) => {
+      const record = JSON.parse(readFileSync(join(folder, name), "utf8"));
+      return (
+        record.subject.aiSetup === "cbm.ai-setup.codebase-memory-mcp" &&
+        record.subject.cell === "darwin-arm64" &&
+        record.result.status === "unknown"
       );
+    });
+    if (!unknown) throw new Error("journey 14 needs the historical unknown Mac archive record");
+    const contentPath = join(repo, "data", "cbm", "content.json");
+    const document = JSON.parse(readFileSync(contentPath, "utf8"));
+    const item = document.items.find((entry) => entry.kind === "ai-setup");
+    // Hold the fixture's initial qualification references constant as real evidence accumulates.
+    item.aiSetup.qualifications = [unknown.slice(0, -5)];
+    writeFileSync(contentPath, canonical(document));
+    git("add", "--all");
+    git("commit", "--quiet", "-m", "data referencing the historical unknown record");
+    const before = git("rev-parse", "HEAD");
     const added = canonical({
-      ...unknown,
+      ...JSON.parse(readFileSync(join(folder, unknown), "utf8")),
       result: { status: "qualified", run: "5".repeat(64), date: "2026-11-04" },
     });
     const addedSha = sha(added);
     writeFileSync(join(folder, `${addedSha}.json`), added);
-    const contentPath = join(repo, "data", "cbm", "content.json");
-    const document = JSON.parse(readFileSync(contentPath, "utf8"));
-    const item = document.items.find((entry) => entry.kind === "ai-setup");
     item.aiSetup.qualifications = [...item.aiSetup.qualifications, addedSha].sort();
     writeFileSync(contentPath, canonical(document));
     git("add", "--all");

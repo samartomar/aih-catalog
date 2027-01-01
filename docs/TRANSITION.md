@@ -52,13 +52,17 @@ reconciles the three section reports with the committed data and lists the known
   qualified upstream wheel. Journey 12's complete first-time installation proof remains pending.
 - **Native use.** Planned layouts are not yet checked in the real clients, and plugin presence
   checks stay `none` until a reliable check exists.
-- **Qualifications.** codebase-memory-mcp, code-review-graph and Serena, and their combination,
-  are qualified on linux-x64 for direct MCP use on a configured Python fixture. The
-  [2026-11-05 run](../validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json)
-  records pinned isolated source builds, real readbacks and Serena's separate Python
-  language-server prerequisite. Only its `ide` context was exercised. Source-built wheels
-  remain caller-supplied; the current plan does not provision the auxiliary runtime or prove
-  clean first-time installation or named-client loading. Historical blocked records remain.
+- **Qualifications.** codebase-memory-mcp 0.12.1, code-review-graph 2.3.9 and Serena 2.1.0,
+  and their combination, are qualified for direct MCP use on a configured Python fixture on
+  Linux x64 and macOS arm64. The Linux run exercised Serena's `ide` context. The Mac run
+  installed hash-locked wheels offline and repeated the fixture queries with all three sessions
+  open. Both runs used a separately prepared Python language server for Serena.
+  [Linux x64 run](../validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json)
+  · [macOS arm64 run](../validation/native/ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c.json)
+
+  The five Mac source-built wheels and the Linux source-built wheels require exact bytes
+  supplied by the installer caller. Serena's auxiliary runtime needs separate preparation.
+  Artifact transport, clean first-time installation and named-client loading remain pending.
 - **Data admission.** Port and packed-consumer checks do not verify production scan admission;
   the data-commit gate requires separate matching trusted-evidence verification. Recipes are
   published once they name the admitted data commit.

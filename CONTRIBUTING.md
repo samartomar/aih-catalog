@@ -109,11 +109,13 @@ setup item, with the status its recorded run gave; it never needs a package rele
 commit upstream bytes whose licence forbids redistribution: record their identity and mark
 the item `fetch: "upstream"`.
 
-The 2026-11-05 native qualification inputs are in `tools/lib/native-qualifications.json`;
-`port:ai-setup` preserves the historical runs and writes these additional records, references
-and combination recipe. Their `result.run` names the sha256 of canonical public-safe facts
-under `validation/native/<sha256>.json`. Preserve the run's conditional scope and auxiliary
-prerequisites: a configured-fixture MCP result does not establish clean plan installation.
+For a new native run, store its public-safe run record as `validation/native/<sha256>.json`
+and the array of observed qualifications as `tools/lib/native-qualifications/<sha256>.json`.
+Use the run record's exact byte digest for both filenames and each qualification's `result.run`.
+`port:ai-setup` checks those links, preserves historical records and generates the data references
+and combination recipe. Retain the run's scope, including auxiliary prerequisites and any
+caller-supplied wheels. Direct MCP use on a configured fixture and clean plan installation are
+separate checks. See [the platform evidence](docs/TRANSITION.md#still-open) for the recorded runs.
 
 An MCP package the upstream leaves unpinned gets the exact version the previous Catalog
 release reviewed for the same package. Its entry in `port-report/maintained.json` records

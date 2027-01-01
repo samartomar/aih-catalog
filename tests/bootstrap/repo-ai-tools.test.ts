@@ -16,6 +16,7 @@ import { join, parse, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const root = resolve(import.meta.dirname, "../..");
+const crgBootstrapSupported = process.platform === "linux" && process.arch === "x64";
 
 function commandJson(...args: string[]): Record<string, unknown> {
   return JSON.parse(
@@ -377,8 +378,10 @@ describe("aih-supported repository AI bootstrap", () => {
     },
   );
 
-  it.skipIf(process.platform === "win32")(
-    "sets up only graph projection with stand-in installers in a disposable repository",
+  it(
+    crgBootstrapSupported
+      ? "sets up only graph projection with stand-in installers in a disposable repository"
+      : "refuses the repo helper's Linux x64 graph bootstrap on this platform",
     () => {
       const fixture = mkdtempSync(join(tmpdir(), "catalog-projection-"));
       try {
@@ -417,6 +420,21 @@ describe("aih-supported repository AI bootstrap", () => {
             },
           },
         );
+        if (!crgBootstrapSupported) {
+          expect(result.status).toBe(1);
+          expect(result.stderr).toContain(
+            "CRG Python 3.14 closure is unqualified for this platform",
+          );
+          expect(readFileSync(join(fixture, ".codex/config.toml"), "utf8")).toBe(existing);
+          expect(existsSync(log)).toBe(false);
+          expect(existsSync(join(fixture, "cache"))).toBe(false);
+          expect(
+            execFileSync("git", ["-C", fixture, "config", "core.hooksPath"], {
+              encoding: "utf8",
+            }).trim(),
+          ).toBe("deliberate-hooks");
+          return;
+        }
         expect(result.status, result.stderr).toBe(0);
         const projection = readFileSync(join(fixture, ".codex/config.toml"), "utf8");
         expect(projection).toContain(existing);
