@@ -5,6 +5,12 @@
       "recipe": "code-intelligence-trio",
       "sha256": "52f0477c225926305df078526d332b23d0c5fa01438c31834cc3ff2a8ffbe9ed",
       "status": "qualified"
+    },
+    {
+      "cell": "darwin-arm64",
+      "recipe": "code-intelligence-trio",
+      "sha256": "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842",
+      "status": "qualified"
     }
   ],
   "inspectedSourceCommits": {
@@ -41,6 +47,7 @@
     "serena contexts, modes and Docker image": "the plan starts Serena with its own built-in contexts per client; no Catalog context file is written"
   },
   "notes": {
+    "Mac arm64 qualification scope": "The 2027-01-01 darwin-arm64 run installed hash-locked wheels offline in fresh environments and repeated real MCP fixture queries with all three sessions open. Serena used separately prepared Pyright 1.1.403. The five source-built wheels are caller-supplied. Clean plan installation, artifact transport and native client loading remain unverified. The public run record is validation/native/ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c.json.",
     "cbm.mcp.codebase-memory-mcp": "The inspected server.json corrects its declared release to 0.12.1. The managed plan still starts the qualified release artifact from v0.12.1.",
     "crg.mcp.code-review-graph-pypi": "The refreshed skills use 2.4.0 server capabilities. The alternate MCP route requires uvx and Python >=3.10 and names the separate PyPI 2.4.0 release. Its release tag points to b3f1285965a1337b3821e4423da03b65d70ee423. The inspected staging commit owns the skill files. No native or combination qualification applies to the PyPI route.",
     "native qualification scope": "The 2026-11-05 linux-x64 run tested direct MCP sessions on a configured Python fixture, with Serena's ide context and separately prepared Python language server. It did not install a Catalog plan or load a named client. Source-built wheels are caller-supplied. The canonical public run facts are validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json.",
@@ -69,6 +76,13 @@
       "cell": "darwin-arm64",
       "sha256": "4be378ce56af26aca9ec8b0116ec5b0747ba235b994e65ab83eba7aa61bddfa6",
       "status": "unknown",
+      "version": "0.12.1"
+    },
+    {
+      "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+      "cell": "darwin-arm64",
+      "sha256": "767a78780f5514415ec8efb4b0738c346749db6f9ffb29c51cc9dd2002247d4b",
+      "status": "qualified",
       "version": "0.12.1"
     },
     {
@@ -115,6 +129,13 @@
     },
     {
       "aiSetup": "crg.ai-setup.code-review-graph",
+      "cell": "darwin-arm64",
+      "sha256": "e34fb75b3db09c036e9c2d8c1e5b791dcaab14e641604bd82141929dd5645f87",
+      "status": "qualified",
+      "version": "2.3.9"
+    },
+    {
+      "aiSetup": "crg.ai-setup.code-review-graph",
       "cell": "linux-x64",
       "sha256": "3231792df571912e5edc5584d6ea1c991bed4b6b09637346169d994dfd40d970",
       "status": "blocked",
@@ -133,6 +154,13 @@
       "sha256": "7e4a2e5cbea1ccc3b0a399739a1f9a3e81d87fca37e22ce036ece13ab148e3ac",
       "status": "blocked",
       "version": "2.3.9"
+    },
+    {
+      "aiSetup": "serena.ai-setup.serena",
+      "cell": "darwin-arm64",
+      "sha256": "a5e7eb42dc4326693c71c9e8047a31795836871d3a7a60e1aa4cc4a5bc943161",
+      "status": "qualified",
+      "version": "2.1.0"
     },
     {
       "aiSetup": "serena.ai-setup.serena",
@@ -240,6 +268,7 @@
         }
       ],
       "qualifications": {
+        "darwin-arm64": "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842",
         "linux-x64": "52f0477c225926305df078526d332b23d0c5fa01438c31834cc3ff2a8ffbe9ed"
       },
       "routes": {},

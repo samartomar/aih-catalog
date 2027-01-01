@@ -1,0 +1,124 @@
+{
+  "backend": "Pyright 1.1.403 on CPython 3.13.18 via isolated uv 0.14.0",
+  "cbm": [
+    {
+      "method": "initialize",
+      "name": null,
+      "responseSha256": "d41fffe2a10b325097d810b3531c940039f28adbfc00b0b9ab69a03bf1cd37f6"
+    },
+    {
+      "method": "tools/list",
+      "name": null,
+      "responseSha256": "4b6cef068402d30ad7ca367d771ff65672046d08b0c3b87967b1bdaa60a8b4c6"
+    },
+    {
+      "method": "tools/call",
+      "name": "index_repository",
+      "responseSha256": "db8ff3d1f293f06ef6653a09c9f3afdab522bad4396110478e8b605ae1b1258d"
+    },
+    {
+      "method": "tools/call",
+      "name": "search_graph",
+      "responseSha256": "088b09f7db6c07e56132a93e2bb7caf1659d085e9465a59e7d4ba1d0c2067aa5"
+    },
+    {
+      "method": "tools/call",
+      "name": "search_graph",
+      "responseSha256": "02a1ac8bdaa988aa460ed332687a802d4c5751bb688f6e4e6ff74b30f87adb8b"
+    }
+  ],
+  "checks": [
+    "offline wheel install with hashes",
+    "uv pip check",
+    "CBM settings set and read back",
+    "CRG callers query",
+    "Serena symbols query",
+    "CBM repository index and graph query",
+    "repeat queries while all three MCPs are open"
+  ],
+  "crg": [
+    {
+      "method": "initialize",
+      "name": null,
+      "responseSha256": "8e80e10dbd4c38ee95bc1ad2d0f04421435c94dcd563897828abe2f8f4475b75"
+    },
+    {
+      "method": "tools/list",
+      "name": null,
+      "responseSha256": "ee87975cdd943988a8def8769e5789995a2603cc95f73953a63b7af685f30a2a"
+    },
+    {
+      "method": "tools/call",
+      "name": "build_or_update_graph_tool",
+      "responseSha256": "dbaa3b83f1a1dcb57596bb40e5b3dbf42128e2af0188b086fcd9f4bedcd7caa3"
+    },
+    {
+      "method": "tools/call",
+      "name": "query_graph_tool",
+      "responseSha256": "ec3187c4dca4867a035856a91184f11eebe95a232d32d662a62d5f9f3b3cbb8d"
+    },
+    {
+      "method": "tools/call",
+      "name": "query_graph_tool",
+      "responseSha256": "deee458b47ecf606528e22be0974baed9b60d97d30c8db1b977042f92af3ef89"
+    }
+  ],
+  "date": "2027-01-01",
+  "fixture": "Disposable Python sample with catalog_caller invoking catalog_owned",
+  "observations": {
+    "cbm": "c3dd9bd714b37257d1f16827e6dc77ffe0282d0db299c2cb59c2d52b4a0e5b2f",
+    "crg": "eed67a6bdb2a40ff665c98554c20606b4af40ec5d011114373518f7ad3d7caae",
+    "serena": "2faf6329ad762981950595d436c913dc0c910e4d5219937b4285c678e1696bde"
+  },
+  "offline": true,
+  "os": "27.3.1",
+  "outcome": {
+    "cbm": {
+      "binary": "a36cfa1f5d10d8c4762501d63feef082711aae4704b9e8f9066db52779a8601e",
+      "repeat": true,
+      "status": "passed",
+      "target": "darwin-arm64",
+      "tools": 17,
+      "version": "0.12.1"
+    },
+    "crg": {
+      "binary": "1c4053eea11f1c4eb676367575f06446d940b84e0646b929d0f4124170583d1d",
+      "repeat": true,
+      "status": "passed",
+      "target": "darwin-arm64",
+      "tools": 30,
+      "version": "2.3.9"
+    },
+    "serena": {
+      "binary": "21b390149cd49cfcf04dded0de20bfadd9a5e4dbbb919a8fd31e74be7cdebcda",
+      "repeat": true,
+      "status": "passed",
+      "target": "darwin-arm64",
+      "tools": 22,
+      "version": "2.1.0"
+    }
+  },
+  "serena": [
+    {
+      "method": "initialize",
+      "name": null,
+      "responseSha256": "7e52da7b870ee98c03cff7d1b02484478471aa29f8b2b954aff0c84bb27de471"
+    },
+    {
+      "method": "tools/list",
+      "name": null,
+      "responseSha256": "fec9bf4f919f366523c5107f6bb524184617ddd869323b273c1b53c5cc40c960"
+    },
+    {
+      "method": "tools/call",
+      "name": "get_symbols_overview",
+      "responseSha256": "74a0b0e10eefc629e399d533122b67bce7ffd1544a8995a098dd59d59579d935"
+    },
+    {
+      "method": "tools/call",
+      "name": "get_symbols_overview",
+      "responseSha256": "8149809257e35829e1136dcec7a4e9aef69fd4946a15623eac21f452482ef187"
+    }
+  ],
+  "target": "darwin-arm64"
+}

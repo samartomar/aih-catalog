@@ -193,6 +193,7 @@ const limits = {
     "Plugin presence checks are `none` on every client until a reliable check is evidenced, so an installed plugin is never reported as confirmed.",
     `AI setup qualifications are the recorded runs' results: ${qualified.map((entry) => `${entry.aiSetup} on ${entry.cell}`).join(", ")} qualified; ${blocked.map((entry) => `${entry.aiSetup} on ${entry.cell}`).join(", ")} blocked; every other cell unknown or without a record.`,
     "The linux-x64 combination qualification covers direct MCP use on a configured Python fixture with Serena's ide context and a separately prepared Python language server; it does not establish clean plan installation, named-client loading or other contexts.",
+    aiSetup.notes["Mac arm64 qualification scope"],
     "Profile facts are as checked on the dates each profile's `checkedWith` records; some places and field names rest on vendor documentation rather than a live check.",
   ],
   deferred: [

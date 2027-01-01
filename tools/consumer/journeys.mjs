@@ -1399,6 +1399,95 @@ const qualifications = qualificationFiles.map((name) => {
   journeys.push(j.finish());
 }
 
+{
+  const r = journey(
+    "mac-arm64-qualification",
+    "Mac arm64 configured-fixture qualifications plan the individual tools and the trio",
+    "candidate-data",
+  );
+  const trio = recipe({ ...aiSetup.recipes[0], data }).recipe;
+  const tools = ["cbm", "crg", "serena"].map(content);
+  const records = qualifications.map((entry) => entry.qualification);
+  const run = "ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c";
+  const members = qualifications.filter(
+    ({ qualification }) => qualification.result.run === run && "aiSetup" in qualification.subject,
+  );
+  const planTrio = (cell, supplied = records) =>
+    planned(
+      planRecipe(
+        trio,
+        tools,
+        P("claude-code", "codex"),
+        {},
+        {
+          scope: "project",
+          source: recipeSource,
+          cell,
+          qualifications: supplied,
+        },
+      ),
+    );
+  await r.check("each tool plans for Claude Code and Codex with its Mac qualification", () => {
+    assert.equal(members.length, 3);
+    for (const { sha256, qualification } of members) {
+      const { aiSetup: item, cell } = qualification.subject;
+      assert.equal(cell, "darwin-arm64");
+      for (const cli of ["claude-code", "codex"]) {
+        const result = planned(
+          planInstall([item], tools, P(cli), {
+            scope: "project",
+            data,
+            cell,
+            qualifications: records,
+          }),
+        );
+        assert.equal(result.status, "ok", `${item} on ${cli}`);
+        assert.deepEqual(
+          result.plan.filter((step) => step.op === "acquire").map((step) => step.qualification),
+          [sha256],
+        );
+        assert.ok(result.plan.some((step) => step.op === "merge" && step.clis.includes(cli)));
+      }
+    }
+  });
+  await r.check("the Mac trio plans with precisely its three qualified members", () => {
+    const combined = qualifications.find(
+      (entry) => entry.sha256 === trio.qualifications["darwin-arm64"],
+    );
+    assert.equal(combined?.qualification.result.run, run);
+    const result = planTrio("darwin-arm64");
+    assert.equal(result.status, "ok");
+    assert.deepEqual(
+      result.plan
+        .filter((step) => step.op === "acquire")
+        .map((step) => step.qualification)
+        .sort(),
+      combined.qualification.observed.qualifications,
+    );
+    assert.equal(result.plan.filter((step) => step.op === "merge").length, 6);
+    assert.ok(!result.plan.some((step) => step.op === "upstream-installer"));
+  });
+  await r.check("the trio requires a supplied combination on the requested cell", () => {
+    const withoutCombination = records.filter(
+      (entry) => entry.result.run !== run || "aiSetup" in entry.subject,
+    );
+    for (const [cell, supplied] of [
+      ["darwin-arm64", withoutCombination],
+      ["darwin-x64", records],
+    ]) {
+      const result = planTrio(cell, supplied);
+      assert.equal(result.status, "incomplete");
+      assert.ok(
+        result.unavailable.some(
+          (entry) =>
+            entry.recipe === trio.id && entry.cell === cell && entry.reason === "no-qualification",
+        ),
+      );
+    }
+  });
+  regressions.push(r.finish());
+}
+
 /** Fixture-only qualified records that match the real distributions; never committed data. */
 function qualifiedFixtures(frozen, trio) {
   const records = [];
@@ -1756,7 +1845,7 @@ function commonFolder(paths, kind) {
     );
   });
   j.note(
-    "The added qualification is a fixture record made for this journey; the real darwin-arm64 record stays unknown.",
+    "The fixture starts with the historical Mac arm64 unknown record and adds a synthetic qualification in its second commit.",
   );
   journeys.push(j.finish());
 }
@@ -2549,7 +2638,7 @@ if (network) {
 // What this replay cannot establish.
 missingProof.push(
   "Native use: no client loaded any planned layout; plugin presence checks stay none.",
-  "The real linux-x64 qualification covers configured-fixture direct MCP use only; clean first-time installation, caller wheel transport, Serena auxiliary language-server provisioning and named-client loading remain outside this replay.",
+  "The linux-x64 and darwin-arm64 qualifications cover configured-fixture direct MCP use. Clean first-time installation, caller wheel transport, Serena auxiliary language-server provisioning and named-client loading remain outside this replay.",
   "This packed-consumer check does not verify production scan admission; separate matching trusted-evidence verification is required.",
   "Recipe publication: no recipe is published with a real data commit; the journeys write their recipes and use the drafted ones in the port report.",
   "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists.",

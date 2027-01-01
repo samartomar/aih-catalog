@@ -1,0 +1,19 @@
+{
+  "observed": {
+    "qualifications": [
+      "767a78780f5514415ec8efb4b0738c346749db6f9ffb29c51cc9dd2002247d4b",
+      "a5e7eb42dc4326693c71c9e8047a31795836871d3a7a60e1aa4cc4a5bc943161",
+      "e34fb75b3db09c036e9c2d8c1e5b791dcaab14e641604bd82141929dd5645f87"
+    ]
+  },
+  "result": {
+    "date": "2027-01-01",
+    "run": "ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c",
+    "status": "qualified"
+  },
+  "schema": "urn:aihq:catalog:qualification:0.1.0",
+  "subject": {
+    "cell": "darwin-arm64",
+    "recipe": "code-intelligence-trio"
+  }
+}

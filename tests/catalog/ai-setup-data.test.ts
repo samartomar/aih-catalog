@@ -15,7 +15,7 @@ import {
   readContent,
   readQualification,
 } from "../../src/catalog/reader.js";
-import { profile, sha } from "./helpers.js";
+import { profile, sha, sortKeys } from "./helpers.js";
 
 const root = join(import.meta.dirname, "..", "..");
 const REPORT = JSON.parse(readFileSync(join(root, "port-report/ai-setup.json"), "utf8"));
@@ -125,6 +125,7 @@ describe("the committed qualifications", () => {
       })
       .sort();
     expect(statuses).toEqual([
+      "cbm.ai-setup.codebase-memory-mcp darwin-arm64 qualified",
       "cbm.ai-setup.codebase-memory-mcp darwin-arm64 unknown",
       "cbm.ai-setup.codebase-memory-mcp darwin-x64 unknown",
       "cbm.ai-setup.codebase-memory-mcp linux-arm64 unknown",
@@ -132,16 +133,25 @@ describe("the committed qualifications", () => {
       "cbm.ai-setup.codebase-memory-mcp linux-x64 qualified",
       "cbm.ai-setup.codebase-memory-mcp windows-arm64 unknown",
       "cbm.ai-setup.codebase-memory-mcp windows-x64 unknown",
+      "code-intelligence-trio darwin-arm64 qualified",
       "code-intelligence-trio linux-x64 qualified",
+      "crg.ai-setup.code-review-graph darwin-arm64 qualified",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 qualified",
+      "serena.ai-setup.serena darwin-arm64 qualified",
       "serena.ai-setup.serena linux-x64 blocked",
       "serena.ai-setup.serena linux-x64 qualified",
     ]);
-    expect(REPORT.combinationQualifications).toMatchObject([
-      { recipe: "code-intelligence-trio", cell: "linux-x64", status: "qualified" },
-    ]);
+    expect(REPORT.combinationQualifications).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          recipe: "code-intelligence-trio",
+          cell: "linux-x64",
+          status: "qualified",
+        }),
+      ]),
+    );
   });
 
   it("are exactly the ones the AI setup items accept", () => {
@@ -308,7 +318,7 @@ describe("the trio on Linux x64", () => {
       planInstall(["cbm.ai-setup.codebase-memory-mcp"], [content("cbm")], [profile("codex")], {
         scope: "user",
         data: DATA,
-        cell: "darwin-arm64",
+        cell: "darwin-x64",
         qualifications: records,
       }),
     );
@@ -322,5 +332,119 @@ describe("the trio on Linux x64", () => {
     ]);
     // No MCP entry names the program the plan does not acquire.
     expect(other.plan.some((step) => step.op === "merge")).toBe(false);
+  });
+});
+
+describe("the January 2027 Mac arm64 qualifications", () => {
+  const run = "ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c";
+  const combination = "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842";
+  const members = {
+    "cbm.ai-setup.codebase-memory-mcp":
+      "767a78780f5514415ec8efb4b0738c346749db6f9ffb29c51cc9dd2002247d4b",
+    "crg.ai-setup.code-review-graph":
+      "e34fb75b3db09c036e9c2d8c1e5b791dcaab14e641604bd82141929dd5645f87",
+    "serena.ai-setup.serena": "a5e7eb42dc4326693c71c9e8047a31795836871d3a7a60e1aa4cc4a5bc943161",
+  };
+  const trio = { ...REPORT.recipes[0], data: DATA };
+  const planTrio = (cell: "darwin-arm64" | "darwin-x64", supplied: Qualification[] = records) =>
+    planned(
+      planRecipe(
+        trio,
+        contents(),
+        [profile("claude-code"), profile("codex")],
+        {},
+        {
+          scope: "project",
+          source: SOURCE,
+          cell,
+          qualifications: supplied,
+        },
+      ),
+    );
+
+  it("links the three tools and their combination to the exact configured-fixture run", () => {
+    const text = readFileSync(join(root, "validation/native", `${run}.json`), "utf8");
+    expect(sha(text)).toBe(run);
+    const facts = JSON.parse(text);
+    expect(facts).toMatchObject({
+      target: "darwin-arm64",
+      offline: true,
+      outcome: {
+        cbm: { status: "passed", repeat: true },
+        crg: { status: "passed", repeat: true },
+        serena: { status: "passed", repeat: true },
+      },
+    });
+    const recorded = qualifications.filter((entry) => entry.qualification.result.run === run);
+    expect(recorded.map((entry) => entry.sha256).sort()).toEqual(
+      [...Object.values(members), combination].sort(),
+    );
+    for (const { qualification } of recorded) {
+      if (!("aiSetup" in qualification.subject)) continue;
+      const [framework = ""] = qualification.subject.aiSetup.split(".");
+      const observation = `${JSON.stringify(sortKeys(qualification.observed), null, 2)}\n`;
+      expect(sha(observation), framework).toBe(facts.observations[framework]);
+    }
+  });
+
+  it.each(["claude-code", "codex"])("plans each recorded tool for %s", (cli) => {
+    for (const [item, digest] of Object.entries(members)) {
+      const result = planned(
+        planInstall([item], contents(), [profile(cli)], {
+          scope: "project",
+          data: DATA,
+          cell: "darwin-arm64",
+          qualifications: records,
+        }),
+      );
+      expect(result.status, item).toBe("ok");
+      expect(result.plan.filter((step) => step.op === "acquire")).toEqual([
+        expect.objectContaining({ aiSetup: item, cell: "darwin-arm64", qualification: digest }),
+      ]);
+      expect(result.plan).toContainEqual(
+        expect.objectContaining({ op: "merge", root: "project", clis: [cli] }),
+      );
+    }
+  });
+
+  it("plans the trio against exactly the members named by its Mac qualification", () => {
+    const result = planTrio("darwin-arm64");
+    expect(result.status).toBe("ok");
+    expect(trio.qualifications["darwin-arm64"]).toBe(combination);
+    expect(
+      result.plan
+        .filter((step) => step.op === "acquire")
+        .map((step) => [step.aiSetup, step.qualification])
+        .sort(),
+    ).toEqual(Object.entries(members));
+    expect(result.plan.filter((step) => step.op === "merge")).toHaveLength(6);
+  });
+
+  it("requires the Mac combination record even when all three members are supplied", () => {
+    const result = planTrio(
+      "darwin-arm64",
+      records.filter((entry) => !("recipe" in entry.subject && entry.result.run === run)),
+    );
+    expect(result.status).toBe("incomplete");
+    expect(result.unavailable).toContainEqual(
+      expect.objectContaining({
+        recipe: "code-intelligence-trio",
+        cell: "darwin-arm64",
+        reason: "no-qualification",
+      }),
+    );
+  });
+
+  it("cannot use the arm64 records for the same trio on macOS x64", () => {
+    const result = planTrio("darwin-x64");
+    expect(result.status).toBe("incomplete");
+    expect(result.unavailable).toContainEqual(
+      expect.objectContaining({
+        recipe: "code-intelligence-trio",
+        cell: "darwin-x64",
+        reason: "no-qualification",
+      }),
+    );
+    expect(result.plan.filter((step) => step.op === "merge" || step.op === "acquire")).toEqual([]);
   });
 });

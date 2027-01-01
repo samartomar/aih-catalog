@@ -667,14 +667,23 @@ const record = (aiSetup, version, cell, observed, result) => ({
  * Each qualification as its run recorded it. `run` is the sha256 of that run's own record,
  * which stays with the evidence; the result is never upgraded here.
  */
-const NATIVE_QUALIFICATIONS = JSON.parse(
-  readFileSync(new URL("./lib/native-qualifications.json", import.meta.url), "utf8"),
-);
-for (const entry of NATIVE_QUALIFICATIONS) {
-  const run = entry.result.run;
-  if (sha256(readFileSync(join(root, "validation", "native", `${run}.json`))) !== run)
-    fail(`native qualification run does not match ${run}`);
-}
+const nativeInputs = join(root, "tools", "lib", "native-qualifications");
+const NATIVE_QUALIFICATIONS = readdirSync(nativeInputs)
+  .sort()
+  .flatMap((name) => {
+    if (!/^[0-9a-f]{64}\.json$/.test(name)) fail(`invalid native qualification input ${name}`);
+    const run = name.slice(0, -5);
+    if (sha256(readFileSync(join(root, "validation", "native", `${run}.json`))) !== run)
+      fail(`native qualification run does not match ${run}`);
+    const records = JSON.parse(readFileSync(join(nativeInputs, name), "utf8"));
+    if (
+      !Array.isArray(records) ||
+      records.length === 0 ||
+      records.some((entry) => entry.result?.run !== run)
+    )
+      fail(`native qualification input does not match run ${run}`);
+    return records;
+  });
 const COMBINATION_QUALIFICATIONS = NATIVE_QUALIFICATIONS.filter(
   (entry) => "recipe" in entry.subject,
 );
@@ -991,14 +1000,20 @@ async function build(framework, name, files, items) {
 
 // --- The trio, as a draft combination recipe (completed by naming a data commit) --------------
 
+const trioId = "code-intelligence-trio";
+const trioRecords = COMBINATION_QUALIFICATIONS.filter((entry) => entry.subject.recipe === trioId);
+const trioQualifications = Object.fromEntries(
+  trioRecords.map((entry) => [entry.subject.cell, shaOf(entry)]),
+);
+if (Object.keys(trioQualifications).length !== trioRecords.length)
+  fail(`multiple ${trioId} qualifications for the same cell`);
+
 const TRIO = {
   schema: "urn:aihq:catalog:recipe:0.1.0",
-  id: "code-intelligence-trio",
+  id: trioId,
   kind: "combination",
   frameworks: ["cbm", "crg", "serena"],
-  qualifications: Object.fromEntries(
-    COMBINATION_QUALIFICATIONS.map((entry) => [entry.subject.cell, shaOf(entry)]),
-  ),
+  qualifications: trioQualifications,
   content: Object.fromEntries(
     ["cbm", "crg", "serena"].map((id) => [
       id,
@@ -1129,6 +1144,8 @@ try {
     notes: {
       "native qualification scope":
         "The 2026-11-05 linux-x64 run tested direct MCP sessions on a configured Python fixture, with Serena's ide context and separately prepared Python language server. It did not install a Catalog plan or load a named client. Source-built wheels are caller-supplied. The canonical public run facts are validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json.",
+      "Mac arm64 qualification scope":
+        "The 2027-01-01 darwin-arm64 run installed hash-locked wheels offline in fresh environments and repeated real MCP fixture queries with all three sessions open. Serena used separately prepared Pyright 1.1.403. The five source-built wheels are caller-supplied. Clean plan installation, artifact transport and native client loading remain unverified. The public run record is validation/native/ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c.json.",
       "cbm.mcp.codebase-memory-mcp":
         "The inspected server.json corrects its declared release to 0.12.1. The managed plan still starts the qualified release artifact from v0.12.1.",
       "crg.mcp.code-review-graph-pypi":
