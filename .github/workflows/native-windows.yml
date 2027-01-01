@@ -1,0 +1,55 @@
+name: Windows native MCP fixture
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/native-windows.yml
+      - tools/native/**
+      - data/cbm/content.json
+      - data/crg/content.json
+      - data/serena/content.json
+
+permissions:
+  contents: read
+
+jobs:
+  windows-native:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "26.13.1"
+          architecture: x64
+          package-manager-cache: false
+      - name: Find hosted CPython 3.13
+        id: python
+        shell: pwsh
+        run: |
+          if (Get-Command py -ErrorAction SilentlyContinue) {
+            $python = & py -3.13 -I -c "import sys; print(sys.executable)"
+            if ($LASTEXITCODE -eq 0 -and $python) {
+              "path=$python" >> $env:GITHUB_OUTPUT
+            }
+          }
+          exit 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.python.outputs.path == ''
+        with:
+          python-version: "3.13"
+          architecture: x64
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+          enable-cache: false
+      - name: Launch and query the three pinned MCPs twice
+        shell: pwsh
+        env:
+          HOSTED_PYTHON: ${{ steps.python.outputs.path }}
+        run: |
+          $python = if ($env:HOSTED_PYTHON) { $env:HOSTED_PYTHON } else { 'python' }
+          & $python -I tools/native/check-windows.py
