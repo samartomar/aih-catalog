@@ -23,7 +23,7 @@ package's own lifecycle scripts do run: `prepack` builds `dist/catalog` before `
 `prepublishOnly` refuses publication. A project-wide `ignore-scripts=true` would silently skip
 both, so it is not used.
 
-Catalog pins `@aihq/scan@0.1.5` from the public npm registry. The lockfile and package test
+Catalog pins `@aihq/scan@0.1.0` from the public npm registry. The lockfile and package test
 record the release's registry integrity. Only `@aihq/scan/contracts` may be imported.
 
 ## Tests

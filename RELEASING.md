@@ -22,7 +22,7 @@ does not authorize publication, and a green check never does.
   is no readiness toggle.
 - The packed tarball validated in an outside consumer through its five exports
   (`npm run check:consumer`), with no failed or open journey left for that tarball.
-- The exact `@aihq/scan@0.1.5` dependency resolves from the public npm registry in the packed
+- The exact `@aihq/scan@0.1.0` dependency resolves from the public npm registry in the packed
   consumer.
 - An immutable version and the exact tarball identity recorded with the release.
 
