@@ -117,15 +117,15 @@ describe("the package exposes exactly the five entry points", () => {
     const shipped = { ...manifest.dependencies, ...manifest.optionalDependencies };
     for (const [name, spec] of Object.entries(shipped))
       expect(String(spec), name).not.toMatch(/^(?:file:|link:|\.|\/|git|https?:)/);
-    expect(manifest.dependencies["@aihq/scan"]).toBe("0.1.0");
+    expect(manifest.dependencies["@aihq/scan"]).toBe("0.1.5");
     expect(manifest.bundleDependencies ?? manifest.bundledDependencies).toBeUndefined();
     expect(manifest.devDependencies["@aihq/scan"]).toBeUndefined();
     const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
     const locked = lock.packages["node_modules/@aihq/scan"];
-    expect(locked.version).toBe("0.1.0");
-    expect(locked.resolved).toBe("https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz");
+    expect(locked.version).toBe("0.1.5");
+    expect(locked.resolved).toBe("https://registry.npmjs.org/@aihq/scan/-/scan-0.1.5.tgz");
     expect(locked.integrity).toBe(
-      "sha512-CQsL5CgQZ10GuCvGbHdXFBWPsEYEiBlLsDALrqpw5aNBGzfx3jdSoy9JGEyafCo2a3++vjNJ/odcfi6EBSBhuw==",
+      "sha512-BAx87HLXUnFHt1iWF+2M8c42ANyZMPwhwnpXwOshA434tfscxECWSDK0UH29VEepfLqqlR7z//GYDzO1e7O1Pw==",
     );
   });
 

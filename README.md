@@ -136,7 +136,7 @@ item one disposition and lists the known limits.
 ## Install
 
 Catalog needs Node `>=26.12.1 <27` and npm `>=11.20.0`. Installing a Catalog tarball fetches
-the exact `@aihq/scan@0.1.0` release and other dependencies from the npm registry.
+the exact `@aihq/scan@0.1.5` release and other dependencies from the npm registry.
 
 ```sh
 npm install --ignore-scripts ./aihq-catalog-0.0.0-dev.1.tgz
