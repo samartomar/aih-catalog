@@ -2480,17 +2480,17 @@ const regression = (id, title, basis) => journey(id, title, basis);
 
 {
   const r = regression("released-scan", "The packed Catalog installs released Scan", "registry");
-  await r.check("the consumer receives Scan 0.1.0 from the public registry", () => {
+  await r.check("the consumer receives Scan 0.1.5 from the public registry", () => {
     const lock = JSON.parse(readFileSync(join(process.cwd(), "package-lock.json"), "utf8"));
     const installed = lock.packages["node_modules/@aihq/scan"];
-    assert.equal(installed.version, "0.1.0");
-    assert.equal(installed.resolved, "https://registry.npmjs.org/@aihq/scan/-/scan-0.1.0.tgz");
+    assert.equal(installed.version, "0.1.5");
+    assert.equal(installed.resolved, "https://registry.npmjs.org/@aihq/scan/-/scan-0.1.5.tgz");
     assert.equal(lock.packages[""].dependencies["@aihq/scan"], undefined);
-    assert.equal(lock.packages["node_modules/@aihq/catalog"].dependencies["@aihq/scan"], "0.1.0");
+    assert.equal(lock.packages["node_modules/@aihq/catalog"].dependencies["@aihq/scan"], "0.1.5");
     const manifest = JSON.parse(
       readFileSync(join(process.cwd(), "node_modules/@aihq/scan/package.json"), "utf8"),
     );
-    assert.equal(manifest.version, "0.1.0");
+    assert.equal(manifest.version, "0.1.5");
   });
   regressions.push(r.finish());
 }

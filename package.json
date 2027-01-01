@@ -68,7 +68,7 @@
     "prepublishOnly": "node tools/refuse-publication.mjs"
   },
   "dependencies": {
-    "@aihq/scan": "0.1.0",
+    "@aihq/scan": "0.1.5",
     "yaml": "2.9.1"
   },
   "devDependencies": {
