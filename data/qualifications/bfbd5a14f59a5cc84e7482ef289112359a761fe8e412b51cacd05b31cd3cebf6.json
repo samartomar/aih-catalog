@@ -1,0 +1,19 @@
+{
+  "observed": {
+    "qualifications": [
+      "1ca9c4f71e01f8835fa8c9d883db70bd3f4a95d6b4d071c5b9bf9bdce13d662d",
+      "6290dfbde20fe731148bc92c037e9e5ba50fd975e1f4473288c4ebd414d489bd",
+      "ac0518c9fda6781b4a1a780806d21680e78c471e38151ee224454096ccfce9a8"
+    ]
+  },
+  "result": {
+    "date": "2027-01-02",
+    "run": "1e4fcc0cad6807f223f909b5e868a1120c18df6a1c8124a71c4d0c808fffec71",
+    "status": "qualified"
+  },
+  "schema": "urn:aihq:catalog:qualification:0.1.0",
+  "subject": {
+    "cell": "windows-x64",
+    "recipe": "code-intelligence-trio"
+  }
+}

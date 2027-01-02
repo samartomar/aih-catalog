@@ -1,0 +1,131 @@
+{
+  "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+  "artifact": {
+    "bytes": 47934918,
+    "file": "codebase-memory-mcp-windows-arm64.zip",
+    "members": [
+      {
+        "executable": false,
+        "path": "LICENSE",
+        "sha256": "1f58f9911dc5e3bcb96de28bb28e7b6bb7eb323952d29569c5d7214a152146bb"
+      },
+      {
+        "executable": false,
+        "path": "THIRD_PARTY_NOTICES.md",
+        "sha256": "3beaf2bc23fed38ae8e926a5bdff1a5d4ea20aa34972bf9a5aa6a8d890a9347c"
+      },
+      {
+        "executable": true,
+        "path": "codebase-memory-mcp.exe",
+        "sha256": "b19816bb88ef3145a0f4b81856665c67a684cc038e06ae696e76960277c67b41"
+      },
+      {
+        "executable": false,
+        "path": "install.ps1",
+        "sha256": "edc5e194702e21b01d38648a25d44d783022bba992b5fb62b08528e2c71ca370"
+      }
+    ],
+    "sha256": "934ab6bd67a76c6ebd9e110d87b7090ffd629919bedaeddabe5a19175038b063"
+  },
+  "cell": "windows-arm64",
+  "checkInputs": {
+    "arm-cbm.py": {
+      "bytes": 10011,
+      "file": "arm-cbm.py",
+      "sha256": "b0a32dbf415ff77994ec7b797f5e2445c3d1792ca2a3bafb3436fed69c5e8c14"
+    },
+    "data/cbm/content.json": {
+      "bytes": 13936,
+      "file": "content.json",
+      "sha256": "05b9235bca8649ce7efaf35e3a0d7f111ea62eaa8dc01da9bc19a149a8cb19ff"
+    },
+    "tools/native/check-windows.py": {
+      "bytes": 19810,
+      "file": "check-windows.py",
+      "sha256": "b938f78df3ed80b234344a6ba2a2f7dda0ad9bc2d1697666e1ccd87d7e617ecd"
+    }
+  },
+  "date": "2027-01-02",
+  "fixture": {
+    "files": {
+      "pyproject.toml": {
+        "bytes": 82,
+        "file": "pyproject.toml",
+        "sha256": "1a1a86efd8ded7b4052e0e3c230fe394a4e4336fcdbc70a951a7bf7c745cc306"
+      },
+      "sample.py": {
+        "bytes": 122,
+        "file": "sample.py",
+        "sha256": "b6a65966246cf202c9b3699ae53300852c6b54b73f2cda238c7fcacdb8b4595a"
+      }
+    },
+    "outcome": "passed",
+    "queryRounds": 2
+  },
+  "queries": [
+    {
+      "method": "initialize",
+      "protocolVersion": "2024-11-05",
+      "responseSha256": "d50c4b98d02fc68ee6ed8cad1bd5fd111c3968494560c86ad2675dcae108df9d"
+    },
+    {
+      "method": "tools/list",
+      "responseSha256": "2e643a4c87c58f6656f2bad46ecc6e9ec5c7a2e22980e600a4de62f945d5f64d",
+      "tools": 17
+    },
+    {
+      "method": "tools/call",
+      "responseSha256": "5dfda99db92b20985aa8d02a68f7cd9039ffacc58293d5a367756d51b4e99312",
+      "tool": "index_repository"
+    },
+    {
+      "method": "tools/call",
+      "responseSha256": "18ba910ee76fe1b54c2ffaa39ada3b567f432623d8ec97031c7bb2a371e8f1bc",
+      "tool": "list_projects"
+    },
+    {
+      "method": "tools/call",
+      "responseSha256": "e5c8de242ccd85a0f5611092f4e2752dedaf03e8736d59a864ed43a9d48d3631",
+      "tool": "search_graph"
+    },
+    {
+      "method": "tools/call",
+      "responseSha256": "e5c8de242ccd85a0f5611092f4e2752dedaf03e8736d59a864ed43a9d48d3631",
+      "tool": "search_graph"
+    }
+  ],
+  "runtime": {
+    "architecture": {
+      "hostMachine": 43620,
+      "processMachine": 0
+    },
+    "node": {
+      "arch": "arm64",
+      "bytes": 87750984,
+      "file": "node.exe",
+      "sha256": "f685d121a87ce4effdea6380a064e50f209f315d31894e32d65a425e9e52a971",
+      "version": "v26.15.0"
+    },
+    "os": "10.0.26200",
+    "python": {
+      "bytes": 104672,
+      "file": "python.exe",
+      "sha256": "46851212e3a4fc1846086dc9c7be10aeb156320b1f68dfbd86eafa56a4b0d8b4",
+      "version": "3.13.17"
+    }
+  },
+  "schema": "urn:aihq:catalog:native-run-evidence:0.1.0",
+  "scope": "Direct CBM MCP with the configured Catalog fixture",
+  "server": {
+    "executable": {
+      "bytes": 333516800,
+      "file": "codebase-memory-mcp.exe",
+      "peMachine": 43620,
+      "sha256": "b19816bb88ef3145a0f4b81856665c67a684cc038e06ae696e76960277c67b41"
+    },
+    "sessionClosed": true,
+    "settingsReadback": "passed"
+  },
+  "source": "e781d70547344c3ded6f1ee04695b328387084cc",
+  "version": "0.12.1"
+}

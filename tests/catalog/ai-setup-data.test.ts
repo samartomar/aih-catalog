@@ -131,17 +131,22 @@ describe("the committed qualifications", () => {
       "cbm.ai-setup.codebase-memory-mcp linux-arm64 unknown",
       "cbm.ai-setup.codebase-memory-mcp linux-x64 qualified",
       "cbm.ai-setup.codebase-memory-mcp linux-x64 qualified",
+      "cbm.ai-setup.codebase-memory-mcp windows-arm64 qualified",
       "cbm.ai-setup.codebase-memory-mcp windows-arm64 unknown",
+      "cbm.ai-setup.codebase-memory-mcp windows-x64 qualified",
       "cbm.ai-setup.codebase-memory-mcp windows-x64 unknown",
       "code-intelligence-trio darwin-arm64 qualified",
       "code-intelligence-trio linux-x64 qualified",
+      "code-intelligence-trio windows-x64 qualified",
       "crg.ai-setup.code-review-graph darwin-arm64 qualified",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 qualified",
+      "crg.ai-setup.code-review-graph windows-x64 qualified",
       "serena.ai-setup.serena darwin-arm64 qualified",
       "serena.ai-setup.serena linux-x64 blocked",
       "serena.ai-setup.serena linux-x64 qualified",
+      "serena.ai-setup.serena windows-x64 qualified",
     ]);
     expect(REPORT.combinationQualifications).toEqual(
       expect.arrayContaining([
@@ -166,6 +171,98 @@ describe("the committed qualifications", () => {
         .map((entry) => entry.sha256)
         .sort(),
     );
+  });
+});
+
+describe("the Windows qualifications", () => {
+  const x64Run = "1e4fcc0cad6807f223f909b5e868a1120c18df6a1c8124a71c4d0c808fffec71";
+  const arm64Run = "983f3975563d207cfef985f906ef0172608da30211d43b898c80f528e655d2c4";
+  const cbm = "cbm.ai-setup.codebase-memory-mcp";
+  const serena = "serena.ai-setup.serena";
+  const trio = { ...REPORT.recipes[0], data: DATA };
+  const profiles = [profile("claude-code"), profile("codex")];
+
+  it.each([
+    [
+      "windows-x64",
+      x64Run,
+      [cbm, "code-intelligence-trio", "crg.ai-setup.code-review-graph", serena],
+    ],
+    ["windows-arm64", arm64Run, [cbm]],
+  ])("binds %s records to the exact fixture run", (cell, run, subjects) => {
+    const text = readFileSync(join(root, "validation/native", `${run}.json`), "utf8");
+    expect(sha(text)).toBe(run);
+    const facts = JSON.parse(text);
+    expect(facts).toMatchObject({ cell, fixture: { outcome: "passed", queryRounds: 2 } });
+    const entries = records.filter((entry) => entry.result.run === run);
+    expect(
+      entries.map(({ subject }) => ("recipe" in subject ? subject.recipe : subject.aiSetup)).sort(),
+    ).toEqual(subjects);
+    for (const { subject, result } of entries) {
+      expect(subject.cell).toBe(cell);
+      expect(result).toEqual({ status: "qualified", run, date: facts.date });
+    }
+    if (cell === "windows-arm64") {
+      expect(facts.runtime.architecture).toEqual({ hostMachine: 0xaa64, processMachine: 0 });
+      return;
+    }
+    expect(facts.fixture.coexistingSessions).toEqual(["cbm", "crg", "serena"]);
+    expect(facts.servers.serena.languageServer).toMatchObject({
+      backend: "pyright",
+      offlinePreparation: "passed",
+    });
+    const observed = entries.find(
+      ({ subject }) => "aiSetup" in subject && subject.aiSetup === serena,
+    )?.observed;
+    expect(observed && "closure" in observed && observed.closure).toContainEqual(
+      expect.objectContaining({
+        file: facts.servers.serena.proxyToolsBuild.wheel.file,
+        sha256: facts.servers.serena.proxyToolsBuild.wheel.sha256,
+        build: expect.objectContaining({
+          source: expect.objectContaining({
+            sha256: facts.servers.serena.proxyToolsBuild.source.sha256,
+          }),
+        }),
+      }),
+    );
+  });
+
+  it("uses the exact Windows x64 combination members and leaves the ARM64 trio unqualified", () => {
+    const options = { scope: "project" as const, source: SOURCE, qualifications: records };
+    const x64 = planned(
+      planRecipe(trio, contents(), profiles, {}, { ...options, cell: "windows-x64" }),
+    );
+    expect(x64.status).toBe("ok");
+    const members = qualifications
+      .filter(
+        ({ qualification }) =>
+          qualification.result.run === x64Run && "aiSetup" in qualification.subject,
+      )
+      .map(({ sha256 }) => sha256)
+      .sort();
+    expect(
+      x64.plan.flatMap((step) => (step.op === "acquire" ? [step.qualification] : [])).sort(),
+    ).toEqual(members);
+
+    const arm64 = planned(
+      planRecipe(trio, contents(), profiles, {}, { ...options, cell: "windows-arm64" }),
+    );
+    expect(arm64.status).toBe("incomplete");
+    expect(arm64.unavailable).toContainEqual(
+      expect.objectContaining({
+        recipe: "code-intelligence-trio",
+        cell: "windows-arm64",
+        reason: "no-qualification",
+      }),
+    );
+    const arm64Member = qualifications.find(
+      ({ qualification }) => qualification.result.run === arm64Run,
+    );
+    expect(
+      arm64.plan.flatMap((step) =>
+        step.op === "acquire" ? [[step.aiSetup, step.cell, step.qualification]] : [],
+      ),
+    ).toEqual([[cbm, "windows-arm64", arm64Member?.sha256]]);
   });
 });
 
