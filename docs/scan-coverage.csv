@@ -892,7 +892,7 @@
 "Elephant-Goldfish Model","workflow-framework","egm-synthesizer","Agent","egm.agent.synthesizer","git-sha1:1c8523b3d67628a83a5aac42aef6834c8b00cb3b","Published","Complete"
 "Elephant-Goldfish Model","workflow-framework","egm-zoom-out","Agent","egm.agent.zoom_out","git-sha1:255e6af42fdd4e106d605e9b82923232b5ff17fb","Published","Complete"
 "Elephant-Goldfish Model","workflow-framework","egm","Skill","egm.skill.egm","git-sha1:4b0dbe56849be05defdad4dd590269b64d57724c","Published","Complete"
-"Elephant-Goldfish Model","workflow-framework","egm-bootstrap","Skill","egm.skill.egm-bootstrap","git-sha1:07e415f1c6ea5af9c655d7a34634f0c8600477ee","Published","Partial only"
+"Elephant-Goldfish Model","workflow-framework","egm-bootstrap","Skill","egm.skill.egm-bootstrap","git-sha1:07e415f1c6ea5af9c655d7a34634f0c8600477ee","Published","Complete"
 "Elephant-Goldfish Model","workflow-framework","egm-brainstorm","Skill","egm.skill.egm-brainstorm","git-sha1:416809e1749d98dafa494eac66bd3a3328200fcc","Published","Complete"
 "Elephant-Goldfish Model","workflow-framework","egm-draft","Skill","egm.skill.egm-draft","git-sha1:fd996c28def57ceb5cec74448f4fb4c48ad7a095","Published","Complete"
 "Elephant-Goldfish Model","workflow-framework","egm-drift-report","Skill","egm.skill.egm-drift-report","git-sha1:e19614decea5638c4588d33314abfa4bc2992a0f","Published","Complete"

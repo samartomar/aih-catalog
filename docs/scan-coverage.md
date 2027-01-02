@@ -1,6 +1,6 @@
 # Catalog Scan coverage
 
-**982 of 1,112 Catalog versions with complete inspection · 130 with partial inspection only · 0 awaiting a published scan**
+**983 of 1,112 Catalog versions with complete inspection · 129 with partial inspection only · 0 awaiting a published scan**
 
 This snapshot covers 995 items across 20 families, including client editions, runtime bundles and plugin folders. See the [sources and refresh instructions](#sources-and-refresh).
 
@@ -16,14 +16,14 @@ Items and editions that share the same files, paths and modes count as one versi
 
 | Family | Category | Items | Versions | Complete | Partial only | Pending | AI setups with qualifications |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **All families** | — | 995 | 1,112 | 982 | 130 | 0 | 3 |
+| **All families** | — | 995 | 1,112 | 983 | 129 | 0 | 3 |
 | [Anthropic skills](#family-anthropic) | Domain skills | 18 | 24 | 17 | 7 | 0 | 0 |
 | [Archify](#family-archify) | Domain skills | 2 | 2 | 0 | 2 | 0 | 0 |
 | [codebase-memory-mcp](#family-cbm) | AI setup | 2 | 1 | 1 | 0 | 0 | 1 |
 | [Context7](#family-context7) | AI setup | 2 | 2 | 2 | 0 | 0 | 0 |
 | [code-review-graph](#family-crg) | AI setup | 10 | 9 | 9 | 0 | 0 | 1 |
 | [ECC](#family-ecc) | Workflow framework | 698 | 775 | 746 | 29 | 0 | 0 |
-| [Elephant-Goldfish Model](#family-egm) | Workflow framework | 19 | 22 | 20 | 2 | 0 | 0 |
+| [Elephant-Goldfish Model](#family-egm) | Workflow framework | 19 | 22 | 21 | 1 | 0 | 0 |
 | [AIH Extensions](#family-extensions) | Workflow framework | 67 | 68 | 61 | 7 | 0 | 0 |
 | [gstack](#family-gstack) | Workflow framework | 64 | 64 | 6 | 58 | 0 | 0 |
 | [AIH Guide](#family-guide) | Guidance | 2 | 4 | 4 | 0 | 0 | 0 |
@@ -983,7 +983,7 @@ Choose a family and search for the item's name. Each date links to the release f
 | egm-synthesizer | Workflow framework | Agent | Static · SAFE · Complete ([Dec 29, 2026][release-11]) |
 | egm-zoom-out | Workflow framework | Agent | Static · SAFE · Complete ([Dec 29, 2026][release-11]) |
 | egm | Workflow framework | Skill | Static · SAFE · Complete ([Dec 29, 2026][release-11]) |
-| egm-bootstrap | Workflow framework | Skill | Static · CAUTION · Partial ([Dec 29, 2026][release-11]) |
+| egm-bootstrap | Workflow framework | Skill | Static · CAUTION · Complete ([Jan 1, 2027][release-14]) |
 | egm-brainstorm | Workflow framework | Skill | Static · CAUTION · Complete ([Dec 29, 2026][release-11]) |
 | egm-draft | Workflow framework | Skill | Static · DO NOT INSTALL · Complete ([Dec 29, 2026][release-11]) |
 | egm-drift-report | Workflow framework | Skill | Static · CAUTION · Complete ([Dec 29, 2026][release-11]) |
@@ -1409,7 +1409,7 @@ Choose a family and search for the item's name. Each date links to the release f
 
 ## Sources and refresh
 
-- Catalog data revision [`f45bb87d2af6`](https://github.com/samartomar/aih-catalog/tree/f45bb87d2af644a3043ac19fd87963ede5e17661/data).
+- Catalog data revision [`864b8b12c03c`](https://github.com/samartomar/aih-catalog/tree/864b8b12c03c74c05d9577f866ec24fff5e92080/data).
 - [Nov 4, 2026][release-1] (`scan-catalog-results-20261104-e935f39b9f3148a5`). Index SHA-256 `8f26f56299fdcb8ab449f5f045a81e8d445a5bc7cb4a1e5ac7fc1ee23192eb27`.
 - [Nov 25, 2026][release-2] (`scan-catalog-results-20261125-static-r2-4c41927d737cbb61`). Index SHA-256 `3dbccb92bfc9a8d66c4d5162cb612750cf784da5690cc49ff6b2dc2865b3787f`.
 - [Nov 26, 2026][release-3] (`scan-catalog-results-20261126-ai-r1-d49d470d4176a239`). Index SHA-256 `5bb4c3f2370101db3f825942ee6f1aa8c8bd78d83db64e783867fb8780c0bb93`.
@@ -1423,6 +1423,8 @@ Choose a family and search for the item's name. Each date links to the release f
 - [Dec 29, 2026][release-11] (`scan-catalog-results-20261229-december-full-r2-6e2861690753c0da`). Index SHA-256 `39a683e9a84e2e3b764cfe2a216ab8968492330262a5f15bd67f40587c417aad`.
 - [Dec 29, 2026][release-12] (`scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378`). Index SHA-256 `1bce658180f5bce759c936f7480acb2037b922dece5f4152e2ca3b4f02d89a17`.
 - [Dec 30, 2026][release-13] (`scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18`). Index SHA-256 `4fce9ce0ec25b7a38e8375f88e74d12b145227a537f218699c51973dfd5e84d2`.
+- [Jan 1, 2027][release-14] (`scan-catalog-results-20270101-egm-bootstrap-r3-5676a609c60a2a72`). Index SHA-256 `d854183d593905236bdbac6b0606ff5f4e6db5d0119cd501cfd9953c1604187b`.
+- [Jan 1, 2027][release-15] (`scan-catalog-results-20270101-resolver-r1-1ca08fb9298094dd`). Index SHA-256 `33c427e82d65a5c4bdd959a48459c2e3e04a83f2fcd205617e0f5166f28d139f`.
 
 The generator checks SHA-256 for each downloaded index, archive and summary. It matches summaries by exact Scan key and shows the newest revision for each scan type. For signature verification and more on what a rating or completeness means, see [Scan's instructions](https://github.com/samartomar/aih-scan#signing-and-verification).
 
@@ -1437,7 +1439,7 @@ node tools/catalog-scan-coverage.mjs --write
 To reproduce this snapshot, run the same generator with the exact revision and release tags. It prints the Markdown to standard output. Add `--csv` to print the lookup instead.
 
 ```sh
-node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede5e17661 \
+node tools/catalog-scan-coverage.mjs --catalog 864b8b12c03c74c05d9577f866ec24fff5e92080 \
   --release scan-catalog-results-20261104-e935f39b9f3148a5 \
   --release scan-catalog-results-20261125-static-r2-4c41927d737cbb61 \
   --release scan-catalog-results-20261126-ai-r1-d49d470d4176a239 \
@@ -1450,7 +1452,9 @@ node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede
   --release scan-catalog-results-20261204-i-have-adhd-static-r1-794138acbe02a358 \
   --release scan-catalog-results-20261229-december-full-r2-6e2861690753c0da \
   --release scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378 \
-  --release scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18
+  --release scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18 \
+  --release scan-catalog-results-20270101-egm-bootstrap-r3-5676a609c60a2a72 \
+  --release scan-catalog-results-20270101-resolver-r1-1ca08fb9298094dd
 ```
 
 [release-1]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261104-e935f39b9f3148a5
@@ -1466,3 +1470,5 @@ node tools/catalog-scan-coverage.mjs --catalog f45bb87d2af644a3043ac19fd87963ede
 [release-11]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261229-december-full-r2-6e2861690753c0da
 [release-12]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261229-egm2-complete-r2-5a607fa9a27f7378
 [release-13]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20261230-archify-timeout15-r2-0fc0daa2b2edaa18
+[release-14]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20270101-egm-bootstrap-r3-5676a609c60a2a72
+[release-15]: https://github.com/samartomar/aih-scan/releases/tag/scan-catalog-results-20270101-resolver-r1-1ca08fb9298094dd
