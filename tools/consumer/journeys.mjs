@@ -1488,6 +1488,61 @@ const qualifications = qualificationFiles.map((name) => {
   regressions.push(r.finish());
 }
 
+{
+  const r = journey(
+    "linux-arm64-qualification",
+    "Linux arm64 configured-fixture qualifications plan the code-intelligence trio",
+    "candidate-data",
+  );
+  const cell = "linux-arm64";
+  const run = "744341792510b7c9f0280d69c679f9d3881161d287ce2d29199823d6d1e7d0b8";
+  const trio = recipe({ ...aiSetup.recipes[0], data }).recipe;
+  const tools = ["cbm", "crg", "serena"].map(content);
+  const records = qualifications.map((entry) => entry.qualification);
+  const planTrio = (supplied) =>
+    planned(
+      planRecipe(
+        trio,
+        tools,
+        P("claude-code", "codex"),
+        {},
+        {
+          scope: "project",
+          source: recipeSource,
+          cell,
+          qualifications: supplied,
+        },
+      ),
+    );
+  await r.check("the trio plans with all three members from its Linux arm64 run", () => {
+    const combined = qualifications.find((entry) => entry.sha256 === trio.qualifications[cell]);
+    assert.equal(combined?.qualification.result.run, run);
+    const result = planTrio(records);
+    assert.equal(result.status, "ok");
+    assert.deepEqual(
+      result.plan
+        .filter((step) => step.op === "acquire")
+        .map((step) => step.qualification)
+        .sort(),
+      combined.qualification.observed.qualifications,
+    );
+    assert.equal(result.plan.filter((step) => step.op === "merge").length, 6);
+  });
+  await r.check("a qualified combination on another cell cannot stand in for this run", () => {
+    const result = planTrio(
+      records.filter(({ subject }) => "aiSetup" in subject || subject.cell !== cell),
+    );
+    assert.equal(result.status, "incomplete");
+    assert.ok(
+      result.unavailable.some(
+        (entry) =>
+          entry.recipe === trio.id && entry.cell === cell && entry.reason === "no-qualification",
+      ),
+    );
+  });
+  regressions.push(r.finish());
+}
+
 /** Fixture-only qualified records that match the real distributions; never committed data. */
 function qualifiedFixtures(frozen, trio) {
   const records = [];
@@ -2203,14 +2258,27 @@ const regression = (id, title, basis) => journey(id, title, basis);
         reason: "no-qualification",
       },
     );
-    assert.deepEqual(
-      reader.availability(item, codex, { ...placementContext, cell: "windows-x64" }),
-      {
-        available: false,
-        how: "none",
-        reason: "not-qualified",
-      },
-    );
+    for (const cell of ["windows-x64", "windows-arm64"]) {
+      assert.deepEqual(reader.availability(item, codex, { ...placementContext, cell }), {
+        available: true,
+        how: "rendered",
+      });
+      const withoutQualifiedCell = placementContext.qualifications.filter(
+        ({ subject, result }) => subject.cell !== cell || result.status !== "qualified",
+      );
+      assert.deepEqual(
+        reader.availability(item, codex, {
+          ...placementContext,
+          cell,
+          qualifications: withoutQualifiedCell,
+        }),
+        {
+          available: false,
+          how: "none",
+          reason: "not-qualified",
+        },
+      );
+    }
   });
   regressions.push(r.finish());
 }
@@ -2638,7 +2706,7 @@ if (network) {
 // What this replay cannot establish.
 missingProof.push(
   "Native use: no client loaded any planned layout; plugin presence checks stay none.",
-  "The linux-x64 and darwin-arm64 qualifications cover configured-fixture direct MCP use. Clean first-time installation, caller wheel transport, Serena auxiliary language-server provisioning and named-client loading remain outside this replay.",
+  "The native qualifications cover configured-fixture direct MCP use. Clean first-time installation, caller wheel transport, Serena auxiliary language-server provisioning and named-client loading remain outside this replay.",
   "This packed-consumer check does not verify production scan admission; separate matching trusted-evidence verification is required.",
   "Recipe publication: no recipe is published with a real data commit; the journeys write their recipes and use the drafted ones in the port report.",
   "Extensions routes: aih-extensions declares no per-client routes, so no Extensions base recipe exists.",

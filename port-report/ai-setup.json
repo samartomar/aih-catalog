@@ -7,6 +7,18 @@
       "status": "qualified"
     },
     {
+      "cell": "windows-x64",
+      "recipe": "code-intelligence-trio",
+      "sha256": "bfbd5a14f59a5cc84e7482ef289112359a761fe8e412b51cacd05b31cd3cebf6",
+      "status": "qualified"
+    },
+    {
+      "cell": "linux-arm64",
+      "recipe": "code-intelligence-trio",
+      "sha256": "9258b39d6b995dcd4b00058ed050f6b804ed9eec255b46f5cbbd6d557832ab35",
+      "status": "qualified"
+    },
+    {
       "cell": "darwin-arm64",
       "recipe": "code-intelligence-trio",
       "sha256": "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842",
@@ -95,6 +107,13 @@
     {
       "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
       "cell": "linux-arm64",
+      "sha256": "e60da954b28e8b2ad214fbcdbeb91c9f1960b3810f0ac5b44eb5f88277123c33",
+      "status": "qualified",
+      "version": "0.12.1"
+    },
+    {
+      "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+      "cell": "linux-arm64",
       "sha256": "f5f4b86dd768af8904a98b7e7a9233f26dbc3b313604ff66f34dd3cf30f1a4d5",
       "status": "unknown",
       "version": "0.12.1"
@@ -122,15 +141,36 @@
     },
     {
       "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+      "cell": "windows-arm64",
+      "sha256": "f6b843c65bbf4649aa3cffd860d79cba96edfa1dcfc9e54cbb636ec92adb066f",
+      "status": "qualified",
+      "version": "0.12.1"
+    },
+    {
+      "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
       "cell": "windows-x64",
       "sha256": "9e1fa0113c55143e98a11347bf2481f6954ffe38008fbed2a295fee70ebdcfdd",
       "status": "unknown",
       "version": "0.12.1"
     },
     {
+      "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+      "cell": "windows-x64",
+      "sha256": "ac0518c9fda6781b4a1a780806d21680e78c471e38151ee224454096ccfce9a8",
+      "status": "qualified",
+      "version": "0.12.1"
+    },
+    {
       "aiSetup": "crg.ai-setup.code-review-graph",
       "cell": "darwin-arm64",
       "sha256": "e34fb75b3db09c036e9c2d8c1e5b791dcaab14e641604bd82141929dd5645f87",
+      "status": "qualified",
+      "version": "2.3.9"
+    },
+    {
+      "aiSetup": "crg.ai-setup.code-review-graph",
+      "cell": "linux-arm64",
+      "sha256": "0e9f426bbf654557c0fa7fb89953dd96c689147f1a0d6878ca5d247fe0d1beaa",
       "status": "qualified",
       "version": "2.3.9"
     },
@@ -156,9 +196,23 @@
       "version": "2.3.9"
     },
     {
+      "aiSetup": "crg.ai-setup.code-review-graph",
+      "cell": "windows-x64",
+      "sha256": "1ca9c4f71e01f8835fa8c9d883db70bd3f4a95d6b4d071c5b9bf9bdce13d662d",
+      "status": "qualified",
+      "version": "2.3.9"
+    },
+    {
       "aiSetup": "serena.ai-setup.serena",
       "cell": "darwin-arm64",
       "sha256": "a5e7eb42dc4326693c71c9e8047a31795836871d3a7a60e1aa4cc4a5bc943161",
+      "status": "qualified",
+      "version": "2.1.0"
+    },
+    {
+      "aiSetup": "serena.ai-setup.serena",
+      "cell": "linux-arm64",
+      "sha256": "b615b68762166cf5250d252279dbc271cee53b9c285e1ef890ab9b50417d65ae",
       "status": "qualified",
       "version": "2.1.0"
     },
@@ -174,6 +228,13 @@
       "cell": "linux-x64",
       "sha256": "8e9113b6ba319e27f7b05651a35b3b91d4b1a1963a3fb29746b37735643d4b81",
       "status": "blocked",
+      "version": "2.1.0"
+    },
+    {
+      "aiSetup": "serena.ai-setup.serena",
+      "cell": "windows-x64",
+      "sha256": "6290dfbde20fe731148bc92c037e9e5ba50fd975e1f4473288c4ebd414d489bd",
+      "status": "qualified",
       "version": "2.1.0"
     }
   ],
@@ -269,7 +330,9 @@
       ],
       "qualifications": {
         "darwin-arm64": "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842",
-        "linux-x64": "52f0477c225926305df078526d332b23d0c5fa01438c31834cc3ff2a8ffbe9ed"
+        "linux-arm64": "9258b39d6b995dcd4b00058ed050f6b804ed9eec255b46f5cbbd6d557832ab35",
+        "linux-x64": "52f0477c225926305df078526d332b23d0c5fa01438c31834cc3ff2a8ffbe9ed",
+        "windows-x64": "bfbd5a14f59a5cc84e7482ef289112359a761fe8e412b51cacd05b31cd3cebf6"
       },
       "routes": {},
       "schema": "urn:aihq:catalog:recipe:0.1.0"

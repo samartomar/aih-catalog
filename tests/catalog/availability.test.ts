@@ -237,11 +237,25 @@ describe("item availability in its framework", () => {
       how: "none",
       reason: "no-qualification",
     });
-    expect(availability(item, codex, { ...context, cell: "windows-x64" })).toEqual({
-      available: false,
-      how: "none",
-      reason: "not-qualified",
-    });
+    for (const cell of ["windows-x64", "windows-arm64"]) {
+      expect(availability(item, codex, { ...context, cell })).toEqual({
+        available: true,
+        how: "rendered",
+      });
+      expect(
+        availability(item, codex, {
+          ...context,
+          cell,
+          qualifications: qualifications.filter(
+            ({ subject, result }) => subject.cell !== cell || result.status !== "qualified",
+          ),
+        }),
+      ).toEqual({
+        available: false,
+        how: "none",
+        reason: "not-qualified",
+      });
+    }
   });
 
   it("excludes an item whose plan has an unresolved sibling path", () => {

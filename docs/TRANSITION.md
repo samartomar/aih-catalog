@@ -54,14 +54,20 @@ reconciles the three section reports with the committed data and lists the known
   checks stay `none` until a reliable check exists.
 - **Qualifications.** codebase-memory-mcp 0.12.1, code-review-graph 2.3.9 and Serena 2.1.0,
   and their combination, are qualified for direct MCP use on a configured Python fixture on
-  Linux x64 and macOS arm64. The Linux run exercised Serena's `ide` context. The Mac run
-  installed hash-locked wheels offline and repeated the fixture queries with all three sessions
-  open. Both runs used a separately prepared Python language server for Serena.
+  Linux x64, Linux arm64, macOS arm64 and Windows x64. Windows arm64 has a separate
+  codebase-memory-mcp qualification. The Linux x64 run exercised Serena's `ide` context.
+  The Linux arm64, macOS arm64 and Windows x64 runs installed hash-locked wheels offline
+  and repeated the fixture queries with all three sessions open. Every trio run used a separately
+  prepared Python language server for Serena.
   [Linux x64 run](../validation/native/0d38c22cf7e89a5768d6bc2527288e116c1f73ef34dad428d34f3484ac0f83b4.json)
+  · [Linux arm64 run](../validation/native/744341792510b7c9f0280d69c679f9d3881161d287ce2d29199823d6d1e7d0b8.json)
   · [macOS arm64 run](../validation/native/ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c.json)
+  · [Windows x64 run](../validation/native/1e4fcc0cad6807f223f909b5e868a1120c18df6a1c8124a71c4d0c808fffec71.json)
+  · [Windows arm64 run](../validation/native/983f3975563d207cfef985f906ef0172608da30211d43b898c80f528e655d2c4.json)
 
-  The five Mac source-built wheels and the Linux source-built wheels require exact bytes
-  supplied by the installer caller. Serena's auxiliary runtime needs separate preparation.
+  The Linux and Mac source-built wheels and the Windows x64 `proxy-tools` wheel require
+  exact bytes supplied by the installer caller. Serena's auxiliary runtime needs separate
+  preparation. The Windows x64 run identifies its installed Python executable and DLL.
   Artifact transport, clean first-time installation and named-client loading remain pending.
 - **Data admission.** Port and packed-consumer checks do not verify production scan admission;
   the data-commit gate requires separate matching trusted-evidence verification. Recipes are
