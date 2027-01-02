@@ -128,6 +128,7 @@ describe("the committed qualifications", () => {
       "cbm.ai-setup.codebase-memory-mcp darwin-arm64 qualified",
       "cbm.ai-setup.codebase-memory-mcp darwin-arm64 unknown",
       "cbm.ai-setup.codebase-memory-mcp darwin-x64 unknown",
+      "cbm.ai-setup.codebase-memory-mcp linux-arm64 qualified",
       "cbm.ai-setup.codebase-memory-mcp linux-arm64 unknown",
       "cbm.ai-setup.codebase-memory-mcp linux-x64 qualified",
       "cbm.ai-setup.codebase-memory-mcp linux-x64 qualified",
@@ -136,14 +137,17 @@ describe("the committed qualifications", () => {
       "cbm.ai-setup.codebase-memory-mcp windows-x64 qualified",
       "cbm.ai-setup.codebase-memory-mcp windows-x64 unknown",
       "code-intelligence-trio darwin-arm64 qualified",
+      "code-intelligence-trio linux-arm64 qualified",
       "code-intelligence-trio linux-x64 qualified",
       "code-intelligence-trio windows-x64 qualified",
       "crg.ai-setup.code-review-graph darwin-arm64 qualified",
+      "crg.ai-setup.code-review-graph linux-arm64 qualified",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 blocked",
       "crg.ai-setup.code-review-graph linux-x64 qualified",
       "crg.ai-setup.code-review-graph windows-x64 qualified",
       "serena.ai-setup.serena darwin-arm64 qualified",
+      "serena.ai-setup.serena linux-arm64 qualified",
       "serena.ai-setup.serena linux-x64 blocked",
       "serena.ai-setup.serena linux-x64 qualified",
       "serena.ai-setup.serena windows-x64 qualified",
@@ -157,6 +161,32 @@ describe("the committed qualifications", () => {
         }),
       ]),
     );
+  });
+
+  it("binds the Linux arm64 tools and combination to their configured-fixture run", () => {
+    const run = "744341792510b7c9f0280d69c679f9d3881161d287ce2d29199823d6d1e7d0b8";
+    const text = readFileSync(join(root, "validation/native", `${run}.json`), "utf8");
+    expect(sha(text)).toBe(run);
+    const facts = JSON.parse(text);
+    expect(facts).toMatchObject({
+      cell: "linux-arm64",
+      runtime: { machine: "aarch64" },
+      fixture: { outcome: "passed", queryRounds: 2, coexistingSessions: ["cbm", "crg", "serena"] },
+      servers: { serena: { languageServer: { backend: "pyright", offlinePreparation: "passed" } } },
+    });
+    const entries = records.filter((entry) => entry.result.run === run);
+    expect(
+      entries.map(({ subject }) => ("recipe" in subject ? subject.recipe : subject.aiSetup)).sort(),
+    ).toEqual([
+      "cbm.ai-setup.codebase-memory-mcp",
+      "code-intelligence-trio",
+      "crg.ai-setup.code-review-graph",
+      "serena.ai-setup.serena",
+    ]);
+    for (const { subject, result } of entries) {
+      expect(subject.cell).toBe("linux-arm64");
+      expect(result).toEqual({ status: "qualified", run, date: facts.date });
+    }
   });
 
   it("are exactly the ones the AI setup items accept", () => {

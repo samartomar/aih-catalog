@@ -35,9 +35,10 @@ The six projected tools are read tools; automatic watching and embeddings are of
 
 CBM selects native 0.12.1, replacing the Python wrapper. Provide
 `AIH_REPO_CBM_EXECUTABLE` from the selected official archive; the launcher checks
-its executable hash, independently of archive identity. Only the Linux x64
-portable executable has a recorded hash here; other platform cells remain
-unqualified. The upstream installer is not invoked.
+its executable hash, independently of archive identity. The repository launcher
+accepts the Linux x64 portable executable. Catalog's separate fixture-run
+qualifications are documented in [the transition](../../docs/TRANSITION.md#still-open).
+The upstream installer is not invoked.
 
 CBM uses the account's canonical `~/.cache/codebase-memory-mcp` cache, or an
 explicit absolute `CBM_CACHE_DIR` outside the repository. Every account session

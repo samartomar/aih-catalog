@@ -1,0 +1,19 @@
+{
+  "observed": {
+    "qualifications": [
+      "0e9f426bbf654557c0fa7fb89953dd96c689147f1a0d6878ca5d247fe0d1beaa",
+      "b615b68762166cf5250d252279dbc271cee53b9c285e1ef890ab9b50417d65ae",
+      "e60da954b28e8b2ad214fbcdbeb91c9f1960b3810f0ac5b44eb5f88277123c33"
+    ]
+  },
+  "result": {
+    "date": "2027-01-02",
+    "run": "744341792510b7c9f0280d69c679f9d3881161d287ce2d29199823d6d1e7d0b8",
+    "status": "qualified"
+  },
+  "schema": "urn:aihq:catalog:qualification:0.1.0",
+  "subject": {
+    "cell": "linux-arm64",
+    "recipe": "code-intelligence-trio"
+  }
+}

@@ -39,6 +39,12 @@
       "status": "qualified"
     },
     {
+      "cell": "linux-arm64",
+      "recipe": "code-intelligence-trio",
+      "sha256": "9258b39d6b995dcd4b00058ed050f6b804ed9eec255b46f5cbbd6d557832ab35",
+      "status": "qualified"
+    },
+    {
       "cell": "darwin-arm64",
       "recipe": "code-intelligence-trio",
       "sha256": "af4085aeff4152bff1bf1fd9609b1b21c433434e534bb581e4954e6c6a186842",
@@ -134,7 +140,7 @@
       "section": "remaining"
     },
     "cbm": {
-      "contentSha256": "79f841344c57223713fb3d0ddfd604419a8988dc046e5ee36ee815656d63641b",
+      "contentSha256": "4d87b9745a94bc3c24dc7350421be540f1784aac07a3c71e3c66e51c67fa406f",
       "items": 2,
       "section": "aiSetup"
     },
@@ -144,7 +150,7 @@
       "section": "remaining"
     },
     "crg": {
-      "contentSha256": "535bbcb09fb5d9a96396d56f0f7253ed3b6b4c594b486301671478c660cede12",
+      "contentSha256": "32f17dc8f9b3ed1fc43b4283a87d49503dd3d384913fc8f1ca1e99f315aab7c1",
       "items": 10,
       "section": "aiSetup"
     },
@@ -209,7 +215,7 @@
       "section": "remaining"
     },
     "serena": {
-      "contentSha256": "b1ab3e1d717c2e01a3fb2cad1e182a6c9c909ad875b5c2f1b760017e911b558e",
+      "contentSha256": "b0d2253ab052a90d0bb82dd3c77b6904e2c5fcf3a1ba097bae42379225f9d756",
       "items": 2,
       "section": "aiSetup"
     },
@@ -240,7 +246,7 @@
     "native": [
       "Fixture and test results prove planning behaviour only; native loading of the planned layouts by each client is not validated by this package.",
       "Plugin presence checks are `none` on every client until a reliable check is evidenced, so an installed plugin is never reported as confirmed.",
-      "AI setup qualifications are the recorded runs' results: cbm.ai-setup.codebase-memory-mcp on darwin-arm64, cbm.ai-setup.codebase-memory-mcp on linux-x64, cbm.ai-setup.codebase-memory-mcp on linux-x64, cbm.ai-setup.codebase-memory-mcp on windows-arm64, cbm.ai-setup.codebase-memory-mcp on windows-x64, crg.ai-setup.code-review-graph on darwin-arm64, crg.ai-setup.code-review-graph on linux-x64, crg.ai-setup.code-review-graph on windows-x64, serena.ai-setup.serena on darwin-arm64, serena.ai-setup.serena on linux-x64, serena.ai-setup.serena on windows-x64 qualified; crg.ai-setup.code-review-graph on linux-x64, crg.ai-setup.code-review-graph on linux-x64, serena.ai-setup.serena on linux-x64 blocked; every other cell unknown or without a record.",
+      "AI setup qualifications are the recorded runs' results: cbm.ai-setup.codebase-memory-mcp on darwin-arm64, cbm.ai-setup.codebase-memory-mcp on linux-arm64, cbm.ai-setup.codebase-memory-mcp on linux-x64, cbm.ai-setup.codebase-memory-mcp on linux-x64, cbm.ai-setup.codebase-memory-mcp on windows-arm64, cbm.ai-setup.codebase-memory-mcp on windows-x64, crg.ai-setup.code-review-graph on darwin-arm64, crg.ai-setup.code-review-graph on linux-arm64, crg.ai-setup.code-review-graph on linux-x64, crg.ai-setup.code-review-graph on windows-x64, serena.ai-setup.serena on darwin-arm64, serena.ai-setup.serena on linux-arm64, serena.ai-setup.serena on linux-x64, serena.ai-setup.serena on windows-x64 qualified; crg.ai-setup.code-review-graph on linux-x64, crg.ai-setup.code-review-graph on linux-x64, serena.ai-setup.serena on linux-x64 blocked; every other cell unknown or without a record.",
       "The linux-x64 combination qualification covers direct MCP use on a configured Python fixture with Serena's ide context and a separately prepared Python language server; it does not establish clean plan installation, named-client loading or other contexts.",
       "The 2027-01-01 darwin-arm64 run installed hash-locked wheels offline in fresh environments and repeated real MCP fixture queries with all three sessions open. Serena used separately prepared Pyright 1.1.403. The five source-built wheels are caller-supplied. Clean plan installation, artifact transport and native client loading remain unverified. The public run record is validation/native/ccd122ade15d5c29bef06150c9127891363850ff3282a4cb7bacdecee6d6ea1c.json.",
       "Profile facts are as checked on the dates each profile's `checkedWith` records; some places and field names rest on vendor documentation rather than a live check."
@@ -264,6 +270,12 @@
       "cell": "darwin-x64",
       "sha256": "020a74e221dd95ddfa2a86501eec25f504dedfdae53007a23ea1c5e63bc5d36b",
       "status": "unknown"
+    },
+    {
+      "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
+      "cell": "linux-arm64",
+      "sha256": "e60da954b28e8b2ad214fbcdbeb91c9f1960b3810f0ac5b44eb5f88277123c33",
+      "status": "qualified"
     },
     {
       "aiSetup": "cbm.ai-setup.codebase-memory-mcp",
@@ -315,6 +327,12 @@
     },
     {
       "aiSetup": "crg.ai-setup.code-review-graph",
+      "cell": "linux-arm64",
+      "sha256": "0e9f426bbf654557c0fa7fb89953dd96c689147f1a0d6878ca5d247fe0d1beaa",
+      "status": "qualified"
+    },
+    {
+      "aiSetup": "crg.ai-setup.code-review-graph",
       "cell": "linux-x64",
       "sha256": "3231792df571912e5edc5584d6ea1c991bed4b6b09637346169d994dfd40d970",
       "status": "blocked"
@@ -341,6 +359,12 @@
       "aiSetup": "serena.ai-setup.serena",
       "cell": "darwin-arm64",
       "sha256": "a5e7eb42dc4326693c71c9e8047a31795836871d3a7a60e1aa4cc4a5bc943161",
+      "status": "qualified"
+    },
+    {
+      "aiSetup": "serena.ai-setup.serena",
+      "cell": "linux-arm64",
+      "sha256": "b615b68762166cf5250d252279dbc271cee53b9c285e1ef890ab9b50417d65ae",
       "status": "qualified"
     },
     {
@@ -2942,7 +2966,7 @@
   "sections": {
     "aiSetup": {
       "path": "port-report/ai-setup.json",
-      "sha256": "b5965b2b0a61fdc9e602096a5bce2606e794df1f56c4f488ab57057bb49446c4"
+      "sha256": "1c50903e989d0bf1ad63f9caa6bb2476d3ac46eeb2aa1a9180bf7a2b680454c8"
     },
     "maintained": {
       "path": "port-report/maintained.json",
@@ -2957,6 +2981,6 @@
     "draftRecipes": 11,
     "frameworks": 20,
     "items": 995,
-    "qualifications": 22
+    "qualifications": 26
   }
 }
