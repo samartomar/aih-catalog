@@ -2203,14 +2203,27 @@ const regression = (id, title, basis) => journey(id, title, basis);
         reason: "no-qualification",
       },
     );
-    assert.deepEqual(
-      reader.availability(item, codex, { ...placementContext, cell: "windows-x64" }),
-      {
-        available: false,
-        how: "none",
-        reason: "not-qualified",
-      },
-    );
+    for (const cell of ["windows-x64", "windows-arm64"]) {
+      assert.deepEqual(reader.availability(item, codex, { ...placementContext, cell }), {
+        available: true,
+        how: "rendered",
+      });
+      const withoutQualifiedCell = placementContext.qualifications.filter(
+        ({ subject, result }) => subject.cell !== cell || result.status !== "qualified",
+      );
+      assert.deepEqual(
+        reader.availability(item, codex, {
+          ...placementContext,
+          cell,
+          qualifications: withoutQualifiedCell,
+        }),
+        {
+          available: false,
+          how: "none",
+          reason: "not-qualified",
+        },
+      );
+    }
   });
   regressions.push(r.finish());
 }
